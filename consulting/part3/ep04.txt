@@ -13,7 +13,7 @@ Femke: Nee. Wij zijn onafhankelijke onderzoekers. De raad van toezicht heeft ons
 Demonstrant: Hoe het tot stand is gekomen? In een achterkamer! Niemand heeft ons iets gevraagd.
 어떻게 내려졌냐고요? 밀실에서요! 아무도 우리한테 물어보지 않았어요.
 Demonstrante: Mijn vader kreeg vorig jaar een hartaanval. Hij lag binnen twaalf minuten hier. Als de SEH 's nachts dicht is, moet hij naar Enschede. Dat is vijftig minuten.
-작년에 아버지가 심장마비가 왔어요. 12분 만에 여기 도착했죠. 응급실이 밤에 문을 닫으면 엔스헤데까지 가야 해요. 50분이에요.
+작년에 아버지가 심장마비를 일으키셨어요. 12분 만에 여기 도착했죠. 응급실이 밤에 문을 닫으면 엔스헤데까지 가야 해요. 50분이에요.
 Thijs: Mogen we met u praten? Niet nu, maar later deze week?
 이야기 나눌 수 있을까요? 지금 말고, 이번 주 중에요?
 Demonstrant: Morgenavond hebben we een bijeenkomst in het dorpshuis. Kom daar maar. Als jullie durven.
@@ -50,7 +50,7 @@ Hanneke: Drs. Hanneke Westerveld, bestuursvoorzitter. Ik begrijp dat de mensen b
 Femke: Kunt u uitleggen waarom?
 이유를 설명해 주시겠어요?
 Hanneke: Drie redenen. Eén: personeel. We hebben veertig vacatures voor verpleegkundigen. 's Nachts draaien we de SEH met uitzendkrachten die we niet kennen. Twee: kwaliteit. 's Nachts komen hier gemiddeld acht patiënten. Te weinig om een specialist scherp te houden.
-세 가지예요. 첫째, 인력. 간호사 공석이 40개예요. 밤에는 잘 모르는 파견 인력으로 응급실을 돌려요. 둘째, 품질. 밤에 평균 환자 여덟 명이 와요. 전문의 실력을 유지하기엔 너무 적어요.
+세 가지예요. 첫째, 인력. 간호사 자리가 40개 비어 있어요. 밤에는 잘 모르는 파견 인력으로 응급실을 돌려요. 둘째, 품질. 밤에 평균 환자 여덟 명이 와요. 전문의 실력을 유지하기엔 너무 적어요.
 Femke: En drie?
 그럼 셋째는요?
 Hanneke: Geld. De zorgverzekeraar betaalt per patiënt. Acht patiënten per nacht betalen geen volledig team van artsen en verpleegkundigen. We verliezen er elk jaar drie miljoen op.
@@ -61,7 +61,7 @@ Hanneke: Een analyse van de bezetting, een kwaliteitsrapport en een financiële 
 인력 배치 분석, 품질 보고서, 재무 계산서요. 전부 드릴게요.
 Femke: Welke alternatieven zijn overwogen?
 어떤 대안들이 검토됐어요?
-Hanneke: (kort stilte) We hebben gekeken naar samenwerking met het ziekenhuis in Enschede. Maar zij hebben zelf ook tekorten.
+Hanneke: (korte stilte) We hebben gekeken naar samenwerking met het ziekenhuis in Enschede. Maar zij hebben zelf ook tekorten.
 (잠깐 침묵) 엔스헤데 병원과의 협력을 검토했어요. 하지만 거기도 인력이 부족해요.
 Femke: En binnen uw eigen ziekenhuis? Is er gekeken naar een andere opzet van de nacht?
 그럼 병원 안에서는요? 야간 운영 방식을 다르게 짜는 걸 검토했어요?
@@ -99,7 +99,7 @@ Joris: Dr. Joris Mulder, SEH-arts. Twintig jaar hier. Ik weet precies wat er mis
 Femke: Wat dan?
 뭔데요?
 Joris: Niet dat er iets moest veranderen. Dat weten we allemaal. Maar ons voorstel is nooit serieus bekeken.
-뭔가 바뀌어야 한다는 게 아니에요. 그건 다들 알아요. 하지만 우리 제안은 한 번도 진지하게 검토되지 않았어요.
+뭔가 바뀌어야 했다는 게 문제가 아니에요. 그건 다들 알아요. 하지만 우리 제안은 한 번도 진지하게 검토되지 않았어요.
 Thijs: Wat was uw voorstel?
 제안이 뭐였어요?
 Joris: 's Nachts geen volledige SEH, maar ook niet dicht. Een spoedpost met één SEH-arts, twee verpleegkundigen en een directe lijn met de huisartsenpost en de ambulance. De zware gevallen gaan direct naar Enschede, maar de rest helpen we hier.
@@ -109,7 +109,7 @@ Wendy: (verpleegkundige) En we stelden voor om de verpleegkundigen van de SEH en
 Femke: Wat kostte dat voorstel?
 그 제안은 비용이 얼마였어요?
 Joris: Volgens onze berekening ongeveer een miljoen minder verlies dan nu. Geen drie miljoen, maar ook niet nul.
-우리 계산으로는 지금보다 손실이 약 100만 줄어요. 300만은 아니지만 0도 아니죠.
+우리 계산으로는 지금보다 손실이 약 100만 유로 줄어요. 300만은 아니지만 0도 아니죠.
 Thijs: Heeft u die berekening ingediend?
 그 계산을 제출하셨어요?
 Joris: Twee maanden voor het besluit. Bij de raad van bestuur. We kregen een mail terug: "Dank voor uw betrokkenheid. Het voorstel wordt meegenomen."
@@ -135,7 +135,7 @@ Peter: Peter Hendriks, manager van de ambulancedienst in deze regio. Ik ben blij
 이 지역 구급대 책임자 페터르 헨드릭스입니다. 드디어 누가 이야기하러 와서 반갑네요.
 Femke: Bent u door het ziekenhuis betrokken bij het besluit?
 병원이 이 결정에 구급대를 참여시켰나요?
-Peter: We kregen een brief. Twee weken voor de publicatie. "Ter informatie." Daarin stond dat wij 's nachts meer ritten naar Enschede gaan rijden.
+Peter: We kregen een brief. Twee weken voor de publicatie. "Ter informatie." Daarin stond dat wij 's nachts meer ritten naar Enschede zouden gaan rijden.
 편지를 받았어요. 발표 2주 전에요. "참고용"이라고요. 밤에 엔스헤데까지 가는 출동이 늘어날 거라는 내용이었어요.
 Thijs: Wat betekent dat voor u?
 그게 구급대에 어떤 의미예요?
@@ -158,12 +158,12 @@ Thijs: Dus het besluit verschuift kosten van het ziekenhuis naar de ambulancedie
 Peter: Zo kunt u het zeggen. En risico. Dat verschuift ook.
 그렇게 말할 수 있죠. 그리고 위험도요. 그것도 떠넘겨지는 거예요.
 — Scène 5: De tijdelijke werkruimte van HBR in het ziekenhuis (병원 안 HBR 임시 작업실) —
-Priya: Ik heb de rijtijden uitgerekend. Er is een landelijke norm: iedereen moet binnen vijfenveertig minuten na een melding bij een SEH kunnen zijn. Met ambulance.
+Priya: Ik heb de rijtijden uitgerekend. Er is een landelijke norm: iedereen moet binnen vijfenveertig minuten na een melding bij een SEH kunnen zijn. Met de ambulance.
 이동 시간을 계산했어요. 국가 기준이 있어요. 신고 후 45분 안에 모든 사람이 구급차로 응급실에 도착할 수 있어야 해요.
 Femke: En?
 그래서요?
 Priya: Als de SEH 's nachts dicht is, haalt dertig procent van de inwoners van deze regio die norm niet meer. Vooral de dorpen in het noorden. Daar wordt het zestig minuten.
-야간 응급실이 닫으면 이 지역 주민의 30%가 그 기준을 못 지켜요. 특히 북쪽 마을들이요. 거긴 60분이 돼요.
+야간 응급실이 닫으면 이 지역 주민의 30%가 그 기준을 충족하지 못해요. 특히 북쪽 마을들이요. 거긴 60분이 돼요.
 Thijs: Stond dat in de stukken van het bestuur?
 그게 이사회 자료에 있었어요?
 Priya: Er staat een rijtijdenanalyse in. Maar die is gemaakt met de gemiddelde rijtijd overdag. Niet 's nachts, en niet bij slecht weer. En niet vanuit de verste dorpen.
@@ -249,7 +249,7 @@ Femke: Weet je wat het verschil is met de familie Van Leeuwen? Daar zat iedereen
 Femke: In het rapport niet in die woorden. Maar wel als conclusie: het besluit is genomen zonder de partijen die de gevolgen dragen.
 보고서엔 그 표현으로는 안 들어가요. 하지만 결론으로는 들어가요. 결과를 떠안는 당사자들 없이 결정이 내려졌다고요.
 Priya: En de verzekeraar? Die zat wel aan tafel.
-그럼 보험사는요? 거긴 테이블에 앉아 있었잖아요.
+그럼 보험사는요? 거긴 식탁에 앉아 있었잖아요.
 Femke: Daar gaan we volgende week naartoe. Naar Zeist.
 다음 주에 거기 가요. 자이스트로요.
 
@@ -272,7 +272,7 @@ heroverwegen → heeft heroverwogen | 헤르오버르베이헌 → 헤이프트 
 
 ## 표현·문법 정리
 **Het gaat hier om mensenlevens:** "이건 사람 목숨이 걸린 일이다." Het gaat om… = ~이 문제다/걸려 있다.
-**Op basis waarvan is dit besloten?:** "무엇을 근거로 이것이 결정됐나요?" 수동태 + 의문 전치사 waarvan. 과정 감사의 핵심 질문.
+**Op basis waarvan is dit besloten?:** "무엇을 근거로 이것이 결정됐나요?" 수동태 + 의문 대명부사(op basis van + wat → op basis waarvan). 과정 감사의 핵심 질문.
 **Er is geen eenvoudig antwoord:** "쉬운 답은 없다." 복잡성을 인정하는 표현.
 **Welke alternatieven zijn overwogen?:** "어떤 대안들이 검토됐나요?" 신중한 결정의 기준: 대안을 실제로 비교했는가.
 **Dat valt buiten de reikwijdte van ons onderzoek:** "그건 우리 조사 범위 밖이다." 감사인의 역할 경계.

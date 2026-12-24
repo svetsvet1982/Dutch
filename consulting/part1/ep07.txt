@@ -30,7 +30,7 @@ Wim: Zo voelt het, ja. We zitten klem. Gas is te duur, en stroom is er niet.
 그런 기분이에요, 네. 우리는 진퇴양난이에요. 가스는 너무 비싸고, 전기는 없고.
 Femke: En dat aardwarmtenet?
 그 지열 난방망은요?
-Wim: Een paar buren zijn bezig met een gezamenlijke bron. Heet water van twee kilometer diep. Maar instappen kost een flinke investering.
+Wim: Een paar buren zijn bezig met een gezamenlijke bron. Heet water van twee kilometer diep. Maar instappen vraagt een flinke investering.
 이웃 몇 곳이 공동 시추공을 추진하고 있어요. 지하 2킬로미터의 뜨거운 물이요. 하지만 참여하려면 상당한 투자가 필요해요.
 Esmée: Ruim twee miljoen euro voor ons aandeel. Dat geld hebben we niet zomaar liggen.
 우리 지분만 200만 유로가 넘어요. 그런 돈이 그냥 있는 게 아니에요.
@@ -80,8 +80,8 @@ Femke: En de banen?
 Thijs: Bijzondere bloemen vragen meer handwerk. Er blijven ongeveer vijfenvijftig van de zestig banen over.
 특수 꽃은 손이 더 많이 가요. 60개 일자리 중 약 55개가 남아요.
 Femke: Dat is niet niets. Priya, de online cijfers?
-대단한 거예요. 프리야, 온라인 숫자는요?
-Priya: Joost had gelijk, maar hij was nog bescheiden. Online groeit met veertig procent per jaar. En raad eens wat bloemisten online het meest bestellen?
+적지 않네요. 프리야, 온라인 숫자는요?
+Priya: Joost had gelijk, maar hij was nog bescheiden. De onlineverkoop groeit met veertig procent per jaar. En raad eens wat bloemisten online het meest bestellen?
 요스트 말이 맞았어요. 오히려 겸손했어요. 온라인은 매년 40%씩 성장해요. 그리고 꽃집들이 온라인으로 제일 많이 주문하는 게 뭔지 맞혀 보세요.
 Femke: Bijzondere snijbloemen?
 특수 절화?
@@ -106,7 +106,7 @@ Femke: En jullie twee: als ik iets mis, geef me een seintje. Een kuchje is genoe
 — Scène 3: De keukentafel in het huis van Cor (코르의 집, 부엌 식탁) —
 Cor: Hier is hij. De oude keukentafel. Mijn vrouw heeft er dertig jaar aan gezeten.
 여기 있어요. 오래된 부엌 식탁. 아내가 30년을 앉았던 식탁이에요.
-Joost: Ik heb hier mijn huiswerk gemaakt. Er zit nog een vlek van mijn inkt.
+Joost: Ik heb hier mijn huiswerk gemaakt. Er zit nog een inktvlek van mij op.
 저는 여기서 숙제를 했어요. 아직 제 잉크 얼룩이 있네요.
 Dirk: En ik heb er mijn eerste contract met een kweker getekend. Ik was negentien.
 그리고 저는 여기서 재배농가와 첫 계약을 했어요. 열아홉 살이었죠.
@@ -128,7 +128,7 @@ Thijs: (legt drie vellen op tafel) Sluiten, niets doen, of ombouwen naar bijzond
 (종이 세 장을 식탁에 놓으며) 폐쇄, 현상 유지, 또는 지열을 활용한 특수 절화로의 전환.
 Esmée: Ombouwen kost miljoenen. Dat geld hebben we niet.
 전환에는 수백만이 들어요. 우린 그 돈이 없어요.
-Femke: Financieel gezien is sluiten op korte termijn inderdaad het veiligst. Esmée's analyse klopt.
+Femke: Financieel gezien is sluiten op korte termijn inderdaad het veiligst. Esmées analyse klopt.
 재무적으로는 단기적으로 폐쇄가 가장 안전한 게 맞아요. 에스메이 씨의 분석이 맞아요.
 Dirk: (staat op) Zie je wel. Ze heeft jullie al ingepakt. Dit is een toneelstuk.
 (일어서며) 그것 봐. 이미 저 사람들을 자기편으로 만들었어. 이건 연극이야.
@@ -147,7 +147,7 @@ Femke: Meneer Van Leeuwen. Dirk. Mag ik iets zeggen?
 판 레이우언 씨. 디르크 씨. 하나 말해도 될까요?
 Dirk: Als het weer over geld gaat, liever niet.
 또 돈 얘기면 안 하는 게 낫겠어요.
-Femke: Het gaat over mij. Ik heb me vergist. Ik koos binnen twee minuten partij, terwijl ik zelf zei dat we niet over gelijk hebben zouden praten.
+Femke: Het gaat over mij. Ik heb me vergist. Ik koos binnen twee minuten partij, terwijl ik zelf had gezegd dat we het niet zouden hebben over wie er gelijk heeft.
 제 얘기예요. 제가 실수했어요. 누가 옳은지 얘기하지 말자고 해 놓고, 2분 만에 한쪽 편을 들었어요.
 Dirk: (kijkt verrast) Dat zeggen consultants normaal niet.
 (놀라서 바라보며) 컨설턴트들은 보통 그런 말 안 하잖아요.
@@ -155,7 +155,7 @@ Femke: Dan zijn het slechte consultants. Wat ik had moeten zeggen: sluiten is he
 그럼 나쁜 컨설턴트들인 거죠. 제가 했어야 할 말은 이거예요. 폐쇄는 온실에는 가장 안전하지만, 디르크 씨가 지키고 싶은 사람들에게는 최악이에요. 그분들이 누군지는 디르크 씨가 누구보다 잘 알고요.
 Dirk: Marek. Wim. Zestig mensen.
 마렉. 빔. 60명.
-Femke: Precies. En scenario drie houdt er vijfenvijftig. Ik wil dat u dat voorstel hoort zonder dat u denkt dat het al besloten is.
+Femke: Precies. En bij scenario drie blijven er vijfenvijftig. Ik wil dat u dat voorstel hoort zonder dat u denkt dat het al besloten is.
 맞아요. 그리고 시나리오 3은 55명을 지켜요. 이미 결정된 거라고 생각하지 않고 그 제안을 들어 주셨으면 해요.
 Dirk: Is het dan niet al besloten?
 그럼 이미 결정된 거 아니에요?
@@ -182,7 +182,7 @@ Cor: (zacht) Dit is de eerste keer in vier jaar dat jullie zo met elkaar praten.
 (작게) 너희가 이렇게 이야기하는 건 4년 만에 처음이구나.
 Femke: Thijs, wil je scenario drie nog een keer uitleggen?
 테이스, 시나리오 3을 한 번 더 설명해 줄래요?
-Thijs: De helft van de rozen wordt bijzondere snijbloemen. Die leveren per vierkante meter bijna het dubbele op, ze vragen minder energie, en bloemisten bestellen ze online het meest.
+Thijs: De helft van de rozen maakt plaats voor bijzondere snijbloemen. Die leveren per vierkante meter bijna het dubbele op, ze vragen minder energie, en bloemisten bestellen ze online het meest.
 장미의 절반을 특수 절화로 바꿔요. 제곱미터당 수익이 거의 두 배이고, 에너지가 덜 들고, 꽃집들이 온라인으로 가장 많이 주문하는 품목이에요.
 Joost: Online? Bij mijn webshop?
 온라인이요? 제 웹숍에서요?
@@ -197,7 +197,7 @@ Femke: Dan vraag ik het nu namens de tafel. Joost, wat heb je nodig om ja te zeg
 Joost: Een eigen budget voor online. En dat ik niet elke uitgave aan Dirk hoef uit te leggen.
 온라인 전용 예산이요. 그리고 지출 하나하나를 디르크한테 설명하지 않아도 되는 거요.
 Femke: Esmée, wat heb jij nodig?
-에스메이, 에스메이 씨는 뭐가 필요해요?
+에스메이는요? 뭐가 필요해요?
 Esmée: Een harde grens. Als de kas na drie jaar nog verlies maakt, sluiten we hem. Zonder discussie.
 확실한 한계선이요. 3년 뒤에도 온실이 적자면 닫아요. 논쟁 없이.
 Femke: Dirk?
@@ -223,7 +223,7 @@ Femke: Die heb ik, maar die is nu niet belangrijk. Wat denkt u zelf?
 있긴 하지만, 지금은 중요하지 않아요. 직접은 어떻게 생각하세요?
 Cor: Dirk kent het vak, Esmée kent de cijfers. Joost wil het niet. Misschien moeten Dirk en Esmée het samen doen.
 디르크는 일을 알고, 에스메이는 숫자를 알아요. 요스트는 원하지 않고요. 어쩌면 디르크와 에스메이가 같이 해야 할지도요.
-Femke: Dat kan werken, als de taken helder verdeeld zijn. En als er iemand is die knoopt doorhakt als ze het oneens zijn.
+Femke: Dat kan werken, als de taken helder verdeeld zijn. En als er iemand is die de knoop doorhakt als ze het oneens zijn.
 그것도 될 수 있어요. 역할이 분명히 나뉘어 있다면요. 그리고 둘의 의견이 다를 때 결단을 내려 줄 사람이 있다면요.
 Cor: Dat ben ik dan.
 그게 제가 되겠네요.
@@ -244,7 +244,7 @@ Femke: Dat lijkt me een uitstekende afspraak. Die zet ik er ook in.
 Cor: Dank u. U bent echt een rare consultant.
 고마워요. 정말 특이한 컨설턴트예요.
 Thijs: (zacht tegen Priya, bij de auto) Ik kuchte. Op tijd, toch?
-(차 옆에서 프리야에게 작게) 나 헛기침했어요. 제때 했죠?
+(차 옆에서 프리야에게 작게) 저 헛기침했어요. 제때 했죠?
 Priya: Precies op tijd. Schrijf het in je boekje.
 딱 제때였어요. 수첩에 적어요.
 Thijs: Al gedaan. "Wie partij kiest, verliest de tafel."
@@ -286,6 +286,6 @@ het erf | 헷 에르프 | (농가의) 마당
 
 ## 컨설팅 스킬 노트
 **회의 규칙 먼저:** 갈등 회의는 내용보다 규칙(spelregels)을 먼저 합의합니다. ① 끝까지 말하기 ② 누가 옳은지 대신 무엇이 중요한지 ③ 합의 하나 이상으로 마무리.
-**진행자의 중립:** 진행자가 한쪽 근거("Esmée's analyse klopt")를 먼저 인정하면 나머지는 판이 짜였다고 느낍니다. 실수했다면 모두 앞에서 바로 인정하고 사과합니다(Ik heb me vergist).
+**진행자의 중립:** 진행자가 한쪽 근거("Esmées analyse klopt")를 먼저 인정하면 나머지는 판이 짜였다고 느낍니다. 실수했다면 모두 앞에서 바로 인정하고 사과합니다(Ik heb me vergist).
 **각자에게 같은 질문:** "Wat heb je nodig om ja te zeggen?"을 세 사람에게 똑같이 물으면 조건이 드러나고, 조건을 묶으면 합의안이 됩니다(예산 + 3년 한계선 + 일자리 유지).
 **작은 합의부터:** 가장 어려운 질문(누가 대표가 되나)은 뒤로 미루고, 합의할 수 있는 것부터 문서로 남깁니다.

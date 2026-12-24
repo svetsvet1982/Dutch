@@ -29,7 +29,7 @@ Linda: Dat gebeurt overal in Brabant en Gelderland. Bedrijven bouwen, en dan bli
 Femke: Waarom is het net juist nu zo vol?
 왜 하필 지금 이렇게 꽉 찼어요?
 Linda: Iedereen gaat tegelijk elektrisch. Warmtepompen, elektrische auto's, fabrieken die van gas af willen. En aan de andere kant zonneparken die stroom terugleveren. Het net kan het niet bijhouden.
-다들 동시에 전기로 바꾸고 있어서요. 히트펌프, 전기차, 가스를 끊으려는 공장들. 그리고 반대편에선 전기를 되파는 태양광 단지들. 전력망이 따라가지 못해요.
+다들 동시에 전기로 바꾸고 있어서요. 히트펌프, 전기차, 가스를 끊으려는 공장들. 그리고 다른 한편으로는 전기를 되파는 태양광 단지들. 전력망이 따라가지 못해요.
 Gerrit: Jan dacht dat het wel goed zou komen. Hij zei: "Een aansluiting is een formaliteit."
 얀은 어떻게든 될 거라 생각했어요. "연결은 형식일 뿐"이라고 했죠.
 Femke: Vijf jaar geleden was dat ook zo.
@@ -46,7 +46,7 @@ Femke: (kijkt rond) Wie zijn onze buren?
 (둘러보며) 우리 이웃이 누구예요?
 Gerrit: Bakkerij Van Kuijk aan de overkant. Daarachter TransBrabant, een transportbedrijf. En een groothandel in tegels.
 건너편엔 판 코이크 제빵 공장. 그 뒤엔 운송 회사 트란스브라반트. 그리고 타일 도매상이요.
-Femke: Kent u ze?
+Femke: Ken jij ze?
 그분들 아세요?
 Gerrit: Van gezicht. We zwaaien naar elkaar.
 얼굴만요. 서로 손 흔드는 사이예요.
@@ -100,7 +100,7 @@ Priya: We verspillen veel. Kijk naar deze lijn. 's Nachts, als de helft van de m
 낭비가 많아요. 이 선을 보세요. 밤에 기계 절반이 꺼져 있을 때도 여전히 용량의 70%를 써요.
 Thijs: Hoe kan dat?
 어떻게 그래요?
-Priya: Ruud en ik zijn gisteravond door de hal gelopen. De persluchtinstallatie lekt op twintig plekken. De compressoren draaien de hele nacht om die lekken op te vullen.
+Priya: Ruud en ik zijn gisteravond door de hal gelopen. De persluchtinstallatie lekt op twintig plekken. De compressoren draaien de hele nacht om die lekken te compenseren.
 뤼트랑 어젯밤에 작업장을 돌아봤어요. 압축공기 설비가 스무 군데서 새요. 그 새는 걸 채우느라 압축기가 밤새 돌아요.
 Gerrit: Dat sissen hoor ik al jaren. Ik dacht dat het erbij hoorde.
 그 쉭쉭 소리는 몇 년째 들었어요. 원래 그런 줄 알았죠.
@@ -114,7 +114,7 @@ Thijs: En het kost?
 비용은요?
 Priya: De lekken repareren kost een paar duizend euro. Slimme verlichting misschien vijftigduizend. Het betaalt zich binnen een jaar terug.
 누수 수리는 몇천 유로요. 스마트 조명은 5만 유로쯤. 1년 안에 본전을 뽑아요.
-Femke: Dus voordat we de buren om stroom vragen, moeten we eerst zelf niet meer verspillen.
+Femke: Dus voordat we de buren om stroom vragen, moeten we eerst zelf stoppen met verspillen.
 그러니까 이웃에게 전기를 나눠 달라고 하기 전에, 우리부터 낭비를 멈춰야 하네요.
 Gerrit: (bromt) Dat sissen. Twintig jaar. (tegen Priya) Morgen zet ik er twee monteurs op.
 (투덜거리며) 그 쉭쉭 소리. 20년이라니. (프리야에게) 내일 정비공 두 명 붙일게요.
@@ -157,14 +157,14 @@ Thijs: (kijkt naar Femke) Avond en weekend. Dat past ook.
 (펨커를 보며) 저녁이랑 주말. 그것도 맞네요.
 Marco: Wat past?
 뭐가 맞아요?
-Femke: De bakker 's nachts, wij overdag, u 's avonds en in het weekend. Samen gebruiken we dezelfde kabel bijna rond de klok.
+Femke: De bakker 's nachts, wij overdag, u 's avonds en in het weekend. Samen gebruiken we dezelfde kabel bijna de klok rond.
 제빵 공장은 밤, 저희는 낮, 귀사는 저녁과 주말. 함께하면 같은 케이블을 거의 24시간 쓰는 거예요.
 Marco: (gaat rechtop zitten) En een batterij in het midden, voor de pieken. Die betalen we samen?
 (똑바로 앉으며) 그리고 피크용 배터리를 가운데 두고요. 그건 같이 내는 거죠?
 Femke: Dat is de vraag. Wie betaalt wat?
 그게 질문이에요. 누가 뭘 내느냐.
-Marco: Tegen ons gezamenlijke probleem, dat is het eerste goede idee dat ik dit jaar hoor.
-우리 공동의 문제에 대해서라면, 올해 들은 것 중 첫 번째 좋은 아이디어네요.
+Marco: Voor ons gezamenlijke probleem is dat het eerste goede idee dat ik dit jaar hoor.
+우리 공동의 문제에 대해 올해 처음 듣는 좋은 아이디어네요.
 — Scène 5: Het stadhuis van Helmond (헬몬트 시청) —
 Wethouder: Welkom. Ik moet zeggen: het is uniek dat vier bedrijven samen bij ons komen. Meestal komt iedereen apart klagen.
 환영합니다. 기업 네 곳이 함께 찾아온 건 드문 일이라고 해야겠네요. 보통 다들 따로 불평하러 오거든요.
@@ -214,12 +214,12 @@ Gerrit: Ik heb twintig jaar naast die bakker gewerkt en ik wist niet eens dat ze
 Femke: Ik moest wel. Ik had haar stroom nodig.
 그래야만 했어요. 그분 전기가 필요했으니까요.
 Gerrit: (lacht) Eerlijk.
-(웃으며) 솔직하네.
+(웃으며) 솔직하네요.
 Thijs: (komt erbij met een doos) Kijk, de kerstpakketten. Ilse heeft voor iedereen een kerststol meegegeven. Als dank voor "de buren met het idee".
 (상자를 들고 다가오며) 보세요, 크리스마스 선물 꾸러미요. 일서가 "아이디어 낸 이웃"한테 고맙다고 모두에게 크리스마스 빵을 보냈어요.
-Priya: Ik heb er al een half opgegeten. Hij is fantastisch.
+Priya: Ik heb er al een halve opgegeten. Hij is fantastisch.
 벌써 반 개 먹었어요. 끝내줘요.
-Sevda: (komt aanlopen) Femke, de mensen vragen of de nieuwe hal er echt komt. Er gingen geruchten dat hij leeg blijft.
+Sevda: (komt aanlopen) Femke, de mensen vragen of de nieuwe hal er echt komt. Er gingen geruchten dat hij leeg zou blijven.
 (걸어오며) 펨커, 사람들이 새 공장동이 정말 문을 여는지 물어요. 비어 있을 거라는 소문이 돌았거든요.
 Femke: Hij gaat open. Niet in één keer, maar in fasen. Ik vertel het in januari aan iedereen, met alle details. Jullie horen het eerst.
 열 거예요. 한꺼번에가 아니라 단계적으로요. 1월에 모든 세부 내용과 함께 다 말할게요. 여러분이 먼저 들을 거예요.
@@ -233,8 +233,8 @@ Thijs: (later, buiten bij de auto's) Mijn vrouw vraagt of je met kerst bij ons k
 (나중에, 밖의 차들 옆에서) 아내가 크리스마스에 우리 집에 와서 밥 먹으라고 하네요. 그 아파트에 혼자 있을 건 아니죠?
 Femke: Eerste kerstdag ga ik naar mijn moeder in Leeuwarden. Tweede kerstdag ben ik vrij.
 크리스마스 첫날은 레이우아르던 어머니한테 가요. 둘째 날은 비어 있어요.
-Thijs: Dan tweede kerstdag. Ze maakt gourmet. Dat is een Brabantse traditie, zegt ze, maar volgens mij doet heel Nederland het.
-그럼 둘째 날로 해요. 아내가 구르메를 해요. 브라반트 전통이라는데, 제 생각엔 네덜란드 전체가 다 해요.
+Thijs: Dan tweede kerstdag. We gaan gourmetten. Dat is een Brabantse traditie, zegt ze, maar volgens mij doet heel Nederland het.
+그럼 둘째 날로 해요. 우리 집은 구르메를 해요. 브라반트 전통이라는데, 제 생각엔 네덜란드 전체가 다 해요.
 Femke: Kleine pannetjes en veel te veel vlees. Ik kom graag.
 작은 냄비들이랑 너무 많은 고기. 기꺼이 갈게요.
 Thijs: Mag ik iets zeggen? Je werkt te veel. Ik zie je auto om zes uur 's ochtends en om tien uur 's avonds.
@@ -264,7 +264,7 @@ de batterij | 더 바터레이 | 배터리
 opwekken → heeft opgewekt | 오프베컨 → 헤이프트 오프허베크트 | (전기를) 생산하다
 terugleveren → heeft teruggeleverd | 터뤼흐레이버런 → 헤이프트 터뤼흐헐레이버르트 | (전기를) 되팔다, 역송전하다
 het bedrijventerrein | 헷 버드레이번테레인 | 산업단지
-de energiehub | 더 에네르히헙 | 에너지 허브(공동 전력 이용)
+de energiehub | 더 에네르지헙 | 에너지 허브(공동 전력 이용)
 de coöperatie | 더 코오페라치 | 협동조합
 naar rato | 나르 라토 | 비례하여
 de wethouder | 더 베트하우더르 | (시의) 부시장급 집행위원
@@ -279,7 +279,7 @@ de wethouder | 더 베트하우더르 | (시의) 부시장급 집행위원
 **het kan het niet bijhouden:** "따라가지 못하다." bijhouden = 보조를 맞추다.
 **Van gezicht:** "얼굴만 아는." Ik ken hem van gezicht.
 **aanbellen:** "초인종을 누르다, 찾아가다."
-**rond de klok:** "24시간 내내." 영어 around the clock.
+**de klok rond:** "24시간 내내." 영어 around the clock과 달리 어순이 de klok rond입니다.
 **braak liggen:** "(땅이) 놀고 있다, 방치되어 있다."
 **gaat voor:** "우선이다." Mijn brood gaat voor.
 **naar rato van:** "~에 비례하여." naar rato van het vermogen.

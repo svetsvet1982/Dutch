@@ -9,7 +9,7 @@
 Robert: Welkom. Ik ben Robert Swart, bestuurder van Woonstede. Ik wil vooraf zeggen: ik werk volledig mee. Wij hebben niets te verbergen.
 환영합니다. Woonstede 대표이사 로버르트 스바르트입니다. 미리 말씀드리자면, 전적으로 협조하겠습니다. 숨길 게 없어요.
 Femke: Dank u. Dat waarderen we. Mag ik eerst vragen hoe u zelf het schimmelprobleem ziet?
-감사합니다. 고맙게 생각해요. 먼저 대표님께서 곰팡이 문제를 어떻게 보시는지 여쭤봐도 될까요?
+감사합니다. 그 점 고맙게 생각해요. 먼저 대표님께서 곰팡이 문제를 어떻게 보시는지 여쭤봐도 될까요?
 Robert: Het is een bekend probleem in oudere woningen. Maar het komt vaak ook door het gedrag van bewoners. Ze drogen de was binnen, ze luchten niet. Dat zien we overal.
 오래된 주택에선 잘 알려진 문제예요. 하지만 거주자 행동 때문인 경우도 많아요. 빨래를 실내에서 말리고, 환기를 안 하죠. 어디서나 보는 일이에요.
 Femke: Kunt u dat toelichten? Hoe weet u dat het aan het gedrag ligt?
@@ -38,7 +38,7 @@ Robert: Natuurlijk. Mijn secretaresse plant alles in. En ik wil graag bij de ges
 물론이죠. 제 비서가 일정을 다 잡을 거예요. 그리고 직원들과의 면담엔 제가 함께 있고 싶어요.
 Femke: Dat gaat helaas niet. De gesprekken zijn vertrouwelijk. Mensen moeten vrijuit kunnen spreken. Dat hebben we met de raad van toezicht afgesproken.
 안타깝지만 그건 안 됩니다. 면담은 비공개예요. 사람들이 자유롭게 말할 수 있어야 하거든요. 감독이사회와 그렇게 합의했어요.
-Robert: (kort stilte) Ik begrijp het. Ik heb het niet zo bedoeld.
+Robert: (korte stilte) Ik begrijp het. Ik heb het niet zo bedoeld.
 (잠깐 침묵) 이해해요. 그런 뜻은 아니었어요.
 Thijs: Wij willen ook graag alle stukken over onderhoud van de afgelopen vijf jaar. Begrotingen, contracten met aannemers, rapportages aan het bestuur en de raad.
 그리고 지난 5년간 유지보수 관련 문서를 전부 받고 싶어요. 예산, 시공사 계약서, 이사회와 감독이사회 보고서요.
@@ -53,10 +53,10 @@ Femke: (na afloop, op de gang, zacht) "Wij hebben niets te verbergen." Waarom ze
 Thijs: Omdat ze bang zijn dat er wel iets is.
 뭔가 있을까 봐 겁나니까요.
 — Scène 2: Interview met het hoofd onderhoud (유지보수부장 인터뷰) —
-Kees: Kees de Ridder. Ik werk hier achttien jaar. Waar wilt u beginnen?
-케이스 더 리더르예요. 여기서 18년 일했어요. 어디서부터 시작할까요?
+Kees: Kees de Ridder. Ik werk hier al achttien jaar. Waar wilt u beginnen?
+케이스 더 리더르예요. 여기서 18년째 일하고 있어요. 어디서부터 시작할까요?
 Femke: Bij u. Hoe ziet uw werk eruit?
-케이스 씨부터요. 일이 어떻게 돌아가요?
+케이스 씨부터요. 하시는 일이 어떤 건가요?
 Kees: Ik ben verantwoordelijk voor het onderhoud van achtduizend woningen. Ik heb een budget, een team van opzichters en contracten met aannemers.
 주택 8천 채의 유지보수를 책임지고 있어요. 예산이 있고, 감독관 팀이 있고, 시공사들과 계약이 있어요.
 Femke: Hoe is dat budget de afgelopen jaren veranderd?
@@ -77,7 +77,7 @@ Kees: Na het bezoek van de opzichter.
 감독관 방문 후에요.
 Priya: Dus ook als er een werkorder voor de aannemer ligt die nog niet is uitgevoerd?
 그러니까 아직 수행되지 않은 시공사 작업 지시가 있어도요?
-Kees: (stilte) Ja. Dan staat de melding als afgehandeld. De werkorder loopt apart.
+Kees: (stilte) Ja. Dan staat de melding op afgehandeld. De werkorder loopt apart.
 (침묵) 네. 그럼 신고는 처리 완료로 표시돼요. 작업 지시는 따로 진행되고요.
 Femke: Waarom is het zo ingericht?
 왜 그렇게 설계됐어요?
@@ -98,7 +98,7 @@ Kees: Tegen mijn directeur. En één keer tegen de bestuurder.
 Femke: Wanneer was dat?
 그게 언제였어요?
 Kees: (denkt na) Twee jaar geleden. In een mail. Na een rapport van de GGD over een kind met longproblemen in een van onze woningen.
-(생각하며) 2년 전이요. 메일로요. 우리 집에 사는 아이가 폐 질환이 있다는 지역 보건청 보고서가 나온 뒤에요.
+(생각하며) 2년 전이요. 메일로요. 우리 주택에 사는 한 아이가 폐 질환을 앓고 있다는 지역 보건청 보고서가 나온 뒤에요.
 Femke: Heeft u die mail nog?
 그 메일 아직 갖고 계세요?
 Kees: (lange stilte) Ja.
@@ -145,7 +145,7 @@ Priya: Omdat in de rapportage alleen staat hoeveel meldingen er zijn "geëscalee
 보고서에는 "상부 보고된" 신고 건수만 나오니까요. 그건 다른 범주예요.
 Femke: En hoeveel van die tweeduizend zijn echt opgelost?
 그럼 2천 건 중에 실제로 해결된 건 몇 건이에요?
-Priya: Dat is het rare. Negenennegentig procent staat als afgehandeld. Maar bij ruim elfhonderd meldingen kwam dezelfde bewoner binnen een jaar terug met hetzelfde probleem.
+Priya: Dat is het rare. Negenennegentig procent staat op afgehandeld. Maar bij ruim elfhonderd meldingen kwam dezelfde bewoner binnen een jaar terug met hetzelfde probleem.
 그게 이상한 점이에요. 99%가 처리 완료로 돼 있어요. 그런데 1,100건 넘게는 같은 거주자가 1년 안에 같은 문제로 다시 신고했어요.
 Thijs: Elfhonderd keer dezelfde klacht opnieuw.
 같은 민원이 1,100번 다시 들어왔다고요.
@@ -188,7 +188,7 @@ Linda: Twee keer. Tegen mijn teamleider. Ze zei: "Dat komt van boven. Daar kan i
 두 번이요. 팀장한테요. "위에서 내려온 거예요. 나도 어쩔 수 없어요"라고 하더라고요.
 Femke: Van boven. Weet u wie ze bedoelde?
 위에서라. 누구를 말하는 건지 아세요?
-Linda: Dat is mij niet bekend. Ik heb de bestuurder nooit gesproken. Ik weet alleen dat de cijfers in elk kwartaalbericht stonden. Groen. Altijd groen.
+Linda: Dat is mij niet bekend. Ik heb de bestuurder nooit gesproken. Ik weet alleen dat de cijfers in elke kwartaalrapportage stonden. Groen. Altijd groen.
 그건 모르겠어요. 대표이사와는 한 번도 이야기해 본 적 없어요. 분기 보고서마다 그 숫자가 나왔다는 것만 알아요. 초록색이요. 항상 초록색.
 Priya: Mag ik u iets vragen? Waarom praat u nu met ons?
 하나 여쭤봐도 될까요? 왜 지금 저희와 이야기하세요?
@@ -213,7 +213,7 @@ Robert: Dat is een kwestie van definities. In de rapportage staan de ernstige ge
 정의의 문제예요. 보고서엔 심각한 사례만 들어가요.
 Thijs: Wie bepaalde wat ernstig was?
 뭐가 심각한지는 누가 정했어요?
-Robert: Het systeem. Op basis van de opzichter.
+Robert: Het systeem. Op basis van het oordeel van de opzichter.
 시스템이요. 감독관 판단을 바탕으로요.
 Femke: Zeshonderd werkorders voor schimmelbestrijding zijn nooit uitgevoerd. Sommige staan al drie jaar open. Wist u dat?
 곰팡이 제거 작업 지시 600건이 수행되지 않았어요. 일부는 3년째 열려 있고요. 알고 계셨어요?
@@ -239,8 +239,8 @@ Thijs: En het contract met de aannemer is in diezelfde maand verlengd. Zonder aa
 그리고 시공사와의 계약이 바로 그달에 입찰 없이 연장됐어요.
 Robert: Dat had niets met elkaar te maken. Er was geen tijd voor een aanbesteding. We hadden andere prioriteiten.
 그건 서로 관계없어요. 입찰할 시간이 없었어요. 다른 우선순위가 있었으니까요.
-Femke: Dank u. Ik schrijf uw reactie letterlijk op. U krijgt het conceptrapport voordat het af is, en u mag op de feiten reageren.
-감사합니다. 대표님의 답변을 그대로 기록할게요. 보고서가 완성되기 전에 초안을 받아 보시고, 사실관계에 대해 의견을 내실 수 있어요.
+Femke: Dank u. Ik schrijf uw reactie letterlijk op. U krijgt het conceptrapport voordat het definitief is, en u mag op de feiten reageren.
+감사합니다. 대표님의 답변을 그대로 기록할게요. 보고서가 확정되기 전에 초안을 받아 보시고, 사실관계에 대해 의견을 내실 수 있어요.
 Robert: (kijkt op) U gaat toch niet schrijven dat ik… dat ik verantwoordelijk ben voor zieke kinderen?
 (고개를 들며) 설마 제가… 아픈 아이들에게 책임이 있다고 쓰시는 건 아니죠?
 Femke: Wij schrijven wat we hebben vastgesteld. Wat u wist, wanneer, en wat er daarna gebeurde. De conclusies daarover trekt de raad van toezicht. Niet wij.

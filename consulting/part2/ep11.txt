@@ -61,9 +61,9 @@ Femke: (bladert in haar notitieboekje) Weet je wat hier staat? Van vorig jaar, b
 (수첩을 넘기며) 여기 뭐라고 적혀 있는지 알아요? 작년, Van Dam 때요. "지지 기반 없이는 안 된다." 그리고 여기, 헬몬트 첫 주엔 "여러분이 먼저 듣는다."
 Thijs: En toch.
 그런데도요.
-Femke: En toch. Ik had het te druk. Ik dacht: een goed bureau maakt een goed rooster, dan hoef ik niet zelf. Ik ben precies het soort directeur geworden waar ik vroeger adviezen over gaf.
+Femke: En toch. Ik had het te druk. Ik dacht: een goed bureau maakt een goed rooster, dan hoef ik het niet zelf te doen. Ik ben precies het soort directeur geworden waar ik vroeger adviezen over gaf.
 그런데도요. 너무 바빴어요. 좋은 업체가 좋은 근무표를 만들면 내가 직접 안 해도 된다고 생각했죠. 예전에 제가 조언하던 바로 그런 대표가 돼 버렸어요.
-Gerrit: (in de deuropening) Dat gebeurt iedereen. Jan ook. Die heeft ooit een nieuw rooster opgehangen op een vrijdagmiddag. Maandag stond de halve fabriek bij de poort.
+Gerrit: (in de deuropening) Dat overkomt iedereen. Jan ook. Die heeft ooit een nieuw rooster opgehangen op een vrijdagmiddag. Maandag stond de halve fabriek bij de poort.
 (문간에서) 다들 그래요. 얀도 그랬어요. 금요일 오후에 새 근무표를 붙여 놨다가 월요일에 공장 절반이 정문 앞에 서 있었죠.
 Femke: Wat deed hij toen?
 그때 어떻게 했어요?
@@ -80,8 +80,8 @@ Thijs: (zucht) Waarom vraag ik het eigenlijk nog.
 Gerrit: Ik zet je bij Bas. En bij Jos. Jos is achtenvijftig. Hij zal je precies vertellen waarom dat plan niet deugde.
 바스랑 같이 넣을게요. 그리고 요스랑도요. 요스는 쉰여덟이에요. 그 계획이 왜 엉터리였는지 정확히 말해 줄 거예요.
 — Scène 3: De nachtdienst, twee uur 's nachts (새벽 2시, 야간 근무) —
-Bas: Daar is ze weer. Met thermoskan. Net als vorig jaar.
-또 오셨네. 보온병 들고. 작년처럼요.
+Bas: Daar is ze weer. Met een thermoskan. Net als vorig jaar.
+또 오셨네요. 보온병 들고요. 작년처럼.
 Femke: Maar nu blijf ik de hele dienst. Drie nachten.
 하지만 이번엔 근무 시간 내내 있을 거예요. 사흘 밤 동안.
 Jos: (droog) Dan zie je om vier uur wat ik bedoel.
@@ -130,7 +130,7 @@ Jos: Welkom bij de nachtploeg, directeur. Nu weet je waarom ik na mijn zestigste
 Noah: Goedenacht, directeur. Bent u er nog steeds?
 안녕하세요, 대표님. 아직도 계세요?
 Femke: Derde nacht, Noah. Hoe gaat het met je opleiding?
-셋째 날 밤이야, 노아. 교육은 어때요?
+셋째 날 밤이에요, 노아. 교육은 어때요?
 Noah: Goed. Ik sta nu zelfstandig aan de oude draaibank van mijn opa. Gerrit zegt dat ik rustige handen heb, net als Eddy.
 좋아요. 이제 할아버지의 옛 선반 앞에 혼자 서요. 헤릿이 저도 에디처럼 손이 차분하대요.
 Femke: Dat is een groot compliment van Gerrit. Wat vind je van de nachtdiensten?
@@ -143,11 +143,11 @@ Noah: Dan zou ik met Eddy ruilen. Hij wil het weekend, ik wil mijn dinsdagen en 
 그럼 에디랑 바꿀 거예요. 그 사람은 주말을 원하고, 저는 화요일이랑 목요일을 원하니까요. 완벽해요.
 Femke: (schrijft) Ruilen. Daar heeft Priya het ook over gehad.
 (적으며) 바꾸기. 프리야도 그 얘기를 했어요.
-Noah: En nog iets. Bij de vorige dienst wist ik pas twee dagen van tevoren wanneer ik moest werken. Dan kun je niets plannen.
+Noah: En nog iets. Bij het vorige rooster wist ik pas twee dagen van tevoren wanneer ik moest werken. Dan kun je niets plannen.
 그리고 하나 더요. 지난번엔 이틀 전에야 언제 일하는지 알았어요. 그러면 아무 계획도 못 세워요.
 Femke: Hoe ver vooruit zou je het willen weten?
 얼마나 미리 알고 싶어요?
-Noah: Minstens vier weken. Dan kan ik mijn trainer zeggen wanneer ik er niet ben.
+Noah: Minstens vier weken. Dan kan ik mijn trainer laten weten wanneer ik er niet ben.
 최소 4주요. 그러면 코치한테 언제 빠지는지 말할 수 있어요.
 Femke: Dat is een redelijke wens. Die neem ik mee.
 합리적인 바람이네요. 가져갈게요.
@@ -185,7 +185,7 @@ Sevda: En de rest is open?
 나머지는 다 열려 있어요?
 Femke: De rest is open.
 나머지는 다 열려 있어요.
-Priya: Ik heb een eenvoudige enquête gedaan bij alle medewerkers. Wie wil wat? Honderdtachtig mensen hebben gereageerd.
+Priya: Ik heb een eenvoudige enquête gehouden onder alle medewerkers. Wie wil wat? Honderdtachtig mensen hebben gereageerd.
 전 직원에게 간단한 설문을 했어요. 누가 뭘 원하는지요. 180명이 응답했어요.
 Femke: En?
 그래서요?
@@ -193,13 +193,13 @@ Priya: Drie groepen. Een derde wil vaste dagdiensten, vooral ouderen en ouders m
 세 그룹이에요. 3분의 1은 고정 주간 근무를 원해요. 주로 고령자와 어린 자녀를 둔 부모예요. 3분의 1은 교대 근무도 괜찮대요. 그리고 15%는 수당만 좋다면 오히려 주말에 일하고 싶어 해요.
 Jos: Vijftien procent! Dat had ik nooit gedacht.
 15%라니! 그건 생각도 못 했어요.
-Eddy: Ik ben er een van.
+Eddy: Ik ben er één van.
 제가 그중 하나예요.
 Gerrit: Dan maken we een vaste weekendploeg. Vrijwillig. Met een hoge toeslag. Dan hoeft niemand anders op zondag.
 그럼 고정 주말 조를 만들죠. 자원제로요. 높은 수당과 함께. 그럼 다른 사람은 일요일에 안 나와도 돼요.
 OR-lid Henk: En de nachten?
 그럼 야간은요?
-Bas: Mensen van vijfenvijftig plus hoeven geen nachten meer, als ze dat niet willen. Er zijn genoeg jongere mensen die het wel willen, als ze daarna langer vrij zijn.
+Bas: Mensen van vijfenvijftig en ouder hoeven geen nachten meer, als ze dat niet willen. Er zijn genoeg jongere mensen die het wel willen, als ze daarna langer vrij zijn.
 쉰다섯 이상은 원하지 않으면 더 이상 야간을 안 해도 돼요. 대신 끝나고 더 오래 쉴 수 있으면 하겠다는 젊은 사람들이 충분히 있어요.
 Femke: Thijs, wat kost een hogere weekendtoeslag?
 테이스, 주말 수당을 올리면 얼마나 들어요?
@@ -235,7 +235,7 @@ Sevda: Wat dan?
 Femke: Een beter rooster. En een les die ik nooit meer vergeet.
 더 나은 근무표요. 그리고 다시는 잊지 않을 교훈이요.
 Sevda: Mag ik ook iets zeggen? Het was niet makkelijk om nee te zeggen tegen jou. Je hebt in een jaar veel goed gedaan. Maar juist daarom moesten we het doen.
-저도 한마디 해도 될까요? 당신한테 '아니요'라고 하는 건 쉽지 않았어요. 1년 동안 좋은 일을 많이 했잖아요. 하지만 바로 그래서 그래야 했어요.
+저도 한마디 해도 될까요? 펨커한테 '아니요'라고 하는 건 쉽지 않았어요. 1년 동안 좋은 일을 많이 했잖아요. 하지만 바로 그래서 그래야 했어요.
 Femke: Waarom juist daarom?
 왜 바로 그래서죠?
 Sevda: Omdat goede directeuren ook fouten maken. En als niemand ze tegenspreekt, worden ze slechte directeuren.

@@ -24,7 +24,7 @@ Frank: Precies. Ik vraag niet om te liegen. Ik vraag om nuance.
 바로 그거예요. 거짓말을 해 달라는 게 아니에요. 뉘앙스를 달라는 거죠.
 Femke: Nuance is prima. Maar de commissarissen moeten kunnen begrijpen hoe ernstig het is. Dat is hun taak.
 뉘앙스는 좋아요. 하지만 감독이사들은 이게 얼마나 심각한지 이해할 수 있어야 해요. 그게 그분들의 임무니까요.
-Frank: Hun taak is toezicht houden op het grote geheel. Niet op elk alarm in het systeem.
+Frank: Hun taak is toezicht te houden op het grote geheel. Niet op elk alarm in het systeem.
 그들의 임무는 큰 그림을 감독하는 거예요. 시스템의 경보 하나하나가 아니라.
 Femke: Met alle respect, een mogelijke boete van DNB is het grote geheel.
 송구하지만, DNB의 잠재적 벌금이야말로 큰 그림이에요.
@@ -37,12 +37,12 @@ Frank: Dat klinkt verstandig. En in de samenvatting houden we het positief.
 Femke: Een samenvatting is een goed idee. Maar de kern moet erin staan: de oorzaak, het risico en het plan.
 요약은 좋은 생각이에요. 하지만 핵심은 들어가야 해요. 원인, 위험, 그리고 계획이요.
 Frank: En als ik daar niet mee akkoord ga?
-제가 그걸 동의하지 않으면요?
+제가 그것에 동의하지 않으면요?
 Femke: Dan zou ik u willen adviseren om het toch te doen. Esther Wolters moet DNB ook informeren. Als de raad het later uit een DNB-brief hoort in plaats van van u, is dat veel erger.
 그래도 그렇게 하시라고 권해 드리고 싶어요. 에스터르 볼터르스 씨도 DNB에 보고해야 해요. 감독이사회가 나중에 대표님이 아니라 DNB 서한으로 이 사실을 알게 되면 훨씬 더 나빠요.
 Frank: (stilte) U bent wel erg direct.
 (침묵) 아주 직설적이시군요.
-Femke: Dat is waarvoor u ons betaalt.
+Femke: Daarvoor betaalt u ons.
 그러라고 저희에게 돈을 주시는 거니까요.
 Maarten: (lacht ongemakkelijk) Femke is Fries. Die zijn zo. Maar ze heeft een punt.
 (어색하게 웃으며) 펨커는 프리슬란트 사람이라 그래요. 하지만 일리가 있어요.
@@ -93,8 +93,8 @@ Ingrid: De raad van commissarissen houdt toezicht op de raad van bestuur. Ze ben
 감독이사회는 집행이사회를 감독해요. 이사를 임명하고 해임할 수도 있어요.
 Priya: Dus de commissarissen zijn eigenlijk de baas van de baas.
 그러니까 감독이사들이 사실상 보스의 보스네요.
-Ingrid: Zo kun je het zeggen. En bij een bank kijkt DNB ook nog mee of ze geschikt zijn.
-그렇게 말할 수 있죠. 그리고 은행은 DNB가 그들이 적격인지까지 함께 봐요.
+Ingrid: Zo kun je het zeggen. En bij een bank toetst DNB ook nog of ze geschikt zijn.
+그렇게 말할 수 있죠. 그리고 은행의 경우 DNB가 그들이 적격인지도 심사해요.
 Femke: Dank je, Ingrid. Dit helpt.
 고마워요, 잉그리드. 도움이 돼요.
 Ingrid: Ga naar huis. Een moe hoofd schrijft slechte zinnen.
@@ -116,7 +116,7 @@ Femke: Wat u mij die eerste dag op de werkvloer vertelde. Kort en eerlijk. U ken
 첫날 현장에서 저한테 했던 말이요. 짧고 솔직하게요. 이 일은 누구보다 잘 아시잖아요.
 Bart: Kort en eerlijk. Dat kan ik wel.
 짧고 솔직하게. 그건 할 수 있죠.
-Priya: Ik heb een slide met uw citaat erop gezet. "Mijn mensen klikken de hele dag onzin weg." Anoniem natuurlijk.
+Priya: Ik heb uw citaat op een slide gezet. "Mijn mensen klikken de hele dag onzin weg." Anoniem natuurlijk.
 제가 슬라이드에 그 말을 인용해 넣었어요. "제 팀원들은 하루 종일 쓸데없는 걸 클릭해서 넘긴다." 물론 익명으로요.
 Bart: (grijnst) Dat mag er best met mijn naam bij.
 (씩 웃으며) 제 이름 넣어도 돼요.
@@ -154,7 +154,7 @@ Frank: (aarzelend) In de kwartaalrapportages stond het aantal afgehandelde meldi
 Femke: Dat is een belangrijk punt. De rapportage mat hoeveel werk er werd gedaan, niet of het werk effect had. Dat is geen verwijt aan één persoon. Het is een blinde vlek in het systeem.
 중요한 지점입니다. 보고서는 일을 얼마나 했는지를 측정했지, 그 일이 효과가 있었는지는 측정하지 않았습니다. 이건 한 사람을 탓하는 게 아닙니다. 시스템의 사각지대입니다.
 Annemarie: Meneer Hendriks, u leidt het team. Herkent u dit beeld?
-헨드릭스 씨, 팀을 이끌고 계시죠. 이 상황이 공감되세요?
+헨드릭스 씨, 팀을 이끌고 계시죠. 이 설명이 현장의 실제와 맞습니까?
 Bart: Volledig. Mijn mensen klikken de hele dag meldingen weg waarvan ze weten dat ze niets betekenen. De goede analisten vertrekken als eerste.
 전적으로요. 팀원들은 아무 의미 없다는 걸 아는 경보를 하루 종일 클릭해서 넘겨요. 실력 있는 분석가가 제일 먼저 떠나요.
 Annemarie: Waarom heeft u dat niet eerder gemeld?
@@ -176,11 +176,11 @@ Commissaris Yildiz: Er belde vorige week een journalist naar ons secretariaat. O
 Annemarie: (kijkt naar Frank) Wist u daarvan?
 (프랭크를 바라보며) 알고 계셨어요?
 Frank: Ik heb het gehoord, ja. Ik wilde eerst dit rapport afwachten.
-들었습니다, 네. 이 보고서를 먼저 기다리고 싶었어요.
+들었습니다, 네. 이 보고서가 나올 때까지 기다리려고 했습니다.
 Annemarie: Mevrouw Hoekstra, als u in onze schoenen stond, wat zou u dan doen?
-훅스트라 씨, 당신이 우리 입장이라면 어떻게 하시겠어요?
+훅스트라 씨가 저희 입장이라면 어떻게 하시겠어요?
 Femke: Dat is niet onze rol. U bent de toezichthouder van deze bank, wij zijn de adviseur. Maar ik kan wel zeggen wat volgens ons het grootste risico is.
-그건 저희가 할 역할이 아닙니다. 이 은행의 감독자는 이사회이고, 저희는 자문역입니다. 다만 저희가 보기에 가장 큰 위험이 무엇인지는 말씀드릴 수 있습니다.
+그건 저희가 할 역할이 아닙니다. 이 은행을 감독하는 건 여러분이고, 저희는 자문역입니다. 다만 저희가 보기에 가장 큰 위험이 무엇인지는 말씀드릴 수 있습니다.
 Annemarie: Graag.
 부탁드려요.
 Commissaris De Graaf: En de nieuwe regels met kunstmatige intelligentie. Wordt dat geen zwarte doos?
@@ -242,7 +242,7 @@ Maarten: Je bent een idealist, Hoekstra.
 당신은 이상주의자예요, 훅스트라.
 Femke: Dat zei je vorige week ook. Ik begin het als compliment te zien.
 지난주에도 그렇게 말했죠. 칭찬으로 듣기 시작했어요.
-Maarten: (lacht) Dat is het half. De andere helft is een waarschuwing.
+Maarten: (lacht) Voor de helft wel. De andere helft is een waarschuwing.
 (웃으며) 반은 칭찬이에요. 나머지 반은 경고고요.
 Femke: (in de lift, tegen zichzelf) Verander de toon, nooit de inhoud.
 (엘리베이터 안에서, 혼잣말로) 어조는 바꾸되, 내용은 절대 바꾸지 말 것.

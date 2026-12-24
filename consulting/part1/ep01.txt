@@ -16,12 +16,12 @@ Ingrid: Zeg maar Ingrid, hoor. Hier zegt iedereen je en jij.
 그냥 잉그리드라고 불러요. 여기선 다들 말을 놓아요.
 Priya: O, oké. Dat is even wennen.
 아, 네. 좀 익숙해져야겠네요.
-Ingrid: Dat snap ik. Welkom bij Keizer & Co. Hebben jullie het kantoor al gevonden?
+Ingrid: Dat snap ik. Welkom bij Keizer & Co. Hebben jullie het kantoor makkelijk gevonden?
 이해해요. Keizer & Co에 오신 걸 환영해요. 사무실은 금방 찾았어요?
 Thijs: Ja, met de metro tot station Zuid. Het is hier wel druk.
 네, 지하철로 남역까지 왔어요. 여긴 꽤 붐비네요.
-Ingrid: Op maandagochtend is de Zuidas een mierennest. Iedereen heeft haast.
-월요일 아침의 주이다스는 개미집이에요. 다들 바쁘죠.
+Ingrid: Op maandagochtend is de Zuidas een mierenhoop. Iedereen heeft haast.
+월요일 아침의 주이다스는 개미집 같아요. 다들 바쁘죠.
 Thijs: Bij de bank was dat ook zo. Alleen droegen we daar allemaal een stropdas.
 은행도 그랬어요. 다만 거기선 다들 넥타이를 맸죠.
 Ingrid: (lacht) Hier niet. Wij beoordelen je op je denkwerk, niet op je das.
@@ -88,9 +88,9 @@ Fietsmand는 그런 허브가 14개 있어요. 그리고 돈이 떨어져 가요
 Thijs: Hoeveel tijd hebben ze nog?
 시간이 얼마나 남았어요?
 Femke: Volgens de oprichter ongeveer negen maanden. Dan is de kas leeg.
-창업자 말로는 9개월 정도요. 그러면 금고가 바닥나요.
+창업자 말로는 9개월 정도요. 그러면 자금이 바닥나요.
 Priya: En wat is de vraag van de klant?
-고객이 원하는 건 뭐예요?
+그럼 고객의 질문은 뭐예요?
 Femke: Hun vraag is: "Hoe kunnen we sneller groeien?"
 고객의 질문은 "어떻게 하면 더 빨리 성장할 수 있을까?"예요.
 Thijs: Groeien? Terwijl het geld opraakt?
@@ -98,7 +98,7 @@ Thijs: Groeien? Terwijl het geld opraakt?
 Femke: Daarom zei Ingrid het net. Wat is de vraag achter de vraag?
 그래서 잉그리드가 방금 그 말을 한 거예요. 질문 뒤의 질문은 뭘까요?
 Priya: Misschien… hoe ze kunnen overleven?
-어쩌면… 어떻게 살아남느냐?
+어쩌면… 어떻게 살아남을 수 있을지요?
 Femke: Dat is mijn vermoeden ook. Maar we weten het nog niet zeker.
 제 짐작도 그래요. 하지만 아직 확실하진 않아요.
 Thijs: Hoe pak je dat aan?
@@ -111,8 +111,8 @@ Femke: Goed. Complicatie?
 좋아요. 문제는?
 Thijs: Het geld raakt op en de gemeente maakt groei moeilijk.
 돈이 떨어져 가고 시가 성장을 어렵게 만든다.
-Femke: Uitstekend. En dan de echte vraag. Die formuleren we pas na vandaag.
-훌륭해요. 그리고 진짜 질문. 그건 오늘 이후에 정리할 거예요.
+Femke: Uitstekend. En dan de echte vraag. Die formuleren we pas na het gesprek van vandaag.
+훌륭해요. 그리고 진짜 질문. 그건 오늘 인터뷰가 끝난 뒤에 정리할 거예요.
 Priya: Waarom pas daarna?
 왜 그다음에요?
 Femke: Omdat we eerst moeten luisteren. Vandaag praten we met de oprichter, Ruben Smit. Kom, de pont wacht niet.
@@ -150,7 +150,7 @@ Ruben: Meer klanten, meer bestellingen, meer steden. Utrecht, Den Haag, misschie
 고객 증가, 주문 증가, 도시 확장이요. 위트레흐트, 헤이그, 어쩌면 앤트워프까지요.
 Thijs: Verdient Fietsmand nu geld op een gemiddelde bestelling?
 지금 Fietsmand는 평균 주문 한 건에서 돈을 버나요?
-Ruben: Eh… nog niet. Maar dat komt met schaal.
+Ruben: Eh… nog niet. Maar dat komt wel als we groter worden.
 어… 아직은 아니에요. 하지만 규모가 커지면 돼요.
 Thijs: Hoeveel verlies je ongeveer per bestelling?
 주문 한 건당 대략 얼마나 손해를 봐요?
@@ -207,7 +207,7 @@ Ruben: Dat stuur ik vanmiddag. Ik ben benieuwd wat jullie vinden.
 Femke: Wij ook. Bedankt, Ruben. Dit was een heel open gesprek.
 저희도요. 고마워요, 뤼번. 아주 솔직한 대화였어요.
 Ruben: (geeft Priya een hand) En jij was stil, maar je schreef alles op, zag ik.
-(프리야와 악수하며) 그리고 당신은 조용했지만 전부 받아 적던데요.
+(프리야와 악수하며) 그리고 프리야 씨는 조용했지만 전부 받아 적던데요.
 Priya: (verlegen) Eh, ja. Dank u… dank je.
 (쑥스러워하며) 아, 네. 감사합니다… 고마워요.
 — Scène 4: Op de pont over het IJ (IJ 강을 건너는 페리 위에서) —
@@ -216,8 +216,8 @@ Thijs: Nou, dat was een eerlijke man. Maar hij heeft een groot probleem.
 Femke: Wat vond je ervan, Thijs?
 테이스는 어떻게 봤어요?
 Thijs: Groeien met verlies per bestelling is als een lekke emmer vullen.
-주문마다 손해 보면서 성장하는 건 새는 양동이에 물을 채우는 거예요.
-Femke: Mooi beeld. Maar zeg dat over twee weken nog niet zo tegen hem.
+주문마다 손해 보면서 성장하는 건 새는 양동이에 물을 채우는 것과 같아요.
+Femke: Mooi beeld. Maar zeg het over twee weken niet zo tegen hem.
 멋진 비유네요. 하지만 2주 뒤에 그대로 말하진 말아요.
 Thijs: Waarom niet? Het is toch waar?
 왜요? 사실이잖아요?

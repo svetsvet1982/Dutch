@@ -18,7 +18,7 @@ Maarten: Drie mensen. Frans Coolen, de voorzitter van de raad. Marloes Verhoef, 
 세 사람이요. 감독이사회 의장 프란스 콜런. 딸이자 감독이사인 마를루스 페르후프. 그리고 창업자의 동생 헤릿 페르후프. COO예요.
 Priya: En wat weten we over Gerrit?
 헤릿에 대해 아는 게 뭐예요?
-Maarten: Dat hij consultants haat. Hij heeft het vorige bureau na één dag de fabriek uit gestuurd.
+Maarten: Dat hij consultants haat. Hij heeft het vorige bureau na één dag de fabriek uitgestuurd.
 컨설턴트를 싫어한다는 거요. 이전 회사를 하루 만에 공장에서 쫓아냈어요.
 Thijs: Dat begint goed.
 시작이 좋네요.
@@ -88,7 +88,7 @@ Gerrit: (kijkt hem aan) U weet er meer van dan ik dacht.
 Thijs: Mijn vader was havenarbeider. Ik weet wat het is als het werk er is, maar de mensen niet.
 제 아버지는 항구 노동자였어요. 일은 있는데 사람이 없는 게 뭔지 알아요.
 Gerrit: (bijna een glimlach) Een havenarbeider. Dat is tenminste iets.
-(거의 미소를 지으며) 항구 노동자라. 그건 적어도 뭔가네요.
+(거의 미소를 지으며) 항구 노동자라. 그나마 좀 낫네요.
 Femke: Mag ik iets persoonlijks vragen? Hoe gaat het met u, sinds uw broer er niet meer is?
 개인적인 질문 하나 해도 될까요? 형님이 돌아가신 뒤로 어떻게 지내세요?
 Gerrit: (lange stilte) Jan en ik hebben dit samen opgebouwd. Vanaf een schuur in Mierlo. Hij deed de klanten, ik deed de machines. Nu moet ik ineens alles.
@@ -134,9 +134,9 @@ Thijs: Mag ik daar één ding aan toevoegen? Ik heb uw openbare jaarcijfers beke
 하나 덧붙여도 될까요? 공개된 연간 실적을 봤어요. (종이 한 장을 탁자에 놓으며) 재고가 2년 만에 60% 늘었어요. 현금 보유액은 줄었고요.
 Gerrit: Dat is voorraad voor de klant in Veldhoven. Zij willen dat we klaarstaan.
 그건 펠트호번 고객을 위한 재고예요. 우리가 대기하고 있길 원하니까요.
-Thijs: Dat begrijp ik. Maar daar zit wel veel geld in vast. Misschien is dat waarom de bank belt.
+Thijs: Dat begrijp ik. Maar daar zit wel veel geld in vast. Misschien belt de bank daarom.
 이해해요. 하지만 거기에 돈이 많이 묶여 있어요. 어쩌면 그래서 은행이 전화하는 걸지도 몰라요.
-Frans: (kijkt naar het vel) Dat is precies het soort ding dat we moeten weten.
+Frans: (kijkt naar het vel) Dat is precies het soort dingen dat we moeten weten.
 (종이를 보며) 바로 이런 걸 우리가 알아야 해요.
 Marloes: Wat stelt u voor?
 무엇을 제안하세요?
@@ -173,9 +173,9 @@ Gerrit: (komt aanlopen) Hoekstra! Nog één ding.
 (걸어오며) 훅스트라! 하나 더요.
 Femke: Ja?
 네?
-Gerrit: Die vraag. Wat houdt je 's nachts wakker. Waarom stelde je die?
+Gerrit: Die vraag. "Wat houdt u 's nachts wakker?" Waarom stelde je die?
 그 질문이요. 밤에 잠 못 들게 하는 게 뭐냐는 거. 왜 그걸 물었어요?
-Femke: Omdat de vraag die een klant stelt bijna nooit de echte vraag is. U vroeg om een strategie. Maar u heeft eerst iemand nodig die de bank opneemt.
+Femke: Omdat de vraag die een klant stelt, bijna nooit de echte vraag is. U vroeg om een strategie. Maar u heeft eerst iemand nodig die de telefoon opneemt als de bank belt.
 고객이 묻는 질문이 진짜 질문인 경우는 거의 없으니까요. 전략을 요청하셨죠. 하지만 먼저 은행 전화를 받아 줄 사람이 필요하세요.
 Gerrit: (knikt langzaam) Jan zou je gemogen hebben. Hij haatte slides ook.
 (천천히 고개를 끄덕이며) 얀이 당신을 좋아했을 거예요. 형도 슬라이드를 싫어했거든요.
@@ -206,7 +206,7 @@ Thijs: Hoeveel van het volume zou naar die tweede leverancier gaan?
 물량의 얼마가 그 두 번째 공급업체로 갈 수 있어요?
 Lars: Misschien twintig, dertig procent. Afhankelijk van hoe Verhoef het het komende jaar doet.
 20~30% 정도요. 내년에 Verhoef가 어떻게 하느냐에 따라 다르죠.
-Femke: (kijkt naar Thijs) Twintig procent. Precies het scenario waarbij de bank problemen geeft.
+Femke: (kijkt naar Thijs) Twintig procent. Precies het scenario waarin we problemen krijgen met de bank.
 (테이스를 보며) 20%라. 딱 은행 문제가 생기는 시나리오네요.
 Lars: Is het zo erg?
 그렇게 심각해요?
@@ -257,7 +257,7 @@ de toeleverancier | 더 투레이퍼란시르 | 협력업체, 부품 공급업�
 de chipmachine | 더 칩마시너 | 반도체 장비
 de precisietechniek | 더 프레시지테흐니크 | 정밀 기술
 de cleanroom | 더 클린룸 | 클린룸
-nauwkeurig | 나우퀘이러흐 | 정밀한, 정확한
+nauwkeurig | 나우쾨러흐 | 정밀한, 정확한
 de exportbeperking | 더 엑스포르트버페르킹 | 수출 제한
 de afhankelijkheid | 더 아프항컬럭헤이트 | 의존(도)
 de draaier | 더 드라이어르 | 선반공

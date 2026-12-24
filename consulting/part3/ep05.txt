@@ -45,9 +45,9 @@ Bart: Dan bent u bij de verkeerde. Het ziekenhuis heeft besloten, niet wij. Wij 
 그럼 잘못 찾아오셨네요. 결정은 병원이 했지 저희가 아니에요. 저희는 의료를 구매할 뿐이에요. 병원 운영 구조는 결정하지 않아요.
 Femke: Formeel klopt dat. Maar we hebben een mail van uw afdeling gevonden, van december. Daarin staat dat het nieuwe contract "uitgaat van een concentratie van acute zorg 's nachts in Enschede".
 공식적으로는 맞아요. 하지만 12월에 이사님 부서에서 보낸 메일을 찾았어요. 새 계약이 "야간 응급 진료를 엔스헤데로 집중하는 것을 전제로 한다"고 돼 있어요.
-Bart: (kort stilte) Dat is een inkoopvisie. Wij hebben de plicht om goede zorg tegen een redelijke prijs in te kopen. Kleine SEH's met weinig patiënten zijn duur, en volgens de wetenschap niet altijd veiliger.
+Bart: (korte stilte) Dat is een inkoopvisie. Wij hebben de plicht om goede zorg tegen een redelijke prijs in te kopen. Kleine SEH's met weinig patiënten zijn duur, en volgens de wetenschap niet altijd veiliger.
 (잠깐 침묵) 그건 구매 방향이에요. 저희는 좋은 의료를 합리적인 가격에 구매할 의무가 있어요. 환자가 적은 작은 응급실은 비싸고, 과학적으로도 항상 더 안전한 건 아니에요.
-Thijs: Wat gebeurde er als Oostflank de SEH 's nachts open had gehouden?
+Thijs: Wat was er gebeurd als Oostflank de SEH 's nachts open had gehouden?
 오스트플랑크가 야간 응급실을 계속 열어 뒀다면 어떻게 됐을까요?
 Bart: Dan hadden we over de prijs moeten praten.
 그럼 가격에 대해 이야기해야 했겠죠.
@@ -55,14 +55,14 @@ Thijs: Concreet?
 구체적으로는요?
 Bart: Dan zou de vergoeding voor de nachtelijke acute zorg lager zijn geweest. Wij betalen voor volume.
 그럼 야간 응급 진료에 대한 지급액이 더 낮았을 거예요. 저희는 물량에 대해 지급하니까요.
-Femke: Dus het ziekenhuis kon kiezen tussen sluiten of verlies maken.
+Femke: Dus het ziekenhuis kon kiezen tussen sluiten en verlies maken.
 그러니까 병원은 문을 닫거나 손해를 보거나 둘 중 하나를 고를 수밖에 없었네요.
 Bart: Zo zou ik het niet formuleren.
 저라면 그렇게 표현하지 않겠어요.
 Femke: Hoe zou u het formuleren?
 그럼 어떻게 표현하시겠어요?
 Bart: Het ziekenhuis kon kiezen hoe het zijn zorg organiseert binnen de financiële kaders die wij als inkoper stellen. Dat is ons systeem. De politiek heeft het zo gewild.
-병원은 구매자인 저희가 정한 재정 틀 안에서 의료를 어떻게 조직할지 선택할 수 있었다. 그게 우리 체계예요. 정치가 그렇게 원했죠.
+병원은 구매자인 저희가 정한 재정 틀 안에서 의료를 어떻게 조직할지 선택할 수 있었던 거예요. 그게 우리 체계예요. 정치가 그렇게 원했죠.
 Femke: (schrijft letterlijk op) Dank u. Dat is helder.
 (그대로 받아 적으며) 감사합니다. 명확하네요.
 Priya: Mag ik vragen: heeft u het voorstel van de SEH-artsen voor een spoedpost gezien? Of het geboortecentrum van de verloskundigen?
@@ -81,11 +81,11 @@ Bart: Dat is uw conclusie. Ik zeg alleen dat we ernaar hadden kunnen kijken.
 그건 그쪽 결론이에요. 저는 검토할 수 있었을 거라고만 말하는 거예요.
 Femke: Dat is precies wat we zullen schrijven: dat u ernaar had kunnen kijken. Niet meer.
 그게 바로 저희가 쓸 내용이에요. 검토할 수 있었을 거라고요. 그 이상은 아니고요.
-Bart: (na een stilte) Mag ik ook iets zeggen, buiten het verslag? Wij zitten ook vast. Als wij duurder inkopen, stijgt de premie voor iedereen. Dan krijg ik boze brieven van mensen die hun zorgverzekering niet meer kunnen betalen.
+Bart: (na een stilte) Mag ik ook iets zeggen, niet voor het verslag? Wij zitten ook vast. Als wij duurder inkopen, stijgt de premie voor iedereen. Dan krijg ik boze brieven van mensen die hun zorgverzekering niet meer kunnen betalen.
 (잠시 침묵 후) 기록 밖에서 하나 말해도 될까요? 저희도 갇혀 있어요. 비싸게 구매하면 모두의 보험료가 올라요. 그럼 보험료를 못 내는 사람들한테서 화난 편지를 받죠.
 Femke: Dat geloof ik. Niemand in dit verhaal is een schurk.
 믿어요. 이 이야기에 악당은 아무도 없어요.
-Bart: Dat is zeldzaam, om te horen.
+Bart: Dat hoor ik zelden.
 그런 말 듣기 드문데요.
 — Scène 3: Het pakhuis in de Houthavens (하우트하번스 창고) —
 Priya: Ik heb een schema gemaakt. Een RACI-matrix. Wie voerde uit, wie was eindverantwoordelijk, wie werd geraadpleegd, wie werd alleen geïnformeerd.
@@ -130,9 +130,9 @@ Thijs: Als illustratie, ja. Niet als advies. Anders zeggen we wat het ziekenhuis
 Femke: Precies. We laten zien dat er alternatieven waren die het onderzoeken waard waren. Of ze beter zijn, beslist de regio.
 맞아요. 검토할 가치가 있는 대안이 있었다는 걸 보여 주는 거예요. 그게 더 나은지는 지역이 결정하고요.
 Priya: Die grens is dun.
-그 경계가 얇네요.
+그 경계가 미묘하네요.
 Femke: Die grens is dun, maar hij is er. Als we hem overschrijden, worden we adviseurs. En dan zijn we niet meer onafhankelijk.
-얇지만 있어요. 그걸 넘으면 우리는 자문역이 돼요. 그럼 더는 독립적이지 않죠.
+미묘하지만 분명히 있어요. 그걸 넘으면 우리는 자문역이 돼요. 그럼 더는 독립적이지 않죠.
 Thijs: Ik zet er een zin boven: "Deze berekening is indicatief en vervangt geen eigen analyse door het ziekenhuis."
 위에 문장 하나 넣을게요. "이 계산은 예시이며 병원의 자체 분석을 대신하지 않는다."
 Femke: Perfect.
@@ -183,8 +183,8 @@ Priya: "De raad van toezicht heeft het besluit goedgekeurd zonder te vragen naar
 "감독이사회는 대안에 대해 묻지 않고 결정을 승인했다." 마침표. "이해할 만하다"는 빼고요.
 Thijs: Ze heeft een punt. "Begrijpelijk" is een mening. "Zonder te vragen" is een feit.
 일리가 있어요. "이해할 만하다"는 의견이에요. "묻지 않고"는 사실이고요.
-Femke: (na een stilte) Je hebt gelijk. In het rapport staat het feit. "Begrijpelijk" zeg ik morgen mondeling, als dat zo voelt. Dank je, Priya.
-(잠시 침묵 후) 맞아요. 보고서엔 사실만 넣어요. "이해할 만하다"는 내일 필요하면 말로 할게요. 고마워요, 프리야.
+Femke: (na een stilte) Je hebt gelijk. In het rapport staat het feit. "Begrijpelijk" zeg ik morgen mondeling, als dat gepast is. Dank je, Priya.
+(잠시 침묵 후) 맞아요. 보고서엔 사실만 넣어요. "이해할 만하다"는 내일 적절하면 말로 할게요. 고마워요, 프리야.
 Priya: Je bent niet boos?
 화 안 났어요?
 Femke: Waarom zou ik boos zijn? Je hebt ons onafhankelijker gemaakt. Dat is je werk als partner.
@@ -278,7 +278,7 @@ erkennen → heeft erkend | 에르케넌 → 헤이프트 에르켄트 | 인정�
 **Wij kopen zorg in:** "우리는 의료를 구매할 뿐이다." inkopen = 구매하다(분리동사). 책임을 좁게 정의하는 말.
 **Niemand voelde zich eigenaar:** "아무도 주인의식을 느끼지 않았다." zich eigenaar voelen van iets.
 **Zo zou ik het niet formuleren:** "저라면 그렇게 표현하지 않겠어요." 불편한 요약을 피하는 관료적 표현. 대답은 "Hoe zou u het formuleren?"
-**buiten het verslag:** "기록 밖에서, 비공식적으로." off the record.
+**niet voor het verslag:** "기록 밖에서, 비공식적으로." off the record.
 **in een la belanden:** "서랍에 들어가다(묻히다)."
 **zich aan de planning houden:** "일정을 지키다." 아기에게 쓴 농담.
 **had kunnen kijken:** "볼 수 있었을 것이다." had + kunnen + 부정사 = 과거의 가능성.

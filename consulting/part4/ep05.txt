@@ -27,16 +27,16 @@ Hendrik: Niets. Je verkoopt je familie niet. Mijn overgrootvader heeft deze gron
 Thijs: Mag ik vragen wat jullie al gedaan hebben om de uitstoot te verminderen?
 배출을 줄이려고 이미 뭘 하셨는지 여쭤봐도 될까요?
 Bram: (enthousiaster) Veel. Een nieuwe vloer in de stal, die de mest en de urine scheidt. Ander voer. We meten zelf, elke dag. Onze uitstoot is in vijf jaar met dertig procent gedaald.
-(조금 더 열띠게) 많이요. 분뇨와 소변을 분리하는 외양간 바닥을 새로 깔았어요. 사료도 바꿨고요. 매일 직접 측정해요. 5년 만에 배출량이 30% 줄었어요.
+(조금 더 열띠게) 많이요. 분과 소변을 분리하는 외양간 바닥을 새로 깔았어요. 사료도 바꿨고요. 매일 직접 측정해요. 5년 만에 배출량이 30% 줄었어요.
 Femke: Dertig procent. Telt dat mee bij de overheid?
 30%요. 그게 정부 계산에 반영돼요?
 Bram: Nee. De overheid rekent met een model. Niet met wat wij meten. Volgens het model zijn we nog steeds even slecht.
 아니요. 정부는 모델로 계산해요. 우리가 측정한 걸로 하지 않고요. 모델상으로는 우리가 여전히 똑같이 나빠요.
 Hendrik: (bitter) U begrijpt het niet. Wij doen alles wat ze vragen, en het telt niet. Elke paar jaar komen er nieuwe regels. Ik kan geen koe kopen zonder te weten of ik over vijf jaar nog mag melken.
-(씁쓸하게) 당신들은 몰라요. 우리는 하라는 건 다 해요. 그런데 그게 안 쳐져요. 몇 년마다 새 규정이 나와요. 5년 뒤에도 우유를 짤 수 있을지 모르면서 소 한 마리를 살 수가 없어요.
+(씁쓸하게) 당신들은 몰라요. 우리는 하라는 건 다 해요. 그런데 그게 인정이 안 돼요. 몇 년마다 새 규정이 나와요. 5년 뒤에도 우유를 짤 수 있을지 모르면서 소 한 마리를 살 수가 없어요.
 Anouk: Ik begrijp het misschien niet helemaal. Daarom ben ik hier. Wat zou u nodig hebben om hier te kunnen blijven?
 제가 다 이해하진 못할 수도 있어요. 그래서 여기 왔어요. 여기 남으시려면 뭐가 필요할까요?
-Hendrik: (kort stilte) Zekerheid. Dat de regels twintig jaar hetzelfde blijven. Dat wat ik meet, meetelt. En dat ik betaald word voor wat ik voor de natuur doe.
+Hendrik: (korte stilte) Zekerheid. Dat de regels twintig jaar hetzelfde blijven. Dat wat ik meet, meetelt. En dat ik betaald word voor wat ik voor de natuur doe.
 (잠깐 침묵) 확실성이요. 규정이 20년 동안 그대로인 거. 내가 측정하는 게 계산에 들어가는 거. 그리고 자연을 위해 하는 일에 대가를 받는 거요.
 Bram: En dat de mensen in de stad niet denken dat wij gifmengers zijn.
 그리고 도시 사람들이 우리를 독 섞는 사람 취급하지 않는 거요.
@@ -62,7 +62,7 @@ Anouk: Ik ga niet zeggen dat er geen stikstofprobleem is. Dat is er wel. De heid
 Anouk: (boven het boegeroep uit) Maar ik ga ook niet zeggen dat jullie de schuldigen zijn. Jullie hebben gedaan wat de overheid veertig jaar lang van jullie vroeg. Meer produceren, goedkoper, voor de export. En nu verandert de overheid de regels en laat jullie de rekening betalen. Dat is niet eerlijk.
 (야유 속에서) 하지만 여러분이 범인이라고도 하지 않을 거예요. 여러분은 정부가 40년 동안 요구한 걸 했어요. 더 많이, 더 싸게, 수출용으로 생산하라고요. 그런데 이제 정부가 규칙을 바꾸고 청구서는 여러분한테 내밀어요. 그건 공정하지 않아요.
 Boer 1: (na een stilte op het plein) En wat ga je dan doen?
-(잠시 후) 그래서 뭘 할 건데?
+(광장에 잠시 정적이 흐른 뒤) 그래서 뭘 할 건데?
 Anouk: Daar ga ik niet omheen draaien. Rond de kwetsbaarste natuur zullen sommige bedrijven moeten stoppen of veranderen. Maar alleen vrijwillig, met een eerlijke prijs. En wie blijft, krijgt zekerheid voor twintig jaar. En wordt betaald voor natuurbeheer.
 돌려 말하지 않을게요. 가장 취약한 자연 주변에선 일부 농가가 그만두거나 바뀌어야 할 거예요. 하지만 자발적으로만, 공정한 가격으로요. 그리고 남는 사람은 20년간 확실성을 보장받아요. 자연 관리에 대한 대가도 받고요.
 Boer 2: Twintig jaar? Dat belooft niemand.
@@ -94,7 +94,7 @@ Femke: Is dat waarom u zei dat boeren niet de schuldigen zijn?
 그래서 농민이 범인이 아니라고 하신 거예요?
 Anouk: Misschien. Maar het is ook gewoon waar. Iedereen heeft goedkoop voedsel gewild. De boer kreeg de rekening.
 그럴지도요. 하지만 그건 그냥 사실이기도 해요. 다들 싼 음식을 원했잖아요. 청구서는 농부가 받았고요.
-Femke: Dan zegt u dat. Over de supermarkten, de banken, de export. Niet om de boeren te paaien. Omdat het klopt.
+Femke: Dan zegt u dat. Over de supermarkten, de banken, de export. Niet om de boeren te paaien, maar omdat het klopt.
 그럼 그걸 말하세요. 슈퍼마켓, 은행, 수출에 대해서요. 농민 비위를 맞추려는 게 아니라 그게 사실이니까요.
 Anouk: (veegt haar ogen af) U bent streng.
 (눈가를 닦으며) 엄하시네요.
@@ -147,7 +147,7 @@ Projectontwikkelaar: Weet u wat het rare is? Als een boer hier vlakbij stopt, mo
 Anouk: Wie betaalt de rekening? Dat is de echte vraag.
 청구서는 누가 내느냐. 그게 진짜 질문이네요.
 — Scène 6: De campagneruimte, die avond (그날 밤, 캠프 작전실) —
-Kees: Dit was een vergissing. We verliezen boeren én natuurliefhebbers. Twee keer verlies.
+Kees: Dit was een vergissing. We verliezen boeren én natuurliefhebbers. Dubbel verlies.
 이건 실수였어요. 농민도 잃고 자연 애호가도 잃어요. 두 번 잃는 거예요.
 Sara: (met haar laptop) Niet helemaal. De reacties op de hooibaal-video zijn verdeeld. Maar bij zwevende kiezers is het positief. "Eindelijk iemand die eerlijk is." Dat is de meest gebruikte zin.
 (노트북을 들고) 꼭 그렇진 않아요. 건초 더미 영상 반응은 갈려요. 하지만 부동층에선 긍정적이에요. "드디어 정직한 사람이 나왔다." 그게 가장 많이 쓰인 문장이에요.
@@ -159,9 +159,9 @@ Kees: Zie je. Daarom moet je bij stikstof vaag blijven. Iedereen die eerlijk is 
 봐요. 그래서 질소 문제에선 모호하게 있어야 해요. 질소에 대해 정직한 사람은 다 져요.
 Femke: Of iedereen die vaag is, verliest langzamer. Vijf jaar lang hebben politici vaag gedaan over stikstof. Het resultaat: geen woningen, boze boeren en verdwijnende heide.
 아니면 모호한 사람은 다 더 천천히 지거나요. 5년 동안 정치인들이 질소에 대해 모호했어요. 결과는 주택 부족, 화난 농민, 사라지는 히스 들판이죠.
-Kees: Wat stel je voor?
+Kees: Wat stelt u voor?
 뭘 제안해요?
-Femke: Dat we de volledige zin publiceren. Niet alleen het stuk dat de Partij voor Zekerheid eruit knipt. Met wat er vóór en na kwam: vrijwillig, met een eerlijke prijs, en twintig jaar zekerheid voor wie blijft.
+Femke: Dat we de volledige zin publiceren. Niet alleen het stuk dat de Partij voor Zekerheid eruit knipt. Met wat ervoor en erna kwam: vrijwillig, met een eerlijke prijs, en twintig jaar zekerheid voor wie blijft.
 전체 문장을 공개하는 거예요. «Partij voor Zekerheid»가 잘라 낸 부분만이 아니라요. 앞뒤 문장까지요. 자발적으로, 공정한 가격으로, 그리고 남는 사람에겐 20년 확실성.
 Sara: Dat kan ik vanavond nog doen. De hele toespraak, ongeknipt.
 오늘 밤에 바로 할 수 있어요. 연설 전체를 자르지 않고요.
@@ -178,7 +178,7 @@ Hendrik: (zet koffie op tafel) Ik heb dit nog nooit gedaan. Een ecoloog aan mijn
 (식탁에 커피를 놓으며) 이런 건 처음이에요. 생태학자가 우리 부엌 식탁에 앉아 있다니.
 Annemiek: Ik ook niet. Een boer die me uitnodigt.
 저도 처음이에요. 농민이 저를 초대하다니.
-Femke: Ik stel voor dat we drie spelregels hebben. Iedereen praat uit. We praten over wat belangrijk is, niet over wie gelijk heeft. En we gaan niet weg zonder minstens één afspraak.
+Femke: Ik stel voor dat we drie spelregels hebben. Iedereen mag uitpraten. We praten over wat belangrijk is, niet over wie gelijk heeft. En we gaan niet weg zonder minstens één afspraak.
 규칙 세 가지를 제안할게요. 누구나 끝까지 말한다. 누가 옳은지가 아니라 무엇이 중요한지 이야기한다. 그리고 최소한 하나의 합의 없이 자리를 뜨지 않는다.
 Bram: (glimlacht) Mijn opa had ook spelregels aan deze tafel. "Eerst eten, dan ruzie."
 (미소 지으며) 우리 할아버지도 이 식탁에 규칙이 있었어요. "먼저 먹고, 그다음 싸우기."
@@ -200,17 +200,17 @@ Bram: Als het meetelt. Ja.
 인정받는다면요. 네.
 Femke: Dan is dat misschien de eerste afspraak. Meten op het bedrijf, onafhankelijk gecontroleerd, en wat je meet, telt. Voor de boer én voor de natuur.
 그럼 그게 첫 번째 합의일 수 있겠네요. 농장에서 측정하고, 독립적으로 검증하고, 측정한 건 인정받는다. 농민을 위해서도, 자연을 위해서도.
-Hendrik: (na een lange stilte) En de bedrijven die echt te dicht bij de heide liggen? De buurman van me ligt tegen de bosrand aan.
-(긴 침묵 끝에) 그럼 정말로 히스 들판에 너무 가까운 농가들은요? 우리 이웃이 숲 가장자리에 바로 붙어 있어요.
-Annemiek: (zacht) Die zal moeten veranderen. Of verplaatsen.
+Hendrik: (na een lange stilte) En de bedrijven die echt te dicht bij de heide liggen? Het bedrijf van mijn buurman ligt tegen de bosrand aan.
+(긴 침묵 끝에) 그럼 정말로 히스 들판에 너무 가까운 농가들은요? 우리 이웃 농가가 숲 가장자리에 바로 붙어 있어요.
+Annemiek: (zacht) Die zal moeten veranderen. Of verhuizen.
 (작게) 바뀌거나 옮겨야 할 거예요.
 Hendrik: (knikt langzaam) Dat weet hij zelf ook. Hij is achtenzestig en heeft geen opvolger. Als de prijs eerlijk is, stopt hij misschien wel. Vrijwillig.
 (천천히 고개를 끄덕이며) 그 사람도 알아요. 예순여덟이고 후계자가 없어요. 가격이 공정하면 그만둘지도 몰라요. 자발적으로요.
 — Scène 8: Bij de buurman tegen de bosrand (숲 가장자리의 이웃 농가) —
 Gerard: (zittend op een bankje voor zijn stal) Bram heeft me verteld wat er aan jullie keukentafel is gezegd. Over mij.
-(외양간 앞 벤치에 앉아) 브람이 여러분 부엌 식탁에서 나온 얘기를 해 줬어요. 나에 대해서요.
+(외양간 앞 벤치에 앉아) 브람이 그 부엌 식탁에서 나온 얘기를 해 줬어요. 나에 대해서요.
 Gerard: Ik ben achtenzestig. Mijn kinderen wonen in Utrecht. Ze willen geen boer worden.
-나는 예순여덟이야. 우리 애들은 위트레흐트에 살아. 농부가 되고 싶어 하지 않지.
+나는 예순여덟이에요. 우리 애들은 위트레흐트에 살아요. 농부가 되고 싶어 하지 않죠.
 Femke: Wat zou voor u een eerlijke manier zijn om te stoppen?
 그만두신다면 어떤 방식이 공정할까요?
 Gerard: Een prijs waarmee ik mijn pensioen kan betalen. En dat mijn grond niet verwildert. Dat er iets van wordt. Natuur, of een jonge boer die anders wil werken.
@@ -240,7 +240,7 @@ Anouk: Dan nodig ik de lijsttrekker van de Partij voor Zekerheid uit om ook aan 
 그럼 «Partij voor Zekerheid» 대표도 부엌 식탁에 앉도록 초대합니다. 농민과 생태학자 둘 다와 함께요. 틱톡이 아니라 부엌에서요. 커피는 제가 끓이겠습니다.
 Mark: (zacht tegen Femke, achter de camera's) Die zin gaat viral.
 (카메라 뒤에서 펨커에게 작게) 저 문장은 퍼질 거예요.
-Femke: (zacht) Het gaat niet om viral. Het gaat om de keukentafel.
+Femke: (zacht) Het gaat er niet om of het viral gaat. Het gaat om de keukentafel.
 (작게) 퍼지는 게 중요한 게 아니에요. 부엌 식탁이 중요한 거죠.
 Sara: (een dag later, in de dataruimte) De eerste cijfers na de persconferentie. Op het platteland zakken we niet. We stijgen een beetje.
 (하루 뒤, 데이터실에서) 기자회견 후 첫 숫자예요. 시골에서도 안 떨어졌어요. 조금 올랐어요.

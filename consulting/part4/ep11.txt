@@ -6,7 +6,7 @@
 
 ## 대화
 — Scène 1: Het Johan de Witthuis, de eerste ochtend (요한 더 빗하위스, 첫날 아침) —
-Informateur: (Hans de Wolff, oud-burgemeester van Groningen, zet een houten kist op tafel) Goedemorgen. Telefoons in de kist, alstublieft. Ze krijgen jullie vanavond terug.
+Informateur: (Hans de Wolff, oud-burgemeester van Groningen, zet een houten kist op tafel) Goedemorgen. Telefoons in de kist, alstublieft. Jullie krijgen ze vanavond terug.
 (전 흐로닝언 시장 한스 더 볼프, 나무 상자를 테이블에 올려놓으며) 안녕하세요. 휴대폰은 상자에 넣어 주세요. 저녁에 돌려드릴게요.
 Hoogland: (legt zijn telefoon er met tegenzin in) Dat is nieuw.
 (마지못해 휴대폰을 넣으며) 처음 보는 방식이네요.
@@ -22,8 +22,8 @@ Informateur: Precies. Dat maakt het makkelijker om iets toe te geven.
 바로 그거예요. 그래서 양보하기가 더 쉬워지죠.
 Anouk: En moeilijker om iemand te vertrouwen.
 그리고 누군가를 믿기는 더 어려워지고요.
-Informateur: (glimlacht) Dat vertrouwen moet u hier zelf bouwen, mevrouw Verbruggen. U heeft een partij die zo heet.
-(미소 지으며) 그 신뢰는 여기서 직접 쌓으셔야죠, 페르브뤼헌 대표님. 그런 이름의 당을 가지셨잖아요.
+Informateur: (glimlacht) Dat vertrouwen moet u hier zelf bouwen, mevrouw Verbruggen. U heeft niet voor niets een partij die Brug heet.
+(미소 지으며) 그 신뢰는 여기서 직접 쌓으셔야죠, 페르브뤼헌 대표님. 괜히 당 이름이 '다리'인 게 아니잖아요.
 Femke: (achter Anouk, zachtjes tegen Kees) Hij is goed.
 (아나우크 뒤에서 케이스에게 작게) 잘하네요.
 Kees: Hij was burgemeester van Groningen tijdens de aardbevingen. Hij weet hoe het is als niemand je gelooft.
@@ -31,12 +31,12 @@ Kees: Hij was burgemeester van Groningen tijdens de aardbevingen. Hij weet hoe h
 Informateur: Eerste onderwerp: het geld. Want zonder geld is elk ander onderwerp poëzie.
 첫 번째 주제는 돈입니다. 돈이 없으면 다른 주제는 전부 시예요.
 — Scène 2: De defensie (국방) —
-Hoogland: Laat ik open zijn. De NAVO heeft afgesproken dat we veel meer aan defensie uitgeven. Dat kost Nederland miljarden per jaar extra. Dat is voor ons de eerste prioriteit.
+Hoogland: Laat ik eerlijk zijn. De NAVO heeft afgesproken dat we veel meer aan defensie gaan uitgeven. Dat kost Nederland miljarden per jaar extra. Dat is voor ons de eerste prioriteit.
 솔직히 말하죠. NATO가 국방비를 훨씬 더 쓰기로 합의했어요. 네덜란드는 연간 수십억이 더 들어요. 그게 우리의 첫째 우선순위예요.
 Esra: En dat geld halen we waar vandaan? Uit de zorg? Uit de huurtoeslag?
 그 돈은 어디서 가져와요? 의료에서요? 임대 보조금에서요?
-Hoogland: Uit alles een beetje. En het woningbouwfonds van Brug is vier miljard per jaar. Dat past er niet bij.
-조금씩 다요. 그리고 Brug의 주택 건설 기금이 연 40억이에요. 그건 안 맞아요.
+Hoogland: Uit alles een beetje. En het woningbouwfonds van Brug is vier miljard per jaar. Dat past niet in de begroting.
+조금씩 다요. 그리고 Brug의 주택 건설 기금이 연 40억이에요. 그건 예산에 안 맞아요.
 Anouk: Het fonds is onze rode lijn. Dat weet de verkenner, en dat weet u.
 기금은 우리 레드라인이에요. 정찰자도 알고 당신도 알죠.
 Hoogland: Het bouwdoel is uw rode lijn. Hoeveel het fonds kost, is een rekensom.
@@ -47,7 +47,7 @@ Anouk: Meneer Hoogland heeft in één ding gelijk. Het bouwdoel is de rode lijn.
 호흘란트 씨 말이 한 가지는 맞아요. 건설 목표가 레드라인이고, 기금은 수단이에요. 똑같이 잘 작동하는 다른 수단이 있다면 이야기하죠.
 Hoogland: (verbaasd) Dat had ik niet verwacht.
 (놀라며) 그건 예상 못 했네요.
-Pieter: Mijn partij wil ook meer defensie. Maar niet in één jaar. Wie in één jaar miljarden aan defensie geeft, koopt dure spullen die er pas over vijf jaar zijn.
+Pieter: Mijn partij wil ook meer defensie. Maar niet in één jaar. Wie in één jaar miljarden aan defensie uitgeeft, koopt dure spullen die er pas over vijf jaar zijn.
 우리 당도 국방비 증액을 원해요. 하지만 1년 만에는 아니에요. 1년 만에 수십억을 쓰면 5년 뒤에야 도착할 비싼 물건만 사게 돼요.
 Hoogland: Het is een NAVO-afspraak.
 NATO 합의예요.
@@ -70,13 +70,13 @@ Femke: (pakt een vel papier en tekent vier kolommen) Iedere partij heeft iets wa
 (종이에 네 칸을 그리며) 모든 당엔 아주 원하는 게 있어요. 그리고 쉽게 포기할 수 있는 것도요. 우리한텐 싸고 상대에겐 가치가 큰 걸 찾는 거예요.
 Thijs: Zoals?
 예를 들면요?
-Femke: Hoogland wil defensie. Wij hebben niets tegen defensie. Als wij zijn defensie steunen, is dat voor ons goedkoop en voor hem goud waard.
-호흘란트는 국방을 원해요. 우린 국방에 반대하지 않아요. 우리가 그의 국방을 지지하면 우리한텐 싸고 그한텐 금값이에요.
+Femke: Hoogland wil defensie. Wij hebben niets tegen defensie. Als wij zijn defensieplannen steunen, is dat voor ons goedkoop en voor hem goud waard.
+호흘란트는 국방을 원해요. 우린 국방에 반대하지 않아요. 우리가 그의 국방 계획을 지지하면 우리한텐 싸고 그한텐 금값이에요.
 Kees: En wat krijgen wij daarvoor terug?
 그럼 우리는 그 대가로 뭘 받아요?
 Femke: Dat is de vraag. Niet het fonds van vier miljard uit de begroting. Maar wel de honderdtwintigduizend woningen. Gedeeltelijk betaald door de staat, gedeeltelijk door pensioenfondsen die in huurwoningen investeren. Dat kost de begroting minder. En Hoogland kan zeggen dat de markt meedoet.
 그게 질문이에요. 예산에서 나오는 40억 기금 말고요. 하지만 12만 호는 받아요. 일부는 국가가, 일부는 임대 주택에 투자하는 연금기금이 대고요. 예산이 덜 들죠. 그리고 호흘란트는 시장이 참여한다고 말할 수 있어요.
-Sara: (rekent snel) Drie miljard van de staat, en een garantie waardoor pensioenfondsen er de rest bij leggen. Dat kan. Het CPB heeft zoiets in een eerdere studie al eens doorgerekend.
+Sara: (rekent snel) Drie miljard van de staat, en een garantie waardoor pensioenfondsen er de rest bijleggen. Dat kan. Het CPB heeft zoiets in een eerdere studie al eens doorgerekend.
 (빠르게 계산하며) 국가가 30억, 그리고 연금기금이 나머지를 내도록 하는 보증. 가능해요. CPB가 예전 연구에서 비슷한 걸 계산한 적이 있어요.
 Anouk: Dan doen we water bij de wijn.
 그럼 우리가 물러서는 거네요.
@@ -89,7 +89,7 @@ Informateur: Volgend onderwerp. Groningen. (stilte) Ik zeg het meteen: ik ben hi
 다음 주제. 흐로닝언. (침묵) 바로 말하죠. 이 문제엔 저는 중립이 아닙니다. 집들이 갈라지는 걸 봤으니까요.
 Esra: De parlementaire enquête was duidelijk. De staat heeft de Groningers jarenlang in de steek gelaten. Er is een ereschuld. Samen Sterk wil dat alle maatregelen uit het rapport worden uitgevoerd. Volledig. Met geld.
 의회 조사 결과는 분명했어요. 국가는 수년 동안 흐로닝언 사람들을 내버려 뒀어요. 명예의 빚이 있어요. «Samen Sterk»는 보고서의 모든 조치가 시행되길 원해요. 전부. 예산과 함께.
-Hoogland: Dat is ook ons standpunt. Maar sommige mensen wachten al tien jaar op een versterking. Meer geld helpt niet als de uitvoering niet werkt.
+Hoogland: Dat is ook ons standpunt. Maar sommige mensen wachten al tien jaar op de versterking van hun huis. Meer geld helpt niet als de uitvoering niet werkt.
 그건 우리 입장이기도 해요. 하지만 어떤 사람들은 보강 공사를 10년째 기다리고 있어요. 집행이 안 되면 돈이 더 있어도 소용없어요.
 Esra: Dan maken we de uitvoering beter. Niet het geld minder.
 그럼 집행을 개선하면 되죠. 돈을 줄이는 게 아니라.
@@ -99,7 +99,7 @@ Anouk: Dat herken ik. Bij de toeslagen is het hetzelfde. Mensen moeten hun verha
 그거 알아요. 수당 문제도 똑같아요. 사람들이 자기 이야기를 열 번씩 해야 해요.
 Femke: (zachtjes tegen Anouk) Eén loket. Eén persoon per huis.
 (아나우크에게 작게) 창구 하나. 집 한 채당 담당자 한 명.
-Anouk: Brug stelt voor: elk huis in Groningen krijgt één vaste contactpersoon. Eén loket, één dossier. Wie belt, krijgt dezelfde persoon. Dat kost weinig geld en veel ergernis minder.
+Anouk: Brug stelt voor: elk huis in Groningen krijgt één vaste contactpersoon. Eén loket, één dossier. Wie belt, krijgt dezelfde persoon. Dat kost weinig geld en scheelt veel ergernis.
 Brug는 이렇게 제안해요. 흐로닝언의 모든 집에 고정 담당자 한 명. 창구 하나, 서류 하나. 전화하면 같은 사람이 받아요. 돈은 적게 들고 짜증은 훨씬 줄죠.
 Esra: (kijkt verrast naar Anouk) Dat staat in ons programma.
 (놀라서 아나우크를 보며) 그거 우리 공약에 있는 거예요.
@@ -107,7 +107,7 @@ Anouk: Dat weet ik. Ik heb het gelezen. Het is een goed idee.
 알아요. 읽었어요. 좋은 생각이에요.
 Hoogland: Wat kost het?
 얼마 들어요?
-Sara: (vanaf de achterbank) Volgens de doorrekening van Samen Sterk tweehonderd miljoen per jaar. Een fractie van wat er nu in procedures verdwijnt.
+Sara: (van achter in de zaal) Volgens de doorrekening van Samen Sterk tweehonderd miljoen per jaar. Een fractie van wat er nu in procedures verdwijnt.
 (뒷자리에서) «Samen Sterk» 분석에 따르면 연 2억이에요. 지금 절차에 사라지는 돈의 일부예요.
 Informateur: (schrijft lang) Groningen: volledige uitvoering van de enquête, plus één loket per huis. Is iemand ertegen? (niemand zegt iets) Voorlopig.
 (오래 적으며) 흐로닝언: 조사 보고서 전면 시행, 그리고 집당 창구 하나. 반대하는 분 있습니까? (아무도 말하지 않는다) 일단은요.
@@ -171,8 +171,8 @@ Hoogland: Dat laatste bespreken we bij de formateur. Niet nu.
 마지막 건 조각 책임자 단계에서 이야기하죠. 지금은 아니고요.
 Esra: (tegen Pieter) En de kinderopvang?
 (피터르에게) 그럼 보육은요?
-Pieter: (zucht) Gratis voor de laagste en middeninkomens. Niet voor de hoogste. Dan sparen we allebei een beetje.
-(한숨 쉬며) 저소득층과 중간 소득층에겐 무료. 최고 소득층은 제외. 그럼 둘 다 조금씩 지키는 거죠.
+Pieter: (zucht) Gratis voor lage en middeninkomens. Niet voor hoge inkomens. Dan sparen we allebei een beetje.
+(한숨 쉬며) 저소득층과 중간 소득층에겐 무료. 고소득층은 제외. 그럼 둘 다 조금씩 지키는 거죠.
 Esra: (na een stilte) Dat kan ik uitleggen aan mijn achterban.
 (잠시 침묵 후) 그건 우리 지지층에 설명할 수 있어요.
 Informateur: (kijkt op de klok) Half drie. Laten we er een nachtje over slapen. Morgen om tien uur kijken we of het nog steeds een goed idee lijkt.
@@ -184,7 +184,7 @@ Femke: (bleek) Dat is gisternacht om half drie besproken. Hoe weet hij dat?
 (창백해지며) 그건 어젯밤 2시 반에 논의된 거예요. 어떻게 알죠?
 Kees: Niet van ons. De telefoons lagen in de kist.
 우리 쪽은 아니에요. 휴대폰은 상자에 있었으니까.
-Femke: Iemand heeft het na afloop doorgegeven. Om ons klem te zetten. Als het in de krant staat dat we hebben ingeleverd, kunnen we het niet meer terugnemen.
+Femke: Iemand heeft het na afloop doorgespeeld. Om ons klem te zetten. Als het in de krant staat dat we hebben ingeleverd, kunnen we het niet meer terugnemen.
 누군가 끝나고 흘린 거예요. 우리를 궁지에 몰려고요. 우리가 포기했다고 신문에 나면 다시 되돌릴 수 없으니까요.
 Mark: Wat antwoord ik?
 뭐라고 답해요?
@@ -213,7 +213,7 @@ Esra: De nachtelijke spoedpost is open gebleven. Na jouw rapport. (blaast rook u
 야간 응급실이 계속 문을 열고 있어요. 당신 보고서 이후로요. (연기를 내뿜으며) 그래서 당신은 조금 믿어요. 호흘란트는 안 믿어요.
 Femke: Je hoeft hem niet te vertrouwen. Je moet een akkoord hebben dat zo duidelijk is dat vertrouwen niet nodig is.
 그 사람을 믿을 필요는 없어요. 신뢰가 필요 없을 만큼 명확한 협정이 있으면 돼요.
-Esra: Dat klinkt als een accountant.
+Esra: Je klinkt als een accountant.
 회계사 같은 말이네요.
 Femke: Dat was ik ook een tijdje. CEO van een fabriek in Helmond.
 한동안 그런 일도 했어요. 헬몬트 공장 CEO로요.
@@ -241,7 +241,7 @@ Informateur: (geeft iedereen zijn telefoon terug uit de kist) En niemand heeft h
 Hoogland: Het lijkt erop dat iedereen een beetje heeft gewonnen.
 다들 조금씩 이긴 것 같네요.
 Esra: Of dat iedereen een beetje heeft verloren.
-아니면 다들 조금씩 진 거든지요.
+아니면 다들 조금씩 진 거겠죠.
 Informateur: (glimlacht) Dat is hetzelfde. Zo werkt een coalitie.
 (미소 지으며) 같은 말이에요. 연정은 그렇게 돌아가요.
 Kees: (buiten, tegen Femke) Water bij de wijn. Kool en geit. In 1994 had ik gezegd dat je naïef was.

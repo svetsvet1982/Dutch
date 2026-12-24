@@ -1,7 +1,7 @@
 # 3부 7화. Een anonieme mail (익명 메일)
 수준: 고급 (C1) | 장소: HBR 사무실(메일 도착) → 회의 테이블 → 암스테르담 오스트의 카페(제보자) → 결제 핀테크 Payvaart 감독이사회 의장실 → HBR 데이터실 → 운하 산책 | 시간: 8년차 3월
 배경 현안: 핀테크 스케일업의 매출 부풀리기 의혹, 내부고발자 보호법과 내부고발자 지원 기관(Huis voor Klokkenluiders), 금융시장감독청(AFM)과 회계감사 품질, 이해충돌
-핵심 표현: Wij beschermen onze bron · Dit moet zorgvuldig · Is dit een vermoeden of een feit? · Ik moet u iets melden · Daar zit een schijn van belangenverstrengeling
+핵심 표현: Wij beschermen onze bron · Dit moet zorgvuldig · Is dit een vermoeden of een feit? · Ik moet u iets melden · Daar kleeft een schijn van belangenverstrengeling aan
 💼 스킬: 포렌식 감사 절차(제보 접수 → 의뢰 구조 → 증거 보전)
 
 ## 대화
@@ -61,10 +61,10 @@ Femke: Precies. En daarom moeten we eerst met de afzender praten. Wat weet hij o
 맞아요. 그래서 먼저 보낸 사람과 이야기해야 해요. 확실히 아는 게 뭔지, 그리고 추측하는 게 뭔지.
 Thijs: (kijkt op zijn telefoon) Antwoord. "Ik wil u spreken. Morgenavond. Café de Ruyschkamer, in Oost. Ik draag een groene sjaal."
 (휴대폰을 보며) 답장 왔어요. "만나고 싶습니다. 내일 저녁. 오스트의 카페 더 라위스카머르. 초록색 스카프를 하고 있겠습니다."
-Priya: Een groene sjaal. Het lijkt een spionagefilm.
+Priya: Een groene sjaal. Het lijkt wel een spionagefilm.
 초록색 스카프라니. 첩보 영화 같네요.
-Femke: Voor iemand die bang is, is het geen film. Wij gaan met z'n tweeën. Ik en Priya. Thijs blijft hier.
-겁먹은 사람한텐 영화가 아니에요. 둘이 가요. 저랑 프리야. 테이스는 여기 남아요.
+Femke: Voor iemand die bang is, is het geen film. Wij gaan met z'n tweeën. Priya en ik. Thijs blijft hier.
+겁먹은 사람한텐 영화가 아니에요. 둘이 가요. 프리야랑 저요. 테이스는 여기 남아요.
 Thijs: Waarom ik niet?
 왜 저는 아니에요?
 Femke: Drie onderzoekers aan één tafel voelt als een verhoor. Twee voelt als een gesprek.
@@ -129,11 +129,11 @@ Femke: (kijkt Priya even aan, dan heel kalm) Dank je, Jesse. Je hoort binnen een
 — Scène 4: Het kantoor van de voorzitter van de raad van commissarissen van Payvaart (Payvaart 감독이사회 의장실) —
 Laura: Laura van Beek, voorzitter van de raad van commissarissen. U zei aan de telefoon dat het dringend was en vertrouwelijk.
 감독이사회 의장 라우라 판 베이크예요. 전화로 급하고 비밀스러운 일이라고 하셨죠.
-Femke: Dat klopt. Voordat ik iets zeg, ik moet u iets melden. Dat is belangrijk voor uw beslissing.
-맞아요. 말씀드리기 전에 알려 드려야 할 게 있어요. 의장님의 결정에 중요한 일이에요.
+Femke: Dat klopt. Voordat ik verder ga: ik moet u iets melden. Dat is belangrijk voor uw beslissing.
+맞아요. 본론에 들어가기 전에 알려 드려야 할 게 있어요. 의장님의 결정에 중요한 일이에요.
 Laura: Ik luister.
 듣고 있어요.
-Femke: Ik heb jarenlang gewerkt bij Keizer & Co. Maarten Keizer was mijn baas en mijn mentor. Hij is adviseur van uw bestuur. Daar zit een schijn van belangenverstrengeling. Als u ons wilt inhuren, moet u dat weten.
+Femke: Ik heb jarenlang gewerkt bij Keizer & Co. Maarten Keizer was mijn baas en mijn mentor. Hij is adviseur van uw bestuur. Daar kleeft een schijn van belangenverstrengeling aan. Als u ons wilt inhuren, moet u dat weten.
 저는 Keizer & Co에서 오래 일했어요. 마르턴 케이저르는 제 상사이자 멘토였어요. 그분은 귀사 경영진의 자문역이죠. 이해충돌의 소지가 보일 수 있어요. 저희를 고용하신다면 그걸 아셔야 해요.
 Laura: (verrast) U zegt dat voordat u weet wat ik vind?
 (놀라며) 제가 어떻게 생각하는지 알기도 전에 그 말부터 하시는 거예요?
@@ -193,8 +193,8 @@ Priya: Dat kan ik niet zien. Dat moet via de bank, of via justitie.
 Thijs: (stil) Dit is geen fout in de boekhouding meer. Als dit klopt, is het opzet.
 (조용히) 이건 이제 회계 실수가 아니에요. 이게 맞다면 고의예요.
 Femke: Als het klopt. We weten het nog niet. Wat we weten: er zijn ongewone patronen. Wat we niet weten: wie erachter zit en waarom.
-맞다면요. 아직 몰라요. 우리가 아는 건 비정상적인 패턴이 있다는 거예요. 모르는 건 누가, 왜 그 뒤에 있느냐고요.
-Priya: Er is nog iets. (aarzelt) In de mail van het bestuur aan de investeerders, over de groei, staat een bijlage. Een strategisch memo. "Groeiversnelling via partnerhandelaren." Opgesteld door Keizer & Co.
+맞다면요. 아직 몰라요. 우리가 아는 건 비정상적인 패턴이 있다는 거예요. 모르는 건 누가 왜 그 뒤에 있느냐예요.
+Priya: Er is nog iets. (aarzelt) In de mail van het bestuur aan de investeerders, over de groei, zit een bijlage. Een strategisch memo. "Groeiversnelling via partnerhandelaren." Opgesteld door Keizer & Co.
 하나 더 있어요. (망설이며) 경영진이 투자자들에게 성장에 대해 보낸 메일에 첨부 파일이 있어요. 전략 메모요. "제휴 가맹점을 통한 성장 가속화." Keizer & Co가 작성했어요.
 Femke: (lange stilte) Laat zien.
 (긴 침묵) 보여 줘요.
@@ -226,7 +226,7 @@ Femke: Dat schrijven we precies zo op. Niet "nep". Maar: "Wij hebben geen bedrij
 Thijs: Dat is wel erg voorzichtig.
 그건 너무 조심스럽네요.
 Femke: Voorzichtig is sterk, als je gelijk hebt. En als we ongelijk hebben, zijn we niet failliet.
-옳다면 조심스러운 게 강한 거예요. 그리고 틀렸다면 우리가 망하지 않죠.
+옳다면 조심스러운 게 강한 거예요. 그리고 틀렸더라도 망하진 않고요.
 Thijs: (grijnst) Dat had mijn vader kunnen zeggen.
 (씩 웃으며) 우리 아버지가 할 법한 말이네요.
 Femke: Morgen het bestuur. De CEO en de CFO. En dan, over twee weken, Maarten.
@@ -275,7 +275,7 @@ de opzet | 더 옵제트 | 고의
 **Dit moet zorgvuldig:** "이건 신중해야 한다." 동사(gebeuren)가 생략된 구어적 표현: Dit moet zorgvuldig (gebeuren).
 **Is dit een vermoeden of een feit?:** "이건 의심이에요, 사실이에요?" 제보를 다룰 때 가장 먼저 구분할 것.
 **Ik moet u iets melden:** "말씀드려야 할 게 있어요." melden = 보고하다, 알리다. 공식적 고지의 뉘앙스.
-**Daar zit een schijn van belangenverstrengeling:** "이해충돌의 소지가 보인다." de schijn = 외관, ~처럼 보임. 실제 충돌이 없어도 '그렇게 보일 수 있는' 상황을 미리 밝히는 표현.
+**Daar kleeft een schijn van belangenverstrengeling aan:** "이해충돌의 소지가 보인다." ergens aan kleven = ~에 들러붙다, de schijn = 외관, ~처럼 보임. 실제 충돌이 없어도 '그렇게 보일 수 있는' 상황을 미리 밝히는 표현.
 **bij iemand terechtkunnen:** "~에게 도움을 청할 수 있다." Ik weet niet bij wie ik terechtkan.
 **met z'n tweeën:** "둘이서." met z'n drieën(셋이서).
 **te goeder trouw:** "선의로." 법률 고정 표현(옛 격변화 형태가 남은 것).

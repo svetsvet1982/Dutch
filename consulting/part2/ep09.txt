@@ -7,7 +7,7 @@
 ## 대화
 — Scène 1: De vergaderruimte van de raad van commissarissen (감독이사회 회의실) —
 Dirk-Jan: Dank u voor uw tijd. Dirk-Jan Mertens, partner bij Atlas Industrial Partners in Luxemburg. Wij investeren in Europese technologiebedrijven met een sterke positie.
-시간 내 주셔서 감사합니다. 룩셈부르크 아틀라스 인더스트리얼 파트너스의 파트너 디르크얀 메르턴스입니다. 저희는 강력한 위치에 있는 유럽 기술 기업에 투자합니다.
+시간 내 주셔서 감사합니다. 룩셈부르크 아틀라스 인더스트리얼 파트너스의 파트너 디르크얀 메르턴스입니다. 저희는 입지가 탄탄한 유럽 기술 기업에 투자합니다.
 Frans: U heeft ons een brief gestuurd. Een indicatief bod op alle aandelen van Verhoef Precisie.
 서한을 보내셨죠. Verhoef Precisie 전 주식에 대한 예비 인수 제안이요.
 Dirk-Jan: Precies. Honderdtwintig miljoen euro. Dat is twaalf keer de operationele winst van vorig jaar. Ruim boven wat de markt betaalt.
@@ -49,15 +49,15 @@ Femke: Wij nemen de tijd die nodig is. Een bedrijf van vijftig jaar verkoop je n
 Dirk-Jan: (glimlacht) Natuurlijk. Maar onthoud: het bod is aantrekkelijk. Vandaag.
 (미소 지으며) 물론이죠. 하지만 기억하세요. 이 제안은 매력적이에요. 오늘은요.
 Thijs: (nadat hij weg is) "Op korte termijn niet." Dat is de belangrijkste zin van het gesprek.
-(그가 떠난 뒤) "단기적으로는요." 그게 이 대화에서 가장 중요한 문장이에요.
+(그가 떠난 뒤) "단기적으로는 없다." 그게 이 대화에서 가장 중요한 문장이에요.
 Marloes: Waarom?
 왜요?
 Thijs: Omdat het betekent: op lange termijn wel.
 장기적으로는 그렇다는 뜻이니까요.
 — Scène 2: Bij de familie Verhoef thuis (페르후프 가족의 집) —
-Tante Lies: Honderdtwintig miljoen! Weet je wat dat is? Dat is meer geld dan Jan ooit had kunnen dromen.
+Tante Lies: Honderdtwintig miljoen! Weet je wat dat is? Dat is meer geld dan Jan ooit had durven dromen.
 1억 2천만이라니! 그게 뭔지 알아? 얀이 꿈도 못 꿨을 돈이야.
-Riet: Jan droomde niet over geld, Lies. Hij droomde over machines.
+Riet: Jan droomde niet van geld, Lies. Hij droomde van machines.
 얀은 돈을 꿈꾸지 않았어, 리스. 기계를 꿈꿨지.
 Tante Lies: Ja, en daar betalen wij nu voor. Geen dividend, een lening van twee miljoen. Dit is onze kans om eruit te stappen.
 그래, 그 대가를 지금 우리가 치르고 있잖아. 배당도 없고, 200만 대출까지. 이게 빠져나갈 기회야.
@@ -68,7 +68,7 @@ Tante Lies: Beter, ja. Maar wat als het weer slechter gaat? Dan hebben we niets.
 Femke: Mag ik iets zeggen? Het bod is aantrekkelijk, maar we weten nog niet wie erachter zit.
 제가 한마디 해도 될까요? 제안은 매력적이에요. 하지만 그 뒤에 누가 있는지 아직 몰라요.
 Tante Lies: Wat maakt dat uit? Geld is geld.
-그게 무슨 상관이에요? 돈은 돈이지.
+그게 무슨 상관이에요? 돈은 돈이죠.
 Femke: Het maakt uit voor de driehonderdveertig mensen in de fabriek. En het maakt uit voor de vraag of de verkoop wel mag.
 공장의 340명에게는 상관이 있어요. 그리고 매각이 허용되는지에도 상관이 있고요.
 Riet: Mag? Wie moet het goedkeuren dan?
@@ -84,7 +84,7 @@ Riet: (stil) Dat weet ik, Lies. Maar zijn bedrijf leeft nog.
 Marloes: Laten we niets beslissen voordat we alles weten. Femke en Thijs gaan uitzoeken wie de investeerders zijn. Daarna praten we verder.
 다 알기 전엔 아무것도 결정하지 말아요. 펨커와 테이스가 투자자가 누군지 알아볼 거예요. 그다음에 다시 이야기해요.
 Tante Lies: (zucht) Vooruit. Vier weken. Maar ik wil eerlijke cijfers.
-(한숨) 좋아. 4주야. 하지만 정직한 숫자를 원해.
+(한숨) 좋아요. 4주예요. 대신 정직한 숫자를 원해요.
 Thijs: Die krijgt u. Dat beloof ik.
 드릴게요. 약속해요.
 — Scène 3: De dataruimte (데이터실) —
@@ -98,8 +98,8 @@ Femke: En de vierde?
 넷째는요?
 Priya: Een investeringsmaatschappij in Hongkong. Die heeft weer een grote aandeelhouder in Shanghai. Een fonds dat volgens openbare bronnen nauw verbonden is met de Chinese staat. En dat investeert in de chipindustrie.
 홍콩의 투자회사요. 그 회사의 큰 주주가 상하이에 있어요. 공개 자료에 따르면 중국 정부와 긴밀히 연결된 펀드예요. 그리고 반도체 산업에 투자해요.
-Thijs: (leunt achterover) Daar is het.
-(의자에 기대며) 거기 있었네.
+Thijs: (leunt achterover) Daar heb je het.
+(의자에 기대며) 바로 그거네요.
 Femke: Hoe groot is hun aandeel?
 그 지분이 얼마나 돼요?
 Priya: Ongeveer veertig procent van het fonds. De grootste investeerder.
@@ -107,9 +107,9 @@ Priya: Ongeveer veertig procent van het fonds. De grootste investeerder.
 Femke: Wie zit erachter? Nu weten we het.
 뒤에 누가 있는가. 이제 알겠네요.
 Thijs: Dat verklaart "Azië". En "op korte termijn niet".
-그걸로 "아시아"랑 "단기적으로는요"가 설명되네요.
-Priya: En er is meer. Dirk-Jan Mertens zat twee jaar geleden ook bij een overname van een Duitse lasertechniekfabriek. Die productie is na drie jaar grotendeels naar China verhuisd.
-그리고 더 있어요. 디르크얀 메르턴스는 2년 전 독일 레이저 기술 공장 인수에도 관여했어요. 그 생산은 3년 뒤에 대부분 중국으로 옮겨 갔어요.
+그걸로 "아시아"랑 "단기적으로는 없다"가 설명되네요.
+Priya: En er is meer. Dirk-Jan Mertens was twee jaar geleden ook betrokken bij de overname van een Duitse lasertechniekfabriek. Die productie is inmiddels grotendeels naar China verhuisd.
+그리고 더 있어요. 디르크얀 메르턴스는 2년 전 독일 레이저 기술 공장 인수에도 관여했어요. 그 생산은 지금은 대부분 중국으로 옮겨 갔어요.
 Femke: Hoeveel banen?
 일자리는 몇 개였어요?
 Priya: Zeshonderd in Duitsland. Nu nog tachtig.
@@ -162,11 +162,11 @@ Sevda: (stil) Hoeveel?
 (조용히) 얼마요?
 Femke: Honderdtwintig miljoen. Er is nog niets besloten. Maar bij een overname hebben jullie adviesrecht, en ik wil jullie advies voordat de familie beslist. Niet erna.
 1억 2천만이요. 아직 아무것도 결정되지 않았어요. 하지만 인수에 대해선 여러분에게 자문권이 있고, 가족이 결정하기 전에 의견을 듣고 싶어요. 그 후가 아니라요.
-OR-lid Henk: Dat is voor het eerst dat we zoiets vóóraf horen.
+OR-lid Henk: Het is voor het eerst dat we zoiets vóóraf horen.
 이런 걸 미리 듣는 건 처음이네요.
-Femke: Ik had het beloofd, op mijn eerste dag. Priya heeft uitgezocht wie de koper is. Lees dit rapport. Het is vertrouwelijk.
+Femke: Dat had ik beloofd, op mijn eerste dag. Priya heeft uitgezocht wie de koper is. Lees dit rapport. Het is vertrouwelijk.
 첫날 약속했잖아요. 프리야가 인수자가 누군지 알아봤어요. 이 보고서를 읽어 보세요. 기밀이에요.
-Sevda: (leest, dan kijkt op) Duitsland. Zeshonderd banen naar tachtig.
+Sevda: (leest en kijkt dan op) Duitsland. Zeshonderd banen naar tachtig.
 (읽고 나서 고개를 들며) 독일. 일자리 600개가 80개로.
 Femke: Dat is wat er bij een vorige overname door dezelfde partner gebeurde. Het hoeft hier niet zo te gaan. Maar het kan.
 같은 파트너가 관여한 이전 인수에서 일어난 일이에요. 여기서도 꼭 그렇게 된다는 건 아니에요. 하지만 그럴 수 있죠.
@@ -201,7 +201,7 @@ Femke: Graag. Netjes en duidelijk. En ik wil nog iets voorstellen.
 기꺼이요. 정중하고 분명하게요. 그리고 하나 더 제안하고 싶어요.
 Frans: Ga je gang.
 말해 봐요.
-Femke: Dit bod laat zien dat het bedrijf veel waard is. En dat de familie ooit misschien wel wil verkopen. Laten we dat niet afhangen van wie toevallig aanklopt. Laten we zelf nadenken over de toekomst van het eigendom. Rustig, in de komende jaren.
+Femke: Dit bod laat zien dat het bedrijf veel waard is. En dat de familie ooit misschien wel wil verkopen. Laten we dat niet laten afhangen van wie toevallig aanklopt. Laten we zelf nadenken over de toekomst van het eigendom. Rustig, in de komende jaren.
 이번 제안은 회사의 가치가 크다는 걸 보여 줘요. 그리고 가족이 언젠가는 팔고 싶어 할 수도 있다는 것도요. 그걸 우연히 문을 두드리는 사람에게 맡기지 말아요. 소유 구조의 미래를 우리 스스로 생각해 봐요. 앞으로 몇 년에 걸쳐 차분하게요.
 Marloes: Je bedoelt: een eigen plan, in plaats van te wachten op een bod.
 그러니까 제안을 기다리는 대신 우리만의 계획을 세우자는 거네요.
@@ -216,7 +216,7 @@ Dirk-Jan: Mevrouw Hoekstra. Ik hoop op goed nieuws.
 훅스트라 씨. 좋은 소식이길 바라요.
 Femke: Dank u voor uw belangstelling en voor de tijd die u in uw bod heeft gestoken. Na zorgvuldige overweging heeft de familie besloten het bod niet te aanvaarden.
 관심을 가져 주시고 제안에 시간을 들여 주셔서 감사합니다. 신중히 검토한 끝에 가족은 제안을 받아들이지 않기로 결정했어요.
-Dirk-Jan: (kort stilte) Dat is jammer. Mag ik vragen waarom? Is het de prijs? Daar valt over te praten.
+Dirk-Jan: (korte stilte) Dat is jammer. Mag ik vragen waarom? Is het de prijs? Daar valt over te praten.
 (잠깐 침묵) 아쉽네요. 이유를 여쭤봐도 될까요? 가격 때문인가요? 그건 협상할 수 있어요.
 Femke: Het is niet de prijs. De familie wil dat het bedrijf in Nederland blijft, met de mensen en de kennis die het groot hebben gemaakt.
 가격이 아니에요. 가족은 회사가 네덜란드에, 회사를 키워 온 사람들과 기술과 함께 남기를 원해요.
@@ -246,7 +246,7 @@ Gerrit: Ja. Honderdtwintig miljoen. Daar kan je geen nee tegen zeggen, dacht ik.
 Femke: Maar de familie zei nee.
 하지만 가족은 거절했죠.
 Gerrit: Omdat jij ze de waarheid hebt laten zien. Wie erachter zat. Wat er in Duitsland gebeurde. (stil) Weet je wat Jan ooit zei? Een fabriek is geen ding. Het is een plek waar mensen iets maken waar ze trots op zijn.
-당신이 진실을 보여 줬으니까요. 그 뒤에 누가 있는지, 독일에서 무슨 일이 있었는지. (조용히) 얀이 예전에 뭐라고 했는지 알아요? 공장은 물건이 아니래요. 사람들이 자랑스러운 걸 만드는 곳이래요.
+펨커가 진실을 보여 줬으니까요. 그 뒤에 누가 있는지, 독일에서 무슨 일이 있었는지. (조용히) 얀이 예전에 뭐라고 했는지 알아요? 공장은 물건이 아니래요. 사람들이 자랑스러운 걸 만드는 곳이래요.
 Femke: Dat moet hij vaker gezegd hebben.
 그 말을 자주 하셨겠네요.
 Gerrit: Eén keer. Op zijn zestigste verjaardag. Daarna was hij te verlegen.

@@ -7,7 +7,7 @@
 ## 대화
 — Scène 1: De poort van Verhoef Precisie, zeven uur 's ochtends (아침 7시, Verhoef Precisie 정문) —
 Gerrit: Goeiemorgen. Je bent op tijd. En je hebt werkschoenen aan. Dat scheelt.
-좋은 아침. 제시간에 왔네. 그리고 안전화를 신었고. 그거면 됐어요.
+좋은 아침이에요. 제시간에 왔네요. 안전화도 신었고요. 그건 다행이네요.
 Femke: Goedemorgen, Gerrit. Ik heb ze zaterdag gekocht. Ze knellen nog een beetje.
 좋은 아침이에요, 헤릿. 토요일에 샀어요. 아직 좀 끼네요.
 Gerrit: Over drie maanden niet meer. Als je dan nog hier bent.
@@ -17,12 +17,12 @@ Femke: (glimlacht) Dat zien we dan wel.
 Thijs: Goedemorgen. Waar parkeer ik?
 좋은 아침입니다. 주차는 어디에 해요?
 Gerrit: Achteraan. Bij de bezoekers. Een eigen plek moet je verdienen.
-뒤쪽에요. 방문객 자리에. 자기 자리는 벌어야 생겨요.
+뒤쪽에요. 방문객 자리에. 자기 자리는 스스로 따내야 해요.
 Thijs: Eerlijk is eerlijk.
 그렇긴 하죠.
 Priya: (met een laptoptas) Goedemorgen! Waar zit IT?
 (노트북 가방을 메고) 좋은 아침이에요! IT 부서는 어디예요?
-Gerrit: IT is Ruud. Hij zit in een kamertje naast de kantine. Hij werkt hier drieëntwintig jaar en hij heeft een hekel aan veranderingen.
+Gerrit: IT is Ruud. Hij zit in een kamertje naast de kantine. Hij werkt hier al drieëntwintig jaar en hij heeft een hekel aan veranderingen.
 IT는 뤼트예요. 식당 옆 작은 방에 있어요. 여기서 23년 일했고 변화를 싫어해요.
 Priya: Dan word ik zijn beste vriendin.
 그럼 제가 그분의 절친이 될게요.
@@ -40,9 +40,9 @@ Femke: En wat denk jij?
 헤릿은 어떻게 생각해요?
 Gerrit: Ik denk niets. Ik kijk.
 아무 생각 안 해요. 지켜보는 거죠.
-Femke: Dat is eerlijk. Dan ga ik zorgen dat er iets te zien valt.
+Femke: Dat is eerlijk. Dan ga ik ervoor zorgen dat er iets te zien valt.
 솔직하네요. 그럼 볼 만한 게 있게 해 볼게요.
-Operator: (bij de eerste machine) Is dat haar?
+Operator: (bij de eerste machine) Is zij dat?
 (첫 번째 기계 옆에서) 저 사람이에요?
 Gerrit: Dat is ze. Femke Hoekstra. De nieuwe directeur.
 맞아. 펨커 훅스트라. 새 대표야.
@@ -52,11 +52,11 @@ Operator: Willem. Maar iedereen zegt Wim. Ik heb vettige handen, mevrouw.
 빌럼이요. 근데 다들 빔이라고 해요. 손에 기름이 묻었어요, 대표님.
 Femke: Dat geeft niet. En zeg maar Femke. Wat maakt u hier?
 괜찮아요. 그리고 그냥 펨커라고 하세요. 여기서 뭘 만드세요?
-Operator: Frames voor een module in de chipmachine. Als ik een fout maak van een micron, kan het hele ding de prullenbak in.
+Operator: Frames voor een module in de chipmachine. Als ik er één micron naast zit, kan het hele ding de prullenbak in.
 반도체 장비 모듈에 들어가는 프레임이요. 1마이크론만 틀려도 통째로 쓰레기통행이에요.
 Femke: Dan heeft u een van de belangrijkste banen van het bedrijf.
 그럼 회사에서 가장 중요한 일 중 하나를 하시는 거네요.
-Operator: (verrast) Zo heeft niemand het ooit gezegd.
+Operator: (verrast) Dat heeft nog nooit iemand tegen me gezegd.
 (놀라며) 그렇게 말해 준 사람은 처음이에요.
 — Scène 2: De kantine, personeelsbijeenkomst (직원 식당, 전체 직원 모임) —
 Gerrit: Mensen, even stil! Dit is Femke Hoekstra, onze nieuwe directeur. En dit zijn Thijs Brouwer, de nieuwe financieel directeur, en Priya Ramdin, voor IT en data.
@@ -65,18 +65,18 @@ Femke: Dank je, Gerrit. Goedemorgen allemaal. Ik ga het kort houden, want jullie
 고마워요, 헤릿. 모두 좋은 아침이에요. 짧게 할게요. 다들 일이 있고 기계는 기다려 주지 않으니까요.
 Femke: Ik weet dat veel van jullie twijfelen. Een nieuwe directeur van buiten, net na het overlijden van Jan. Dat begrijp ik heel goed.
 여러분 중 많은 분이 의심하고 있다는 거 알아요. 얀이 세상을 떠난 직후에 외부에서 온 새 대표. 아주 잘 이해해요.
-Femke: Ik ben niet hier om alles te veranderen. Ik ben hier om te luisteren. De komende vijftig dagen wil ik met zoveel mogelijk van jullie praten. In de hal, in de kantine, tijdens de nachtdienst.
+Femke: Ik ben hier niet om alles te veranderen. Ik ben hier om te luisteren. De komende vijftig dagen wil ik met zoveel mogelijk van jullie praten. In de hal, in de kantine, tijdens de nachtdienst.
 저는 모든 걸 바꾸러 온 게 아니에요. 들으러 왔어요. 앞으로 50일 동안 최대한 많은 분과 이야기하고 싶어요. 작업장에서, 식당에서, 야간 근무 중에도요.
 Medewerker: En daarna? Dan komen de ontslagen.
 그다음엔요? 그때 해고가 나오겠죠.
-Femke: Ik ga niets beloven wat ik niet kan waarmaken. Maar ik kan wel zeggen: ik ben niet gekomen om dit bedrijf kleiner te maken. Er liggen achtendertig vacatures. Jullie hebben niet te veel mensen, jullie hebben er te weinig.
+Femke: Ik ga niets beloven wat ik niet kan waarmaken. Maar ik kan wel zeggen: ik ben niet gekomen om dit bedrijf kleiner te maken. Er staan achtendertig vacatures open. Jullie hebben niet te veel mensen, jullie hebben er te weinig.
 지킬 수 없는 약속은 하지 않을게요. 하지만 이건 말할 수 있어요. 저는 이 회사를 작게 만들러 오지 않았어요. 채용 공고가 38개예요. 여러분은 사람이 많은 게 아니라 부족해요.
 Medewerker: (gemompel in de zaal)
 (장내에 웅성거림)
 Sevda: Mag ik iets vragen? Sevda Aksoy, voorzitter van de ondernemingsraad.
 질문해도 될까요? 노동자평의회 의장 세브다 악소이예요.
 Femke: Graag, mevrouw Aksoy.
-부탁드려요, 악소이 씨.
+얼마든지요, 악소이 씨.
 Sevda: Sevda is goed. Jan had altijd een open deur. Je kon zo binnenlopen. Blijft dat zo?
 세브다라고 하시면 돼요. 얀은 늘 문을 열어 뒀어요. 그냥 들어갈 수 있었죠. 그대로인가요?
 Femke: Mijn deur blijft open. Letterlijk. Ik heb hem vanochtend al vastgezet met een deurstop.
@@ -108,7 +108,7 @@ Priya: Femke, je moet dit zien. De machines worden aangestuurd door computers me
 펨커, 이거 봐야 해요. 기계들이 20년 된 운영체제 컴퓨터로 제어돼요. 업데이트도 없이요.
 Femke: Is dat gevaarlijk?
 위험해요?
-Priya: Heel gevaarlijk. Als iemand van buiten binnenkomt, kan hij de hele fabriek stilleggen. En de planning van de productie gebeurt in één groot Excelbestand. Op de laptop van Gerrit.
+Priya: Heel gevaarlijk. Als iemand van buitenaf binnendringt, kan hij de hele fabriek stilleggen. En de planning van de productie gebeurt in één groot Excelbestand. Op de laptop van Gerrit.
 아주 위험해요. 외부에서 누가 들어오면 공장 전체를 멈출 수 있어요. 그리고 생산 계획은 커다란 엑셀 파일 하나로 해요. 헤릿 노트북에서요.
 Thijs: Eén bestand? Voor driehonderdveertig mensen en zestig machines?
 파일 하나요? 340명이랑 기계 60대를요?
@@ -140,11 +140,11 @@ Femke: Oké. Wat zijn de drie dingen die we als eerste moeten doen?
 좋아요. 가장 먼저 해야 할 세 가지는 뭐예요?
 Thijs: Eén: weten hoeveel geld we hebben. Binnen twee weken. Twee: de bank geruststellen.
 첫째, 돈이 얼마 있는지 아는 거. 2주 안에. 둘째, 은행을 안심시키는 거.
-Priya: Drie: de computers van de machines afsluiten van internet. Vandaag nog. Dat kost bijna niets en het voorkomt een ramp.
+Priya: Drie: de computers van de machines loskoppelen van internet. Vandaag nog. Dat kost bijna niets en het voorkomt een ramp.
 셋째, 기계 컴퓨터를 인터넷에서 차단하는 거요. 오늘 당장요. 비용은 거의 안 들고 재앙을 막아요.
 Femke: En Ruud?
 그럼 뤼트는요?
-Priya: Ruud was eerst boos. Toen heb ik hem gevraagd wat hij zou doen als hij geld en tijd had. Hij heeft twintig minuten gepraat. Hij weet precies wat er mis is. Niemand vroeg het hem.
+Priya: Ruud was eerst boos. Toen heb ik hem gevraagd wat hij zou doen als hij geld en tijd had. Hij heeft twintig minuten gepraat. Hij weet precies wat er mis is. Niemand had het hem ooit gevraagd.
 뤼트는 처음엔 화를 냈어요. 그래서 돈과 시간이 있다면 뭘 하겠냐고 물었더니, 20분을 이야기하더라고요. 뭐가 문제인지 정확히 알아요. 아무도 안 물어봤을 뿐이에요.
 Femke: (glimlacht) Je hebt geleerd van Bart Hendriks.
 (미소 지으며) 바르트 헨드릭스한테서 배웠네요.
@@ -153,7 +153,7 @@ Priya: En van jou.
 — Scène 4: De nachtdienst, twee uur 's nachts (새벽 2시, 야간 근무) —
 Bas: (verbaasd) De directeur? Om twee uur 's nachts?
 (놀라며) 대표님이요? 새벽 2시에요?
-Femke: Ik zei dat ik ook de nachtdienst wilde spreken. Koffie?
+Femke: Ik zei dat ik ook de nachtploeg wilde spreken. Koffie?
 야간 근무자들과도 이야기하고 싶다고 했잖아요. 커피 드릴까요?
 Bas: Graag. Uit de automaat? Die is vies.
 좋아요. 자판기 거요? 그거 맛없는데.
@@ -171,7 +171,7 @@ Bas: Drie, vier nachten per week. Dan staan we te wachten tot de ochtendploeg ko
 일주일에 서너 번이요. 그러면 아침 조가 와서 새 작업을 준비해 줄 때까지 기다려요.
 Femke: En de klant wacht op zijn onderdelen.
 그리고 고객은 부품을 기다리고요.
-Bas: Precies. Iedereen weet het. Maar Gerrit heeft de planning in zijn laptop, en Gerrit slaapt 's nachts. Gelukkig maar, de man is eenenzestig.
+Bas: Precies. Iedereen weet het. Maar Gerrit heeft de planning op zijn laptop, en Gerrit slaapt 's nachts. Gelukkig maar, de man is eenenzestig.
 맞아요. 다들 알아요. 하지만 계획은 헤릿 노트북에 있고, 헤릿은 밤에 자요. 다행이죠, 그 양반 예순하나예요.
 Femke: Wat zou jij doen als je mij was?
 바스가 제 입장이라면 어떻게 하겠어요?
@@ -183,7 +183,7 @@ Bas: Die jonge vrouw met de laptop? Die heeft vanmiddag een uur naast Ruud gezet
 노트북 든 그 젊은 분이요? 오늘 오후에 한 시간 동안 뤼트 옆에 앉아 있었어요. 뤼트가 웃더라고요. 몇 년 만에 처음 봤어요.
 Femke: Dat is goed nieuws.
 좋은 소식이네요.
-Bas: Mag ik ook iets zeggen? De nachtploeg krijgt altijd als laatste nieuws te horen. Bij die bijeenkomst vanochtend lag ik te slapen.
+Bas: Mag ik ook iets zeggen? De nachtploeg krijgt nieuws altijd als laatste te horen. Bij die bijeenkomst vanochtend lag ik te slapen.
 저도 하나 말해도 돼요? 야간 조는 항상 소식을 제일 늦게 들어요. 오늘 아침 모임 때 저는 자고 있었어요.
 Femke: Dat is een terecht punt. Ik kom erop terug. Volgende keer houd ik de bijeenkomst ook om tien uur 's avonds.
 정당한 지적이에요. 다시 답할게요. 다음엔 밤 10시에도 모임을 열게요.
@@ -194,7 +194,7 @@ Sevda: Welkom in ons hok. Vijf OR-leden, één koffiezetapparaat en een raam dat
 우리 방에 오신 걸 환영해요. OR 위원 다섯, 커피 머신 하나, 그리고 안 열리는 창문 하나.
 Femke: Dat raam zet ik op mijn lijst. Wat zijn jullie grootste zorgen?
 그 창문은 제 목록에 올릴게요. 가장 큰 걱정은 뭐예요?
-Sevda: Drie. Werkdruk, omdat er zoveel vacatures zijn. Veiligheid, want moe mensen maken fouten aan machines. En onzekerheid over de toekomst.
+Sevda: Drie. Werkdruk, omdat er zoveel vacatures zijn. Veiligheid, want vermoeide mensen maken fouten aan machines. En onzekerheid over de toekomst.
 세 가지예요. 업무 부담, 공석이 너무 많아서요. 안전, 지친 사람은 기계 앞에서 실수하니까요. 그리고 미래에 대한 불확실성.
 OR-lid Henk: En dat we pas horen wat er gebeurt als het al besloten is. Bij Jan ging dat via de wandelgangen.
 그리고 이미 결정된 다음에야 무슨 일인지 듣는 거요. 얀 때는 복도 소문으로 들었어요.
@@ -217,7 +217,7 @@ Sevda: (kijkt de andere leden aan) Dat noteren we.
 Femke: En wat kan ik deze maand al doen?
 그럼 이번 달에 제가 당장 할 수 있는 건 뭐예요?
 Sevda: De nachtploeg krijgt geen warme maaltijd meer sinds de kantine 's nachts dicht is. Dat lijkt klein, maar het steekt.
-식당이 밤에 문을 닫은 뒤로 야간 조는 따뜻한 식사를 못 해요. 작은 일 같지만 마음에 걸려요.
+식당이 밤에 문을 닫은 뒤로 야간 조는 따뜻한 식사를 못 해요. 작은 일 같지만 다들 서운해해요.
 Femke: Dan is dat volgende week opgelost.
 그럼 다음 주에 해결할게요.
 Sevda: (glimlacht voor het eerst) Dan hebben we een begin.
@@ -227,11 +227,11 @@ Frans: Dertig dagen, mevrouw Hoekstra. Wat heeft u gezien, en wat is uw plan voo
 30일이 지났어요, 훅스트라 씨. 무엇을 봤고, 첫 100일 계획은 뭔가요?
 Femke: Ik heb met honderdvijftig van de driehonderdveertig medewerkers gesproken. Ook met de nachtploeg. Drie conclusies tot nu toe.
 직원 340명 중 150명과 이야기했어요. 야간 조와도요. 지금까지의 결론은 세 가지예요.
-Femke: Eén: we verdienen te weinig geld met te veel stilstand. Twee: het bedrijf draait op het hoofd van een paar mensen en op een Excelbestand. Drie: de mensen zijn goed en trots, maar ze worden niet gehoord.
-첫째, 가동 중단이 너무 많아서 돈을 너무 적게 벌고 있어요. 둘째, 회사가 몇몇 사람의 머리와 엑셀 파일 하나로 돌아가요. 셋째, 직원들은 실력 있고 자부심이 있지만 목소리를 내지 못하고 있어요.
+Femke: Eén: we verdienen te weinig geld door te veel stilstand. Twee: het bedrijf draait op de hoofden van een paar mensen en op een Excelbestand. Drie: de mensen zijn goed en trots, maar ze worden niet gehoord.
+첫째, 가동 중단이 너무 많아서 돈을 너무 적게 벌고 있어요. 둘째, 회사가 몇몇 사람의 머리와 엑셀 파일 하나로 돌아가요. 셋째, 직원들은 실력 있고 자부심이 있지만 아무도 그 목소리를 들어 주지 않아요.
 Marloes: Wat heeft u al gedaan?
 이미 한 일은 뭐예요?
-Femke: Drie kleine dingen. De machines zijn losgekoppeld van internet. Er is een planner aangenomen die ook 's nachts bereikbaar is. En we geven elke maand cijfers aan de OR en de hele fabriek. Iedereen ziet hoe we ervoor staan.
+Femke: Drie kleine dingen. De machines zijn losgekoppeld van internet. Er is een planner aangenomen die ook 's nachts bereikbaar is. En we delen elke maand de cijfers met de OR en de hele fabriek. Iedereen ziet hoe we ervoor staan.
 작은 일 세 가지요. 기계들을 인터넷에서 분리했어요. 밤에도 연락되는 생산 계획 담당자를 뽑았어요. 그리고 매달 OR과 공장 전체에 숫자를 공유해요. 다들 우리 상황이 어떤지 알 수 있게요.
 Frans: En de grote dingen?
 그럼 큰일들은요?
@@ -243,7 +243,7 @@ Frans: Natuurlijk, Gerrit.
 물론이죠, 헤릿.
 Gerrit: Toen ze kwam, dacht ik: drie maanden. Ze heeft om twee uur 's nachts met Bas koffie gedronken. Ze kent de naam van Wim. Ze vroeg Ruud wat hij zou doen. Dat deed Jan ook.
 처음 왔을 때 저는 석 달 버티겠다고 생각했어요. 그런데 새벽 2시에 바스랑 커피를 마셨어요. 빔 이름도 알아요. 뤼트한테 어떻게 하겠냐고 물었고요. 얀도 그랬어요.
-Marloes: (zacht) Dat is veel, van jou.
+Marloes: (zacht) Uit jouw mond zegt dat veel.
 (작게) 삼촌이 그런 말 하는 거면 대단한 거네요.
 Gerrit: Ik ben nog niet overtuigd. Maar mijn schoenen knellen ook niet meer. (tegen Femke) En de jouwe?
 아직 완전히 믿진 않아요. 그래도 제 신발은 이제 안 끼네요. (펨커에게) 당신 건요?
@@ -277,7 +277,7 @@ bereikbaar | 버레이크바르 | 연락 가능한
 **Ik kom erop terug:** "다시 답할게요." 즉답 대신 약속. terugkomen op iets + er 분리형. 반드시 지켜야 신뢰가 생깁니다.
 **Dat scheelt:** "그거면 차이가 나죠, 도움이 돼요." 구어에서 '그나마 낫다'는 뜻.
 **een hekel hebben aan:** "~을 몹시 싫어하다." Hij heeft een hekel aan veranderingen.
-**er valt iets te zien:** "볼 만한 게 있다." Dan ga ik zorgen dat er iets te zien valt.
+**er valt iets te zien:** "볼 만한 게 있다." Dan ga ik ervoor zorgen dat er iets te zien valt.
 **waarmaken:** "(약속을) 지키다, 실현하다." Ik ga niets beloven wat ik niet kan waarmaken.
 **gelukkig maar:** "다행이지 뭐." 앞의 내용에 대한 안도.
 **Overdrijf niet:** "과장하지 마." 명령형 overdrijven(과장하다).

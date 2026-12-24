@@ -12,8 +12,8 @@ Femke: (pakt een markeerstift) Dank je, Bas. Wie heeft het geschreven?
 (형광펜을 집으며) 고마워요, 바스. 누가 썼어요?
 Bas: Iedereen een stukje. Maar wij hebben het samengevoegd.
 다들 조금씩요. 하지만 합친 건 우리예요.
-Noor: (medewerker van Samen Sterk) Dus jullie hebben de laatste pen gehad.
-(«Samen Sterk» 실무자) 그러니까 마지막 펜은 그쪽이 쥐었네요.
+Noor: (medewerker van Samen Sterk) Dus jullie hebben de pen vastgehouden.
+(«Samen Sterk» 실무자) 그러니까 펜은 그쪽이 쥐었네요.
 Bas: (glimlacht) Iemand moet het doen.
 (미소 지으며) 누군가는 해야죠.
 Gijs: (medewerker van het Christen Verbond) Hoeveel tijd hebben we?
@@ -22,7 +22,7 @@ Bas: Vrijdag moet het naar de fracties. Volgende week presenteren de lijsttrekke
 금요일에 원내 교섭단체로 보내야 해요. 다음 주에 당 대표들이 발표하고요.
 Femke: Dan lezen we elk woord. Elk woord telt.
 그럼 단어 하나하나 다 읽어요. 단어 하나하나가 중요해요.
-Kees: (naast haar, zet zijn leesbril op) Ik heb vier coalitieakkoorden gelezen die ik zelf had helpen onderhandelen. Twee keer stond er iets anders in dan we hadden afgesproken.
+Kees: (naast haar, zet zijn leesbril op) Ik heb vier coalitieakkoorden gelezen die ik zelf had helpen uitonderhandelen. Twee keer stond er iets anders in dan we hadden afgesproken.
 (그녀 옆에서 돋보기를 쓰며) 내가 협상을 도운 연정 협정문 네 개를 읽어 봤어요. 두 번은 합의한 것과 다른 내용이 들어 있었어요.
 Femke: Hoe kwam dat?
 어쩌다 그랬어요?
@@ -70,7 +70,7 @@ Bas: En Ter Apel? Daar slapen mensen weer in het gras. Dat wil ook niemand.
 그럼 테르 아펄은요? 거기선 사람들이 또 풀밭에서 자요. 그것도 아무도 원하지 않아요.
 Femke: (zet een streep onder een zin) Waar zijn jullie het wel over eens?
 (한 문장에 밑줄을 그으며) 여러분이 동의하는 건 뭔가요?
-Noor: Dat niemand in Ter Apel in het gras moet slapen.
+Noor: Dat niemand in Ter Apel in het gras hoeft te slapen.
 테르 아펄에서 아무도 풀밭에서 자면 안 된다는 거요.
 Bas: En dat gemeenten die meedoen, geld krijgen.
 그리고 참여하는 지자체가 돈을 받아야 한다는 거요.
@@ -116,11 +116,11 @@ Kees: (pakt zijn jas niet, maar zijn telefoon) Ik bel Anouk. Dit moet vannacht. 
 — Scène 5: Onderzoeken of invoeren (검토냐 시행이냐) —
 Anouk: (om middernacht, met Hoogland en Bas aan tafel) Meneer Hoogland. Pagina veertig. Er staat "onderzoekt". Wij hadden afgesproken "voert in".
 (자정, 호흘란트와 바스와 함께 테이블에 앉아) 호흘란트 씨. 40쪽. "검토한다"라고 쓰여 있어요. 우리는 "시행한다"로 합의했잖아요.
-Hoogland: Wij hadden afgesproken dat de garantie er in het eerste jaar komt. Daar staat niets over het werkwoord.
-보증이 첫해에 나온다고 합의했죠. 동사에 관해선 아무 말도 없었어요.
+Hoogland: Wij hadden afgesproken dat de garantie er in het eerste jaar komt. Over het werkwoord hebben we niets afgesproken.
+보증이 첫해에 나온다고 합의했죠. 동사에 관해선 아무것도 합의하지 않았어요.
 Femke: Met respect, meneer Hoogland. Je kunt iets niet in het eerste jaar invoeren als je het in het eerste jaar nog onderzoekt.
 외람되지만, 호흘란트 씨. 첫해에 아직 검토하고 있으면 첫해에 시행할 수가 없어요.
-Hoogland: Mijn minister van Financiën moet de ruimte hebben om te kijken wat het kost. Een garantie is een risico op de begroting.
+Hoogland: Mijn minister van Financiën moet de ruimte hebben om te kijken wat het kost. Een garantie is een risico voor de begroting.
 우리 재무장관은 비용을 따져 볼 여지가 있어야 해요. 보증은 예산에 리스크예요.
 Bas: Het is een inspanningsverplichting. We gaan echt ons best doen.
 노력 의무예요. 정말 최선을 다할 거예요.
@@ -159,8 +159,8 @@ Kees: Twee woorden. "In beginsel" betekent: behalve als we het anders willen.
 두 단어. "원칙적으로"는 우리가 달리 원하지 않는 한이라는 뜻이에요.
 Femke: (stil) Ik heb deze pagina vanmiddag gelezen. Ik heb het niet gezien.
 (조용히) 오늘 오후에 이 페이지 읽었어요. 못 봤어요.
-Kees: Je was bezig met getallen. Ik lees al veertig jaar naar de kleine woorden. "In beginsel." "Waar mogelijk." "Zo spoedig mogelijk." Daar verstopt de politiek zich.
-숫자에 정신이 팔려 있었죠. 나는 40년 동안 작은 단어를 읽어 왔어요. "원칙적으로." "가능한 한." "되도록 빨리." 정치는 거기 숨어요.
+Kees: Je was bezig met getallen. Ik let al veertig jaar op de kleine woorden. "In beginsel." "Waar mogelijk." "Zo spoedig mogelijk." Daar verstopt de politiek zich.
+숫자에 정신이 팔려 있었죠. 나는 40년 동안 작은 단어를 눈여겨봐 왔어요. "원칙적으로." "가능한 한." "되도록 빨리." 정치는 거기 숨어요.
 Femke: Bij de toeslagen besliste ook "in beginsel" een mens. In de praktijk de computer.
 보육수당 때도 "원칙적으로"는 사람이 결정했어요. 실제로는 컴퓨터였고요.
 Kees: Precies. Daarom is dit onze derde rode lijn. En die stond bijna op pagina vijftig weggestopt.
@@ -171,8 +171,8 @@ Kees: Bedank me niet. Je hebt me vannacht laten zien dat één werkwoord honderd
 고마워하지 마요. 오늘 밤 당신은 동사 하나가 12만 호를 날릴 수 있다는 걸 보여 줬어요. 나는 두 단어가 사람 인생 하나를 날릴 수 있다는 걸 보여 주는 거고요.
 Femke: Dan zijn we elkaars tweede paar ogen.
 그럼 우리가 서로의 두 번째 눈이네요.
-Kees: (glimlacht) Je collega's in Amsterdam noemen dat vier ogen, toch?
-(미소 지으며) 암스테르담 동료들은 그걸 네 눈이라고 부르죠?
+Kees: (glimlacht) Je collega's in Amsterdam noemen dat het vierogenprincipe, toch?
+(미소 지으며) 암스테르담 동료들은 그걸 '네 눈 원칙'이라고 부르죠?
 Femke: Vier ogen. Ik had nooit gedacht dat de andere twee van jou zouden zijn.
 네 눈이요. 나머지 두 눈이 당신 거일 줄은 몰랐어요.
 — Scène 7: De laatste versie, zes uur 's ochtends (최종본, 아침 6시) —
@@ -201,7 +201,7 @@ Femke: Hoe korter, hoe minder plekken om je te verstoppen.
 Kees: (na twintig minuten, legt de stapel neer) Ik heb niets meer gevonden. (tegen Femke) Dat is de eerste keer in veertig jaar.
 (20분 뒤 서류 더미를 내려놓으며) 더 찾은 게 없어요. (펨커에게) 40년 만에 처음이에요.
 — Scène 8: De ledenvergadering van Brug in Utrecht (위트레흐트 Brug 당원 총회) —
-Anouk: (op een podium, voor twee duizend leden) Het akkoord is er. Ik ga niet zeggen dat alles wat wij wilden erin staat. Dat zou niet waar zijn.
+Anouk: (op een podium, voor tweeduizend leden) Het akkoord is er. Ik ga niet zeggen dat alles wat wij wilden erin staat. Dat zou niet waar zijn.
 (무대 위, 당원 2천 명 앞에서) 협정이 나왔습니다. 우리가 원한 모든 게 들어 있다고 말하지 않겠습니다. 그건 사실이 아닐 테니까요.
 Anouk: De honderdtwintigduizend woningen staan erin. Met een garantie die uiterlijk 1 juli 2027 wordt ingevoerd. Geen onderzoek. Invoeren. Ik heb het woord zelf gecontroleerd.
 12만 호는 들어 있습니다. 늦어도 2027년 7월 1일까지 시행되는 보증과 함께요. 검토가 아니라 시행입니다. 그 단어는 제가 직접 확인했습니다.
@@ -289,6 +289,6 @@ verstoppen | 버르스토펀 | 숨기다
 ## 컨설팅 스킬 노트
 **동사 하나를 읽기:** "onderzoekt"(검토)와 "voert in"(시행)은 12만 호와 12만 호에 관한 보고서의 차이입니다. 합의 내용을 문서로 옮길 때는 동사, 기한(uiterlijk), 한도(maximum), 단서(in beginsel, waar mogelijk, zo spoedig mogelijk)를 따로 점검하세요.
 **상대의 걱정을 숫자로 묶기:** 재무장관의 걱정(리스크)에는 상한(125억)으로 답했고, 평가 조항은 증액도 가능하게 열었습니다. 반대를 꺾지 않고 계량화해서 받아들였습니다.
-**공통점 → 차이점 순서:** 이민 조항은 동의하는 것(풀밭에서 자는 사람 없음, 참여 지자체 지원, 공정한 분배)부터 적자 차이가 줄었습니다.
+**공통점 → 차이점 순서:** 이민 조항은 동의하는 것(풀밭에서 자는 사람 없음, 참여 지자체 지원, 공정한 분배)부터 적으니 차이가 줄었습니다.
 **두 번째 눈:** 숫자를 보는 사람과 작은 단어를 보는 사람은 다른 것을 놓칩니다. Femke와 Kees의 "네 눈"이 마침내 서로를 인정하게 했습니다.
 **문서가 설득 도구:** 당원 총회에서 Anouk은 "40쪽과 50쪽을 직접 읽어 보라"고 했습니다. 설명 가능한 문서가 가장 강한 설득입니다.

@@ -41,7 +41,7 @@ Femke: Mag ik hem lezen?
 읽어 봐도 될까요?
 Henk: Graag. Misschien begrijpt u het wel.
 그러세요. 그쪽은 이해할지도 모르죠.
-Femke: (leest hardop) "Bij invaren worden uw opgebouwde aanspraken omgezet naar een persoonlijk pensioenvermogen, waarbij gebruik wordt gemaakt van de standaardmethode met inachtneming van de solidariteitsreserve." (stopt) Dat is niet te volgen.
+Femke: (leest hardop) "Bij invaren worden uw opgebouwde aanspraken omgezet in een persoonlijk pensioenvermogen, waarbij gebruik wordt gemaakt van de standaardmethode met inachtneming van de solidariteitsreserve." (stopt) Dat is niet te volgen.
 (소리 내어 읽는다) "이전 시 귀하의 적립 청구권은 연대 적립금을 고려한 표준 방식을 사용하여 개인 연금 자산으로 전환됩니다." (멈추며) 이건 따라갈 수가 없네요.
 Henk: Ziet u! En ik ben niet dom. Ik heb vijfhonderd ketels per jaar aangesloten. Maar dit…
 그것 보세요! 저 바보 아니에요. 1년에 보일러 500대를 연결했어요. 그런데 이건…
@@ -50,7 +50,7 @@ Mevrouw De Groot: (achter hem) Mijn man is drie jaar geleden overleden. Ik krijg
 Medewerker fonds: (vanaf het podium) Mevrouw, uw nabestaandenpensioen valt onder de transitie en wordt op basis van de actuariële waarde omgerekend…
 (무대에서) 부인, 귀하의 유족 연금은 전환 대상이며 보험계리적 가치를 기준으로 재산정되어…
 Mevrouw De Groot: (luid) Ja of nee!
-(큰 소리로) 예예요, 아니요예요!
+(큰 소리로) 예, 아니요로만 답해요!
 Henk: (staat op, terwijl er boegeroep klinkt) Wat betekent dit voor mijn pensioen? Gaat het omhoog of omlaag? Eén zin!
 (야유가 쏟아지는 가운데 일어서며) 이게 내 연금에 무슨 의미예요? 오르는 거예요, 내리는 거예요? 한 문장으로!
 Medewerker fonds: Dat hangt af van de ontwikkelingen op de financiële markten. Er is geen garantie.
@@ -109,7 +109,7 @@ Pieter: Zo heb ik het nog niet bekeken. Maar ja.
 — Scène 4: Een café in Zwolle, met twee deelnemers (즈볼러의 카페, 가입자 두 명과) —
 Femke: Ik heb jullie allebei uitgenodigd, omdat jullie aan twee kanten van het verhaal staan. Lisa, jij bent achtentwintig. Henk, u bent zesenzestig.
 두 분 다 초대한 건 이야기의 양쪽에 서 계셔서예요. 리사는 스물여덟. 헹크 씨는 예순여섯이시고요.
-Lisa: Ik ben elektricien. Ik werk zes jaar. Eerlijk gezegd lees ik die brieven niet eens.
+Lisa: Ik ben elektricien. Ik werk nu zes jaar. Eerlijk gezegd lees ik die brieven niet eens.
 저는 전기공이에요. 일한 지 6년 됐어요. 솔직히 그 편지는 읽지도 않아요.
 Henk: (verontwaardigd) Je moet ze wel lezen! Het is jouw pensioen.
 (분개하며) 읽어야지! 네 연금이잖아.
@@ -142,7 +142,7 @@ Jacqueline: Door juristen en actuarissen. En gecontroleerd door de toezichthoude
 법률가와 계리사들이요. 그리고 감독기관이 검토했고요.
 Femke: Is hij ook getest bij deelnemers? Voordat hij verstuurd werd?
 가입자들에게 테스트도 했어요? 발송하기 전에요?
-Jacqueline: (kort stilte) Bij een klankbordgroep van tien mensen.
+Jacqueline: (korte stilte) Bij een klankbordgroep van tien mensen.
 (잠깐 침묵) 열 명으로 된 자문 그룹에서요.
 Priya: Wie zaten er in die groep?
 그 그룹엔 누가 있었어요?
@@ -203,7 +203,7 @@ Pieter: Dat is wat het geld oplevert als het fonds het belegt. In aandelen, in o
 Henk: Leg het uit alsof ik twaalf ben.
 열두 살한테 하듯이 설명해 줘요.
 Pieter: (denkt na) Het fonds zet uw geld aan het werk. Soms verdient het geld er iets bij, soms verliest het iets.
-(생각하며) 기금이 당신 돈을 일하게 해요. 가끔은 돈이 더 벌고, 가끔은 조금 잃어요.
+(생각하며) 기금이 당신 돈을 일하게 해요. 가끔은 돈이 조금 불어나고, 가끔은 조금 줄어들어요.
 Henk: Dat snap ik. Schrijf dat dan op.
 그건 알겠네. 그럼 그렇게 적어요.
 Priya: (schrijft) "Het fonds zet uw geld aan het werk." Genoteerd.
@@ -218,7 +218,7 @@ Femke: Omdat het in de oude brief op pagina negen stond. In een tabel.
 옛 편지에는 9쪽 표 안에 있었으니까요.
 Henk: Pagina negen. Daar kom je toch nooit.
 9쪽이라. 거기까진 아무도 안 가요.
-Henk: (leest de rest) "Net als nu kan uw pensioen in slechte jaren omlaag gaan, en in goede jaren omhoog." Ja. Dat is eerlijk. Dat begrijp ik.
+Henk: (leest de rest) "Net als nu kan uw pensioen in slechte jaren omlaaggaan, en in goede jaren omhoog." Ja. Dat is eerlijk. Dat begrijp ik.
 (나머지를 읽으며) "지금처럼 나쁜 해에는 연금이 내려가고 좋은 해에는 올라갈 수 있습니다." 네. 그건 정직하네요. 이해돼요.
 Mevrouw Van Os: (uit de keuken) Henk, wat zeg je? Begrijp je het?
 (부엌에서) 헹크, 뭐라고? 이해했어?
@@ -241,8 +241,8 @@ Wim: Kunt u dat laatste laten zien?
 마지막 걸 보여 주실 수 있어요?
 Priya: (deelt een vel uit) Dit is een voorbeeld. Eén pagina. Gemaakt met de actuaris, getest bij Henk en Lisa. De eerste zin komt van Henk.
 (종이 한 장을 나눠 주며) 이건 예시예요. 한 쪽짜리요. 계리사와 함께 만들고 헹크 씨와 리사에게 테스트했어요. 첫 문장은 헹크 씨가 만들었어요.
-Wim: (leest hardop) "Uw pensioen verdwijnt niet. Wat verandert er? Uw pensioen zit nu in één grote pot met dat van iedereen. Straks heeft u een eigen deel van die pot. Hoeveel uw deel is, staat op pagina twee. Wordt uw pensioen lager? Volgens de berekening van vandaag niet. Maar er is geen garantie: net als nu kan uw pensioen in slechte jaren omlaag gaan, en in goede jaren omhoog."
-(소리 내어 읽으며) "당신의 연금은 사라지지 않습니다. 무엇이 바뀌나요? 지금 귀하의 연금은 모두의 연금과 함께 큰 단지 하나에 있습니다. 앞으로는 그 단지에서 귀하만의 몫을 갖게 됩니다. 귀하의 몫이 얼마인지는 2쪽에 있습니다. 연금이 줄어드나요? 오늘 계산으로는 아닙니다. 하지만 보장은 없습니다. 지금처럼 나쁜 해에는 연금이 내려가고 좋은 해에는 올라갈 수 있습니다."
+Wim: (leest hardop) "Uw pensioen verdwijnt niet. Wat verandert er? Uw pensioen zit nu in één grote pot met dat van iedereen. Straks heeft u een eigen deel van die pot. Hoeveel uw deel is, staat op pagina twee. Wordt uw pensioen lager? Volgens de berekening van vandaag niet. Maar er is geen garantie: net als nu kan uw pensioen in slechte jaren omlaaggaan, en in goede jaren omhoog."
+(소리 내어 읽으며) "귀하의 연금은 사라지지 않습니다. 무엇이 바뀌나요? 지금 귀하의 연금은 모두의 연금과 함께 큰 단지 하나에 있습니다. 앞으로는 그 단지에서 귀하만의 몫을 갖게 됩니다. 귀하의 몫이 얼마인지는 2쪽에 있습니다. 연금이 줄어드나요? 오늘 계산으로는 아닙니다. 하지만 보장은 없습니다. 지금처럼 나쁜 해에는 연금이 내려가고 좋은 해에는 올라갈 수 있습니다."
 Wim: (kijkt op) Dit begrijp ik.
 (고개를 들며) 이건 이해가 되네요.
 Femke: En Henk ook. Hij zei: "Waarom hebben ze dat niet meteen zo geschreven?"
@@ -278,7 +278,7 @@ aanklagen → heeft aangeklaagd | 안클라헌 → 헤이프트 안허클라흐�
 **Een evenwichtige belangenafweging:** "균형 있는 이해관계 형량." 연금 개혁 논의의 핵심 법률 용어.
 **Dat is niet te volgen:** "따라갈 수가 없다." niet te + 부정사 = ~할 수 없다(수동적 불가능).
 **met inachtneming van:** "~을 고려하여." 관료·법률 문체의 전형. 일상어로는 rekening houdend met.
-**Ja of nee!:** "예예요, 아니요예요!" 긴 설명에 지친 청중의 요구.
+**Ja of nee!:** "예, 아니요로만 답해요!" 긴 설명에 지친 청중의 요구.
 **Dat hoor ik nu voor het eerst:** "지금 처음 들어요."
 **om het overzichtelijk te houden:** "간결하게 유지하려고." 정보를 걸러 낸 이유로 자주 쓰이는 말 — 누가 무엇을 걸러 냈는지 확인할 신호.
 **Zo heb ik het nog niet bekeken:** "그렇게는 생각해 보지 못했다." 새로운 관점을 인정할 때.

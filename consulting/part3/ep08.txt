@@ -14,7 +14,7 @@ Sven: Eenvoudig. Ons product is beter. Lagere kosten voor handelaren, snellere u
 간단해요. 우리 제품이 더 좋아요. 가맹점 수수료가 낮고, 정산이 빨라요. 온라인 상점들이 대거 넘어오고 있어요.
 Thijs: Driehonderdtwaalf nieuwe handelaren die met een V beginnen. Samen achtendertig procent van uw groei. Kunt u daar iets over zeggen?
 V로 시작하는 신규 가맹점 312곳. 합치면 성장의 38%예요. 그에 대해 말씀해 주실 수 있어요?
-Sven: (kort stilte) Dat zijn partnerhandelaren. Ze komen via een netwerk van een zakenpartner in België.
+Sven: (korte stilte) Dat zijn partnerhandelaren. Ze komen via een netwerk van een zakenpartner in België.
 (잠깐 침묵) 제휴 가맹점들이에요. 벨기에 사업 파트너의 네트워크를 통해 들어와요.
 Femke: Wie is die zakenpartner?
 그 사업 파트너가 누구예요?
@@ -24,7 +24,7 @@ Femke: Wij hebben een opdracht van de raad met volledige toegang. Vertrouwelijk 
 저희는 전체 접근 권한을 가진 감독이사회 의뢰를 받았어요. 저희한테 기밀이란 없어요. 외부에 대해서는 있지만요.
 Sven: (zucht) Een advocaat in Antwerpen. Hij brengt handelaren aan. Wij betalen hem een commissie per handelaar.
 (한숨) 앤트워프의 변호사예요. 가맹점을 데려와요. 우리는 가맹점당 수수료를 줘요.
-Priya: Weet u dat honderdveertig van die handelaren op hetzelfde postbusadres staan ingeschreven? En dat tweehonderdzeventig van hen uitbetalen naar zeven rekeningen op Cyprus?
+Priya: Weet u dat honderdveertig van die handelaren op hetzelfde postbusadres staan ingeschreven? En dat tweehonderdzeventig van hen laten uitbetalen op zeven rekeningen op Cyprus?
 그 가맹점 중 140곳이 같은 우편함 주소로 등록돼 있다는 거 아세요? 그리고 270곳이 키프로스의 계좌 일곱 개로 정산받는다는 것도요?
 Sven: (lange stilte) Dat wist ik niet.
 (긴 침묵) 그건 몰랐어요.
@@ -51,12 +51,12 @@ Sven: (na een stilte) Ik heb gezegd dat hij zich moest concentreren op zijn eige
 Femke: (schrijft letterlijk op) Dank u. U krijgt de gelegenheid om op het concept te reageren.
 (그대로 받아 적으며) 감사합니다. 초안에 대해 의견을 내실 기회를 드릴게요.
 Sven: (staat op) Weet u wat dit doet met mijn bedrijf? Met tweehonderd mensen die hier werken?
-(일어서며) 이게 내 회사에 무슨 짓을 하는지 아세요? 여기서 일하는 200명한테요?
+(일어서며) 이게 제 회사에 무슨 일을 초래하는지 아세요? 여기서 일하는 200명한테요?
 Femke: Ja. Daarom is het beter dat de raad het nu weet, en niet na de beursgang.
 네. 그래서 상장 후가 아니라 지금 감독이사회가 아는 게 나은 거예요.
 — Scène 2: Het gesprek met de CFO (CFO 면담) —
-Nadia: (met rode ogen) Nadia Hamdi, CFO. Ik wilde dit gesprek eigenlijk al maanden.
-(눈이 빨개진 채) CFO 나디아 함디예요. 사실 몇 달 전부터 이런 대화를 원했어요.
+Nadia: (met rode ogen) Nadia Hamdi, CFO. Ik wil dit gesprek eigenlijk al maanden voeren.
+(눈이 빨개진 채) CFO 나디아 함디예요. 사실 몇 달 전부터 이런 대화를 하고 싶었어요.
 Femke: Neem de tijd. Er is geen haast.
 천천히 하세요. 서두를 거 없어요.
 Nadia: Ik zag de cijfers van de V-handelaren een jaar geleden. Ik vond het vreemd. Hoge volumes, bijna geen terugboekingen, bijna geen klachten. Echte webwinkels hebben altijd klachten.
@@ -70,7 +70,7 @@ Femke: (stil) Meneer Keizer.
 Nadia: Ja. (pakt haar telefoon) Ik heb hem een mail gestuurd. Negen maanden geleden. Hier.
 네. (휴대폰을 꺼내며) 메일을 보냈어요. 9개월 전에요. 여기요.
 Priya: (leest voor) "Maarten, ik maak me zorgen over de V-klanten. De volumes passen niet bij wat ik van webwinkels verwacht. Kunnen we dit bespreken voordat we het in de investeerderspresentatie zetten?"
-(소리 내어 읽으며) "마르턴, V 고객들이 걱정돼요. 거래량이 제가 아는 온라인 상점들과 맞지 않아요. 투자자 발표에 넣기 전에 이야기할 수 있을까요?"
+(소리 내어 읽으며) "마르턴, V 고객들이 걱정돼요. 거래량이 제가 온라인 상점에 기대하는 수준과 맞지 않아요. 투자자 발표에 넣기 전에 이야기할 수 있을까요?"
 Femke: En wat antwoordde hij?
 그분은 뭐라고 답했어요?
 Nadia: (laat een tweede mail zien) "Nadia, goed dat je kritisch bent. Maar groeiende markten zijn altijd een beetje rommelig. Laten we het na de ronde bekijken."
@@ -84,7 +84,7 @@ Nadia: Nooit. Na de ronde was er een volgende ronde. En de beursgang.
 Femke: Waarom heeft u het niet bij de raad van commissarissen gemeld?
 왜 감독이사회에 보고하지 않았어요?
 Nadia: (huilt zacht) Omdat ik bang was. Ik ben de enige vrouw in het bestuur. De enige met een migratieachtergrond. Als ik moeilijk deed, was ik "niet ambitieus genoeg". Ik had een hypotheek en twee kinderen.
-(조용히 울며) 무서웠어요. 저는 경영진 중 유일한 여성이에요. 유일한 이민 배경이고요. 까다롭게 굴면 "야망이 부족하다"는 소리를 들었어요. 대출도 있고 아이가 둘이에요.
+(조용히 울며) 무서웠어요. 저는 경영진 중 유일한 여성이에요. 유일한 이민 배경이고요. 까다롭게 굴면 "야망이 부족하다"는 소리를 들었어요. 주택 대출도 있었고 아이도 둘이었어요.
 Femke: Dat begrijp ik. En ik moet het toch opschrijven: u wist het, en u heeft het niet gemeld bij de raad.
 이해해요. 그래도 적어야 해요. 알고 계셨고, 감독이사회에 보고하지 않으셨다는 것.
 Nadia: (knikt) Schrijf het op. Het is waar. Ik schaam me ervoor.
@@ -153,14 +153,14 @@ Maarten: Femke. Ik had niet gedacht dat ik je zo terug zou zien. Als onderzoeker
 Femke: Ik ook niet, Maarten. Ik wil vooraf zeggen: ik heb de raad van Payvaart verteld dat je mijn mentor was. Een tweede bureau kijkt mee. Dit gesprek wordt opgenomen, als je daarmee akkoord bent.
 저도요, 마르턴. 미리 말할게요. Payvaart 감독이사회에 당신이 제 멘토였다고 말했어요. 다른 회사가 함께 검토하고 있어요. 동의하시면 이 면담은 녹음돼요.
 Maarten: (glimlacht flauw) Altijd zo zorgvuldig. Ja. Neem maar op.
-(희미하게 웃으며) 늘 그렇게 신중하네. 좋아요. 녹음해요.
+(희미하게 웃으며) 늘 그렇게 신중하네요. 좋아요. 녹음해요.
 Femke: Wat was je rol bij Payvaart?
 Payvaart에서 당신 역할은 뭐였어요?
 Maarten: Strategisch adviseur van het bestuur. Ik help Sven met zijn groeiverhaal en de voorbereiding van de beursgang.
 경영진의 전략 자문역이요. 스벤의 성장 스토리와 상장 준비를 도와요.
 Femke: Ken je meester Verbeke uit Antwerpen?
 앤트워프의 페르베커 변호사를 알아요?
-Maarten: (kort stilte) Ja. Een oude relatie. Hij heeft een netwerk in de e-commerce.
+Maarten: (korte stilte) Ja. Een oude relatie. Hij heeft een netwerk in de e-commerce.
 (잠깐 침묵) 네. 오래된 인맥이에요. 전자상거래 쪽 네트워크가 있어요.
 Femke: Heb je hem aan Sven voorgesteld?
 그를 스벤에게 소개했어요?
@@ -188,8 +188,8 @@ Maarten: (lacht kort, zonder vreugde) Nee. Dat heb ik nooit.
 (기쁨 없이 짧게 웃으며) 그래요. 한 번도요.
 Femke: Wil je reageren? Je reactie komt letterlijk in het rapport.
 답변하시겠어요? 답변은 그대로 보고서에 들어가요.
-Maarten: (na een lange stilte) Schrijf dit op. "De adviseur erkent dat hij de waarschuwing van de CFO niet heeft opgevolgd en dat hij de commerciële belangen van de beursgang zwaarder heeft laten wegen dan zijn eigen twijfels. Hij had niet weet van de rol van de heer Verbeke bij de handelaren."
-(긴 침묵 끝에) 이렇게 적어요. "자문역은 CFO의 경고를 따르지 않았고, 상장의 상업적 이익을 자신의 의구심보다 무겁게 여겼음을 인정한다. 그는 가맹점들에서 페르베커 씨가 한 역할은 알지 못했다."
+Maarten: (na een lange stilte) Schrijf dit op. "De adviseur erkent dat hij de waarschuwing van de CFO niet heeft opgevolgd en dat hij de commerciële belangen van de beursgang zwaarder heeft laten wegen dan zijn eigen twijfels. Hij had geen weet van de rol van de heer Verbeke bij de handelaren."
+(긴 침묵 끝에) 이렇게 적어요. "자문역은 CFO의 경고를 따르지 않았고, 상장의 상업적 이익을 자신의 의구심보다 무겁게 여겼음을 인정한다. 그는 가맹점들과 관련된 페르베커 씨의 역할은 알지 못했다."
 Femke: Dank je, Maarten.
 고마워요, 마르턴.
 Maarten: (bij de deur) Femke? Ik zei ooit: bij mij een audit, dat wil ik nog wel eens zien.
@@ -202,13 +202,13 @@ Maarten: Nu heb ik het gezien. (stil) Je hebt het goed gedaan. Vermoeiend goed.
 Ingrid: (komt de draaideur uit) Femke. Ik zag je naar boven gaan. Ik heb een uur in de lobby gewacht.
 (회전문을 나서며) 펨커. 올라가는 거 봤어요. 로비에서 한 시간 기다렸어요.
 Femke: (zit op een bankje, kijkt naar de torens) Je hoefde niet te wachten.
-(벤치에 앉아 빌딩들을 바라보며) 기다리지 않아도 됐는데.
+(벤치에 앉아 빌딩들을 바라보며) 기다리지 않아도 됐는데요.
 Ingrid: Dat weet ik. (gaat naast haar zitten) Hoe was het?
 알아요. (옆에 앉으며) 어땠어요?
 Femke: Ik mag niet over de inhoud praten. Maar het was het moeilijkste gesprek dat ik ooit heb gevoerd.
 내용은 말할 수 없어요. 하지만 지금까지 해 본 대화 중 가장 어려웠어요.
 Ingrid: Moeilijker dan de familie Van Leeuwen? Dan de OR in Helmond?
-판 레이우언 가족보다요? 헬몬트 OR보다요?
+판 레이우언 가족보다요? 헬몬트 직원평의회(OR)보다요?
 Femke: Daar zat ik tegenover vreemden. Vandaag zat ik tegenover de man die me heeft aangenomen. Die me leerde dat een klant nooit "nee" mag horen zonder alternatief.
 거기선 낯선 사람들과 마주 앉았죠. 오늘은 저를 채용한 사람과 마주 앉았어요. 대안 없이는 고객에게 절대 '아니요'라고 하면 안 된다고 가르쳐 준 사람이요.
 Ingrid: Heb je hem gespaard?
@@ -225,14 +225,14 @@ Femke: Wanneer?
 언제요?
 Ingrid: Toen ik weigerde een rapport aan te passen voor een klant. Twintig jaar geleden. Hij was woedend. Een week later zei hij: vermoeiend goed.
 고객을 위해 보고서를 고치길 거부했을 때요. 20년 전에. 엄청 화를 냈어요. 일주일 뒤에 "피곤할 만큼 잘했다"고 하더군요.
-Femke: (lacht zacht, door haar tranen) Hij is consequent.
+Femke: (lacht zacht door haar tranen heen) Hij is consequent.
 (눈물을 머금고 작게 웃으며) 한결같은 사람이네요.
 Ingrid: In zijn complimenten wel. Kom. Ik trakteer op bitterballen. Dat doe jij na een zware dag toch ook altijd?
 칭찬에선 그렇죠. 가요. 비터발런 살게요. 힘든 날 끝엔 펨커도 늘 그러잖아요?
 — Scène 7: De raad van commissarissen van Payvaart (Payvaart 감독이사회) —
 Laura: Wij hebben uw rapport gelezen. Dit verandert alles.
 보고서를 읽었어요. 모든 게 바뀌네요.
-Femke: Onze conclusies in het kort. Achtendertig procent van de omzetgroei komt van handelaren waarvan wij geen bedrijfsactiviteiten hebben kunnen vaststellen. Waarschuwingen van een analist en van de CFO zijn niet opgevolgd door de CEO en de adviseur. En de accountant heeft vragen van een eigen medewerker laten beantwoorden door de CEO.
+Femke: Onze conclusies in het kort. Achtendertig procent van de omzetgroei komt van handelaren bij wie wij geen bedrijfsactiviteiten hebben kunnen vaststellen. Waarschuwingen van een analist en van de CFO zijn niet opgevolgd door de CEO en de adviseur. En de accountant heeft vragen van een eigen medewerker laten beantwoorden door de CEO.
 결론을 짧게 말씀드리겠습니다. 매출 성장의 38%는 사업 활동을 확인할 수 없는 가맹점에서 나왔습니다. 분석가와 CFO의 경고를 CEO와 자문역이 따르지 않았습니다. 그리고 회계감사인은 자기 직원의 의문을 CEO가 답하게 했습니다.
 Laura: Wat raadt u aan?
 무엇을 권하세요?
@@ -289,4 +289,4 @@ weet hebben van | 베이트 헤번 판 | ~에 대해 알다
 **같은 기준, 다른 사람:** 대표(Sven), CFO(Nadia), 감사인(Gert-Jan), 옛 멘토(Maarten) 모두에게 같은 순서로 묻습니다. 문서(메일) → 답변(그대로 기록) → 그 뒤에 일어난 일. 가까운 사람일수록 기준을 엄격하게 지켜야 보고서 전체가 신뢰를 얻습니다.
 **알았다 vs 알 수 있었다:** "Wij hebben geen bewijs dat je wist… Maar je had het kunnen weten." 고의(wetenschap)와 주의 의무(had kunnen weten)를 구분하는 것이 공정하고 방어 가능한 결론의 핵심입니다.
 **이해충돌 관리:** 미리 고지 → 제3자 공동 검토 → 동의를 받은 녹음 → 결론에 피조사자 본인의 문장 그대로 수록.
-**권고의 한계:** 사람에 대한 처분은 의뢰인(감독이사회)이, 범죄 여부는 감독청과 검찰이 정합니다. 감사인은 "무엇을 확인했고 무엇을 확인하지 못했는지"를 말합니다.
+**권고의 한계:** 사람에 대한 처분은 의뢰인(감독이사회)이, 범죄 여부는 감독청과 검찰이 정합니다. 조사자는 "무엇을 확인했고 무엇을 확인하지 못했는지"를 말합니다.

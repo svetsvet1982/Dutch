@@ -194,7 +194,7 @@
 | 11 | Winkelstraat in nood (위기의 상점가) | B2 | Van Dam 본사(아메르스포르트)→OR 회의실·5월 | 47개 점포, 3년 연속 적자. 18곳 폐쇄안에 OR의 자문권, 노조 FNV와 만남. Thijs의 무뚝뚝함이 일을 망칠 뻔함 | 상가 공동화, 초저가 웹숍, OR 자문권 | Wat maakt ons nog uniek? · Wij nemen uw advies serieus · Zonder draagvlak lukt het niet | 고객 세분화·지지 기반 만들기 |
 | 12 | Het WHOA-akkoord (법정 외 회생 합의) | B2 | 법원 앞 카페·5월 말 | 임대인·채권자와 협상, 법원 인가. Maarten이 "추가 프로젝트를 팔아라"고 압박, Femke 거절 | WHOA 구조조정 제도 | Iedereen moet iets inleveren · Dit is ons laatste bod · Daar teken ik niet voor | 협상(BATNA) |
 | 13 | Een pitch in Brainport (브레인포트 피치) | B2 | 헬몬트 «Verhoef Precisie» 공장·6월 | 창업자가 갑자기 별세한 반도체 장비 부품 회사. 딸 Marloes와 COO Gerrit 앞에서 피치. Gerrit: "양복쟁이들이 기계를 알아?" | 반도체 수출통제, 브레인포트 투자 | Wij kennen uw sector · Wat houdt u 's nachts wakker? · Geef ons zes weken | 피치·제안서 구조 |
-| 14 | Een onmogelijk aanbod (거절할 수 없는 제안) | B2 | Zuidas 옥상 테라스→암스테르담 남역·6월 말 | 6주 진단 후 감독이사회가 Femke에게 CEO, Thijs에게 CFO를 제안. Maarten은 반대, Ingrid는 "가라". Priya도 따라가겠다고 함 | (정리 화) | Ik moet erover nadenken · Dit is een kans van mijn leven · Wie gaat er mee? | 커리어 결정 매트릭스 + 1부 총정리 |
+| 14 | Een onmogelijk aanbod (거절할 수 없는 제안) | B2 | Zuidas 옥상 테라스→암스테르담 남역·6월 말 | 6주 진단 후 감독이사회가 Femke에게 CEO, Thijs에게 CFO를 제안. Maarten은 반대, Ingrid는 "가라". Priya도 따라가겠다고 함 | (정리 화) | Ik moet erover nadenken · Dit is de kans van mijn leven · Wie gaat er mee? | 커리어 결정 매트릭스 + 1부 총정리 |
 
 ### 2부 · De Fabriek (공장) — B2
 

@@ -45,7 +45,7 @@ Karin: Karin Dekker, wethouder Financiën. Ik zal eerlijk zijn: ik ben niet blij
 재정 담당 부시장 카린 데커르입니다. 솔직히 말하면 이 조사가 반갑진 않아요. 하지만 협조할게요.
 Femke: Dat waarderen we. Waarom bent u niet blij?
 감사합니다. 왜 반갑지 않으세요?
-Karin: Omdat het afvalbedrijf een probleem is dat ik heb geërfd. De nieuwe sorteerinstallatie is acht jaar geleden besloten, door mijn voorganger. Nu krijg ik de rekening.
+Karin: Omdat het afvalbedrijf een probleem is dat ik heb geërfd. Tot de nieuwe sorteerinstallatie is acht jaar geleden besloten, door mijn voorganger. Nu krijg ik de rekening.
 폐기물 회사는 제가 물려받은 문제니까요. 새 선별 시설은 8년 전 전임자가 결정했어요. 이제 제가 청구서를 받는 거죠.
 Thijs: Wanneer wist u dat het bedrijf verlies maakte?
 회사가 적자라는 건 언제 아셨어요?
@@ -61,7 +61,7 @@ Karin: Elk jaar, in de begroting. Met een post "bijdrage aan AmstelAfval".
 매년 예산안에요. "암스털아팔 지원금"이라는 항목으로요.
 Priya: Stond daarbij ook dat het een structureel verlies was? Of alleen het bedrag?
 그게 구조적 손실이라는 것도 같이 적혀 있었어요? 아니면 금액만요?
-Karin: (kort stilte) Het bedrag. Met een toelichting van twee zinnen.
+Karin: (korte stilte) Het bedrag. Met een toelichting van twee zinnen.
 (잠깐 침묵) 금액이요. 두 문장짜리 설명과 함께요.
 Femke: Wat zou u willen dat er gebeurt?
 어떻게 되길 바라세요?
@@ -128,7 +128,7 @@ Dennis: Mag ik iets zeggen? Mijn mensen doen goed werk. Honderdtwintig mensen. V
 Femke: Dat nemen we mee in de scenario's. De gevolgen voor de medewerkers horen erbij.
 그건 시나리오에 반영할게요. 직원들에 대한 영향도 포함돼야 하니까요.
 — Scène 5: Bij de vorige wethouder thuis (전임 부시장의 집) —
-Bert: Ik ben al vijf jaar met pensioen. Ik had niet gedacht dat iemand me nog over die installatie zou komen vragen.
+Bert: Ik ben al vijf jaar met pensioen. Ik had niet gedacht dat iemand me nog vragen over die installatie zou komen stellen.
 은퇴한 지 5년 됐어요. 그 시설 얘기로 누가 찾아올 줄은 몰랐네요.
 Femke: Dank u dat u ons wilt ontvangen. Wij willen begrijpen hoe het besluit acht jaar geleden tot stand kwam.
 맞아 주셔서 감사합니다. 8년 전 결정이 어떻게 내려졌는지 이해하고 싶어요.
@@ -180,7 +180,7 @@ Journalist: (aan de telefoon) Goedemiddag, met Joost van het Amstelweekblad. Ik 
 (전화로) 안녕하세요, «암스털 주간지»의 요스트예요. 암스털아팔 보고서가 완성됐다고 들었어요. 초안 볼 수 있을까요?
 Femke: Nee. Het rapport gaat eerst naar de auditcommissie, en dan wordt het openbaar. Dan krijgt u het tegelijk met iedereen.
 아니요. 보고서는 먼저 감사위원회로 가고, 그다음 공개돼요. 그때 다른 사람들과 동시에 받으실 거예요.
-Journalist: Een raadslid zei dat de wethouder er slecht uitkomt.
+Journalist: Een raadslid zei dat de wethouder er slecht vanaf komt.
 어떤 시의원이 부시장이 안 좋게 나온다고 하던데요.
 Femke: Dan heeft dat raadslid iets gezegd wat ik niet kan bevestigen. Het rapport is vertrouwelijk tot de publicatie.
 그럼 그 시의원이 제가 확인해 줄 수 없는 말을 한 거네요. 보고서는 공개 전까지 비공개예요.

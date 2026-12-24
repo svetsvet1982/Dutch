@@ -14,7 +14,7 @@ Ronald: In bijna alle middelgrote steden. Mensen bestellen online. Kleding uit C
 중간 규모 도시는 거의 다 그래요. 사람들이 온라인으로 주문해요. 중국산 옷이 5유로, 내일이면 우편함에 와요.
 Thijs: En Van Dam?
 그럼 Van Dam은요?
-Ronald: (wijst naar een groot pand) Daar. Vier verdiepingen, sinds 1926. Mijn grootvader werkte er als jongen. Nu sta ik aan het hoofd van zevenenveertig winkels, en drie jaar op rij verlies.
+Ronald: (wijst naar een groot pand) Daar. Vier verdiepingen, sinds 1926. Mijn grootvader werkte er als jongen. Nu sta ik aan het hoofd van zevenenveertig winkels, met drie jaar op rij verlies.
 (큰 건물을 가리키며) 저기요. 4층 건물, 1926년부터요. 제 할아버지가 소년 시절에 거기서 일했어요. 지금 저는 매장 47곳을 이끌고 있는데, 3년 연속 적자예요.
 Femke: Hoeveel verlies?
 적자가 얼마나 돼요?
@@ -54,12 +54,12 @@ Ronald: Ja. Volgende week dien ik de adviesaanvraag in. De OR moet advies geven 
 네. 다음 주에 자문 요청서를 제출해요. OR은 우리가 결정하기 전에 의견을 내야 해요.
 Femke: Hoe is de verhouding met de OR?
 OR과의 관계는 어때요?
-Ronald: Wilma Jansen is de voorzitter. Ze werkt hier dertig jaar. Ze is streng, maar ze is eerlijk. Ze vertrouwt mij, denk ik. Consultants vertrouwt ze niet.
+Ronald: Wilma Jansen is de voorzitter. Ze werkt hier al dertig jaar. Ze is streng, maar ze is eerlijk. Ze vertrouwt mij, denk ik. Consultants vertrouwt ze niet.
 빌마 얀선이 의장이에요. 여기서 30년 일했어요. 엄격하지만 정직해요. 저는 신뢰하는 것 같아요. 컨설턴트는 신뢰하지 않고요.
 Thijs: Niemand vertrouwt consultants. Daar zijn we aan gewend.
 아무도 컨설턴트를 믿지 않죠. 익숙해요.
 — Scène 2: De projectruimte op het hoofdkantoor (본사 프로젝트룸) —
-Priya: Ik heb de klantenkaart-data geanalyseerd. Twee miljoen klanten, drie jaar aankopen.
+Priya: Ik heb de klantenkaartdata geanalyseerd. Twee miljoen klanten, drie jaar aankopen.
 고객 카드 데이터를 분석했어요. 고객 200만 명, 3년치 구매요.
 Femke: Wat zie je?
 뭐가 보여요?
@@ -132,8 +132,8 @@ Wilma: (koud) Dood? Daar werkt mijn zus. Is zij ook dood, meneer de consultant?
 (차갑게) 죽었다고요? 거기서 제 언니가 일해요. 언니도 죽은 건가요, 컨설턴트 양반?
 Thijs: (schrikt) Zo bedoelde ik het niet.
 (놀라며) 그런 뜻이 아니었어요.
-Wilma: Zo klonk het wel. (tegen Ronald) Is dit hoe jullie over ons praten?
-그렇게 들렸어요. (로날트에게) 당신들 우리에 대해 이렇게 말해요?
+Wilma: Zo klonk het wel. (tegen Ronald) Praten jullie zo over ons?
+그렇게 들렸어요. (로날트에게) 당신들은 우리에 대해 이런 식으로 말하는 거예요?
 Ronald: Nee, Wilma. Absoluut niet.
 아니에요, 빌마. 절대 아니에요.
 Femke: Mevrouw Jansen, mag ik iets zeggen? Wat mijn collega zei, was onhandig en ongevoelig. Daar bied ik namens ons excuses voor aan.
@@ -183,7 +183,7 @@ Femke: Dat lijkt me een goed begin.
 좋은 출발 같네요.
 Thijs: (loopt naar Wilma, die bij de koffieautomaat staat) Mevrouw Jansen. Wat ik zei over Deventer, was respectloos. Ik heb aan getallen gedacht en niet aan mensen. Het spijt me. Ook tegenover uw zus.
 (커피 자판기 옆에 있는 빌마에게 다가가며) 얀선 씨. 데벤터르에 대해 한 말은 무례했어요. 숫자만 생각하고 사람은 생각하지 않았어요. 죄송합니다. 언니분께도요.
-Wilma: (kijkt hem lang aan) Dat had ik niet verwacht. Dank u. Mijn zus werkt daar zesentwintig jaar, op de afdeling huishoudtextiel.
+Wilma: (kijkt hem lang aan) Dat had ik niet verwacht. Dank u. Mijn zus werkt daar al zesentwintig jaar, op de afdeling huishoudtextiel.
 (그를 오래 바라보며) 그건 예상 못 했네요. 고마워요. 언니는 거기서 26년째 일해요. 침구·패브릭 코너에서요.
 Thijs: Dan wil ik dat ze een goede regeling krijgt. Als ze dat wil, ook een plek in een andere winkel.
 그럼 좋은 보상안을 받으셨으면 해요. 원하신다면 다른 매장의 자리도요.
@@ -259,7 +259,7 @@ het warenhuis | 헷 바런하위스 | 백화점
 de verdieping | 더 버르디핑 | 층
 de ondernemingsraad (OR) | 더 온더르네이밍스라트 | 노동자평의회
 de adviesaanvraag | 더 아트피스안프라흐 | 자문 요청서
-de bestuurder | 더 버스타위르더르 | 대표이사(OR 맥락에서 경영자)
+de bestuurder | 더 버스튀르더르 | 대표이사(OR 맥락에서 경영자)
 de klantenkaart | 더 클란턴카르트 | 고객 카드(포인트 카드)
 de doelgroep | 더 둘흐룹 | 목표 고객층
 winstgevend | 빈스트헤이번트 | 수익성 있는

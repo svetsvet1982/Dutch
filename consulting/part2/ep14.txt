@@ -8,7 +8,7 @@
 — Scène 1: Het kantoor van Thijs, maandagochtend (월요일 아침, 테이스의 사무실) —
 Thijs: Femke, heb je het nieuws gezien? Precisiecoatings Zuid is failliet.
 펨커, 뉴스 봤어요? 프레시지코팅스 자위트가 파산했어요.
-Femke: Wat? Onze coatingleverancier? Die hebben we vorige maand nog een vooruitbetaling gedaan.
+Femke: Wat? Onze coatingleverancier? Daar hebben we vorige maand nog een vooruitbetaling aan gedaan.
 뭐라고요? 우리 코팅 공급업체요? 지난달에 선급금까지 줬잖아요.
 Thijs: Achthonderdduizend euro. Die zijn we waarschijnlijk kwijt.
 80만 유로요. 아마 날렸을 거예요.
@@ -18,15 +18,15 @@ Thijs: Dat dacht iedereen. Volgens de curator was de helft van de omzet nep. Fac
 다들 그렇게 생각했죠. 파산관재인 말로는 매출의 절반이 가짜였대요. 존재하지 않는 고객에게 보낸 청구서들. 4년째요.
 Femke: Vier jaar? En de accountant?
 4년이요? 그럼 회계감사인은요?
-Thijs: Die heeft elk jaar een goedkeurende verklaring gegeven. Elk jaar: "het jaarverslag geeft een getrouw beeld."
-매년 적정 의견을 줬어요. 매년 "연차 보고서는 진실하고 공정한 상황을 보여 준다"고요.
+Thijs: Die heeft elk jaar een goedkeurende verklaring gegeven. Elk jaar: "de jaarrekening geeft een getrouw beeld."
+매년 적정 의견을 줬어요. 매년 "재무제표는 진실하고 공정한 상황을 보여 준다"고요.
 Femke: (stil) Hoe kan een accountant dit vier jaar missen?
 (조용히) 회계감사인이 어떻게 4년이나 이걸 놓쳐요?
 Priya: (komt binnen met haar laptop) Dat vroeg ik me ook af. Dus ik heb hun openbare cijfers bekeken. Kijk.
 (노트북을 들고 들어오며) 저도 궁금했어요. 그래서 공개된 숫자를 봤어요. 보세요.
 Priya: Hun omzet groeide elk jaar met dertig procent. Maar hun aantal medewerkers bleef gelijk. Hun energieverbruik daalde zelfs. En het geld van klanten kwam steeds later binnen.
 매출은 매년 30%씩 늘었어요. 그런데 직원 수는 그대로였어요. 에너지 사용량은 오히려 줄었고요. 그리고 고객 대금은 점점 더 늦게 들어왔어요.
-Thijs: (leunt voorover) Meer omzet, zelfde mensen, minder stroom. Dat kan niet.
+Thijs: (leunt voorover) Meer omzet, dezelfde mensen, minder stroom. Dat kan niet.
 (몸을 앞으로 숙이며) 매출은 늘었는데 사람은 그대로고 전기는 덜 썼다. 그럴 수가 없어요.
 Priya: Precies. Iedereen die echt had gekeken, had het gezien. In een middag.
 맞아요. 진짜로 들여다본 사람이라면 누구든 봤을 거예요. 오후 한나절이면요.
@@ -55,8 +55,8 @@ Priya: Zoals ik bij Noordbank deed.
 Femke: Precies. (kijkt uit het raam) Dat zet me aan het denken.
 맞아요. (창밖을 보며) 그게 생각을 하게 만드네요.
 — Scène 2: Een café in het centrum van Helmond, die avond (그날 저녁, 헬몬트 시내의 카페) —
-Thijs: Je zei op de parkeerplaats dat het werk nog niet af was. Na vandaag zag ik iets anders in je ogen.
-주차장에서 일이 아직 안 끝났다고 했잖아요. 오늘 이후로 펨커 눈빛이 달라졌어요.
+Thijs: Je zei op de parkeerplaats dat het werk nog niet af was. Maar vandaag zag ik iets anders in je ogen.
+주차장에서 일이 아직 안 끝났다고 했잖아요. 그런데 오늘은 펨커 눈빛이 달랐어요.
 Femke: Wat zag je?
 뭐가 보였는데요?
 Thijs: Dezelfde blik als op het dakterras op de Zuidas. Toen je besloot naar Helmond te gaan.
@@ -80,7 +80,7 @@ Thijs: En ik? Ik heb een vrouw die net gewend is in Eindhoven.
 Femke: Wat zegt Merel?
 메럴은 뭐래요?
 Thijs: (glimlacht) Dat heb ik haar al gevraagd. Vorige week, na de vergadering. Ze zei: "Je kijkt weer als een kind in een snoepwinkel. Maar deze keer wil ik terug naar de Randstad. Mijn moeder woont in Haarlem."
-(미소 지으며) 이미 물어봤어요. 지난주 총회 끝나고요. 그랬더니 "또 사탕 가게 아이 같은 얼굴이네. 근데 이번엔 란트스타트로 돌아가고 싶어. 우리 엄마가 하를럼에 사셔."
+(미소 지으며) 이미 물어봤어요. 지난주 총회 끝나고요. 그랬더니 "또 사탕 가게 아이 같은 얼굴이네. 근데 이번엔 란트스타트로 돌아가고 싶어. 우리 엄마가 하를럼에 사셔."라고 하더라고요.
 Femke: (lacht) Dus je had het al besloten?
 (웃으며) 그러니까 벌써 결정했던 거예요?
 Thijs: Ik wachtte op jou. Je zei altijd: de klant moet zelf ja zeggen.
@@ -114,7 +114,7 @@ Femke: (kijkt naar Marloes) Jou.
 (마를루스를 보며) 마를루스요.
 Marloes: (geschrokken) Mij? Ik ben jurist.
 (깜짝 놀라며) 저요? 저는 법률가예요.
-Femke: Twee jaar geleden was je een jurist. Nu ken je elke klant, elke bankier, de OR en de helft van de mensen op de vloer bij naam. En je hebt bij de aandeelhoudersvergadering de beslissende toespraak gehouden.
+Femke: Twee jaar geleden was je jurist. Nu ken je elke klant, elke bankier, de OR en de helft van de mensen op de vloer bij naam. En je hebt bij de aandeelhoudersvergadering de beslissende toespraak gehouden.
 2년 전엔 법률가였죠. 지금은 고객 하나하나, 은행 담당자, OR, 그리고 현장 직원 절반의 이름을 알아요. 그리고 주주총회에서 결정적인 연설을 했잖아요.
 Marloes: Maar de techniek…
 하지만 기술은…
@@ -125,18 +125,18 @@ Frans: En de financiën?
 Thijs: Ik heb een voorstel. Hester Smits, van de bank. Ze kent Verhoef beter dan wie ook, want ze heeft elke maand onze cijfers gelezen. En ze zei vorige maand tegen me dat ze toe is aan iets nieuws.
 제안이 있어요. 은행의 헤스터르 스미츠요. 매달 우리 숫자를 읽었으니 누구보다 Verhoef를 잘 알아요. 그리고 지난달에 저한테 새로운 걸 해 보고 싶다고 했어요.
 Frans: (glimlacht) Van de andere kant van de tafel naar deze kant. Net als jij ooit.
-(미소 지으며) 테이블 반대편에서 이쪽으로. 예전의 당신처럼요.
+(미소 지으며) 테이블 반대편에서 이쪽으로. 예전의 테이스 씨처럼요.
 Thijs: Precies. Zij spreekt de taal van de bank. En ze heeft geen illusies.
 맞아요. 은행의 언어를 할 줄 알아요. 그리고 환상이 없죠.
 Marloes: (na een lange stilte) Mijn vader wilde dat ik advocaat bleef. Hij zei: de fabriek is voor Gerrit en mij.
-(긴 침묵 끝에) 아버지는 제가 변호사로 남기를 원하셨어요. 공장은 헤릿 삼촌이랑 당신 거라고 하셨죠.
+(긴 침묵 끝에) 아버지는 제가 변호사로 남기를 원하셨어요. 공장은 헤릿 삼촌이랑 자기 거라고 하셨죠.
 Femke: En wat zou hij nu zeggen?
 그럼 지금은 뭐라고 하실까요?
 Marloes: (glimlacht door haar tranen) Dat hij zich vergist had. Dat zou hij nooit hardop zeggen. Maar hij zou het denken.
 (눈물을 머금고 미소 지으며) 자기가 틀렸다고요. 절대 소리 내서 말하진 않겠지만, 그렇게 생각하실 거예요.
 Frans: Dan stel ik voor: Marloes als CEO, Arjun als COO, Hester als CFO. Met een overdracht van drie maanden. Femke en Thijs blijven tot eind augustus.
 그럼 이렇게 제안할게요. CEO 마를루스, COO 아르준, CFO 헤스터르. 석 달간 인수인계를 하고, 펨커와 테이스는 8월 말까지 남는 걸로요.
-Femke: Afgesproken. En de OR hoort het als eerste. Voor de rest van het bedrijf.
+Femke: Afgesproken. En de OR hoort het als eerste. Vóór de rest van het bedrijf.
 좋아요. 그리고 OR이 가장 먼저 들어야 해요. 회사의 다른 사람들보다 먼저요.
 Marloes: Natuurlijk. Dat heb ik van jou geleerd.
 물론이죠. 그건 펨커한테 배웠어요.
@@ -168,17 +168,17 @@ Maarten: Audits? Daar is geen geld mee te verdienen. Advies, daar zit het geld.
 Femke: Precies daarom doen we geen advies. Wie onderzoekt, mag niet ook de oplossing verkopen. Anders ben je niet onafhankelijk.
 바로 그래서 자문은 안 하는 거예요. 조사하는 사람이 해결책까지 팔면 안 되거든요. 그러면 독립적이지 않아요.
 Maarten: (lacht) Nog steeds de idealist. Je gaat failliet.
-(웃으며) 여전히 이상주의자네. 망할 거예요.
+(웃으며) 여전히 이상주의자네요. 망할 거예요.
 Maarten: (na een stilte) Weet je wat? Als je ooit een kantoor nodig hebt, of een advocaat, bel me.
 (잠시 침묵 후) 그거 알아요? 사무실이나 변호사가 필요하면 전화해요.
-Femke: Dank je. Maar als ik ooit bij jou een audit moet doen, kan ik geen gunsten hebben aangenomen.
+Femke: Dank je. Maar als ik ooit bij jou een audit moet doen, mag ik geen gunsten van je hebben aangenomen.
 고마워요. 하지만 언젠가 마르턴네를 감사해야 할 수도 있잖아요. 그럼 호의를 받았으면 안 되죠.
 Maarten: (lacht hardop) Bij mij een audit? Dat zou ik nog wel eens willen zien.
-(크게 웃으며) 우리 회사를 감사한다고? 그거 한번 보고 싶네.
+(크게 웃으며) 우리 회사를 감사한다고요? 그거 한번 보고 싶네요.
 Femke: Zeg nooit nooit, Maarten.
 절대라는 말은 절대 하지 마요, 마르턴.
 Maarten: Vermoeiend. Echt vermoeiend. Succes, Hoekstra. Ik meen het.
-피곤해. 정말 피곤해요. 행운을 빌어요, 훅스트라. 진심이에요.
+피곤하네요. 정말 피곤해요. 행운을 빌어요, 훅스트라. 진심이에요.
 — Scène 5: Het afscheidsfeest in de kantine, eind augustus (8월 말, 식당에서 열린 송별회) —
 Sevda: Mag iedereen even stil zijn? Gerrit wil iets zeggen. En hij heeft het opgeschreven, dus het duurt even.
 다들 잠깐 조용히 해 줄래요? 헤릿이 할 말이 있대요. 글로 써 왔으니까 좀 걸릴 거예요.
@@ -191,11 +191,11 @@ Gerrit: Ik had het mis. Ze kwamen om twee uur 's nachts met een thermoskan. Ze h
 Gerrit: (kijkt op van zijn papier) Jullie waren eerst pottenkijkers, nu familie.
 (종이에서 고개를 들며) 처음엔 참견꾼이었죠. 이젠 가족이에요.
 Gerrit: Femke. Jij hebt me geleerd dat een directeur moet luisteren. Thijs, jij hebt me geleerd dat een bank geen vijand is. Dat had ik nooit gedacht. En Priya…
-펨커. 당신은 대표가 들어야 한다는 걸 가르쳐 줬어요. 테이스, 당신은 은행이 적이 아니라는 걸 가르쳐 줬고요. 그런 생각은 해 본 적도 없었어요. 그리고 프리야…
+펨커는 대표가 들어야 한다는 걸 가르쳐 줬어요. 테이스는 은행이 적이 아니라는 걸 가르쳐 줬고요. 그런 생각은 해 본 적도 없었어요. 그리고 프리야…
 Priya: (zacht) Ja?
 (작게) 네?
 Gerrit: Priya, jij hebt Ruud aan het lachen gekregen. Daarmee ben je de grootste wonderdoener van Brabant.
-프리야, 당신은 뤼트를 웃게 만들었어요. 그것만으로도 브라반트 최고의 기적을 일으킨 사람이에요.
+프리야는 뤼트를 웃게 만들었어요. 그것만으로도 브라반트 최고의 기적을 일으킨 사람이에요.
 Ruud: (vanuit de zaal) Dat is waar!
 (청중 속에서) 맞아요!
 Gerrit: Bedankt voor alles. Houdoe. En kom terug als jullie willen. De deur staat open. Letterlijk. (wijst naar de deurstop in Femkes oude kantoor)
@@ -234,8 +234,8 @@ Gerrit: Weet je nog, je eerste dag? Ik zei: over drie maanden knellen ze niet me
 Femke: Ik weet het nog. En ik zei: dat zien we dan wel.
 기억나요. 그리고 저는 "그건 그때 가서 보죠"라고 했죠.
 Gerrit: Je bent er drie jaar gebleven.
-3년을 남았네요.
-Femke: En jij bent geen draaier geworden. Je bent een leermeester geworden.
+3년이나 있었네요.
+Femke: En jij bent geen draaier meer. Je bent een leermeester geworden.
 그리고 헤릿은 선반공이 아니라 지도 선배가 됐고요.
 Gerrit: (bromt) Overdrijf niet.
 (투덜거리며) 과장하지 마요.
@@ -256,7 +256,7 @@ Femke: Dan is het perfect. Een plek met een probleem en een mooi uitzicht. Daar 
 het afscheid | 헷 아프스헤이트 | 작별
 failliet | 파이이트 | 파산한
 de accountant | 더 아카운턴트 | 회계감사인, 공인회계사
-de goedkeurende verklaring | 더 후트퀘이런더 버르클라링 | (감사) 적정 의견
+de goedkeurende verklaring | 더 후트쾨런더 버르클라링 | (감사) 적정 의견
 een getrouw beeld | 언 허트라우 벨트 | 진실하고 공정한 상황(감사 의견 문구)
 de curator | 더 퀴라토르 | 파산관재인
 de FIOD | 더 피오트 | 재정경제범죄수사국
@@ -265,7 +265,7 @@ onafhankelijk | 온아프항컬럭 | 독립적인
 de overdracht | 더 오버르드라흐트 | 인수인계
 het stokje overdragen | 헷 스톡여 오버르드라헌 | 바통을 넘기다
 de pottenkijker | 더 포턴케이커르 | 남의 일을 엿보는 사람, 참견꾼
-loodsen → heeft geloodst | 로첸 → 헤이프트 헐로치트 | (어려움을 뚫고) 이끌다(원래 배를 도선하다)
+loodsen → heeft geloodst | 로첸 → 헤이프트 허로치트 | (어려움을 뚫고) 이끌다(원래 배를 도선하다)
 de wonderdoener | 더 본더르두너르 | 기적을 일으키는 사람
 versleten | 버르슬레이턴 | 닳은, 낡은
 

@@ -77,10 +77,10 @@ Erik: Criminelen hebben mensen binnen nodig. Iemand die een container verplaatst
 범죄자들은 내부에 사람이 필요해요. 컨테이너를 옮기거나, 코드를 넘기거나, 잠깐 딴 데를 보는 사람이요. 큰돈을 제시해요.
 Thijs: Hoeveel?
 얼마나요?
-Erik: Voor een containercode hoor je bedragen van tienduizenden euro's. Voor een jonge jongen met schulden is dat een jaarsalaris.
+Erik: Voor een containercode hoor je bedragen van tienduizenden euro's. Voor een jongen met schulden is dat een jaarsalaris.
 컨테이너 코드 하나에 수만 유로라고 들어요. 빚이 있는 젊은 애한텐 연봉이죠.
 Sandra: En als je nee zegt, weten ze waar je woont.
-그리고 거절하면, 그 사람들이 당신이 어디 사는지 알아요.
+그리고 거절하면, 그 사람들은 집이 어딘지 다 알고 있어요.
 Femke: (stil) Dat is zwaar.
 (조용히) 무거운 이야기네요.
 Erik: Daarom praat niemand. Niet omdat ze meedoen, maar omdat ze bang zijn.
@@ -114,7 +114,7 @@ Thijs: Ik kan het niet bevestigen. En niet ontkennen.
 확인도 부인도 못 해.
 Kevin: Dat is dus ja. (zucht) Ik heb twee kinderen, Thijs. Een hypotheek.
 그럼 맞다는 거네. (한숨) 나 애가 둘이야, 테이스. 대출도 있고.
-Thijs: Dat weet ik. Ik ga mijn best doen dat de mensen niet zomaar op straat komen te staan. Dat is alles wat ik kan zeggen.
+Thijs: Dat weet ik. Ik ga mijn best doen om te zorgen dat de mensen niet zomaar op straat komen te staan. Dat is alles wat ik kan zeggen.
 알아. 사람들이 그냥 길거리로 나앉지 않게 최선을 다할게. 내가 할 수 있는 말은 그게 다야.
 Kevin: (na een stilte) Mag ik jou iets vertellen? Maar dan echt tussen ons.
 (잠시 침묵 후) 너한테 뭐 하나 말해도 돼? 근데 진짜 우리끼리만.
@@ -132,7 +132,7 @@ Kevin: Niks. Ik ben in mijn auto gestapt en weggereden. Sindsdien slaap ik slech
 아무 말도. 차에 타서 그냥 가 버렸어. 그 뒤로 잠을 잘 못 자.
 Thijs: Heb je het gemeld?
 신고했어?
-Kevin: Bij wie? Mijn baas? Iedereen kent iedereen hier. Ik weet niet wie te vertrouwen is.
+Kevin: Bij wie? Mijn baas? Iedereen kent iedereen hier. Ik weet niet wie ik kan vertrouwen.
 누구한테? 상사한테? 여긴 다들 서로 알아. 누굴 믿어야 할지 모르겠어.
 Thijs: Er zijn manieren om anoniem te melden. Bij de politie, of bij Meld Misdaad Anoniem. Dan hoort niemand op de terminal je naam.
 익명으로 신고하는 방법이 있어. 경찰이나 '익명 범죄 신고' 같은 데. 그러면 터미널에선 아무도 네 이름을 몰라.
@@ -161,7 +161,7 @@ Thijs: Dat heb ik hem verteld. Hij denkt erover na.
 제가 말해 줬어요. 생각해 보겠대요.
 Femke: Goed. Dan de lastige vraag: wat doen wij met deze informatie?
 좋아요. 그럼 어려운 질문이요. 우리는 이 정보로 뭘 해야 할까요?
-Thijs: Niets. Ik heb hem beloofd dat het tussen ons blijft. Zijn naam komt nergens.
+Thijs: Niets. Ik heb hem beloofd dat het tussen ons blijft. Zijn naam komt nergens te staan.
 아무것도요. 우리끼리만 아는 걸로 하겠다고 약속했어요. 그 친구 이름은 어디에도 안 나가요.
 Femke: Zijn naam niet, absoluut niet. Maar Sandra en Erik vertelden hetzelfde verhaal. Dit is geen los incident. Het is een patroon.
 이름은 절대 안 되죠. 하지만 산드라랑 에릭도 같은 얘기를 했어요. 이건 개별 사건이 아니라 패턴이에요.
@@ -270,7 +270,7 @@ de opdracht | 더 옵드라흐트 | 의뢰, 업무(계약 범위)
 de automatisering | 더 아우토마티세이링 | 자동화
 
 ## 표현·문법 정리
-**Hier praat niemand graag over:** "여기선 아무도 그 얘기를 하고 싶어 하지 않아요." praten over + hier(여기/이것)의 분리. 강조할 때 Daar praat niemand graag over.
+**Hier praat niemand graag over:** "여기선 아무도 그 얘기를 하고 싶어 하지 않아요." hierover(이것에 대해)가 hier … over로 분리됩니다. 강조할 때 Daar praat niemand graag over.
 **Dit valt buiten onze opdracht, maar…:** "이건 저희 업무 범위 밖이지만…" vallen binnen/buiten = 범위 안/밖에 들다. Dat valt binnen de afspraken.
 **Veiligheid gaat voor alles:** "안전이 최우선이다." A gaat voor B = A가 B보다 우선이다.
 **Dat blijft tussen ons:** "이건 우리끼리만 아는 거예요." 비밀 유지 약속. Dat blijft onder ons도 같은 뜻.

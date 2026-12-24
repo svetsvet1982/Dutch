@@ -146,8 +146,8 @@ Esther: Ik heb begrepen dat jullie iets belangrijks gevonden hebben.
 중요한 걸 찾으셨다고 들었어요.
 Priya: Ja, mevrouw Wolters. Uit de analyse blijkt dat vijfennegentig procent van de meldingen vals alarm is. Daardoor mist de bank echte risico's, terwijl onschuldige klanten hun rekening kwijtraken.
 네, 볼터르스 씨. 분석 결과 경보의 95%가 오경보입니다. 그 때문에 은행은 실제 위험을 놓치고, 무고한 고객들은 계좌를 잃고 있습니다.
-Esther: (leunt naar voren) Dat is een zware conclusie. Hoe komt u daaraan?
-(몸을 앞으로 숙이며) 무거운 결론이네요. 어떻게 그 결론에 이르렀죠?
+Esther: (leunt naar voren) Dat is een zware conclusie. Waar baseert u dat op?
+(몸을 앞으로 숙이며) 무거운 결론이네요. 무엇을 근거로 그런 결론을 내렸죠?
 Priya: We hebben ruim een miljoen meldingen geanalyseerd. Op deze slide ziet u hoeveel er tot een echte melding bij de FIU hebben geleid.
 백만 건이 넘는 경보를 분석했습니다. 이 슬라이드에 실제로 금융정보분석원(FIU)에 신고된 건수가 나와 있습니다.
 Esther: Zo weinig?
@@ -162,7 +162,7 @@ Femke: Dat is een belangrijk punt. Wat je meet, krijg je.
 중요한 지적이에요. 측정하는 것을 얻게 되죠.
 Priya: En dan het tweede punt. Dit zijn de klanten van wie Noordbank vorig jaar de rekening heeft opgezegd.
 그리고 두 번째 요점입니다. 이건 작년에 Noordbank가 계좌를 해지한 고객들입니다.
-Esther: Dat waren toch vooral hoge risico's?
+Esther: Dat waren toch vooral klanten met een hoog risico?
 그건 대부분 고위험 고객이었잖아요?
 Priya: Volgens het systeem wel. Maar bij een steekproef van tweehonderd dossiers vonden we bij meer dan de helft geen enkele echte aanwijzing.
 시스템상으로는요. 하지만 200건을 표본 조사했더니 절반 넘게 실제 단서가 하나도 없었습니다.
@@ -200,12 +200,12 @@ Femke: Graag. Maar u ondertekent hem. Het moet uw plan zijn, niet het onze.
 기꺼이요. 하지만 서명은 부장님이 하셔야 해요. 저희 계획이 아니라 부장님의 계획이어야 하니까요.
 Esther: Dat is een verademing. Het vorige bureau wilde vooral zijn logo op de voorkant.
 숨통이 트이네요. 이전 회사는 표지에 자기 로고를 넣는 데만 관심이 있었거든요.
-Esther: Juffrouw Ramdin, mag ik u iets vragen? Hoe oud bent u?
+Esther: Mevrouw Ramdin, mag ik u iets vragen? Hoe oud bent u?
 람딘 씨, 하나 여쭤봐도 될까요? 몇 살이세요?
 Priya: Zesentwintig.
 스물여섯이요.
-Esther: Ik werk hier vijftien jaar en u laat me in een uur iets zien wat ik nooit gezien heb. Dank u wel.
-저는 여기서 15년 일했는데, 당신은 한 시간 만에 제가 본 적 없는 걸 보여 줬어요. 고마워요.
+Esther: Ik werk hier al vijftien jaar en u laat me in een uur iets zien wat ik nooit gezien heb. Dank u wel.
+저는 여기서 15년 일했는데, 람딘 씨는 한 시간 만에 제가 본 적 없는 걸 보여 줬어요. 고마워요.
 Bart: (zacht tegen Priya) Toch niet zo naïef.
 (프리야에게 작게) 그렇게 순진하진 않군요.
 — Scène 4: Voor het huis van Femke, 's avonds (저녁, 펨커의 집 앞) —
@@ -224,7 +224,7 @@ Jeroen: Begrijpelijk. Maar u ontkent het niet?
 Femke: Ik bevestig niets en ik ontken niets. Zo werkt dat in ons vak.
 아무것도 확인하지도 부인하지도 않아요. 우리 업계는 그렇게 일해요.
 Jeroen: Mag ik u dan een algemene vraag stellen? Vindt u dat banken te ver gaan met de-risking?
-그럼 일반적인 질문 하나 해도 될까요? 은행들이 디리스킹을 너무 지나치게 한다고 보세요?
+그럼 일반적인 질문 하나 해도 될까요? 은행들이 디리스킹을 너무 과하게 한다고 보세요?
 Femke: Als u een algemene mening wilt, bel dan een hoogleraar. Ik wens u een fijne avond, meneer Bos.
 일반적인 의견을 원하시면 교수님께 전화하세요. 좋은 저녁 보내세요, 보스 씨.
 Jeroen: Ik bel u nog wel eens. Prettige avond.
@@ -270,13 +270,13 @@ ontkennen → heeft ontkend | 온트케넌 → 헤이프트 온트켄트 | 부�
 ## 표현·문법 정리
 **Er ligt een brief van de toezichthouder:** "감독당국의 서한이 와 있어요." er ligt/staat/zit… 로 사물의 존재를 말합니다. 서류·편지는 liggen.
 **Uit de analyse blijkt dat…:** "분석 결과 ~로 나타났다." 보고·발표의 표준 시작. 과거형 Uit de steekproef bleek dat… / 형용사 het bleek onschuldig(무혐의로 밝혀졌다).
-**Wie is eigenaar van dit probleem?:** "이 문제의 책임자(주인)는 누구인가?" eigenaar = 소유자이자 '책임지고 끝까지 맡는 사람'. 동사 eigenaarschap nemen(주인의식을 갖다).
+**Wie is eigenaar van dit probleem?:** "이 문제의 책임자(주인)는 누구인가?" eigenaar = 소유자이자 '책임지고 끝까지 맡는 사람'. 관련 표현 eigenaarschap nemen(주인의식을 갖다, 책임을 떠맡다).
 **Daar wil ik niets over kwijt:** "그에 대해서는 할 말이 없어요." 기자·외부인에게 정중하게 답변을 거부하는 표현. 같은 뜻: Daar kan ik geen uitspraken over doen.
 **Wat betekent dat voor…?:** "그게 ~에게 어떤 의미예요?" 데이터를 결론으로 바꾸는 질문(so what?).
 **en dus? / daardoor / waardoor:** 결과 연결어. Daardoor mist de bank echte risico's.(그 때문에) / …, waardoor klanten hun rekening kwijtraken.(그 결과 ~하게 되어) waardoor 뒤는 종속절 어순.
 **terwijl:** ① "~하는 동안" ② 대조 "~인 반면". Ze missen criminelen, terwijl onschuldige klanten worden weggestuurd.
 **수동태 worden + 과거분사:** De rekening wordt opgezegd.(해지된다) / Het moet opgelost worden.(해결되어야 한다)
-**van wie / waarvan:** 사람을 받는 관계절 전치사. de klanten van wie de bank de rekening heeft opgezegd(은행이 계좌를 해지한 고객들).
+**van wie / waarvan:** 전치사가 붙는 관계절. 사람에는 van wie, 사물에는 waarvan. de klanten van wie de bank de rekening heeft opgezegd(은행이 계좌를 해지한 고객들).
 **Zit dit je dwars?:** "이게 마음에 걸려요?" dwarszitten = 신경 쓰이게 하다(분리동사).
 **hoe meer…, hoe beter:** "~할수록 더 좋다." Hoe meer data, hoe beter.
 **Ik bevestig niets en ik ontken niets:** "확인도 부인도 하지 않습니다." 언론 대응의 고정 표현.

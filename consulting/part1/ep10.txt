@@ -77,7 +77,7 @@ Jelle: In de winkel bijna drieduizend euro. Duur, maar mensen die hem kopen, kom
 매장에서 거의 3천 유로요. 비싸지만, 그걸 산 사람들은 불만 때문에 다시 오는 일이 없어요.
 Priya: Verkoopt hij goed?
 잘 팔려요?
-Jelle: Beter dan de rest. Vooral via werkgevers. Mensen leasen hem via de fiets van de zaak.
+Jelle: Beter dan de rest. Vooral via werkgevers. Mensen leasen hem als fiets van de zaak.
 다른 것보다 잘 팔려요. 특히 회사를 통해서요. 회사 지원 자전거 제도로 리스하거든요.
 Thijs: Ah, de belastingregeling. Je werkgever betaalt de lease, en jij betaalt maar een klein bedrag bij.
 아, 세금 제도요. 회사가 리스비를 내고, 본인은 조금만 추가로 내는 거죠.
@@ -85,7 +85,7 @@ Jelle: Precies. Steeds meer bedrijven doen mee. Mensen fietsen dertig kilometer 
 맞아요. 참여하는 회사가 점점 늘어요. 사람들이 직장까지 30킬로미터를 자전거로 가요.
 Femke: En de bakfietsen?
 그럼 화물자전거는요?
-Jelle: (zucht) Na die terugroepacties in de sector zijn ouders voorzichtig geworden. Onze bakfiets is veilig, maar het vertrouwen is weg. We verkopen er de helft van twee jaar geleden.
+Jelle: (zucht) Na die terugroepacties in de sector zijn ouders voorzichtig geworden. Onze bakfiets is veilig, maar het vertrouwen is weg. We verkopen er nog maar half zoveel als twee jaar geleden.
 (한숨) 업계에서 리콜 사태가 난 뒤로 부모들이 조심스러워졌어요. 우리 화물자전거는 안전하지만 신뢰가 없어졌어요. 2년 전의 절반밖에 안 팔려요.
 Femke: En de kinderfietsen?
 어린이 자전거는요?
@@ -93,8 +93,8 @@ Jelle: Die verkopen supermarkten nu voor honderdvijftig euro. Wij kunnen dat nie
 슈퍼마켓에서 지금 150유로에 팔아요. 우리는 그 가격에 못 만들어요. 네덜란드에서는요.
 Oudere monteur: (roept vanaf de lijn) Jelle! Vertel ook over de reparaties!
 (라인에서 외치며) 옐러! 수리 얘기도 해!
-Jelle: Ja, ja. Dat is Durk. Hij werkt hier achtendertig jaar. Hij repareert in zijn vrije tijd fietsen voor het hele dorp.
-네, 네. 저 사람은 뒤르크예요. 여기서 38년 일했어요. 쉬는 시간엔 동네 사람들 자전거를 다 고쳐 줘요.
+Jelle: Ja, ja. Dat is Durk. Hij werkt hier al achtendertig jaar. Hij repareert in zijn vrije tijd fietsen voor het hele dorp.
+네, 네. 저 사람은 뒤르크예요. 여기서 38년 일했어요. 여가 시간엔 동네 사람들 자전거를 다 고쳐 줘요.
 Durk: Mensen gooien een fiets weg als de motor stuk is. Zonde! Ik maak hem in een uur weer heel.
 사람들은 모터가 고장 나면 자전거를 버려요. 아깝게! 나는 한 시간이면 다시 멀쩡하게 고치는데.
 Femke: Hoeveel mensen komen bij u met een kapotte e-bike?
@@ -217,7 +217,7 @@ Priya: Klopt. Daarom stellen we een proef voor in Friesland, met drie werkgevers
 Sietske: En ik wil iemand het woord geven. Durk?
 그리고 한 분께 발언권을 드리고 싶어요. 뒤르크?
 Durk: (staat op, onwennig) Ik ben geen spreker. Maar ik repareer al dertig jaar fietsen. Mensen willen niet elke drie jaar een nieuwe fiets. Ze willen een fiets die het doet.
-(어색하게 일어서며) 저는 말하는 사람이 아니에요. 하지만 30년째 자전거를 고쳐 왔어요. 사람들은 3년마다 새 자전거를 원하지 않아요. 잘 굴러가는 자전거를 원해요.
+(어색하게 일어서며) 저는 말주변이 없어요. 하지만 30년째 자전거를 고쳐 왔어요. 사람들은 3년마다 새 자전거를 원하지 않아요. 잘 굴러가는 자전거를 원해요.
 Aandeelhouder: (glimlacht) Dat is een duidelijke marktanalyse.
 (미소 지으며) 명확한 시장 분석이네요.
 Durk: En als jullie de fabriek naar Azië brengen, wie repareert ze dan? Iemand in Shanghai?
@@ -236,7 +236,7 @@ Femke: Ik was in Heerenveen voor mijn werk. Twintig minuten met de trein. Dan ko
 Moeder: Natuurlijk. Thee? Wat deed je in Heerenveen?
 그럼. 차 마실래? 헤이렌베인엔 무슨 일로?
 Femke: Bij Friso. Ze hebben veertigduizend fietsen die niemand wil. En driehonderd mensen die bang zijn voor hun baan.
-프리소에요. 아무도 원하지 않는 자전거가 4만 대예요. 그리고 일자리를 걱정하는 사람이 300명이고요.
+프리소요. 아무도 원하지 않는 자전거가 4만 대예요. 그리고 일자리를 걱정하는 사람이 300명이고요.
 Moeder: Friso! Je eerste fiets. Die rode, weet je nog? Je viel er de eerste dag af in de sloot.
 프리소! 네 첫 자전거. 그 빨간 거, 기억나? 첫날 도랑에 빠졌잖아.
 Femke: (lacht) Ik weet het nog. Pake trok me eruit.
@@ -272,7 +272,7 @@ de heffing | 더 헤핑 | 부과금, 관세
 ## 표현·문법 정리
 **Dit is meer dan een fabriek:** "여긴 공장 그 이상이에요." meer dan + 명사로 상징적 의미를 강조합니다.
 **Waar verdienen we nog geld aan?:** "아직 어디서 돈을 벌고 있죠?" geld verdienen aan iets + waar 분리형. nog = 아직, 여전히.
-**We moeten durven kiezen:** "과감하게 선택해야 해요." durven + 부정사(감히 ~하다). 모달처럼 쓰여 te 없이 옵니다.
+**We moeten durven kiezen:** "과감하게 선택해야 해요." durven + 부정사(감히 ~하다). 조동사처럼 te 없이 쓰는 경우가 많습니다(durven te kiezen도 가능).
 **Het is kiezen of delen:** "선택의 여지가 없다, 둘 중 하나를 골라야만 한다." 원래 '고르거나 나누거나'라는 놀이 표현에서 나왔습니다.
 **Dat zie ik anders:** "저는 다르게 봐요." 정중하지만 분명한 반대 표현.
 **Niet kiezen is ook een keuze:** "선택하지 않는 것도 선택이다." 결정을 미루는 비용을 지적하는 말.

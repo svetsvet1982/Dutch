@@ -48,7 +48,7 @@ Victor: De hoogste van Europa! De gemeente pakt ons geld af.
 유럽에서 제일 높아요! 시가 우리 돈을 빼앗아 가요.
 Femke: Hoe merken uw gasten dat?
 손님들은 그걸 어떻게 느끼나요?
-Sophie: Sommige klagen. Maar de meesten komen toch. Amsterdam blijft Amsterdam.
+Sophie: Sommigen klagen. Maar de meesten komen toch. Amsterdam blijft Amsterdam.
 불평하는 분도 있어요. 하지만 대부분은 그래도 와요. 암스테르담은 암스테르담이니까요.
 Femke: Wat voor gasten zijn dat vooral?
 주로 어떤 손님들이에요?
@@ -81,7 +81,7 @@ Mark: Dat hoor ik niet vaak. Meestal komen hotels hier om te klagen.
 그런 말은 자주 못 들어요. 보통 호텔들은 여기 불평하러 와요.
 Femke: Hoe kijkt u daartegenaan, het toerisme in de stad?
 도시의 관광에 대해 어떻게 보세요?
-Mark: Kort gezegd: de stad wil minder, niet meer. Er komen elk jaar ongeveer twintig miljoen overnachtingen in Amsterdam. De gemeenteraad heeft dat als maximum vastgelegd.
+Mark: Kort gezegd: de stad wil minder, niet meer. Amsterdam telt elk jaar ongeveer twintig miljoen overnachtingen. De gemeenteraad heeft dat als maximum vastgelegd.
 간단히 말하면, 시는 더 많이가 아니라 더 적게를 원해요. 암스테르담에는 매년 약 2,000만 박의 숙박이 있어요. 시의회가 그걸 상한으로 정했어요.
 Thijs: En dat maximum is bijna bereikt?
 그 상한에 거의 도달했고요?
@@ -90,7 +90,7 @@ Mark: Ja. Daarom staan we geen nieuwe hotels meer toe, alleen in ruil voor een a
 Femke: Waarom is dat maximum zo belangrijk voor de stad?
 그 상한이 시에 왜 그렇게 중요해요?
 Mark: Omdat de binnenstad een woonwijk is. Bewoners kunnen 's nachts niet slapen, winkels voor bewoners verdwijnen, er komen alleen nog souvenirwinkels en wafelzaken.
-도심도 주거지역이니까요. 주민들은 밤에 잠을 못 자고, 주민을 위한 가게는 사라지고, 기념품 가게랑 와플 가게만 남아요.
+도심도 주거지역이니까요. 주민들은 밤에 잠을 못 자고, 주민을 위한 가게는 사라지고, 기념품 가게랑 와플 가게만 들어서요.
 Priya: En de huizen worden vakantiewoningen.
 그리고 집들은 휴가용 숙소가 되고요.
 Mark: Precies. Daarom zijn de regels voor vakantieverhuur ook strenger geworden. Een woning is om in te wonen.
@@ -116,7 +116,7 @@ Femke: Kan een hotel daar een rol in spelen?
 Mark: Als een hotel helpt om overlast te verminderen, staan wij veel positiever tegenover andere wensen. Bijvoorbeeld een verbouwing.
 호텔이 민폐를 줄이는 데 도움이 된다면, 다른 요청에 대해 우리가 훨씬 긍정적으로 볼 수 있죠. 예를 들면 개보수 같은 거요.
 Thijs: Een verbouwing, maar geen extra kamers.
-개보수는 되지만 객실 추가는 안 된다.
+개보수는 되지만 객실 추가는 안 된다는 거군요.
 Mark: Extra kamers in het centrum zijn op dit moment zo goed als onmogelijk. Dat is een gegeven. Daar verandert ook een advocaat niets aan.
 도심에 객실을 더 짓는 건 지금으로서는 거의 불가능해요. 그건 주어진 조건이에요. 변호사가 있어도 바뀌지 않아요.
 Femke: (glimlacht) Dat zal ik doorgeven.
@@ -128,9 +128,9 @@ Femke: Dat is een heel bruikbare tip. Dank u, meneer De Boer.
 — Scène 3: De projectruimte, een week later (일주일 후, 프로젝트룸) —
 Femke: Goed. Laten we alles op een rij zetten. Wat zijn de krachten van buitenaf die dit hotel raken?
 좋아요. 전부 정리해 봐요. 이 호텔에 영향을 주는 외부의 힘은 뭐예요?
-Thijs: Politiek: een hotelstop en een maximum aantal overnachtingen. Economisch: de hoge toeristenbelasting en dure personeelskosten.
+Thijs: Politiek: een hotelstop en een maximum aantal overnachtingen. Economisch: de hoge toeristenbelasting en hoge personeelskosten.
 정치: 호텔 신축 중단과 숙박 수 상한. 경제: 높은 관광세와 비싼 인건비.
-Priya: Sociaal: bewoners die genoeg hebben van overlast. Technologisch: gasten boeken alles via platforms, die een grote commissie vragen.
+Priya: Sociaal: bewoners die genoeg hebben van overlast. Technologisch: gasten boeken alles via platforms, die een hoge commissie vragen.
 사회: 민폐에 질린 주민들. 기술: 손님들이 전부 플랫폼으로 예약하는데, 수수료가 커요.
 Femke: Ecologisch?
 환경은요?
@@ -140,9 +140,9 @@ Femke: En juridisch?
 법률은요?
 Thijs: Regels voor vakantieverhuur en geluid. En de hotelstop zelf, natuurlijk.
 휴가용 임대와 소음 규정. 그리고 물론 호텔 신축 중단 자체요.
-Femke: Dat zijn de zes letters van PESTEL. Wat valt jullie op als je het geheel ziet?
+Femke: Dat zijn de zes letters van PESTEL. Wat valt jullie op als jullie het geheel bekijken?
 이게 PESTEL의 여섯 글자예요. 전체를 보면 뭐가 눈에 띄어요?
-Thijs: Bijna alles wijst dezelfde kant op. Minder aantallen, meer waarde per gast.
+Thijs: Bijna alles wijst dezelfde kant op. Lagere aantallen, meer waarde per gast.
 거의 모든 게 같은 방향을 가리켜요. 숫자는 줄이고, 손님 한 명당 가치는 높이고.
 Femke: Precies. Victor vecht tegen de stroom in. Priya, wat zeggen de data over de gasten?
 맞아요. 빅토르는 흐름을 거슬러 싸우고 있어요. 프리야, 손님 데이터는 뭐라고 해요?
@@ -150,7 +150,7 @@ Priya: Dit vond ik het leukst. Gasten die vijf nachten of langer blijven, geven 
 이게 제일 재밌었어요. 5박 이상 머무는 손님은 짧은 도시 여행객보다 호텔에서 하루에 30% 더 써요.
 Thijs: Waaraan?
 어디에요?
-Priya: Restaurant, zakelijke ruimtes, de wellness. En ze geven nul schade. Kamer 214 is twee keer door een vrijgezellenfeest gesloopt. Kosten: achtendertigduizend euro.
+Priya: Restaurant, zakelijke ruimtes, de wellness. En ze veroorzaken geen schade. Kamer 214 is twee keer door een vrijgezellenfeest gesloopt. Kosten: achtendertigduizend euro.
 레스토랑, 회의 공간, 웰니스요. 그리고 피해는 0이에요. 214호는 총각 파티 때문에 두 번 박살 났어요. 비용은 3만 8천 유로.
 Femke: Wat voor gast willen we dus?
 그러니까 우리가 원하는 손님은 어떤 사람이죠?
@@ -172,7 +172,7 @@ Femke: Dat sluit precies aan bij wat de gemeente wil. Dan hebben we de stad niet
 그게 시가 원하는 거랑 딱 맞아떨어지네요. 그럼 시를 적이 아니라 동맹으로 갖게 되는 거죠.
 Thijs: En de vrijgezellenfeesten?
 그럼 총각 파티는요?
-Femke: Daar hoeft het hotel niet meer actief op te werven. Geen speciale pakketten, geen korting op groepen.
+Femke: Die hoeft het hotel niet meer actief te werven. Geen speciale pakketten, geen korting op groepen.
 호텔이 더 이상 적극적으로 유치할 필요가 없어요. 특별 패키지도, 단체 할인도 없이요.
 Thijs: Victor zal zeggen dat hij omzet verliest aan de bar.
 빅토르는 바 매출을 잃는다고 하겠죠.
@@ -213,7 +213,7 @@ Victor: Dan maak ik een afspraak. Niet met mijn advocaat, maar met die meneer De
 그럼 약속을 잡죠. 변호사가 아니라 그 더 부르 씨와요.
 — Scène 5: Boekhandel De Tweede Pagina, Prinsengracht, 's avonds (저녁, 프린센흐라흐트의 서점) —
 Lotte: Goedenavond! Femke, toch? Jij kwam vorige maand dat boek over Friese schaatsers halen.
-안녕하세요! 펨커 맞죠? 지난달에 프리슬란트 스케이트 선수 책 가져가셨잖아요.
+안녕하세요! 펨커 맞죠? 지난달에 프리슬란트 스케이트 선수 책 사 가셨잖아요.
 Femke: Goed onthouden! Ja. En nu zoek ik iets over de geschiedenis van het toerisme in Amsterdam.
 기억력 좋으시네요! 네. 이번엔 암스테르담 관광의 역사에 관한 걸 찾아요.
 Lotte: Voor je werk?
@@ -226,7 +226,7 @@ Femke: Kopen ze ook iets?
 뭐라도 사요?
 Lotte: Soms een kaart. Maar de echte lezers komen door de week. Mensen die hier wonen, of die een week blijven.
 가끔 엽서요. 하지만 진짜 독자들은 주중에 와요. 여기 사는 사람이나 일주일 머무는 사람들이요.
-Jonas: (komt uit de achterkamer met een doos) Lotte, deze moeten nog in de kast. Oh, goedenavond.
+Jonas: (komt uit de achterkamer met een doos) Lotte, deze moeten nog in de kast. O, goedenavond.
 (안쪽 방에서 상자를 들고 나오며) 로터, 이것도 책장에 넣어야 해. 아, 안녕하세요.
 Lotte: Dit is Jonas. Hij helpt me op vrijdagavond. Jonas, dit is Femke, een vaste klant.
 이쪽은 요나스예요. 금요일 저녁마다 도와줘요. 요나스, 이쪽은 단골손님 펨커야.
@@ -234,7 +234,7 @@ Jonas: Aangenaam. Heb je een boek over toerisme nodig? Er staat er één in de k
 반가워요. 관광에 관한 책이 필요하세요? 지도 옆 책장에 한 권 있어요.
 Femke: Graag. Jij hebt een Zweeds accent, hè?
 좋아요. 스웨덴 억양이 있으시네요?
-Jonas: Klopt. Ik ben ook een soort toerist die bleef.
+Jonas: Klopt. Ik ben ook een soort toerist die is gebleven.
 맞아요. 저도 일종의 눌러앉은 관광객이에요.
 Femke: (lacht) Het soort toerist dat de stad graag wil. Lang blijven en de buren met rust laten.
 (웃으며) 시가 반기는 관광객 유형이네요. 오래 머물고 이웃을 가만히 두는.
@@ -273,7 +273,7 @@ het decor | 헷 데코르 | 무대 배경, 세트
 **Wat voor (een) … ?:** "어떤 종류의 ~?" Wat voor gast willen we? / Wat voor gasten zijn dat? welk(e)는 정해진 것 중 선택, wat voor는 종류·성격.
 **Kwaliteit boven kwantiteit:** "양보다 질." A boven B = B보다 A를 우선.
 **Dat is een gegeven:** "그건 주어진 조건(바꿀 수 없는 사실)이에요." gegeven(명사) = 전제, 사실. de gegevens = 데이터.
-**Hoe kijkt u daartegenaan?:** "그에 대해 어떻게 보세요?" aankijken tegen iets(~을 바라보다)의 er/daar 분리형. 의견을 묻는 가장 자연스러운 표현.
+**Hoe kijkt u daartegenaan?:** "그에 대해 어떻게 보세요?" ergens tegenaan kijken(~을 어떻게 보다)의 er/daar 형태. 의견을 묻는 가장 자연스러운 표현.
 **sturen op:** "~을 기준으로 관리하다." De stad stuurt op het soort bezoeker. 경영 용어(sturen op winst, op kwaliteit).
 **zo goed als (onmogelijk):** "거의 (불가능한)." zo goed als klaar(거의 끝난).
 **op termijn:** "장기적으로, 언젠가." Cruiseschepen moeten op termijn verdwijnen.

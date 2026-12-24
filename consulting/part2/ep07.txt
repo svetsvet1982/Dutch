@@ -34,7 +34,7 @@ Thijs: Waarschijnlijk vier dingen. Een hogere rente. Een eenmalige vergoeding vo
 아마 네 가지요. 더 높은 금리. 면제에 대한 일회성 수수료. 추가 담보. 그리고 더 많은 정보를 더 자주.
 Femke: Welke kunnen we geven?
 그중에 뭘 줄 수 있어요?
-Thijs: Meer informatie: makkelijk. Die geven we al. Een kleine vergoeding: acceptabel. Extra zekerheid: de nieuwe hal kunnen we verpanden. Een hogere rente: daar wil ik zo min mogelijk aan geven. Elke tiende procent kost ons honderdduizend per jaar.
+Thijs: Meer informatie: makkelijk. Die geven we al. Een kleine vergoeding: acceptabel. Extra zekerheid: de nieuwe hal kunnen we verpanden. Een hogere rente: daarin wil ik zo weinig mogelijk toegeven. Elke tiende procent kost ons honderdduizend per jaar.
 더 많은 정보는 쉬워요. 이미 주고 있으니까요. 작은 수수료는 받아들일 만해요. 추가 담보는 새 공장동을 담보로 잡힐 수 있어요. 높은 금리는 최대한 적게 주고 싶어요. 0.1%포인트마다 연간 10만 유로예요.
 Femke: Dus we geven makkelijk wat voor ons goedkoop is, en we vechten voor wat duur is.
 그러니까 우리한테 싼 건 쉽게 주고, 비싼 건 지키려고 싸우는 거네요.
@@ -42,8 +42,8 @@ Thijs: Precies. En we hebben één troef.
 맞아요. 그리고 우리한텐 비장의 카드가 하나 있어요.
 Femke: Welke?
 뭔데요?
-Thijs: Jij. Ik breng de cijfers, jij brengt het verhaal. Waarom zou een bank over vijf jaar nog met Verhoef in zee willen?
-펨커요. 저는 숫자를 가져가고, 펨커는 이야기를 가져가는 거예요. 5년 뒤에도 은행이 왜 Verhoef와 거래하고 싶어 할까?
+Thijs: Jij. Ik breng de cijfers, jij brengt het verhaal. Waarom zou een bank over vijf jaar nog met Verhoef in zee willen gaan?
+펨커요. 저는 숫자를 가져가고, 펨커는 이야기를 가져가는 거예요. 5년 뒤에도 은행이 왜 Verhoef와 거래하고 싶어 할까요?
 Femke: Medische klanten, het contract van drie jaar met Veldhoven, de energiehub en nieuwe vakmensen.
 의료 고객, 펠트호번과의 3년 계약, 에너지 허브, 그리고 새로운 기술자들.
 Thijs: Ja. Maar dan zonder lijstje. Als een verhaal.
@@ -73,7 +73,7 @@ Marloes: Tante Lies, het is niet jullie pensioen. Het is geld uit de verkoop van
 리스 고모, 그건 노후 자금이 아니에요. 미를로 옛 건물을 판 돈이에요. 몇 년째 저축 계좌에 있잖아요.
 Tante Lies: Toch.
 그래도.
-Femke: Mag ik iets zeggen? Ik begrijp dat dit eng is. Jan heeft dit bedrijf met zijn handen opgebouwd. U heeft er jarenlang voor gezorgd dat hij dat kon. Dit is uw bedrijf.
+Femke: Mag ik iets zeggen? Ik begrijp dat dit eng is. Jan heeft dit bedrijf met zijn eigen handen opgebouwd. U heeft er jarenlang voor gezorgd dat hij dat kon. Dit is uw bedrijf.
 제가 한마디 해도 될까요? 무섭게 느껴지시는 거 이해해요. 얀은 손으로 이 회사를 일궜어요. 그리고 부인께서는 몇 년 동안 얀이 그럴 수 있게 뒷받침하셨죠. 이건 부인의 회사예요.
 Riet: (stil) Dat zegt bijna niemand.
 (조용히) 그런 말 하는 사람은 거의 없어요.
@@ -89,11 +89,11 @@ Gerrit: (die stil in een hoek zat) Hij zou het doen, Riet. Zonder twijfel. En da
 (구석에 조용히 앉아 있던) 했을 거예요, 리트. 틀림없이요. 그러고 사흘 동안 툴툴거렸겠죠.
 Riet: (lacht ondanks zichzelf) Dat is waar.
 (자기도 모르게 웃으며) 그건 그래.
-Riet: Goed. Twee miljoen. Maar ik wil elke drie maanden horen hoe het gaat. Van u zelf. Niet uit een rapport.
-좋아요. 200만. 하지만 석 달마다 어떻게 되고 있는지 듣고 싶어요. 당신한테서 직접요. 보고서 말고요.
+Riet: Goed. Twee miljoen. Maar ik wil elke drie maanden horen hoe het gaat. Van uzelf. Niet uit een rapport.
+좋아요. 200만. 하지만 석 달마다 어떻게 되고 있는지 듣고 싶어요. 훅스트라 씨한테서 직접요. 보고서 말고요.
 Femke: Dat beloof ik. Ik kom zelf. Met Bossche bollen.
 약속드려요. 제가 직접 올게요. 보스허 볼 들고요.
-Tante Lies: (bromt) Dan wil ik er ook een.
+Tante Lies: (bromt) Dan wil ik er ook één.
 (투덜거리며) 그럼 나도 하나 줘.
 — Scène 3: Het kantoor van de bank in Eindhoven (에인트호번의 은행 사무실) —
 Hester: Goedemorgen. Hester Smits, afdeling bijzonder beheer. Ik heb uw cijfers gezien.
@@ -110,7 +110,7 @@ Femke: Mag ik daarop antwoorden? Omdat dit bedrijf over vijf jaar sterker is dan
 제가 답해도 될까요? 이 회사는 5년 뒤에 그 어느 때보다 강할 테니까요. 그리고 그때 지금 남아 있었던 걸 기뻐하실 테니까요.
 Hester: Dat is een mooie zin. Waar is het bewijs?
 멋진 문장이네요. 증거는 어디 있죠?
-Femke: Een jaar geleden stonden de machines een derde van de tijd stil. Nu nog een op de zes. Een jaar geleden kwam een kwart van de leveringen te laat. Nu vijf procent.
+Femke: Een jaar geleden stonden de machines een derde van de tijd stil. Nu nog één op de zes. Een jaar geleden kwam een kwart van de leveringen te laat. Nu vijf procent.
 1년 전엔 기계가 3분의 1의 시간 동안 서 있었어요. 지금은 6분의 1이에요. 1년 전엔 납품의 4분의 1이 늦었어요. 지금은 5%예요.
 Femke: We hebben een contract van drie jaar met onze grootste klant, met een minimumvolume. Een nieuwe medische klant die volgend jaar tien keer meer wil bestellen. En een energiehub die onze nieuwe hal laat draaien, terwijl de rest van Brabant op een wachtlijst staat.
 최대 고객과 최소 물량이 보장된 3년 계약이 있어요. 내년에 열 배 더 주문하고 싶어 하는 새 의료 고객이 있고요. 그리고 브라반트의 다른 곳이 다 대기 명단에 있는 동안 우리 새 공장동을 돌려 줄 에너지 허브가 있어요.
@@ -140,7 +140,7 @@ Thijs: Een half procent is vijfhonderdduizend euro per jaar. Dat is geld dat we 
 0.5%포인트면 연간 50만 유로예요. 바로 그 위험을 줄여 줄 기술자를 교육하는 데 필요한 돈이에요.
 Hester: Wat stelt u voor?
 무엇을 제안하세요?
-Thijs: Een kwart procent. En als we na twee kwartalen weer onder de drie zitten, gaat hij terug naar het oude niveau.
+Thijs: Een kwart procent. En als we na twee kwartalen weer onder de drie zitten, gaat die terug naar het oude niveau.
 0.25%포인트요. 그리고 두 분기 뒤에 다시 3 아래로 내려가면 원래 수준으로 돌아가는 거예요.
 Hester: (denkt na) Een kwart, met een opslag die automatisch vervalt bij herstel. Plus een eenmalige vergoeding van vijfentwintigduizend euro voor de waiver.
 (생각하며) 0.25%포인트, 회복되면 자동으로 없어지는 가산금리로. 거기에 면제 수수료로 일회성 2만 5천 유로.
@@ -153,7 +153,7 @@ Femke: Geen dividend was al ons plan. Daar zijn we het over eens.
 Hester: Goed. Ik moet het voorleggen aan de kredietcommissie. Maar ik ga het positief adviseren.
 좋아요. 여신위원회에 올려야 하지만, 긍정적으로 권고하겠습니다.
 Thijs: Dank u. Wij komen u tegemoet waar het kan. En we vragen hetzelfde van u.
-감사합니다. 저희는 할 수 있는 만큼 양보했어요. 그리고 같은 걸 귀측에도 부탁드려요.
+감사합니다. 저희도 할 수 있는 만큼 맞춰 드릴게요. 그리고 귀측에도 같은 걸 부탁드려요.
 Hester: (glimlacht voor het eerst) Mag ik iets persoonlijks zeggen, meneer Brouwer? Het is prettig om met iemand te praten die mijn taal spreekt.
 (처음으로 미소 지으며) 개인적인 말 하나 해도 될까요, 브라우어르 씨? 제 언어를 쓰는 사람과 이야기하니 편하네요.
 Thijs: Dat zei een vakbondsman ooit ook tegen me. Ik spreek blijkbaar veel talen.
@@ -214,7 +214,7 @@ Thijs: Mevrouw Verhoef, met Thijs Brouwer. U zei dat u het als eerste wilde hore
 페르후프 부인, 테이스 브라우어르예요. 제일 먼저 듣고 싶다고 하셨죠. 은행이 승인했어요.
 Riet: (stilte, dan zacht) Dank u. Ik zit hier met een foto van Jan op schoot.
 (침묵, 그리고 작게) 고마워요. 지금 얀 사진을 무릎에 놓고 앉아 있어요.
-Thijs: Uw lening heeft de doorslag gegeven. Dat wil ik dat u weet.
+Thijs: Uw lening heeft de doorslag gegeven. Ik wil dat u dat weet.
 부인의 대출이 결정적이었어요. 그걸 알아 두셨으면 해요.
 Riet: Dan heeft Jan het toch nog een keer gered.
 그럼 얀이 한 번 더 구한 거네요.
@@ -223,15 +223,15 @@ Thijs: U heeft het gered. Hij heeft het gebouwd.
 Riet: (lacht zacht) U bent een vleier, meneer Brouwer. Zeg tegen Femke dat ik over drie maanden op de Bossche bollen wacht.
 (작게 웃으며) 아첨꾼이시네요, 브라우어르 씨. 펨커한테 석 달 뒤에 보스허 볼 기다리고 있겠다고 전해 줘요.
 Thijs: Dat zal ik doen. Ze is het niet vergeten.
-그럴게요. 잊지 않았을 거예요.
+그럴게요. 펨커도 안 잊었어요.
 — Scène 6: De kantine, een week later (일주일 후, 직원 식당) —
 Sevda: Er gaan geruchten dat de bank ons krediet wil opzeggen. Klopt dat?
 은행이 우리 대출을 회수하려 한다는 소문이 돌아요. 사실이에요?
 Femke: Nee. Het is precies andersom. Gisteren heeft de kredietcommissie ja gezegd tegen ons plan. We krijgen de ruimte die we nodig hebben.
 아니요. 정확히 반대예요. 어제 여신위원회가 우리 계획을 승인했어요. 필요한 여유를 얻었어요.
-Sevda: Waarom gingen die geruchten dan?
-그럼 그 소문은 왜 돈 거예요?
-Thijs: Omdat we inderdaad een moeilijk gesprek hadden. Dat geef ik toe. We zaten boven een grens die de bank ons had gesteld. Nu niet meer zorgen: de familie heeft zelf geld in het bedrijf gestoken, en de bank blijft.
+Sevda: Waar kwamen die geruchten dan vandaan?
+그럼 그 소문은 어디서 나온 거예요?
+Thijs: Omdat we inderdaad een moeilijk gesprek hadden. Dat geef ik toe. We zaten boven een grens die de bank ons had gesteld. Jullie hoeven je geen zorgen meer te maken: de familie heeft zelf geld in het bedrijf gestoken, en de bank blijft.
 실제로 어려운 협상을 했으니까요. 인정해요. 은행이 정한 한계선을 넘었었어요. 이제 걱정 안 하셔도 돼요. 가족이 직접 회사에 돈을 넣었고, 은행은 남아요.
 Medewerker: De familie? De weduwe van Jan?
 가족이요? 얀의 부인이요?
@@ -241,7 +241,7 @@ Medewerker: (lacht) Dat klopt. Zo was hij.
 (웃으며) 맞아요. 그 양반 그랬죠.
 Sevda: Waarom hoorden we dit niet eerder?
 그런데 왜 이걸 더 일찍 못 들었어요?
-Femke: Omdat het nog niet zeker was. Ik wilde jullie niet ongerust maken met iets wat misschien goed afliep. Maar je hebt gelijk: als er geruchten zijn, moet ik eerder iets zeggen. Ook als het nog niet zeker is.
+Femke: Omdat het nog niet zeker was. Ik wilde jullie niet ongerust maken met iets wat misschien goed zou aflopen. Maar je hebt gelijk: als er geruchten zijn, moet ik eerder iets zeggen. Ook als het nog niet zeker is.
 아직 확실하지 않아서요. 잘 끝날 수도 있는 일로 여러분을 불안하게 하고 싶지 않았어요. 하지만 맞는 말이에요. 소문이 돌면, 확실하지 않더라도 제가 먼저 말해야 해요.
 Sevda: Dat is een les voor de volgende keer.
 다음번을 위한 교훈이네요.

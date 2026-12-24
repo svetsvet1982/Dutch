@@ -9,10 +9,10 @@
 Sander: Femke Hoekstra! Dat is lang geleden. Fietsmand, toch? Die zes hubs.
 펨커 훅스트라! 오랜만이에요. Fietsmand 때였죠? 그 허브 여섯 곳.
 Femke: Sander Kok. Wat een verrassing. Hoe gaat het met Fietsmand?
-산더르 콕. 깜짝이네요. Fietsmand는 어떻게 됐어요?
+산더르 콕. 이게 웬일이에요. Fietsmand는 어떻게 됐어요?
 Sander: Winstgevend sinds vorig jaar, met negen hubs. Ruben vertelt het aan iedereen. (lacht) Ik ben nu partner hier.
 작년부터 흑자예요, 허브 아홉 곳으로요. 뤼번이 만나는 사람마다 그 얘기를 해요. (웃으며) 저는 지금 여기 파트너예요.
-Thijs: Dan komen we meteen ter zake. U heeft interesse in Verhoef.
+Thijs: Laten we dan meteen ter zake komen. U heeft interesse in Verhoef.
 그럼 바로 본론으로 가죠. Verhoef에 관심이 있으시다고요.
 Sander: Veel interesse. Wij willen veertig miljoen investeren voor een belang van negenenveertig procent. Daarmee kunnen jullie de tweede fase van de nieuwe hal bouwen, de schulden halveren, en misschien een kleine concurrent overnemen.
 관심이 많죠. 지분 49%에 4천만 유로를 투자하고 싶어요. 그러면 새 공장동 2단계를 짓고, 부채를 절반으로 줄이고, 어쩌면 작은 경쟁사 하나를 인수할 수도 있어요.
@@ -78,7 +78,7 @@ Thijs: Je luistert niet naar me.
 Femke: Ik luister wel. Ik ben het alleen niet met je eens.
 듣고 있어요. 동의하지 않을 뿐이에요.
 Thijs: Nee. Je hebt al besloten. Vanaf het moment dat Sander "verkopen" zei, was je klaar. Daarna heb je geen cijfer meer gehoord.
-아니요. 이미 결정했잖아요. 산더르가 "매각"이라고 말한 순간 끝났어요. 그 뒤로 숫자 하나도 안 들었죠.
+아니요. 이미 결정했잖아요. 산더르가 "매각"이라고 말한 순간 이미 마음을 정했어요. 그 뒤로 숫자 하나도 안 들었죠.
 Femke: (stil) Dat is niet waar.
 (조용히) 그렇지 않아요.
 Thijs: Wat is de rente die we besparen?
@@ -133,12 +133,12 @@ Thijs: Dat ik niets meer te zeggen had.
 Merel: Dan heb je morgen iets te zeggen. Sorry, bijvoorbeeld.
 그럼 내일은 할 말이 있겠네. 미안하다는 말 같은 거.
 Thijs: Zij moet eerst sorry zeggen. Ze wist niet eens hoeveel rente we besparen.
-펨커가 먼저 사과해야 해. 우리가 이자를 얼마나 아끼는지도 몰랐다고.
+펨커가 먼저 사과해야 해. 우리가 이자를 얼마나 아끼는지도 몰랐다니까.
 Merel: (lacht) Dat zeggen mijn leerlingen ook altijd. "Zij begon."
 (웃으며) 우리 반 애들도 늘 그렇게 말해. "쟤가 먼저 시작했어요."
 — Scène 4: De parkeerplaats van de fabriek, de volgende ochtend (다음 날 아침, 공장 주차장) —
 Gerrit: Goeiemorgen. (kijkt van Femke naar Thijs, die zonder te groeten naar binnen loopt) Oei. Wat is er gebeurd?
-좋은 아침. (인사도 없이 들어가는 테이스와 펨커를 번갈아 보며) 이런. 무슨 일 있었어요?
+좋은 아침이에요. (펨커와, 인사도 없이 들어가는 테이스를 번갈아 보며) 이런. 무슨 일 있었어요?
 Femke: Een meningsverschil.
 의견 차이요.
 Gerrit: Een meningsverschil waarbij je niet meer goedemorgen zegt. Dat is meer dan een meningsverschil.
@@ -237,7 +237,7 @@ Thijs: (lacht kort) Dat is waar.
 (짧게 웃으며) 그건 맞아요.
 Priya: Spelregel drie: niemand gaat weg zonder afspraak. Wat is de afspraak?
 규칙 셋, 합의 없이 아무도 자리를 뜨지 않는다. 합의는 뭐예요?
-Thijs: Ik praat deze week met de BOM en met Invest-NL. Femke praat met Sander, eerlijk, over waarom we twijfelen. Over twee weken leggen we twee opties naast elkaar aan de raad en de familie.
+Thijs: Ik praat deze week met de BOM en met Invest-NL. Femke praat met Sander, eerlijk, over waarom we twijfelen. Over twee weken leggen we de raad en de familie twee opties naast elkaar voor.
 이번 주에 제가 BOM과 Invest-NL을 만나 볼게요. 펨커는 산더르한테 우리가 왜 망설이는지 솔직하게 이야기하고요. 2주 뒤에 감독이사회와 가족 앞에 두 선택지를 나란히 내놓죠.
 Femke: En als de familie toch voor Peelland kiest?
 그래도 가족이 펠란트를 선택하면요?
@@ -254,7 +254,7 @@ Priya: (veegt het bord schoon) Ik ga Bas vertellen dat er geen scheiding komt.
 
 ## 주요 단어
 het meningsverschil | 헷 메이닝스버르스힐 | 의견 차이
-de private-equityfonds | 더 프라이빗에퀴티폰츠 | 사모펀드
+het private-equityfonds | 헷 프라이빗에퀴티폰츠 | 사모펀드
 het belang (in een bedrijf) | 헷 벌랑 | 지분
 de zetel | 더 제이털 | (이사회) 자리, 의석
 het instemmingsrecht | 헷 인스테밍스레흐트 | 동의권
@@ -264,7 +264,7 @@ uitkleden → heeft uitgekleed | 아위트클레이던 → 헤이프트 아위�
 inhalen → heeft ingehaald | 인할런 → 헤이프트 인허할트 | 따라잡다, 추월하다
 de hoogste bieder | 더 호흐스터 비더르 | 최고가 입찰자
 de ontwikkelingsmaatschappij | 더 온트비컬링스마츠하페이 | 개발투자회사
-speculeren → heeft gespeculeerd | 스페퀼레런 → 헤이프트 헤스페퀼레이르트 | 추측하다
+speculeren → heeft gespeculeerd | 스페퀼레런 → 헤이프트 허스페퀼레이르트 | 추측하다
 het oordeel | 헷 오르델 | 판단
 principieel | 프린시피엘 | 원칙적으로
 lauw | 라우 | 미지근한

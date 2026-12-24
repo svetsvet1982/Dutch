@@ -50,7 +50,7 @@ Femke: Nee, andersom. Ik begin met de conclusie. Dat heet het piramideprincipe.
 아니요, 반대로요. 결론부터 시작해요. 그걸 피라미드 원칙이라고 해요.
 Thijs: Waarom niet eerst de cijfers? Dan snapt hij waarom.
 왜 숫자부터가 아니에요? 그러면 이유를 이해할 텐데요.
-Femke: Omdat een directeur na drie minuten wil weten waar het heen gaat. Anders luistert hij niet meer.
+Femke: Omdat een directeur binnen drie minuten wil weten waar het heen gaat. Anders luistert hij niet meer.
 사장은 3분 안에 이야기가 어디로 가는지 알고 싶어 하니까요. 아니면 더 이상 듣지 않아요.
 Priya: Dus eerst de boodschap, dan de argumenten.
 그러니까 먼저 메시지, 그다음 근거요.
@@ -105,7 +105,7 @@ Priya: Daarom hebben we het per hub uitgesplitst.
 그래서 허브별로 나눠 봤어요.
 Sander: Heldere analyse. Jonge dame, hoe zeker ben je van die cijfers?
 명쾌한 분석이네요. 젊은 분, 그 숫자 얼마나 확실해요?
-Priya: Ze komen uit jullie eigen systeem. Ik heb ze gecontroleerd met Yara.
+Priya: Ze komen uit jullie eigen systeem. Ik heb ze samen met Yara gecontroleerd.
 여러분 자체 시스템에서 나온 숫자예요. 야라와 함께 검증했어요.
 Yara: Dat klopt. Ik heb ze gisteren nog nagekeken.
 맞아요. 어제도 제가 다시 확인했어요.
@@ -115,13 +115,13 @@ Thijs: De gemeente staat geen nieuwe hubs in de binnenstad toe en controleert de
 시는 도심에 새 허브를 허용하지 않고 기존 허브도 더 엄격하게 단속합니다. 빨간 허브 여섯 곳 중 세 곳이 바로 규제가 가장 엄한 곳에 있어요.
 Ruben: Dus de stad werkt tegen ons.
 그러니까 시가 우리를 방해하는 거네요.
-Thijs: De stad beschermt haar bewoners. Dat is haar taak. Wij moeten ermee rekenen.
+Thijs: De stad beschermt haar bewoners. Dat is haar taak. Wij moeten daar rekening mee houden.
 시는 주민을 보호하는 거죠. 그게 시의 일이에요. 우리는 그걸 감안해야 해요.
 Femke: En het derde argument is goed nieuws. Met negen hubs kunnen jullie binnen vijftien maanden break-even draaien.
 그리고 세 번째 근거는 좋은 소식이에요. 허브 아홉 곳이면 15개월 안에 손익분기에 도달할 수 있어요.
 Sander: Vijftien maanden. En jullie kas is over negen maanden leeg.
-15개월이라. 그런데 금고는 9개월 뒤에 바닥나잖아요.
-Thijs: Met negen hubs daalt het verlies per maand met bijna zestig procent. Dan reikt het geld tot ruim achttien maanden.
+15개월이라. 그런데 자금은 9개월 뒤에 바닥나잖아요.
+Thijs: Met negen hubs daalt het verlies per maand met bijna zestig procent. Dan is het geld pas over ruim achttien maanden op.
 허브가 아홉 곳이면 월 손실이 거의 60% 줄어요. 그러면 돈이 18개월 넘게 버텨요.
 Sander: Dat heb je goed doorgerekend?
 그거 제대로 계산한 거예요?
@@ -171,7 +171,7 @@ Femke: Afgesproken. Alles wat we vandaag bespreken, blijft in deze kamer tot het
 약속해요. 오늘 논의한 건 계획이 완성될 때까지 이 방 밖으로 나가지 않아요.
 Ruben: En de klanten in de gebieden die we niet meer bedienen?
 그럼 더 이상 배달하지 않는 지역의 고객들은요?
-Femke: Die zijn klein in aantal. We hebben het uitgerekend: je verliest vier procent van je omzet en een miljoen aan kosten.
+Femke: Dat zijn er niet veel. We hebben het uitgerekend: je verliest vier procent van je omzet en bespaart een miljoen aan kosten.
 수가 적어요. 계산해 봤어요. 매출의 4%를 잃고 비용 100만 유로를 아끼는 거예요.
 Thijs: Vier procent omzet weg, zestig procent verlies weg. Dat is een goede ruil.
 매출 4% 감소, 손실 60% 감소. 좋은 거래죠.
@@ -183,8 +183,8 @@ Sander: Ik steun dit advies. Ik wil wel binnen twee weken een uitgewerkt plan.
 저는 이 조언을 지지해요. 다만 2주 안에 구체화된 계획을 원해요.
 Femke: Dat krijgt u. Ruben, wat heb jij nodig om ja te zeggen?
 그렇게 하겠습니다. 뤼번, 동의하려면 뭐가 필요해요?
-Ruben: Eén nacht slapen. En morgen wil ik met mijn team praten voordat ik besluit.
-하룻밤 자는 거요. 그리고 결정하기 전에 내일 팀과 이야기하고 싶어요.
+Ruben: Ik wil er een nachtje over slapen. En morgen wil ik met mijn team praten voordat ik besluit.
+하룻밤 자면서 생각해 보고 싶어요. 그리고 결정하기 전에 내일 팀과 이야기하고 싶어요.
 Femke: Heel verstandig. Wij zijn er morgen om te helpen.
 아주 현명해요. 저희가 내일 도와드릴게요.
 — Scène 3: In de Noord/Zuidlijn naar kantoor (회사로 가는 노르트–주이트선 지하철) —
@@ -198,7 +198,7 @@ Femke: Dat zag niemand. Je was helder en rustig. En die vraag van Sander pareerd
 아무도 못 봤어요. 명확하고 차분했어요. 그리고 산더르의 질문을 완벽하게 받아넘겼죠.
 Priya: Ik had geluk dat Yara de cijfers had nagekeken.
 야라가 숫자를 확인해 줘서 운이 좋았어요.
-Femke: Dat is geen geluk. Dat is goed werk. Je hebt haar vooraf betrokken. Onthoud dat.
+Femke: Dat is geen geluk. Dat is goed werk. Je hebt haar er vooraf bij betrokken. Onthoud dat.
 그건 운이 아니에요. 일을 잘한 거예요. 미리 야라를 참여시켰잖아요. 그걸 기억해요.
 Thijs: En ik? Was ik te direct over de gemeente?
 그럼 저는요? 시에 대해 너무 직설적이었어요?
@@ -207,8 +207,8 @@ Femke: Nee. "De stad beschermt haar bewoners" was precies goed. Feitelijk, zonde
 Thijs: Bij de bank had ik gezegd: "Uw businessmodel deugt niet."
 은행이었으면 "귀사의 비즈니스 모델은 엉터리입니다"라고 했을 거예요.
 Femke: (lacht) Schrijf dat maar in je boekje. Bij "nooit tegen een klant zeggen".
-(웃으며) 그거 수첩에 적어 둬요. "고객에게 절대 하면 안 되는 말"에요.
-Thijs: Al gedaan. Het is mijn derde zin al.
+(웃으며) 그거 수첩에 적어 둬요. "고객에게 절대 하면 안 되는 말" 칸에요.
+Thijs: Al gedaan. Het is al mijn derde zin.
 벌써 적었어요. 벌써 세 번째 문장이에요.
 Priya: Wat stond er in de eerste twee?
 첫 두 문장은 뭐였어요?
@@ -228,7 +228,7 @@ Femke: Precies. Niet "Fietsmand krimpt", maar "Fietsmand kiest voor kwaliteit".
 맞아요. "Fietsmand가 축소한다"가 아니라 "Fietsmand가 품질을 선택한다".
 Thijs: Is dat niet een beetje… marketingpraat?
 그거 좀… 마케팅 말장난 아니에요?
-Femke: Alleen als het niet waar is. Met negen goede hubs bezorgen ze sneller en zijn de bezorgers minder vaak werkloos aan het wachten. Dat is gewoon waar.
+Femke: Alleen als het niet waar is. Met negen goede hubs bezorgen ze sneller en staan de bezorgers minder vaak niets te doen. Dat is gewoon waar.
 사실이 아닐 때만 그렇죠. 좋은 허브 아홉 곳이면 배달이 더 빨라지고 배달원들이 할 일 없이 기다리는 일도 줄어요. 그건 그냥 사실이에요.
 Thijs: Oké, daar zit wat in.
 알겠어요, 일리가 있네요.
@@ -236,9 +236,9 @@ Priya: Ik maak vanavond een kaart met de bezorgtijden per wijk. Dan kunnen we he
 오늘 밤에 동네별 배달 시간 지도를 만들게요. 그러면 보여 줄 수 있어요.
 Femke: Niet vanavond. Vanavond ga je naar huis. Morgen om acht uur, oké?
 오늘 밤은 안 돼요. 오늘 밤엔 집에 가요. 내일 아침 8시, 알았죠?
-Priya: Oké. Maar mijn hoofd stopt toch niet.
+Priya: Oké. Maar mijn hoofd staat toch niet stil.
 알겠어요. 그래도 머리는 안 멈출 거예요.
-Thijs: Welkom bij consultancy.
+Thijs: Welkom in de consultancy.
 컨설팅 세계에 온 걸 환영해요.
 Femke: (glimlacht) Volgende halte: Station Zuid. Vanavond trakteer ik op bitterballen. Jullie hebben het verdiend.
 (미소 지으며) 다음 역은 남역이에요. 오늘 저녁 비터발런은 제가 살게요. 두 분 다 자격 있어요.
@@ -274,12 +274,12 @@ de ruil | 더 라윌 | 교환, 거래
 **Wat stel je voor? / Wat stelt u voor?:** "무엇을 제안하세요?" voorstellen(제안하다, 분리동사). 명사 het voorstel.
 **Hoe staan we ervoor?:** "상황이 어때요? 진행이 어디까지 됐어요?" 프로젝트 점검의 관용구.
 **recht voor zijn raap:** "직설적으로, 돌려 말하지 않고." 네덜란드식 직설 화법을 가리키는 관용구.
-**Stel dat…:** "~라고 가정해 봐요." Stel dat ik ja zeg. (제가 동의한다고 치죠) 뒤 문장은 평서문 어순(주어+동사)을 유지합니다.
+**Stel dat…:** "~라고 가정해 봐요." Stel dat ik ja zeg. (제가 동의한다고 치죠) dat 뒤는 종속절이므로 동사가 끝으로 갑니다. 쉼표를 쓰면 평서문 어순도 가능: Stel, ik zeg ja.
 **Het gaat (hem) om…:** "(그에게) 중요한 건 ~이다." Het gaat hem niet alleen om geld.
 **twee derde / zestig procent / met … dalen:** 분수·백분율 표현. Het verlies daalt met zestig procent.(손실이 60% 줄어든다) met = 변화 폭.
 **er zit wat in:** "일리가 있어요." 상대 의견을 일부 인정할 때.
 **Graag zelfs:** "오히려 좋죠, 기꺼이요." 요청에 강한 긍정.
-**betrekken bij:** "~에 참여시키다." Je hebt Yara vooraf betrokken. (betrokken = 과거분사)
+**betrekken bij:** "~에 참여시키다." Je hebt Yara er vooraf bij betrokken. (betrokken = 과거분사)
 
 ## 컨설팅 스킬 노트
 **피라미드 원칙:** 맨 위에 결론 한 문장 → 그 아래 근거 세 개 → 각 근거 아래 데이터. 경영진은 3분 안에 결론을 알고 싶어 합니다.

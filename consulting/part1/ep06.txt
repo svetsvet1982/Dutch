@@ -22,8 +22,8 @@ Cor: Precies. Het is een spel van zenuwen. Ik doe dit al vijfenveertig jaar.
 맞아요. 신경전이에요. 저는 이걸 45년째 하고 있어요.
 Femke: Wat ziet u daar op het scherm?
 저기 화면에 보이는 건 뭐예요?
-Cor: Rozen uit Kenia. Die komen vannacht met het vliegtuig binnen. Vandaag verkocht, morgen in een vaas in Berlijn of Parijs.
-케냐산 장미요. 오늘 밤 비행기로 들어와요. 오늘 팔리면 내일은 베를린이나 파리의 꽃병에 있죠.
+Cor: Rozen uit Kenia. Die zijn vannacht met het vliegtuig binnengekomen. Vandaag verkocht, morgen in een vaas in Berlijn of Parijs.
+케냐산 장미요. 밤사이 비행기로 들어왔어요. 오늘 팔리면 내일은 베를린이나 파리의 꽃병에 있죠.
 Thijs: Uit Kenia? Ik dacht dat de meeste rozen hier in Nederland groeien.
 케냐요? 장미는 대부분 여기 네덜란드에서 자라는 줄 알았어요.
 Cor: Vroeger wel. Nu komt een groot deel uit Kenia en Ethiopië. Daar schijnt de zon gratis. Hier betaal je je blauw aan gas en licht.
@@ -85,7 +85,7 @@ Dirk: Esmée wil alles verkopen of naar Afrika verplaatsen. En Joost wil een app
 에스메이는 다 팔거나 아프리카로 옮기고 싶어 해요. 요스트는 앱을 원하고요. 그 얘기는 하고 싶지 않아요.
 Femke: Dat begrijp ik. Mag ik één ding vragen? Wat is voor u echt belangrijk, los van wie de baas wordt?
 이해해요. 하나만 여쭤봐도 될까요? 누가 대표가 되든 상관없이, 디르크 씨에게 정말 중요한 건 뭐예요?
-Dirk: (denkt na) Dat de mensen hier hun baan houden. Sommige werken hier al dertig jaar. En dat we met de kwekers blijven werken die we kennen.
+Dirk: (denkt na) Dat de mensen hier hun baan houden. Sommigen werken hier al dertig jaar. En dat we met de kwekers blijven werken die we kennen.
 (생각하며) 여기 사람들이 일자리를 지키는 거요. 30년째 일하는 사람도 있어요. 그리고 우리가 아는 재배농가들과 계속 일하는 거요.
 Femke: Dank u. Dat is heel helder.
 감사합니다. 아주 분명하네요.
@@ -101,7 +101,7 @@ Esmée: Vorig jaar bijna een miljoen. De handel maakt winst, maar de kwekerij ee
 작년엔 거의 100만 유로요. 거래 쪽은 이익을 내는데 농장이 그걸 다 먹어 치워요.
 Femke: En wat stelt u voor?
 그럼 무엇을 제안하세요?
-Esmée: De kwekerij hier afbouwen en investeren in een kwekerij in Kenia, samen met een lokale partner. Daar zijn de kosten lager en de rozen groeien het hele jaar.
+Esmée: De kwekerij hier afbouwen en investeren in een kwekerij in Kenia, samen met een lokale partner. Daar zijn de kosten lager en groeien de rozen het hele jaar door.
 여기 농장은 단계적으로 줄이고, 현지 파트너와 함께 케냐 농장에 투자하는 거요. 거긴 비용이 낮고 장미가 1년 내내 자라요.
 Femke: Wat betekent dat voor de mensen in het Westland?
 베스틀란트 사람들에게는 어떤 의미예요?
@@ -140,8 +140,8 @@ Marek: Pas op, de vloer is nat. Hier is het vier graden.
 조심하세요, 바닥이 젖었어요. 여기는 4도예요.
 Thijs: Brr. Werkt u hier de hele dag?
 으. 여기서 하루 종일 일하세요?
-Marek: Acht uur, soms tien. In mei, voor Moederdag, twaalf uur. Dan is het hier gekkenhuis.
-8시간, 가끔 10시간이요. 5월 어머니날 전엔 12시간이요. 그땐 여기가 정신병원이에요.
+Marek: Acht uur, soms tien. In mei, voor Moederdag, twaalf uur. Dan is het hier een gekkenhuis.
+8시간, 가끔 10시간이요. 5월 어머니날 전엔 12시간이요. 그땐 여기가 완전 난리예요.
 Femke: Hoe lang werkt u al bij Van Leeuwen?
 Van Leeuwen에서 일한 지 얼마나 됐어요?
 Marek: Negen jaar. Eerst via een uitzendbureau, nu met een vast contract. Dat heeft Dirk geregeld.
@@ -153,7 +153,7 @@ Marek: Klopt. Mijn neef werkt bij een ander bedrijf. Hij woont met acht mannen i
 Priya: Omdat de woning van het uitzendbureau is?
 숙소가 파견업체 소유라서요?
 Marek: Ja. Werk en huis in één hand. Dat is gevaarlijk.
-네. 일과 집이 한 손에 있어요. 그건 위험해요.
+네. 일과 집이 한 사람 손에 쥐여 있는 거죠. 그건 위험해요.
 Femke: En hoe is het hier?
 여기는 어때요?
 Marek: Hier is het goed. Dirk kent iedereen bij naam. Ook mijn kinderen. Maar iedereen praat over de kwekerij. Gaat die dicht?
@@ -163,7 +163,7 @@ Femke: Dat is nog niet besloten. Daarom praten we met iedereen. Ook met u.
 Marek: Dat is netjes. Vroeger vroeg niemand ons iets.
 그거 좋네요. 예전엔 아무도 우리한테 묻지 않았어요.
 Dirk: (komt binnen) Marek, de vrachtwagen naar München staat klaar. Ah, jullie zijn hier.
-(들어오며) 마렉, 뮌헨행 트럭 준비됐어. 아, 여기들 계셨네요.
+(들어오며) 마렉, 뮌헨행 트럭 준비됐어. 아, 다들 여기 계셨네요.
 Femke: Marek vertelde net dat u iedereen bij naam kent. Dat zegt veel over u, meneer Van Leeuwen.
 마렉 씨가 방금 디르크 씨가 모두의 이름을 안다고 하더군요. 디르크 씨가 어떤 분인지 잘 보여 주네요.
 Dirk: (een beetje verlegen) Ja, nou ja. Zo hoort het gewoon.
@@ -208,9 +208,9 @@ Femke: Daar komen we op terug. Thijs gaat eerst precies uitrekenen wat de kweker
 Cor: Je bent een rare consultant, weet je dat? Ik verwachtte een PowerPoint en een factuur.
 특이한 컨설턴트네요, 알아요? 저는 파워포인트랑 청구서를 예상했는데.
 Femke: (glimlacht) Die komen ook. Maar eerst de keukentafel.
-(미소 지으며) 그것도 가요. 하지만 먼저 부엌 식탁이요.
+(미소 지으며) 그것도 드릴 거예요. 하지만 먼저 부엌 식탁이요.
 — Scène 5: In de auto terug naar Amsterdam (암스테르담으로 돌아가는 차 안) —
-Thijs: Wat een familie. Ik voelde me bij de familieverjaardag van mijn tante in Schiedam.
+Thijs: Wat een familie. Ik voelde me alsof ik op de verjaardag van mijn tante in Schiedam was.
 대단한 가족이네요. 스히담에 사는 이모 생일 모임에 간 기분이었어요.
 Priya: Mag ik iets opmerken? Ze zeiden alle drie eerst wat ze wílden. Pas na Femkes vraag zeiden ze waarom.
 제가 하나 말해도 될까요? 세 사람 모두 처음엔 자기가 원하는 걸 말했어요. 펨커의 질문 다음에야 왜 그런지를 말했고요.
@@ -224,7 +224,7 @@ Priya: En over belangen kun je onderhandelen, over standpunten niet.
 그리고 이해관계는 협상할 수 있지만, 입장은 협상할 수 없죠.
 Femke: Bijna. Standpunten botsen. Belangen passen vaak verrassend goed bij elkaar.
 거의 맞아요. 입장은 충돌해요. 이해관계는 의외로 잘 맞아떨어질 때가 많고요.
-Thijs: Dirk wil banen behouden, Esmée wil gezonde cijfers, Joost wil ruimte. Dat hoeft elkaar niet uit te sluiten.
+Thijs: Dirk wil banen behouden, Esmée wil gezonde cijfers, Joost wil ruimte. Die hoeven elkaar niet uit te sluiten.
 디르크는 일자리 유지, 에스메이는 건강한 숫자, 요스트는 여지. 그게 서로 배타적일 필요는 없네요.
 Femke: Precies. Misschien moet Joost geen directeur worden, maar wel eigenaar van de online tak.
 맞아요. 어쩌면 요스트는 대표가 아니라 온라인 사업부의 책임자가 돼야 할지도 몰라요.
@@ -279,7 +279,7 @@ het familiestatuut | 헷 파밀리스타튀트 | 가족 헌장
 **zich blauw betalen aan:** "~에 돈을 엄청 쓰다." 구어 관용구.
 **pas:** "(~하고 나서)야 비로소." Pas na Femkes vraag zeiden ze waarom. / Het is pas twee uur.(겨우 2시)
 **los van:** "~와 별개로, ~을 떠나서." los van wie de baas wordt.
-**elkaar niet uitsluiten:** "서로 배타적이지 않다." Dat hoeft elkaar niet uit te sluiten.
+**elkaar niet uitsluiten:** "서로 배타적이지 않다." Die hoeven elkaar niet uit te sluiten.
 **Daar komen we op terug:** "그 문제는 다시 다루겠습니다." 지금 답하기 이른 질문을 미룰 때.
 **des te beter:** "그럼 더 좋죠." hoe ouder, des te beter(오래될수록 더 좋다).
 

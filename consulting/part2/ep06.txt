@@ -18,7 +18,7 @@ Marieke: Precies. En iedereen in de regio vist in dezelfde vijver. De grote chip
 맞아요. 그리고 지역 전체가 같은 연못에서 낚시를 해요. 큰 반도체 장비 회사, 다른 협력업체들, 보른의 자동차 공장까지요.
 Femke: Wat doen jullie nu om mensen te vinden?
 지금은 사람을 찾으려고 뭘 해요?
-Marieke: Vacatures op de website en bij vacaturesites. Een recruitmentbureau. Een bonus van duizend euro als een medewerker iemand aanbrengt.
+Marieke: Vacatures op de website en op vacaturesites. Een recruitmentbureau. Een bonus van duizend euro als een medewerker iemand aanbrengt.
 웹사이트랑 구인 사이트에 공고 올리기. 채용 대행사. 직원이 누굴 소개하면 천 유로 보너스.
 Femke: En wat werkt?
 그중에 뭐가 효과가 있어요?
@@ -68,12 +68,12 @@ Femke: Mag ik met een paar studenten praten?
 Docent Klaassen: Natuurlijk. Jongens, meiden, even komen!
 물론이죠. 얘들아, 잠깐 이리 와!
 Student Noah: Bent u van Verhoef? Mijn opa werkte daar. Hij zei dat het een goed bedrijf was. Maar streng.
-Verhoef에서 오셨어요? 우리 할아버지가 거기서 일했어요. 좋은 회사였대요. 근데 엄했대요.
+Verhoef에서 오셨어요? 저희 할아버지가 거기서 일했어요. 좋은 회사였대요. 근데 엄했대요.
 Femke: Dat klopt waarschijnlijk nog steeds. Wat willen jullie later doen?
 아마 지금도 그럴 거예요. 다들 나중에 뭐 하고 싶어요?
 Student Noah: Iets met robots. Maar dan bij een groot bedrijf. Die hebben betere stages en een leasebakje.
 로봇 관련된 거요. 근데 큰 회사에서요. 거긴 실습도 더 좋고 회사 차도 줘요.
-Student Yasmina: Ik wil eigenlijk ontwerpen. Maar iedereen zegt dat ik dan naar de hbo moet. En dat kost geld.
+Student Yasmina: Ik wil eigenlijk ontwerpen. Maar iedereen zegt dat ik dan naar het hbo moet. En dat kost geld.
 저는 사실 설계를 하고 싶어요. 근데 다들 그러려면 고등직업대학에 가야 한대요. 그건 돈이 들고요.
 Femke: Wat als je kon werken en tegelijk leren? Vier dagen werken, één dag naar school. Met salaris.
 일하면서 동시에 배울 수 있다면요? 나흘은 일하고 하루는 학교에 가는 거예요. 월급 받으면서요.
@@ -85,7 +85,7 @@ Student Noah: En wie is dan die leermeester?
 그럼 그 지도 선배는 누군데요?
 Gerrit: (die tot nu toe stil was) Ik. Of iemand zoals ik. Ik heb veertig jaar aan een draaibank gestaan.
 (지금까지 조용하던) 나요. 아니면 나 같은 사람. 나는 40년을 선반 앞에 서 있었어요.
-Student Noah: (kijkt naar zijn handen) Uw duim is half weg.
+Student Noah: (kijkt naar zijn handen) Uw duim is voor de helft weg.
 (그의 손을 보며) 엄지가 반쯤 없네요.
 Gerrit: Een les uit 1987. Die krijg je er gratis bij. Daarna gebeurt het je nooit meer.
 1987년의 교훈이지. 덤으로 배우게 될 거야. 그다음엔 다시는 안 다쳐.
@@ -108,7 +108,7 @@ Arjun: Omdat ik in Nederland wil wonen. Niet twee jaar, maar lang. Met mijn vrou
 네덜란드에서 살고 싶어서요. 2년이 아니라 오래요. 아내와 딸이랑요.
 Gerrit: Wat heb je gedaan in India?
 인도에선 뭘 했어요?
-Arjun: Ik werk acht jaar bij een fabrikant van precisieonderdelen in Pune. Voor de lucht- en ruimtevaart. Ik ben ingenieur, maar ik sta ook graag aan de machine.
+Arjun: Ik werk al acht jaar bij een fabrikant van precisieonderdelen in Pune. Voor de lucht- en ruimtevaart. Ik ben ingenieur, maar ik sta ook graag aan de machine.
 푸네의 정밀 부품 제조사에서 8년째 일하고 있어요. 항공우주용이요. 엔지니어지만 기계 앞에 서는 것도 좋아해요.
 Gerrit: (leunt naar voren) Welke materialen?
 (몸을 앞으로 숙이며) 어떤 소재요?
@@ -118,7 +118,7 @@ Gerrit: (kijkt Femke aan en knikt langzaam)
 (펨커를 보며 천천히 고개를 끄덕인다)
 Femke: Wat is voor jou belangrijk bij een nieuwe werkgever?
 새 직장에서 아르준에게 중요한 건 뭐예요?
-Arjun: Dat ik kan leren. En dat mijn familie zich welkom voelt. Ik heb gelezen over de huizen in Eindhoven. Het is moeilijk, toch?
+Arjun: Dat ik kan leren. En dat mijn familie zich welkom voelt. Ik heb gelezen over de woningmarkt in Eindhoven. Het is moeilijk, toch?
 배울 수 있는 거요. 그리고 가족이 환영받는다고 느끼는 거요. 에인트호번 집 문제에 대해 읽었어요. 어렵죠?
 Femke: Het is moeilijk. Ik ga je niet voorliegen. Maar we werken aan een oplossing.
 어려워요. 거짓말하지 않을게요. 하지만 해결책을 찾고 있어요.
@@ -127,7 +127,7 @@ Arjun: En de belastingregeling? Ik las dat die minder wordt.
 Thijs: Klopt. Er is nog steeds een voordeel, maar minder dan vroeger. Ik kan je precies uitrekenen wat je netto overhoudt. Dan weet je waar je aan toe bent.
 맞아요. 여전히 혜택은 있지만 예전보다 적어요. 실수령액이 정확히 얼마인지 계산해 줄게요. 그럼 어떤 상황인지 알 수 있을 거예요.
 Arjun: Dank u. Dat waardeer ik. Veel bedrijven zeggen alleen "het is prima" en dan blijkt het anders.
-감사해요. 고맙네요. 많은 회사가 그냥 "괜찮아요"라고 하고 나중에 다른 걸로 밝혀지거든요.
+감사해요. 정말 고마운 일이에요. 많은 회사가 그냥 "괜찮아요"라고만 하고 나중에 보면 아니거든요.
 Femke: Wij zeggen liever eerlijk hoe het is. Ook als het tegenvalt.
 우리는 실망스럽더라도 있는 그대로 말하는 걸 선호해요.
 Arjun: Mag ik een vraag stellen? Is er een school voor mijn dochter? Ze is zes.
@@ -143,7 +143,7 @@ Arjun: (in het Nederlands) Als ik een huis heb, meneer. Morgen.
 Gerrit: (lacht hardop) Die jongen heeft humor. Die wil ik.
 (크게 웃으며) 이 친구 유머가 있네. 이 사람으로 할래요.
 — Scène 4: Bij de woningcorporatie (주택조합 사무실) —
-Directeur woningcorporatie: Ik begrijp uw probleem. Maar wij hebben een wachtlijst van negen jaar voor een sociale huurwoning. Ik kan uw medewerkers niet voorrang geven.
+Directeur woningcorporatie: Ik begrijp uw probleem. Maar wij hebben een wachtlijst van negen jaar voor een sociale huurwoning. Ik kan uw medewerkers geen voorrang geven.
 문제는 이해해요. 하지만 사회 임대주택 대기 기간이 9년이에요. 귀사 직원들에게 우선권을 드릴 순 없어요.
 Femke: Dat vragen we ook niet. Dat zou oneerlijk zijn tegenover de mensen op de lijst.
 그걸 요청하는 게 아니에요. 대기 명단에 있는 분들께 불공정한 일이니까요.
@@ -198,14 +198,14 @@ Moeder van Yasmina: En als ze later toch wil studeren?
 그래도 나중에 공부를 하고 싶어 하면요?
 Femke: Dan betalen wij mee. Onze beste ontwerper begon hier ooit als leerling aan een freesmachine. Hij heeft zijn ingenieursdiploma in de avonduren gehaald.
 그럼 저희가 함께 부담해요. 우리 최고의 설계자도 여기서 밀링 기계 견습생으로 시작했어요. 야간에 공부해서 엔지니어 학위를 땄죠.
-Moeder van Yasmina: (tegen Femke) En zijn er ook andere vrouwen hier?
-(펨커에게) 여기 다른 여자들도 있어요?
-Femke: Nog te weinig. Twaalf procent in de productie. Daar willen we iets aan doen. Priya, onze directeur IT, is er een van. En ikzelf.
+Moeder van Yasmina: (tegen Femke) En werken hier ook andere vrouwen?
+(펨커에게) 여기 다른 여자분들도 일해요?
+Femke: Nog te weinig. Twaalf procent in de productie. Daar willen we iets aan doen. Priya, onze directeur IT, is er één van. En ikzelf.
 아직 너무 적어요. 생산직의 12%예요. 그걸 바꾸고 싶어요. IT 이사 프리야도 그중 하나고요. 저도요.
 Priya: Ik was de eerste vrouw in mijn studiejaar in Delft die voor techniek koos zonder dat iemand het haar aanraadde. Je hoeft niet te wachten tot iemand het je aanraadt.
 저는 델프트에서 우리 학년 중에 아무도 권하지 않았는데 기술을 택한 첫 여학생이었어요. 누가 권해 줄 때까지 기다릴 필요 없어요.
 Moeder van Yasmina: (na een stilte) Goed. Ze mag het proberen. Eén jaar.
-(잠시 침묵 후) 좋아요. 해 봐도 돼. 1년만이야.
+(잠시 침묵 후) 좋아요. 해 봐도 돼요. 1년만요.
 Yasmina: (grijnst) Eén jaar. Dan zie je het wel.
 (씩 웃으며) 1년이요. 그럼 알게 될 거예요.
 Vader van Noah: En de opa van Noah heeft hier gewerkt. Bestaat zijn oude draaibank nog?
@@ -223,7 +223,7 @@ Femke: Welkom, Eddy. Waarom wilde je overstappen?
 환영해요, 에디. 왜 직업을 바꾸고 싶었어요?
 Eddy: Mijn rug. En ik zag elke dag door het raam hoe jullie machines draaiden. Ik vroeg me af hoe dat werkte. Marco zei: "Vraag het gewoon."
 허리 때문에요. 그리고 매일 창문 너머로 여기 기계가 돌아가는 걸 봤어요. 어떻게 돌아가는지 궁금했죠. 마르코가 "그냥 물어봐"라고 했어요.
-Gerrit: En nu sta je drie weken naast mij aan de draaibank.
+Gerrit: En nu sta je al drie weken naast mij aan de draaibank.
 그리고 지금 3주째 내 옆에서 선반 앞에 서 있지.
 Eddy: En hij is strenger dan mijn vroegere planner. Maar hij legt alles uit.
 그리고 예전 배차 담당자보다 엄해요. 하지만 다 설명해 줘요.
@@ -237,9 +237,9 @@ Marieke: Precisiewerk met je handen, de hele dag op je benen, en klanten die nie
 하루 종일 서서 손으로 하는 정밀 작업, 그리고 1밀리미터만 어긋나도 불만인 고객들. 완벽한 사람이에요.
 Femke: (lacht) Daar had ik nooit aan gedacht.
 (웃으며) 그건 생각도 못 했네요.
-Priya: En Arjun begint in april. We hebben een appartement boven een winkel in het centrum gevonden. De eigenaar was blij dat er eindelijk iemand woonde.
-그리고 아르준은 4월에 시작해요. 도심 상가 위에서 아파트를 찾았어요. 건물주가 드디어 누가 산다고 기뻐했어요.
-Femke: Hoeveel vacatures nog, Marieke?
+Priya: En Arjun begint in april. We hebben een appartement boven een winkel in het centrum gevonden. De eigenaar was blij dat er eindelijk iemand komt wonen.
+그리고 아르준은 4월에 시작해요. 도심 상가 위층에 아파트를 구했어요. 건물주가 드디어 누가 들어와 산다고 기뻐했어요.
+Femke: Hoeveel vacatures zijn er nog, Marieke?
 마리커, 공석은 몇 개 남았어요?
 Marieke: Eenendertig. Nog veel. Maar voor het eerst in jaren daalt het getal. En er zijn twaalf aanmeldingen voor de leerwerkplekken.
 31개요. 아직 많아요. 하지만 몇 년 만에 처음으로 숫자가 줄고 있어요. 그리고 실습 일자리에 지원자가 12명이에요.
@@ -247,7 +247,7 @@ Gerrit: Twaalf. Daar zitten Noah en Yasmina bij. Die van het ROC.
 12명이라. 그중에 노아랑 야스미나도 있어요. 직업학교의 그 아이들이요.
 Femke: Het is een kwestie van lange adem. Maar we zijn op weg.
 긴 호흡이 필요한 일이에요. 하지만 우린 가고 있어요.
-Eddy: Mag ik nog iets zeggen? Ik heb twintig jaar in een cabine gezeten. Hier zie ik aan het eind van de dag wat ik gemaakt heb. Dat is een raar goed gevoel.
+Eddy: Mag ik nog iets zeggen? Ik heb twintig jaar in een cabine gezeten. Hier zie ik aan het eind van de dag wat ik gemaakt heb. Dat is een raar, maar goed gevoel.
 하나만 더 말해도 돼요? 20년을 운전석에 앉아 있었어요. 여기선 하루가 끝나면 내가 뭘 만들었는지 보여요. 이상하게 좋은 기분이에요.
 Gerrit: (klopt hem op de schouder) Dat heet vakmanschap, jongen. Welkom.
 (그의 어깨를 두드리며) 그게 장인 정신이라는 거야, 친구. 환영해.

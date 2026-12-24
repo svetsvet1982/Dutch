@@ -12,7 +12,7 @@ Priya: (slaperig) Wat zie je?
 (잠이 덜 깬 목소리로) 뭐가 보여요?
 Bas: Op alle schermen op kantoor staat dezelfde tekst. In het Engels. Iets met "your files are encrypted". En een rood doodshoofd.
 사무실 모니터 전부에 같은 글이 떠 있어요. 영어로요. "파일이 암호화됐다" 어쩌고. 그리고 빨간 해골이요.
-Priya: (ineens klaarwakker) Raak niets aan. Trek geen stekkers eruit. Zijn de machines in de hal nog aan?
+Priya: (ineens klaarwakker) Raak niets aan. Trek nergens de stekker uit. Zijn de machines in de hal nog aan?
 (갑자기 정신이 번쩍 들며) 아무것도 만지지 마요. 플러그도 뽑지 말고요. 작업장 기계들은 아직 켜져 있어요?
 Bas: Ja. Die draaien gewoon.
 네. 그냥 잘 돌아가요.
@@ -21,7 +21,7 @@ Priya: Goed. Die staan los van het internet. Dat hebben we in september geregeld
 Bas: Nee. Het scherm met de planning is ook rood.
 아니요. 계획 화면도 빨개요.
 Priya: Oké. Wat weet je nog van de opdrachten van vannacht?
-알았어요. 오늘 밤 작업 지시는 기억나는 대로 알아요?
+알았어요. 오늘 밤 작업 지시 중에 기억나는 거 있어요?
 Bas: Ik heb ze vanavond uitgeprint. Dat doe ik altijd. Ik vertrouw die computers niet.
 오늘 저녁에 출력해 뒀어요. 저는 항상 그래요. 컴퓨터를 안 믿거든요.
 Priya: Bas, je bent een held. Ga gewoon door met wat op papier staat. Ik ben er over twintig minuten.
@@ -34,7 +34,7 @@ Priya: (belt) Femke? Dit is geen oefening. We zijn gehackt. Ransomware. Ik ben o
 (전화하며) 펨커? 이건 훈련이 아니에요. 해킹당했어요. 랜섬웨어요. 지금 가는 중이에요.
 Femke: (wakker) Ik kom. Wie moet ik nog bellen?
 (깨어나며) 갈게요. 또 누구한테 전화해야 해요?
-Priya: Thijs, Gerrit en Ruud. En niemand anders, voordat we weten wat er is.
+Priya: Thijs, Gerrit en Ruud. En niemand anders, voordat we weten wat er aan de hand is.
 테이스, 헤릿, 뤼트요. 무슨 일인지 알기 전까진 다른 사람은 안 돼요.
 Femke: Begrepen. Twintig minuten.
 알았어요. 20분이요.
@@ -144,10 +144,10 @@ Lars: Op papier. (lacht kort) Daar zou mijn IT-afdeling van schrikken.
 Femke: Het werkt. Ik stuur je elke dag om vier uur een update.
 돼요. 매일 4시에 업데이트를 보낼게요.
 Lars: Dank je. Ik waardeer de openheid.
-고마워요. 솔직하게 말해 줘서 고마워요.
+고마워요. 솔직하게 말해 줘서 좋네요.
 Jeroen: (een uur later, aan de telefoon) Mevrouw Hoekstra? Jeroen Bos, van De Beurskoerier. We hebben elkaar ooit gesproken over Noordbank.
 (한 시간 뒤, 전화로) 훅스트라 씨? «De Beurskoerier»의 예룬 보스예요. 예전에 Noordbank 건으로 통화한 적 있죠.
-Femke: Ik herinner het me. Toen zei ik niets. Vandaag zeg ik wel iets.
+Femke: Dat herinner ik me. Toen zei ik niets. Vandaag zeg ik wel iets.
 기억나요. 그땐 아무 말도 안 했죠. 오늘은 말할게요.
 Jeroen: (verrast) Dat is nieuw. Ik hoorde dat Verhoef Precisie is aangevallen met ransomware.
 (놀라며) 새롭네요. Verhoef Precisie가 랜섬웨어 공격을 당했다고 들었어요.
@@ -180,7 +180,7 @@ Priya: Ze hebben een deel van de personeelsadministratie gekopieerd. Namen, adre
 인사 관리 자료 일부를 복사해 갔어요. 이름, 주소요. 직원 은행 정보는 없고, 고객 도면도 없어요. 그건 별도 서버에 있었으니까요.
 Femke: Dan moeten de medewerkers het vandaag horen. En de Autoriteit Persoonsgegevens.
 그럼 오늘 직원들에게 알려야 해요. 그리고 개인정보보호청에도요.
-Priya: De melding bij de AP heb ik al voorbereid. Hij kan vandaag de deur uit, binnen de termijn.
+Priya: De melding bij de AP heb ik al voorbereid. Die kan vandaag de deur uit, binnen de termijn.
 개인정보보호청 신고서는 이미 준비해 뒀어요. 기한 안에 오늘 보낼 수 있어요.
 Ruud: En er is nog iets. De daders hebben gisteren een nieuw bericht gestuurd. Als we niet betalen, zetten ze de gegevens online.
 그리고 하나 더 있어요. 범인들이 어제 새 메시지를 보냈어요. 돈을 안 내면 데이터를 온라인에 올리겠대요.
@@ -196,7 +196,7 @@ Priya: En de systemen? Vanaf morgen draait het planningssysteem weer. Schoon, ui
 그리고 시스템은요? 내일부터 생산 계획 시스템이 다시 돌아가요. 일요일 백업으로 깨끗하게요. 보안을 강화하고, 모두에게 2단계 로그인을 적용해서요.
 Gerrit: (zucht van opluchting) Godzijdank. Mijn handschrift is onleesbaar. De halve fabriek heeft gisteren een verkeerd onderdeel gemaakt omdat ze mijn zeven voor een één aanzagen.
 (안도의 한숨) 다행이다. 내 글씨는 못 알아보거든요. 어제 공장 절반이 내 7을 1로 보고 엉뚱한 부품을 만들었어요.
-Thijs: Een heel klein beetje van de halve fabriek.
+Thijs: Een heel klein deel van die halve fabriek.
 '공장 절반'의 아주 작은 일부죠.
 Gerrit: Het voelde als de halve fabriek.
 절반처럼 느껴졌다니까요.
@@ -230,7 +230,7 @@ Femke: Dat helpt. Meer dan je denkt.
 — Scène 7: Op de parkeerplaats, die avond (그날 저녁, 주차장) —
 Femke: Priya. Ga naar huis. Je hebt vier dagen niet geslapen.
 프리야. 집에 가요. 나흘째 못 잤잖아요.
-Priya: Drie en een half. Ik heb op dinsdag een uur op de bank in de kantine gelegen.
+Priya: Drie en een half. Ik heb dinsdag een uur op de bank in de kantine gelegen.
 사흘 반이에요. 화요일에 식당 소파에서 한 시간 누웠어요.
 Femke: Dat telt niet. (stil) Weet je wat je hebt gedaan?
 그건 안 쳐요. (조용히) 프리야가 뭘 해냈는지 알아요?
@@ -267,7 +267,7 @@ de Autoriteit Persoonsgegevens (AP) | 더 아우토리테이트 페르손스허�
 de nepmail | 더 넵메일 | 가짜 메일(피싱 메일)
 toeslaan → heeft toegeslagen | 투슬란 → 헤이프트 투허슬라헌 | (공격을) 감행하다
 de beveiliging | 더 버페일리힝 | 보안
-speculeren → heeft gespeculeerd | 스페퀼레런 → 헤이프트 헤스페퀼레이르트 | 추측하다
+speculeren → heeft gespeculeerd | 스페퀼레런 → 헤이프트 허스페퀼레이르트 | 추측하다
 de smeerlap | 더 스메이르랍 | (욕설) 나쁜 놈
 
 ## 표현·문법 정리

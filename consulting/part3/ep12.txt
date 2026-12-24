@@ -45,7 +45,7 @@ Priya: Mogen we de lijst van alle kenmerken zien?
 특성 전체 목록을 볼 수 있을까요?
 Arjan: (aarzelt) Die lijst is vertrouwelijk.
 (머뭇거리며) 그 목록은 기밀이에요.
-Priya: Wij hebben een opdracht van de raad met volledige toegang. Vertrouwelijk tegenover ons geldt niet. Wij publiceren de lijst ook niet zonder overleg.
+Priya: Wij hebben een opdracht van de raad met volledige toegang. Vertrouwelijkheid geldt niet tegenover ons. Wij publiceren de lijst ook niet zonder overleg.
 저희는 전체 접근 권한을 가진 시의회 의뢰를 받았어요. 저희한테는 기밀이 적용되지 않아요. 그리고 협의 없이 목록을 공개하지도 않을 거예요.
 Arjan: (zucht) Goed. U krijgt hem.
 (한숨) 알겠어요. 드리죠.
@@ -55,7 +55,7 @@ Arjan: Ongeveer twaalf procent van de heronderzoeken leidt tot een terugvorderin
 재조사의 약 12%가 환수나 지급 중단으로 이어져요.
 Priya: En voordat het model er was? Toen medewerkers op gevoel kozen?
 그럼 모델이 생기기 전에는요? 직원들이 감으로 고를 때는요?
-Arjan: (kort stilte) Dat weet ik niet precies. Ongeveer hetzelfde, denk ik.
+Arjan: (korte stilte) Dat weet ik niet precies. Ongeveer hetzelfde, denk ik.
 (잠깐 침묵) 정확히는 몰라요. 비슷했을 거예요.
 Priya: Dus het model vindt niet meer fraude dan vroeger.
 그러니까 모델이 예전보다 더 많은 부정수급을 찾아내는 건 아니네요.
@@ -84,7 +84,7 @@ Sem: (stil) Nee. Dat is waar.
 (조용히) 아니죠. 맞아요.
 Priya: Kenmerk honderdtwaalf: "alleenstaand met kinderen onder de twaalf". Kenmerk honderdachtenvijftig: "woonachtig in wijk Noordhaven". Kenmerk tweehonderdnegen: "opmerkingen van de consulent over gedrag".
 112번: "12세 미만 자녀를 둔 한부모". 158번: "노르트하번 동네 거주". 209번: "상담원의 행동 관련 메모".
-Sem: Die laatste is een vrij tekstveld. Consulenten schrijven wat ze opvalt. Het model zoekt naar woorden.
+Sem: Die laatste is een vrij tekstveld. Consulenten schrijven wat hun opvalt. Het model zoekt naar woorden.
 마지막 건 자유 텍스트 칸이에요. 상담원들이 눈에 띄는 걸 써요. 모델이 단어를 찾아요.
 Priya: Welke woorden?
 어떤 단어요?
@@ -152,7 +152,7 @@ Priya: Ik heb het drie keer gecontroleerd. En een onafhankelijke statisticus van
 세 번 확인했어요. 그리고 대학의 독립 통계학자가 제 코드를 검토했어요. 같은 결과예요.
 Femke: (na een stilte) Hoe voel je je?
 (잠시 침묵 후) 기분이 어때요?
-Priya: (zet haar laptop dicht) Boos. En bang dat mijn boosheid de analyse kleurt. Weet je nog, bij Noordbank? Ik zei hetzelfde.
+Priya: (klapt haar laptop dicht) Boos. En bang dat mijn boosheid de analyse kleurt. Weet je nog, bij Noordbank? Ik zei hetzelfde.
 (노트북을 닫으며) 화가 나요. 그리고 제 분노가 분석을 왜곡할까 봐 두려워요. Noordbank 때 기억나요? 그때도 똑같은 말을 했어요.
 Femke: Ik weet het nog. En toen deed je het goed. Je liet anderen meekijken. Dat heb je nu ook gedaan, met de statisticus.
 기억나요. 그때 잘했어요. 다른 사람들이 같이 보게 했잖아요. 이번에도 통계학자와 그렇게 했고요.
@@ -229,11 +229,11 @@ Priya: Omdat andere kenmerken samen dezelfde groep aanwijzen. Taalbeheersing, de
 다른 특성들이 합쳐져 같은 집단을 가리키기 때문입니다. 언어 능력, 동네, 가족 상황, 그리고 "문화적으로 규정된" 같은 상담원 메모. 알고리즘은 출신을 묻지 않고도 출신으로 선별할 수 있습니다.
 Raadslid 2: Was dit te voorzien?
 이건 예견할 수 있었나요?
-Priya: De ontwikkelaar heeft drie jaar geleden gewaarschuwd. Dat is niet opgevolgd. Er is nooit getoetst of het model groepen ongelijk behandelt. Alleen of het privacy respecteerde.
+Priya: De ontwikkelaar heeft drie jaar geleden gewaarschuwd. Dat is niet opgevolgd. Er is nooit getoetst of het model groepen ongelijk behandelt. Alleen of het de privacy respecteerde.
 개발자가 3년 전에 경고했습니다. 후속 조치는 없었습니다. 모델이 집단을 불평등하게 대하는지는 한 번도 검증되지 않았습니다. 개인정보를 존중하는지만 검증했죠.
 Raadslid 3: Is het hetzelfde als de toeslagenaffaire?
 보육수당 스캔들과 같은 건가요?
-Priya: Dat oordeel laat ik aan u. Wat ik kan zeggen: het mechanisme lijkt op elkaar. Een systeem dat bedoeld was om eerlijker te zijn, maakte een groep onevenredig verdacht. En de mensen wisten niet waarom.
+Priya: Dat oordeel laat ik aan u. Wat ik kan zeggen: de mechanismen lijken op elkaar. Een systeem dat bedoeld was om eerlijker te zijn, maakte een groep onevenredig verdacht. En de mensen wisten niet waarom.
 그 판단은 여러분께 맡기겠습니다. 제가 말씀드릴 수 있는 건, 작동 방식이 닮았다는 것입니다. 더 공정해지려고 만든 시스템이 한 집단을 불균형적으로 의심스럽게 만들었습니다. 그리고 사람들은 이유를 몰랐습니다.
 Raadslid 3: Wat raadt u aan?
 무엇을 권하세요?
@@ -241,7 +241,7 @@ Priya: Binnen ons onderzoek kunnen we zeggen wat ontbrak. Een toets op discrimin
 조사 범위 안에서 무엇이 빠졌는지 말씀드릴 수 있습니다. 사전에, 그리고 매년 하는 차별 검증. 왜 조사받는지 당사자에게 하는 설명. 그리고 점수만이 아니라 모든 선택을 확인하는 사람. 모델을 계속 유지할지는 여러분이 정하실 일입니다.
 Voorzitter: (na een stilte) Dank u, mevrouw Ramdin. Dat was helder.
 (잠시 침묵 후) 감사합니다, 람딘 씨. 명확했습니다.
-Thijs: (op de tribune, zacht tegen Femke) Ze heeft geen woord teveel gezegd.
+Thijs: (op de tribune, zacht tegen Femke) Ze heeft geen woord te veel gezegd.
 (방청석에서 펨커에게 작게) 쓸데없는 말을 한마디도 안 했네요.
 Femke: (zacht, met tranen in haar ogen) Weet je nog, haar eerste vergadering bij Fietsmand? Ze zei niets.
 (작게, 눈물을 머금고) 기억나요? Fietsmand에서 프리야의 첫 회의. 아무 말도 못 했잖아요.
@@ -283,7 +283,7 @@ stopzetten → heeft stopgezet | 스톱제턴 → 헤이프트 스톱허제트 |
 **Je hebt er goed aan gedaan om…:** "~한 건 잘한 일이다." ergens goed aan doen.
 **Ik ben gaan zwijgen:** "입을 다물어 버렸다." gaan + 부정사의 현재완료(ben gaan zwijgen) = ~하기 시작했다.
 **Een algoritme hoeft niet naar afkomst te vragen om op afkomst te selecteren:** "알고리즘은 출신을 묻지 않고도 출신으로 선별할 수 있다." hoeven niet … te + 부정사.
-**geen woord teveel:** "쓸데없는 말 한마디 없이." 정확히는 te veel로 띄어 쓰는 경우가 많습니다.
+**geen woord te veel:** "쓸데없는 말 한마디 없이." '너무 많이'라는 뜻의 te veel은 띄어 씁니다(명사 een teveel aan과 구분).
 **Dan weet u het:** "그럼 아시겠네요." 공감의 표현.
 
 ## 컨설팅 스킬 노트

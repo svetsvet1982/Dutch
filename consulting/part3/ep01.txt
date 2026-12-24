@@ -39,7 +39,7 @@ Priya: (verrast) Dat was een test?
 Thijs: Een kleine. Bij de bank leerde ik: wie niet vraagt, krijgt niet.
 작은 시험이요. 은행에서 배웠어요. 요구하지 않는 사람은 얻지 못한다고.
 Femke: Dan de volgende vraag. Wie zijn wij en waar staan wij voor?
-그럼 다음 질문이요. 우리는 누구이고, 무엇을 위해 서 있나요?
+그럼 다음 질문이요. 우리는 누구이고, 무엇을 지향하나요?
 Priya: Wij onderzoeken organisaties. Onafhankelijk. Wij kijken niet alleen of de papieren kloppen, maar of de werkelijkheid klopt.
 우리는 조직을 조사해요. 독립적으로요. 서류가 맞는지만이 아니라 현실이 맞는지를 봐요.
 Thijs: En we verkopen geen oplossingen. Wie onderzoekt, adviseert niet over de uitvoering. Anders zijn we niet onafhankelijk.
@@ -54,7 +54,7 @@ Thijs: Op welke muur? De droge, hoop ik.
 어느 벽에요? 마른 벽이었으면 좋겠네요.
 — Scène 2: Bij de accountant en de Kamer van Koophandel (회계사 사무실과 상공회의소) —
 Accountant: U wilt dus een bv oprichten met drie gelijke aandeelhouders. Waarom geen vof?
-그러니까 지분이 똑같은 주주 셋으로 BV(유한회사)를 세우고 싶으신 거죠. 왜 VOF(합명회사)는 아니에요?
+그러니까 지분이 똑같은 주주 셋으로 BV(유한회사)를 세우고 싶으신 거죠. VOF(합명회사)는 왜 안 하세요?
 Thijs: Omdat we in een vof hoofdelijk aansprakelijk zijn. Als een klant ons voor de rechter sleept, staat ons huis op het spel. Bij onderzoek naar fraude is dat geen theoretisch risico.
 VOF에선 연대 무한책임을 지니까요. 고객이 소송을 걸면 우리 집이 걸려요. 부정 조사를 하다 보면 그건 이론상의 위험이 아니에요.
 Accountant: Verstandig. En een beroepsaansprakelijkheidsverzekering?
@@ -71,7 +71,7 @@ Priya: Daarom willen we het anders doen.
 그래서 다르게 하고 싶은 거예요.
 Accountant: En hoeveel klanten heeft u al?
 그럼 고객은 벌써 몇이나 있으세요?
-Femke: (kort stilte) Nul.
+Femke: (korte stilte) Nul.
 (잠깐 침묵) 0이요.
 Accountant: (kijkt op) Nul?
 (고개를 들며) 0이요?
@@ -113,7 +113,7 @@ Thijs: Vijf.
 Priya: Moeten we toch kleine adviesklussen aannemen? Om de huur te betalen?
 그래도 작은 자문 일이라도 받아야 할까요? 임대료라도 내게요?
 Femke: (lange stilte) Nee. Als we dat nu doen, zijn we over een jaar een gewoon adviesbureau. Wij zijn niet te koop. Ook niet voor de huur.
-(긴 침묵) 아니요. 지금 그렇게 하면 1년 뒤엔 평범한 자문 회사가 돼 있을 거예요. 우리는 팔리지 않아요. 임대료 때문이라도요.
+(긴 침묵) 아니요. 지금 그렇게 하면 1년 뒤엔 평범한 자문 회사가 돼 있을 거예요. 우리는 팔리지 않아요. 임대료 때문이라도 마찬가지예요.
 Thijs: Dan moeten we beter worden in vertellen wat we doen.
 그럼 우리가 하는 일을 더 잘 설명해야겠네요.
 Priya: (kijkt op haar telefoon) Wacht. Sevda belt.
@@ -190,7 +190,7 @@ Femke: Dan leggen we uit waarom dat niet werkt. Een slager keurt zijn eigen vlee
 Priya: En als ze bang is voor publicatie?
 공개를 두려워하면요?
 Femke: Dan is dat haar goed recht. Maar dan nemen wij de opdracht niet aan. Onze eerste klant moet ook onze eerste principes respecteren.
-그건 의장의 정당한 권리죠. 하지만 그럼 우리가 의뢰를 받지 않으면 돼요. 첫 고객도 우리의 첫 원칙을 존중해야 해요.
+그건 의장의 정당한 권리죠. 하지만 그러면 저희는 의뢰를 받지 않을 거예요. 첫 고객도 우리의 첫 원칙을 존중해야 해요.
 Thijs: Ook met vijf maanden huur te gaan?
 임대료가 다섯 달 치밖에 안 남았는데도요?
 Femke: Juist met vijf maanden huur te gaan. Wat we nu afspreken, bepaalt wie we over vijf jaar zijn.
@@ -248,7 +248,7 @@ Priya: (lacht) Ik koop vanavond een vierde emmer. Voor als het gaat regenen op o
 Femke: (typt terug) "Maandag om acht uur. Dank u, mevrouw Postma."
 (답장을 입력하며) "월요일 아침 8시에 뵙겠습니다. 감사합니다, 포스트마 씨."
 Thijs: Ik bel de verhuurder. Als we een klant hebben, wil ik ook een droog dak.
-건물주한테 전화할게요. 고객이 생겼으니 지붕도 마른 걸로 하고 싶어요.
+건물주한테 전화할게요. 고객이 생겼으니 지붕도 안 샜으면 좋겠어요.
 Femke: En ik bel Sevda. Zij moet het als eerste horen.
 그리고 저는 세브다한테 전화할게요. 제일 먼저 알아야 하니까요.
 

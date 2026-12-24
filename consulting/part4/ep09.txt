@@ -22,7 +22,7 @@ Kees: Het is bijgeloof. In 1986 verloren we. In 1994 ook. Maar ik ga elke keer t
 미신이죠. 1986년에 졌어요. 1994년에도요. 그래도 매번 다시 가요. 언젠가는 한 번 잘되겠죠.
 Mark: De laatste peiling van gisteren gaf ons acht zetels.
 어제 마지막 여론조사에선 8석이었어요.
-Sara: Met een onzekerheid van twee zetels. Dus tussen zes en tien.
+Sara: Met een marge van twee zetels. Dus tussen zes en tien.
 오차 범위 2석이에요. 그러니까 6석에서 10석 사이요.
 Kees: Peilingen zijn geen uitslagen. Dat heb ik in veertig jaar geleerd.
 여론조사는 결과가 아니에요. 40년 동안 배운 거예요.
@@ -49,7 +49,7 @@ Mark: (bij het podium) Over twintig minuten de exitpoll. Anouk wil pas na de exi
 (무대 옆에서) 20분 뒤에 출구조사예요. 아나우크는 출구조사 뒤에야 들어오고 싶대요.
 Femke: Waarom?
 왜요?
-Mark: Ze wil haar gezicht niet op tv als het slecht is. En ook niet als het goed is. Ze wil eerst zelf weten wat ze voelt.
+Mark: Ze wil niet dat haar gezicht op tv komt als het slecht is. En ook niet als het goed is. Ze wil eerst zelf weten wat ze voelt.
 결과가 나쁠 때 얼굴이 TV에 나오는 게 싫대요. 좋을 때도요. 먼저 자기가 뭘 느끼는지 알고 싶대요.
 Thijs: Verstandig.
 현명하네요.
@@ -106,7 +106,7 @@ Femke: (lacht) Dat zeggen ze allemaal achteraf.
 Kees: (serieus) Niet juichen voordat alles geteld is. Een exitpoll is geen uitslag. Maar als het waar is, Femke… dank je.
 (진지하게) 다 세기 전엔 환호하지 마세요. 출구조사는 결과가 아니에요. 하지만 이게 사실이라면, 펨커… 고마워요.
 Femke: Bedank de vrijwilligers. Die hebben een half miljoen telefoontjes gepleegd.
-자원봉사자들한테 고마워해요. 50만 통을 전화했어요.
+자원봉사자들한테 고마워해요. 50만 통이나 전화를 돌렸어요.
 Kees: Die bedank ik morgen. Jou vanavond.
 그 사람들은 내일 고마워할게요. 당신은 오늘 밤.
 — Scène 5: De telkamer, elf uur (개표 상황실, 11시) —
@@ -126,9 +126,9 @@ Femke: Hoe werkt het nu precies, Sara? Van stemmen naar zetels?
 그런데 정확히 어떻게 돼요, 사라? 표가 어떻게 의석이 되죠?
 Sara: Nederland is één groot kiesdistrict. Je deelt alle geldige stemmen door honderdvijftig. Dat is de kiesdeler. Ongeveer zeventigduizend stemmen per zetel.
 네덜란드는 하나의 큰 선거구예요. 유효표 전체를 150으로 나눠요. 그게 의석 배분 기준(kiesdeler)이에요. 의석당 약 7만 표요.
-Femke: En wat over blijft?
+Femke: En wat overblijft?
 그럼 남는 표는요?
-Sara: Dat zijn de restzetels. Die gaan naar partijen met de grootste gemiddelden. Soms beslist een paar duizend stemmen of je er een restzetel bij krijgt.
+Sara: Dat zijn de restzetels. Die gaan naar partijen met de grootste gemiddelden. Soms beslissen een paar duizend stemmen of je er een restzetel bij krijgt.
 그게 잔여 의석(restzetels)이에요. 평균이 가장 높은 정당에 돌아가요. 가끔은 몇천 표가 잔여 의석 하나를 더 받느냐를 결정하죠.
 Thijs: Dus elke stem telt. Letterlijk.
 그러니까 한 표 한 표가 정말로 중요하네요. 말 그대로.
@@ -143,7 +143,7 @@ Presentator: (op het scherm) Op basis van de getelde stemmen: Brug komt uit op e
 (화면에서) 개표 결과 기준으로 Brug는 11석입니다.
 Lina: (huilt van blijdschap) Elf!
 (기뻐서 울며) 11석!
-Anouk: (komt eindelijk het podium op, het applaus duurt een minuut, dan houdt ze haar hand op) Dank jullie wel. Dank jullie wel. Gaan jullie even zitten, anders kan ik niet praten.
+Anouk: (komt eindelijk het podium op, het applaus duurt een minuut, dan steekt ze haar hand op) Dank jullie wel. Dank jullie wel. Gaan jullie even zitten, anders kan ik niet praten.
 (마침내 무대에 오르자 박수가 1분간 이어지고, 그녀가 손을 든다) 고맙습니다. 고맙습니다. 잠깐 앉아 주세요. 안 그러면 말을 못 하겠어요.
 Anouk: Een jaar geleden bestonden we niet. Toen we begonnen, zeiden de peilingen twee zetels. Vanavond zijn het er elf. Dit hadden we niet durven dromen.
 1년 전엔 우리가 존재하지 않았습니다. 시작할 때 여론조사는 2석이라고 했죠. 오늘 밤은 11석입니다. 감히 꿈도 꾸지 못했던 일입니다.
@@ -178,7 +178,7 @@ Thijs: (lacht) En een secretaris-generaal met stof in zijn ogen.
 (웃으며) 눈에 먼지 들어간 사무총장도요.
 Femke: Die vooral. (kijkt naar de stad) Morgen wil iedereen weten wat we gaan doen. En ik weet het zelf nog niet.
 그 사람이 제일이죠. (도시를 바라보며) 내일이면 다들 우리가 뭘 할지 알고 싶어 할 거예요. 저도 아직 모르는데요.
-Thijs: Dat is voor morgen. Vanavond mag je het niet weten.
+Thijs: Dat is voor morgen. Vanavond hoef je het nog niet te weten.
 그건 내일 일이에요. 오늘 밤은 몰라도 돼요.
 — Scène 8: Telefoontjes in de nacht (밤의 통화들) —
 Hendrik: (aan de telefoon, met koeien op de achtergrond) Femke? Met Hendrik. Ik moet je iets bekennen.
@@ -224,7 +224,7 @@ Femke: Graag. Het is het beste wat ik vannacht heb gezegd.
 그러세요. 오늘 밤 제가 한 말 중에 제일 나은 말이에요.
 Jeroen: Nog één vraag. De Partij voor Zekerheid is tweede geworden. Hagedoorn zegt dat hij met iedereen wil praten. Ook met Brug.
 하나만 더요. «Partij voor Zekerheid»가 2위가 됐어요. 하헤도른은 모두와 이야기하고 싶다고 해요. Brug와도요.
-Femke: Mevrouw Verbruggen heeft in de campagne gezegd dat ze niet met de Partij voor Zekerheid regeert. Ze houdt zich aan haar woord. Dat was het hele punt van deze campagne.
+Femke: Mevrouw Verbruggen heeft in de campagne gezegd dat ze niet met de Partij voor Zekerheid gaat regeren. Ze houdt zich aan haar woord. Dat was het hele punt van deze campagne.
 페르브뤼헌 대표는 선거 운동 중에 «Partij voor Zekerheid»와는 정부를 꾸리지 않겠다고 했어요. 약속을 지킬 거예요. 그게 이번 선거 운동의 핵심이었으니까요.
 — Scène 10: De volgende ochtend, een café aan de Hofvijver (다음 날 아침, 호프페이버르 옆 카페) —
 Anouk: (met koffie, slaperig) Ik heb drie uur geslapen. En vierhonderd berichten op mijn telefoon.
