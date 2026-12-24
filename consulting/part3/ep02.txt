@@ -22,7 +22,7 @@ Robert: (aarzelt) Niet systematisch. Daar was geen budget voor.
 (머뭇거리며) 체계적으로는 아니에요. 그럴 예산이 없었어요.
 Femke: Hoeveel schimmelmeldingen kreeg Woonstede vorig jaar?
 작년에 Woonstede에 곰팡이 신고가 몇 건 들어왔어요?
-Robert: Voor zover ik weet een paar honderd. Waarvan het overgrote deel binnen twee dagen is afgehandeld. Dat is een mooie prestatie.
+Robert: Voor zover ik weet een paar honderd. Daarvan is het overgrote deel binnen twee dagen afgehandeld. Dat is een mooie prestatie.
 제가 알기로는 몇백 건이요. 그중 대부분은 이틀 안에 처리됐어요. 훌륭한 성과죠.
 Priya: Afgehandeld betekent?
 처리됐다는 건 무슨 뜻이에요?
@@ -40,7 +40,7 @@ Femke: Dat gaat helaas niet. De gesprekken zijn vertrouwelijk. Mensen moeten vri
 안타깝지만 그건 안 됩니다. 면담은 비공개예요. 사람들이 자유롭게 말할 수 있어야 하거든요. 감독이사회와 그렇게 합의했어요.
 Robert: (korte stilte) Ik begrijp het. Ik heb het niet zo bedoeld.
 (잠깐 침묵) 이해해요. 그런 뜻은 아니었어요.
-Thijs: Wij willen ook graag alle stukken over onderhoud van de afgelopen vijf jaar. Begrotingen, contracten met aannemers, rapportages aan het bestuur en de raad.
+Thijs: Wij willen ook graag alle stukken over het onderhoud van de afgelopen vijf jaar. Begrotingen, contracten met aannemers, rapportages aan het bestuur en de raad.
 그리고 지난 5년간 유지보수 관련 문서를 전부 받고 싶어요. 예산, 시공사 계약서, 이사회와 감독이사회 보고서요.
 Robert: Vijf jaar? Dat is veel.
 5년이요? 많네요.
@@ -124,7 +124,7 @@ Gert: Van mijn leidinggevende. Op een werkoverleg, drie jaar geleden. Het staat 
 제 상사요. 3년 전 업무 회의에서요. 회의록에 있을 거예요.
 Priya: Wat is een acuut geval?
 긴급한 경우가 뭐예요?
-Gert: Dat is nooit precies gedefinieerd. In de praktijk: als er water door het plafond komt. Schimmel is langzaam. Die is nooit acuut.
+Gert: Dat is nooit precies gedefinieerd. In de praktijk: als er water door het plafond komt. Schimmel ontwikkelt zich langzaam. Die is nooit acuut.
 정확히 정의된 적이 없어요. 실제로는 천장으로 물이 샐 때요. 곰팡이는 천천히 퍼지니까 절대 긴급한 게 아니죠.
 Femke: Hoe voelt u zich daarbij?
 그런 상황에서 기분이 어떠세요?
@@ -139,7 +139,7 @@ Femke: En?
 그래서요?
 Priya: Uit de stukken blijkt dat er de afgelopen vijf jaar ruim tweeduizend schimmelmeldingen zijn geweest. Niet een paar honderd. Meer dan tweeduizend.
 문서에 따르면 지난 5년간 곰팡이 신고가 2천 건이 넘어요. 몇백 건이 아니라 2천 건 이상이요.
-Thijs: En de raad van toezicht kreeg te horen: een paar tientallen.
+Thijs: En de raad van toezicht kreeg te horen: enkele tientallen.
 그런데 감독이사회는 몇십 건이라고 들었고요.
 Priya: Omdat in de rapportage alleen staat hoeveel meldingen er zijn "geëscaleerd". Dat is een andere categorie.
 보고서에는 "상부 보고된" 신고 건수만 나오니까요. 그건 다른 범주예요.
@@ -176,7 +176,7 @@ Linda: Zes jaar. Ik heb duizenden telefoontjes gehad over schimmel. Moeders die 
 6년이요. 곰팡이 때문에 전화를 수천 통 받았어요. 우는 엄마들. 더 이상 침실에서 잘 엄두를 못 내던 할아버지.
 Femke: Wat werd er van u verwacht?
 무엇을 하라고 요구받았어요?
-Linda: Dat we de meldingen snel afsloten. We kregen elke week een overzicht met wie het snelst was. Wie te veel open meldingen had, moest bij de teamleider komen.
+Linda: Dat we de meldingen snel afsloten. We kregen elke week een overzicht van wie het snelst was. Wie te veel open meldingen had, moest bij de teamleider komen.
 신고를 빨리 종결하라는 거요. 매주 누가 제일 빨랐는지 표를 받았어요. 미결 신고가 너무 많은 사람은 팀장한테 불려 갔어요.
 Thijs: Ook als het probleem niet was opgelost?
 문제가 해결되지 않았어도요?

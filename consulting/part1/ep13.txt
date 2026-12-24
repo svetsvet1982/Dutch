@@ -59,8 +59,8 @@ Gerrit: (blijft staan) Dat is een eerlijk antwoord. Het vorige bureau zei: "Wij 
 (멈춰 서며) 정직한 대답이네요. 이전 회사는 "저희는 귀사의 업계를 잘 압니다"라고 했어요. 10분 만에 마이크론이 뭔지도 모른다는 게 드러났죠.
 Priya: Een duizendste millimeter.
 1,000분의 1밀리미터요.
-Gerrit: (kijkt haar aan) Goed. Onze onderdelen moeten op een paar honderd nanometer nauwkeurig zijn. Dat is duizend keer dunner dan een haar.
-(그녀를 바라보며) 좋아요. 우리 부품은 몇백 나노미터 정밀도를 맞춰야 해요. 머리카락보다 천 배 얇은 거죠.
+Gerrit: (kijkt haar aan) Goed. Onze onderdelen moeten op een paar honderd nanometer nauwkeurig zijn. Dat is honderden keren dunner dan een haar.
+(그녀를 바라보며) 좋아요. 우리 부품은 몇백 나노미터 정밀도를 맞춰야 해요. 머리카락보다 수백 배 얇은 거죠.
 Thijs: En dat gaat in de chipmachines in Veldhoven?
 그게 펠트호번의 반도체 장비에 들어가요?
 Gerrit: Zestig procent van onze productie. De rest gaat naar ruimtevaart, medische apparatuur en een beetje naar defensie.
@@ -241,7 +241,7 @@ Thijs: Dat gaat Maarten leuk vinden. Een wervingstraject is ook een opdracht.
 마르턴이 좋아하겠네요. 채용 프로젝트도 일이니까요.
 Femke: (glimlacht vermoeid) Volgende week presenteren we. Dan horen we wat ze willen.
 (지친 미소를 지으며) 다음 주에 발표해요. 그때 그쪽이 원하는 걸 듣게 되겠죠.
-Priya: Weet je wat Marloes me gisteren vroeg? Of jij ooit een bedrijf zelf hebt geleid.
+Priya: Weet je wat Marloes me gisteren vroeg? Of jij ooit zelf een bedrijf hebt geleid.
 어제 마를루스가 저한테 뭘 물었는지 알아요? 펨커가 직접 회사를 이끌어 본 적이 있냐고요.
 Femke: (stopt met typen) Wat heb je gezegd?
 (타이핑을 멈추며) 뭐라고 했어요?

@@ -24,7 +24,7 @@ Sevda: Op je eerste dag zei je: jullie horen het eerst, en jullie denken mee voo
 첫날 그랬잖아요. 우리가 먼저 듣고, 계획이 나오기 전에 함께 생각하게 하겠다고. 이번엔 40쪽짜리 계획이 이미 나와 있었어요. 우리는 예, 아니요만 말할 수 있었죠.
 Femke: (lange stilte) Je hebt gelijk.
 (긴 침묵) 맞는 말이에요.
-OR-lid Henk: En er is nog iets. Het bericht over het nieuwe rooster stond eerst op het intranet, voordat we het met de OR hadden besproken. Mensen lazen het om zes uur 's ochtends op hun telefoon.
+OR-lid Henk: En er is nog iets. Het bericht over het nieuwe rooster stond eerst op het intranet, voordat het met de OR was besproken. Mensen lazen het om zes uur 's ochtends op hun telefoon.
 그리고 하나 더 있어요. 새 근무표 공지가 OR과 논의하기 전에 사내 인트라넷에 먼저 올라왔어요. 사람들이 새벽 6시에 휴대폰으로 그걸 읽었어요.
 Femke: Wat? Dat wist ik niet.
 뭐라고요? 그건 몰랐어요.
@@ -98,7 +98,7 @@ Femke: Wat zou voor jou een goed rooster zijn?
 요스한테 좋은 근무표는 어떤 거예요?
 Jos: Geen nachten meer na mijn zestigste. Liever al eerder. En mijn weekenden. Ik pas op zaterdag op mijn kleinzoon.
 예순 넘어서는 야간 근무 안 하는 거요. 더 일찍이면 더 좋고. 그리고 내 주말. 토요일엔 손자를 봐요.
-Eddy: (vanaf de draaibank) En ik wil juist wel in het weekend werken. Als het goed betaald wordt. Mijn vrouw werkt doordeweeks, dan kunnen we de kinderen verdelen.
+Eddy: (vanaf de draaibank) En ik wil juist wel in het weekend werken. Als het goed betaald wordt. Mijn vrouw werkt doordeweeks, dan kunnen we de zorg voor de kinderen verdelen.
 (선반 앞에서) 저는 오히려 주말에 일하고 싶어요. 돈을 잘 준다면요. 아내가 평일에 일하니까 아이들을 나눠 볼 수 있어요.
 Femke: Echt?
 정말요?
@@ -127,7 +127,7 @@ Femke: (om vier uur, wrijft in haar ogen) Je had gelijk, Jos. Het is vier uur en
 Jos: Welkom bij de nachtploeg, directeur. Nu weet je waarom ik na mijn zestigste wil stoppen.
 야간 조에 온 걸 환영해요, 대표님. 이제 내가 왜 예순 넘어서 그만하고 싶은지 알겠죠.
 — Scène 4: De derde nacht (셋째 날 밤) —
-Noah: Goedenacht, directeur. Bent u er nog steeds?
+Noah: Goedenavond, directeur. Bent u er nog steeds?
 안녕하세요, 대표님. 아직도 계세요?
 Femke: Derde nacht, Noah. Hoe gaat het met je opleiding?
 셋째 날 밤이에요, 노아. 교육은 어때요?
@@ -195,7 +195,7 @@ Jos: Vijftien procent! Dat had ik nooit gedacht.
 15%라니! 그건 생각도 못 했어요.
 Eddy: Ik ben er één van.
 제가 그중 하나예요.
-Gerrit: Dan maken we een vaste weekendploeg. Vrijwillig. Met een hoge toeslag. Dan hoeft niemand anders op zondag.
+Gerrit: Dan maken we een vaste weekendploeg. Vrijwillig. Met een hoge toeslag. Dan hoeft niemand anders op zondag te werken.
 그럼 고정 주말 조를 만들죠. 자원제로요. 높은 수당과 함께. 그럼 다른 사람은 일요일에 안 나와도 돼요.
 OR-lid Henk: En de nachten?
 그럼 야간은요?

@@ -78,7 +78,7 @@ Murat: Ze is slimmer dan ik.
 Femke: Dat zie ik.
 그러게요.
 — Scène 3: De bespreking van het conceptrapport (초안 보고서 검토 회의) —
-Advocaat: Goedemiddag. Mr. Van der Horst, advocaat van de heer Swart. Wij hebben het concept gelezen. Wij hebben een aantal ernstige bezwaren.
+Advocaat: Goedemiddag. mr. Van der Horst, advocaat van de heer Swart. Wij hebben het concept gelezen. Wij hebben een aantal ernstige bezwaren.
 안녕하세요. 스바르트 씨의 변호사 판 데르 호르스트입니다. 초안을 읽었습니다. 심각한 이의가 몇 가지 있어요.
 Femke: Daarvoor zijn we hier. Gaat u uw gang.
 그러려고 모인 거죠. 말씀하세요.
@@ -114,7 +114,7 @@ Advocaat: En de zin over het contract met de aannemer?
 그럼 시공사 계약에 관한 문장은요?
 Thijs: Die blijft. Het contract is verlengd zonder aanbesteding, kort na de mail. Dat zijn twee feiten. We schrijven niet dat ze met elkaar te maken hebben. We schrijven alleen wanneer ze gebeurden.
 그건 그대로 둬요. 계약은 그 메일 직후에 입찰 없이 연장됐어요. 두 가지 사실이에요. 서로 관련이 있다고 쓰지 않아요. 언제 일어났는지만 써요.
-Advocaat: Dat suggereert alsnog een verband.
+Advocaat: Dat suggereert toch een verband.
 그래도 연관성을 암시하잖아요.
 Femke: Dan voegen we uw reactie toe: "De bestuurder stelt dat er geen verband bestaat." Dan kan de lezer zelf oordelen.
 그럼 의뢰인의 반응을 덧붙이죠. "대표이사는 연관성이 없다고 밝혔다." 그럼 독자가 스스로 판단할 수 있어요.
@@ -151,7 +151,7 @@ Femke: De afspraak was dat het rapport openbaar zou worden. Die afspraak heeft d
 보고서를 공개하기로 한 게 약속이었어요. 감독이사회가 직접 한 약속이에요. 지금 그걸 바꾸시면 저희는 이 일을 끝낼 수 없어요.
 Van Wijk: U dreigt?
 협박하시는 건가요?
-Femke: Nee. Ik leg uit waar onze grens ligt. En waarom. De huurders hebben ons hun verhaal verteld omdat we beloofden dat het openbaar zou worden. Als we dat breken, liegen we tegen hen.
+Femke: Nee. Ik leg uit waar onze grens ligt. En waarom. De huurders hebben ons hun verhaal verteld omdat we beloofden dat het openbaar zou worden. Als we die belofte breken, liegen we tegen hen.
 아니요. 저희 한계선이 어디이고 왜 그런지 설명드리는 거예요. 세입자들은 공개될 거라는 약속을 믿고 이야기해 줬어요. 그 약속을 깨면 그분들한테 거짓말을 하는 거예요.
 Ineke: (die tot nu toe stil was) Paul, ze heeft gelijk. En nog iets: de Autoriteit woningcorporaties krijgt het rapport hoe dan ook. Als zij het eerder in handen hebben dan de huurders, is dat veel erger.
 (지금까지 조용하던) 파울, 이분 말이 맞아요. 그리고 하나 더 있어요. 주택조합 감독청은 어차피 보고서를 받게 돼요. 세입자들보다 그쪽이 먼저 받게 되면 훨씬 더 나빠요.
@@ -240,7 +240,7 @@ Priya: Ik pak mijn laptop. En een paraplu. Het regent daar altijd.
 노트북 챙길게요. 그리고 우산도요. 거긴 늘 비가 와요.
 Thijs: (later, als Priya weg is) Gaat het met je? Je was stil na die avond in het buurthuis.
 (나중에, 프리야가 나간 뒤) 괜찮아요? 그 주민센터 모임 이후로 조용하던데요.
-Femke: Dat zinnetje van Fatima blijft in mijn hoofd. "Na een tijdje geloof je het zelf."
+Femke: Dat zinnetje van Fatima blijft in mijn hoofd hangen. "Na een tijdje geloof je het zelf."
 파티마의 그 말이 계속 머리에 남아요. "한참 지나면 스스로도 그렇게 믿게 된다."
 Thijs: Het is gelukt. Ze krijgen hun werkorders.
 잘됐잖아요. 그분들 집은 이제 수리될 거예요.

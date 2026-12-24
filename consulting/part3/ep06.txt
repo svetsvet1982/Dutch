@@ -34,7 +34,7 @@ Mirjam: Dat begrijp ik. Maar u moet weten: de oppositie wil uw rapport gebruiken
 이해해요. 하지만 아셔야 할 게 있어요. 야당은 보고서를 이용해 부시장을 끌어내리고 싶어 해요.
 Femke: Dan moeten we extra zorgvuldig zijn.
 그럼 더욱 신중해야겠네요.
-Mirjam: En de coalitie wil dat het rapport laat zien dat het probleem van vóór deze wethouder is.
+Mirjam: En de coalitie wil dat het rapport laat zien dat het probleem van vóór deze wethouder dateert.
 그리고 여당은 보고서가 문제가 이 부시장 이전부터였다는 걸 보여 주길 원하고요.
 Thijs: (droog) Dus iedereen heeft al een conclusie. Behalve wij.
 (건조하게) 그러니까 우리만 빼고 다들 이미 결론이 있네요.
@@ -144,8 +144,8 @@ Bert: Omdat we haast hadden. Er was een provinciale subsidie die op een bepaalde
 서둘렀으니까요. 특정 날짜에 끝나는 주(州) 보조금이 있었어요. 빨리 결정하지 않으면 400만을 잃을 판이었죠.
 Priya: Dus een subsidie van vier miljoen leidde tot een besluit van twintig miljoen, zonder contract.
 그러니까 400만 보조금 때문에 계약도 없이 2천만짜리 결정을 내린 거네요.
-Bert: (zucht) Als u het zo zegt, klinkt het dom. Toen voelde het verstandig.
-(한숨) 그렇게 말하니 바보 같네요. 그땐 현명하게 느껴졌어요.
+Bert: (zucht) Als u het zo zegt, klinkt het dom. Toen leek het verstandig.
+(한숨) 그렇게 말하니 바보 같네요. 그땐 현명해 보였어요.
 Femke: Wist de raad dat er alleen mondelinge toezeggingen waren?
 시의회는 구두 약속뿐이라는 걸 알았어요?
 Bert: In het raadsvoorstel stond: "goede gesprekken". Dat was waar. Het waren goede gesprekken.
@@ -161,7 +161,7 @@ Thijs: Scenario één: de verliezen dalen hooguit naar drie miljoen per jaar. Wa
 시나리오 1: 손실은 많아야 연간 300만으로 줄어요. 시설이 여전히 너무 크니까요. 해고는 없지만 수영장은 아마 닫게 될 거예요.
 Priya: Scenario twee: eenmalig zes miljoen voor de overdracht, daarna geen verlies meer. Alle medewerkers gaan mee naar de regionale dienst. Maar de gemeente heeft minder zeggenschap over de afvalinzameling.
 시나리오 2: 이관 비용으로 일회성 600만, 그 뒤로는 손실 없음. 직원 전원이 지역 공사로 옮겨 가요. 하지만 시가 쓰레기 수거에 대한 결정권을 덜 갖게 돼요.
-Thijs: Scenario drie: de installatie verhuren aan een private partij. Verlies daalt naar één miljoen. Maar ongeveer dertig banen verdwijnen, en het is onzeker of er een huurder komt.
+Thijs: Scenario drie: de installatie verhuren aan een private partij. Het verlies daalt naar één miljoen. Maar ongeveer dertig banen verdwijnen, en het is onzeker of er een huurder komt.
 시나리오 3: 시설을 민간에 임대. 손실은 100만으로 줄어요. 하지만 일자리 약 30개가 사라지고, 임차인이 나타날지 불확실해요.
 Femke: En had de gemeente het eerder kunnen zien?
 그럼 시가 더 일찍 알 수 있었나요?
@@ -173,7 +173,7 @@ Femke: Dat is precies de zin die de oppositie wil horen, en de zin die de coalit
 그게 바로 야당이 듣고 싶어 하는 문장이자 여당이 듣고 싶어 하는 문장이에요. 둘 다 반씩요.
 Priya: Moeten we dat aanpassen?
 그걸 고쳐야 할까요?
-Femke: Nee. Het is waar. Als beide partijen ontevreden zijn met een zin, is hij waarschijnlijk eerlijk.
+Femke: Nee. Het is waar. Als beide partijen ontevreden zijn over een zin, is hij waarschijnlijk eerlijk.
 아니요. 사실이니까요. 양쪽이 다 불만인 문장이면 아마 공정한 거예요.
 — Scène 7: Een telefoontje en een bezoek (전화 한 통과 방문 한 번) —
 Journalist: (aan de telefoon) Goedemiddag, met Joost van het Amstelweekblad. Ik hoorde dat uw rapport over AmstelAfval klaar is. Mag ik het concept zien?
@@ -290,5 +290,5 @@ de dupe worden van | 더 뒤퍼 보르던 판 | ~의 피해자가 되다
 ## 컨설팅 스킬 노트
 **시나리오 분석:** 각 시나리오를 같은 틀로 비교합니다. 비용(일회성·연간) · 위험(불확실성) · 영향(누가 대가를 치르나: 납세자·이용자·직원) · 잃는 것(결정권). 권고 없이도 선택의 구조를 선명하게 만듭니다.
 **정치적 중립 유지:** 야당("부시장이 속였다")과 여당("전임자 탓")이 각자 보고서를 자기 결론에 쓰려 할 때, 감사인은 확인한 것(충분히 보고되지 않음)과 확인하지 않은 것(고의 여부)을 구분해 말합니다.
-**양쪽 다 불만인 문장:** "Als beide partijen ontevreden zijn met een zin, is hij waarschijnlijk eerlijk." 정치적 맥락에서 공정성의 실용적 신호.
+**양쪽 다 불만인 문장:** "Als beide partijen ontevreden zijn over een zin, is hij waarschijnlijk eerlijk." 정치적 맥락에서 공정성의 실용적 신호.
 **책임을 대신 지지 않기:** 감사인이 정치적 선택을 대신 권고하면 정치인은 나중에 "조사관이 그렇게 말했다"며 책임을 피할 수 있습니다. 결정의 책임을 결정권자에게 남겨 두는 것도 감사의 일입니다.

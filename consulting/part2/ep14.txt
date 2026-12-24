@@ -254,7 +254,7 @@ Femke: Dan is het perfect. Een plek met een probleem en een mooi uitzicht. Daar 
 
 ## 주요 단어
 het afscheid | 헷 아프스헤이트 | 작별
-failliet | 파이이트 | 파산한
+failliet | 팔리트 | 파산한
 de accountant | 더 아카운턴트 | 회계감사인, 공인회계사
 de goedkeurende verklaring | 더 후트쾨런더 버르클라링 | (감사) 적정 의견
 een getrouw beeld | 언 허트라우 벨트 | 진실하고 공정한 상황(감사 의견 문구)

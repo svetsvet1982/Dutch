@@ -8,8 +8,8 @@
 — Scène 1: De bouwplaats van de nieuwe hal (신축 공장동 공사 현장) —
 Aannemer: Hier staat hij dan. Vierduizend vierkante meter. In april is hij klaar.
 여기 있습니다. 4천 제곱미터. 4월이면 완공돼요.
-Femke: Indrukwekkend. Jan heeft hem twee jaar geleden besteld, toch?
-인상적이네요. 얀이 2년 전에 주문한 거죠?
+Femke: Indrukwekkend. Jan heeft hem twee jaar geleden laten bouwen, toch?
+인상적이네요. 얀이 2년 전에 짓게 한 거죠?
 Gerrit: Hij wilde de productie met de helft uitbreiden. Twintig nieuwe machines.
 생산을 절반 늘리고 싶어 했어요. 새 기계 20대로요.
 Thijs: En de stroom voor die twintig machines?
@@ -59,7 +59,7 @@ Accountmanager: Ik begrijp uw frustratie. U bent niet de enige. Op dit moment st
 답답하신 거 이해해요. 혼자가 아니세요. 지금 우리 지역에서 수백 개 회사가 대기 명단에 있어요.
 Femke: Wat kunt u ons wel bieden?
 그럼 무엇을 제안해 주실 수 있어요?
-Accountmanager: Een contract met beperkte zekerheid. U mag extra vermogen gebruiken, behalve op werkdagen tussen vier en acht uur 's middags. Dan zit het net op zijn voller.
+Accountmanager: Een contract met beperkte zekerheid. U mag extra vermogen gebruiken, behalve op werkdagen tussen vier uur 's middags en acht uur 's avonds. Dan zit het net op zijn voller.
 제한적 보장 계약이요. 추가 용량을 쓸 수 있지만 평일 오후 4시부터 8시까지는 안 돼요. 그때가 전력망이 가장 붐비거든요.
 Thijs: Op zijn volst.
 "가장 붐비는(op zijn volst)"이죠.

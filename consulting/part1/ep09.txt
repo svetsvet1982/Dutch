@@ -10,7 +10,7 @@ Hans: (gooit een krant op tafel) Hebben jullie dit gezien? "Maasvlakte Terminals
 (신문을 탁자에 던지며) 이거 봤어요? "마스플락터 터미널, 일자리 수백 개 감축 계획."
 Femke: Ik las het om vijf uur op mijn telefoon. Het klopt niet eens. Er staat nog niets vast.
 새벽 5시에 휴대폰으로 읽었어요. 사실도 아니에요. 아직 아무것도 정해지지 않았잖아요.
-Hans: Dat maakt niet uit. De vakbond heeft het ook gelezen. Vanaf zes uur ligt het werk stil. Er liggen drie schepen te wachten.
+Hans: Dat maakt niet uit. De vakbond heeft het ook gelezen. Sinds zes uur ligt het werk stil. Er liggen drie schepen te wachten.
 상관없어요. 노조도 이미 읽었어요. 6시부터 작업이 멈췄어요. 배 세 척이 대기하고 있어요.
 Thijs: Wie heeft het gelekt?
 누가 유출했어요?
@@ -20,7 +20,7 @@ Femke: Meneer Vermeulen, wij hebben met niemand over banen gesproken. Alleen ove
 페르묄런 씨, 저희는 누구와도 일자리 이야기를 하지 않았어요. 일 이야기만 했어요. 그리고 초안은 대표님과 이사회만 갖고 있어요.
 Hans: (zucht) Ja. Sorry. Ik ben moe. Het bestuur lekt soms ook. Maar wat nu?
 (한숨) 네. 미안해요. 피곤해서 그래요. 이사회도 가끔 새요. 그런데 이제 어떡하죠?
-Femke: Wie het gelekt heeft, is nu niet de belangrijkste vraag. De vraag is hoe we dit vertrouwen herstellen.
+Femke: Wie het gelekt heeft, is nu niet de belangrijkste vraag. De vraag is hoe we het vertrouwen herstellen.
 누가 유출했는지는 지금 가장 중요한 질문이 아니에요. 어떻게 신뢰를 회복할지가 질문이에요.
 Hans: Wat raadt u aan?
 무엇을 권하세요?
@@ -214,7 +214,7 @@ Thijs: Ik heb vooral geluisterd, pa.
 주로 듣기만 했어요, 아버지.
 Henk: Luisteren. Dat konden de bazen vroeger niet. Wij moesten altijd schreeuwen voordat iemand luisterde.
 듣는 거. 예전 사장들은 그걸 못 했지. 우린 늘 소리를 질러야 누가 들어 줬어.
-Thijs: Er staat dat sjorders met tweeënzestig mogen stoppen. Ik moest aan jouw rug denken.
+Thijs: Er staat in dat sjorders met tweeënzestig mogen stoppen. Ik moest aan jouw rug denken.
 래싱공은 62세에 은퇴할 수 있다고 들어갔어요. 아버지 허리 생각이 났어요.
 Henk: (stil) Dat had ik twintig jaar geleden ook willen hebben.
 (조용히) 20년 전에 나도 그걸 받고 싶었지.
@@ -242,8 +242,8 @@ Gerda: Dan ben ik trots op je. En nu eten, voordat het koud wordt.
 그럼 네가 자랑스럽다. 이제 먹자, 식기 전에.
 Henk: (pakt een vork) Geen woorden maar daden.
 (포크를 들며) 말보다 행동이지.
-Thijs: (lacht) Precies, pa.
-(웃으며) 그러게요, 아버지.
+Gerda: (lacht) Precies, Henk.
+(웃으며) 그러게요, 여보.
 Thijs: (glimlacht) Mag ik dat in mijn boekje schrijven?
 (미소 지으며) 그거 제 수첩에 적어도 돼요?
 Henk: Wat voor boekje?

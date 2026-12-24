@@ -51,7 +51,7 @@ Femke: En toen?
 그런데요?
 Ton: Toen we degradeerden, verdween hij. Met zijn aandelen. En wij bleven zitten met de contracten.
 우리가 강등되자 사라졌어요. 자기 지분을 가지고요. 그리고 우리한텐 계약들만 남았죠.
-Priya: Stond in een contract dat hij de verliezen zou dekken?
+Priya: Stond er in een contract dat hij de verliezen zou dekken?
 그 사람이 손실을 메우겠다는 게 계약서에 있었어요?
 Ton: (korte stilte) Het was een gentlemen's agreement.
 (잠깐 침묵) 신사협정이었어요.
@@ -205,7 +205,7 @@ Wethouder: Eerlijk is het niet. Het is laat.
 — Scène 8: De raadsvergadering (시의회 회의) —
 Femke: Dank u. Onze conclusie: SC Rijnstad is financieel te redden, maar niet met alleen een lening. Zonder lagere salarissen en een sluitende begroting staat de club over twee jaar weer hier.
 감사합니다. 저희 결론은 이렇습니다. SC 레인스타트는 재정적으로 살릴 수 있습니다. 하지만 대출만으로는 안 됩니다. 급여 인하와 수지가 맞는 예산 없이는 2년 뒤에 클럽은 다시 여기 서 있을 겁니다.
-Femke: De schuld is ontstaan doordat de club spelers aannam op basis van mondelinge toezeggingen van een investeerder. En de gemeente heeft anderhalf jaar een huurachterstand laten oplopen zonder dat de raad daarvan wist.
+Femke: De schuld is ontstaan doordat de club spelers aantrok op basis van mondelinge toezeggingen van een investeerder. En de gemeente heeft anderhalf jaar een huurachterstand laten oplopen zonder dat de raad daarvan wist.
 부채는 클럽이 투자자의 구두 약속을 믿고 선수들을 영입하면서 생겼습니다. 그리고 시는 1년 반 동안 임대료 체납이 쌓이도록 뒀고, 시의회는 그걸 몰랐습니다.
 Raadslid: De wethouder van sport wist het dus?
 그러니까 체육 담당 부시장은 알았다는 거네요?
@@ -250,7 +250,7 @@ Rinus: (houdt haar een rood-witte sjaal voor) Hier. Van het vak. Niet als suppor
 (적백 머플러를 내밀며) 여기. 관중석 녀석들이 주는 거야. 서포터로서가 아니라 고맙다고.
 Femke: Rinus, dat mag ik niet aannemen. Onafhankelijkheid.
 리뉘스, 그건 받을 수 없어요. 독립성 때문에요.
-Rinus: (grijnst) Dat dacht ik al, dat je zo was. Dan hang ik hem hier op, in het supporterscafé. Met jullie naam erbij. Dan is hij van de stad.
+Rinus: (grijnst) Dat dacht ik al, dat je zo was. Dan hang ik hem op in het supporterscafé. Met jullie naam erbij. Dan is hij van de stad.
 (씩 웃으며) 그럴 줄 알았어. 그럼 서포터즈 카페에 걸어 둘게. 당신들 이름이랑 같이. 그럼 도시의 것이 되는 거지.
 Thijs: (zacht) Daar kan zelfs een Feyenoorder mee leven.
 (작게) 그건 페예노르트 팬도 받아들일 수 있겠네요.

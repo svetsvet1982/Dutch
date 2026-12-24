@@ -34,11 +34,11 @@ Henny: Dat is precies waarom ik u bel.
 그래서 전화드린 거예요.
 — Scène 2: Een klaslokaal op basisschool De Regenboog (레인보 초등학교 교실) —
 Juf Noor: Kom binnen, maar zachtjes. Dit is groep vijf én groep zes. Samen. Zevenendertig kinderen.
-들어오세요, 조용히요. 여긴 5학년이랑 6학년이에요. 합반이요. 아이들 37명.
+들어오세요, 조용히요. 여긴 5그룹이랑 6그룹이에요. 한국으로 치면 3학년과 4학년이죠. 합반이요. 아이들 37명.
 Femke: Twee groepen in één klas?
 두 학년이 한 반에요?
 Juf Noor: Sinds januari. De juf van groep zes zit met een burn-out thuis en er is geen vervanger. Dus ik doe ze allebei.
-1월부터요. 6학년 담임이 번아웃으로 쉬고 있는데 대체 교사가 없어요. 그래서 제가 둘 다 맡아요.
+1월부터요. 4학년 담임이 번아웃으로 쉬고 있는데 대체 교사가 없어요. 그래서 제가 둘 다 맡아요.
 Kind: (steekt zijn vinger op) Juf! Wie zijn die mensen?
 (손을 들며) 선생님! 저 사람들 누구예요?
 Juf Noor: Bezoekers, Daan. Ze komen kijken hoe het op onze school gaat.
@@ -66,7 +66,7 @@ Juf Noor: Mag ik nog iets zeggen? Vorig jaar kregen alle schooldirecteuren een c
 Femke: (schrijft) Een mok.
 (적으며) 머그잔이라.
 Juf Noor: Ik droom ook groot. Ik droom van een collega voor groep zes.
-저도 크게 꿈꿔요. 6학년을 맡을 동료를 꿈꾸죠.
+저도 크게 꿈꿔요. 4학년을 맡을 동료를 꿈꾸죠.
 — Scène 3: Het kantoor van de schooldirecteur (교장실) —
 Meester Wouter: Wouter Veenstra, directeur van De Regenboog. U heeft Noor gesproken, hoor ik. Ze is mijn beste juf. En ze is op.
 레인보 교장 바우터르 펜스트라입니다. 노르 선생님을 만나셨다고 들었어요. 우리 학교 최고의 선생님이에요. 그리고 지쳐 있죠.
@@ -89,7 +89,7 @@ Meester Wouter: In het directeurenoverleg. Het antwoord was: "Vernieuwing kost t
 Femke: (kijkt naar Thijs) Dat hebben we eerder gehoord.
 (테이스를 보며) 그 말은 전에도 들었죠.
 Meester Wouter: Als ik het geld zelf had mogen besteden, had ik twee onderwijsassistenten aangenomen. Dan was groep zes niet samengevoegd.
-그 돈을 제가 직접 쓸 수 있었다면 교육 보조원 둘을 뽑았을 거예요. 그럼 6학년을 합반하지 않았겠죠.
+그 돈을 제가 직접 쓸 수 있었다면 교육 보조원 둘을 뽑았을 거예요. 그럼 4학년을 합반하지 않았겠죠.
 Femke: Dank u. Dat is een belangrijke zin voor het rapport.
 감사합니다. 보고서에 중요한 문장이에요.
 — Scène 4: Het pakhuis in de Houthavens (하우트하번스 창고) —
@@ -237,7 +237,7 @@ Henny: Daar spreken wij vanavond met hem over. Niet in het bijzijn van de onderz
 Juf Noor: Heeft u het gehoord? De raad van toezicht heeft besloten. Het geld dat nog op de bank staat, gaat naar de scholen. Rechtstreeks. Voor mensen in de klas.
 들으셨어요? 감독이사회가 결정했어요. 은행에 남은 돈은 학교로 가요. 직접요. 교실 인력을 위해서요.
 Femke: En groep zes?
-그럼 6학년은요?
+그럼 4학년은요?
 Juf Noor: Vanaf september een nieuwe juf. Een zij-instromer. Ze was apotheker. En een onderwijsassistent voor vijf dagen.
 9월부터 새 선생님이 와요. 경력 전환자예요. 약사였대요. 그리고 주 5일 교육 보조원도요.
 Thijs: En de bestuurder?
@@ -259,7 +259,7 @@ Kind: Dan heeft u goed opgeschreven.
 het onderwijsgeld | 헷 온더르베이스헬트 | 교육 예산
 de leerachterstand | 더 레이르아흐터르스탄트 | 학습 결손
 de basisschool | 더 바시스스홀 | 초등학교
-de groep | 더 흐룹 | (초등학교) 학년, 반
+de groep | 더 흐룹 | (초등학교) 학년, 반 — groep 3이 한국 1학년에 해당(groep N ≈ N−2학년)
 de juf / de meester | 더 위프 / 더 메이스터르 | (초등학교) 여선생님 / 남선생님
 het lerarentekort | 헷 레라런테코르트 | 교사 부족
 de onderwijsassistent | 더 온더르베이스아시스턴트 | 교육 보조원

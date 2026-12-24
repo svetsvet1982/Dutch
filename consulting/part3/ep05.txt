@@ -41,7 +41,7 @@ Bart: Bart Overbeek, directeur zorginkoop bij ZorgSamen. Ik begrijp dat u vragen
 조르흐사멘 의료 구매 담당 이사 바르트 오버르베이크입니다. 오스트플랑크 건으로 질문이 있으시다고요.
 Femke: Dat klopt. Wij onderzoeken hoe het besluit over de SEH en de kraamafdeling tot stand is gekomen.
 맞아요. 응급실과 분만실에 관한 결정이 어떻게 내려졌는지 조사하고 있어요.
-Bart: Dan bent u bij de verkeerde. Het ziekenhuis heeft besloten, niet wij. Wij kopen zorg in. Wij beslissen niet over de inrichting van een ziekenhuis.
+Bart: Dan bent u aan het verkeerde adres. Het ziekenhuis heeft besloten, niet wij. Wij kopen zorg in. Wij beslissen niet over de inrichting van een ziekenhuis.
 그럼 잘못 찾아오셨네요. 결정은 병원이 했지 저희가 아니에요. 저희는 의료를 구매할 뿐이에요. 병원 운영 구조는 결정하지 않아요.
 Femke: Formeel klopt dat. Maar we hebben een mail van uw afdeling gevonden, van december. Daarin staat dat het nieuwe contract "uitgaat van een concentratie van acute zorg 's nachts in Enschede".
 공식적으로는 맞아요. 하지만 12월에 이사님 부서에서 보낸 메일을 찾았어요. 새 계약이 "야간 응급 진료를 엔스헤데로 집중하는 것을 전제로 한다"고 돼 있어요.
@@ -61,7 +61,7 @@ Bart: Zo zou ik het niet formuleren.
 저라면 그렇게 표현하지 않겠어요.
 Femke: Hoe zou u het formuleren?
 그럼 어떻게 표현하시겠어요?
-Bart: Het ziekenhuis kon kiezen hoe het zijn zorg organiseert binnen de financiële kaders die wij als inkoper stellen. Dat is ons systeem. De politiek heeft het zo gewild.
+Bart: Het ziekenhuis kon kiezen hoe het zijn zorg organiseerde binnen de financiële kaders die wij als inkoper stellen. Dat is ons systeem. De politiek heeft het zo gewild.
 병원은 구매자인 저희가 정한 재정 틀 안에서 의료를 어떻게 조직할지 선택할 수 있었던 거예요. 그게 우리 체계예요. 정치가 그렇게 원했죠.
 Femke: (schrijft letterlijk op) Dank u. Dat is helder.
 (그대로 받아 적으며) 감사합니다. 명확하네요.
@@ -117,7 +117,7 @@ Thijs: Ik heb het voorstel van Joris en Wendy doorgerekend. De spoedpost met é�
 요리스와 벤디의 제안을 계산해 봤어요. 응급의학과 의사 한 명과 간호사 두 명의 응급 진료소, 그리고 중환자실과의 공동 근무표요.
 Femke: En?
 그래서요?
-Thijs: Het verlies van de nacht daalt van drie miljoen naar ongeveer één komma acht. Dat is nog steeds verlies, maar veel minder. En de rijtijdnorm wordt voor bijna iedereen gehaald.
+Thijs: Het nachtelijke verlies daalt van drie miljoen naar ongeveer één komma acht. Dat is nog steeds verlies, maar veel minder. En de rijtijdnorm wordt voor bijna iedereen gehaald.
 야간 손실이 300만에서 약 180만으로 줄어요. 여전히 손실이지만 훨씬 적죠. 그리고 이동 시간 기준을 거의 모든 사람이 충족해요.
 Priya: En het geboortecentrum van Ellen?
 그럼 엘런의 출산 센터는요?

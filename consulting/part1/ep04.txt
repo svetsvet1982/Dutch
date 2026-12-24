@@ -253,9 +253,9 @@ Femke: (typt) "Goed. Bestel maar vast. Ik neem een speciaalbiertje."
 
 ## 주요 단어
 de raad van commissarissen (RvC) | 더 라트 판 코미사리선 | 감독이사회
-de raad van bestuur (RvB) | 더 라트 판 버스타위르 | 집행이사회
+de raad van bestuur (RvB) | 더 라트 판 버스튀르 | 집행이사회
 de commissaris | 더 코미사리스 | 감독이사
-de bestuurder | 더 버스타위르더르 | (집행)이사
+de bestuurder | 더 버스튀르더르 | (집행)이사
 toezicht houden op | 투지흐트 하우던 옵 | ~을 감독하다
 het conceptrapport | 헷 콘셉트라포르트 | 보고서 초안
 afzwakken → heeft afgezwakt | 아프즈바컨 → 헤이프트 아프허즈바크트 | 완화하다, 약하게 하다

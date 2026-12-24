@@ -28,7 +28,7 @@ Priya: Een gelijk aandeel. Een derde. En een gelijke stem.
 똑같은 지분이요. 3분의 1. 그리고 똑같은 의결권이요.
 Thijs: Je bent tien jaar jonger dan wij.
 우리보다 열 살이나 어리잖아요.
-Priya: En ik heb een fabriek gered tegen een cyberaanval. En Noordbank laten inzien dat de bank onschuldige klanten wegstuurde.
+Priya: En ik heb een fabriek gered van een cyberaanval. En Noordbank laten inzien dat de bank onschuldige klanten wegstuurde.
 그리고 사이버 공격에서 공장을 구했어요. Noordbank가 무고한 고객을 쫓아낸다는 것도 깨닫게 했고요.
 Femke: (na een stilte) Ze heeft gelijk, Thijs.
 (잠시 침묵 후) 프리야 말이 맞아요, 테이스.
@@ -114,7 +114,7 @@ Priya: Moeten we toch kleine adviesklussen aannemen? Om de huur te betalen?
 그래도 작은 자문 일이라도 받아야 할까요? 임대료라도 내게요?
 Femke: (lange stilte) Nee. Als we dat nu doen, zijn we over een jaar een gewoon adviesbureau. Wij zijn niet te koop. Ook niet voor de huur.
 (긴 침묵) 아니요. 지금 그렇게 하면 1년 뒤엔 평범한 자문 회사가 돼 있을 거예요. 우리는 팔리지 않아요. 임대료 때문이라도 마찬가지예요.
-Thijs: Dan moeten we beter worden in vertellen wat we doen.
+Thijs: Dan moeten we beter leren uitleggen wat we doen.
 그럼 우리가 하는 일을 더 잘 설명해야겠네요.
 Priya: (kijkt op haar telefoon) Wacht. Sevda belt.
 (휴대폰을 보며) 잠깐만요. 세브다예요.
@@ -154,7 +154,7 @@ Murat: Vier jaar. Mijn dochter heeft astma. De huisarts zegt dat het door het hu
 4년이요. 딸이 천식이 있어요. 가정의 말로는 집 때문이래요.
 Thijs: Heeft u het gemeld bij de woningcorporatie?
 주택조합에 신고하셨어요?
-Murat: Zeven keer. Ik heb alle mails nog. Elke keer kwam er iemand, die zei dat we vaker moesten luchten. Daarna werd de melding afgesloten.
+Murat: Zeven keer. Ik heb alle mails nog. Elke keer kwam er iemand die zei dat we vaker moesten luchten. Daarna werd de melding afgesloten.
 일곱 번이요. 메일 다 남아 있어요. 매번 누가 와서 환기를 더 자주 하라고 하고는 신고를 종결 처리했어요.
 Sevda: Murat is voorzitter van de huurdersvereniging in deze wijk. Hij heeft van tweehonderd buren hetzelfde verhaal gehoord.
 무라트 오빠는 이 동네 세입자 협회 회장이에요. 이웃 200명한테서 똑같은 얘기를 들었대요.
@@ -191,15 +191,15 @@ Priya: En als ze bang is voor publicatie?
 공개를 두려워하면요?
 Femke: Dan is dat haar goed recht. Maar dan nemen wij de opdracht niet aan. Onze eerste klant moet ook onze eerste principes respecteren.
 그건 의장의 정당한 권리죠. 하지만 그러면 저희는 의뢰를 받지 않을 거예요. 첫 고객도 우리의 첫 원칙을 존중해야 해요.
-Thijs: Ook met vijf maanden huur te gaan?
+Thijs: Ook als we nog maar vijf maanden huur kunnen betalen?
 임대료가 다섯 달 치밖에 안 남았는데도요?
-Femke: Juist met vijf maanden huur te gaan. Wat we nu afspreken, bepaalt wie we over vijf jaar zijn.
+Femke: Juist omdat we nog maar vijf maanden huur kunnen betalen. Wat we nu afspreken, bepaalt wie we over vijf jaar zijn.
 다섯 달 치밖에 안 남았으니까 더더욱요. 지금 약속하는 게 5년 뒤의 우리를 결정해요.
 Ineke: Mevrouw Hoekstra. Ik ken uw naam van Verhoef. Wat kan ik voor u doen?
 훅스트라 씨. Verhoef 때문에 이름은 알고 있어요. 무엇을 도와드릴까요?
 Femke: Wij zijn een onafhankelijk onderzoeksbureau. We hebben huurders gesproken in Zaandam. Tweehonderdvierendertig meldingen over schimmel, waarvan de meeste als afgehandeld staan geregistreerd, terwijl het probleem er nog is.
 저희는 독립 조사 회사예요. 자안담 세입자들을 만났어요. 곰팡이 신고가 234건인데, 대부분 처리 완료로 기록돼 있지만 문제는 그대로예요.
-Ineke: (stil) Tweehonderdvierendertig? In onze rapportages staan er een paar tientallen.
+Ineke: (stil) Tweehonderdvierendertig? In onze rapportages staan er maar enkele tientallen.
 (조용히) 234건이요? 우리 보고서엔 몇십 건밖에 없어요.
 Thijs: Dan is het verschil zelf al een bevinding.
 그럼 그 차이 자체가 이미 하나의 발견이네요.
