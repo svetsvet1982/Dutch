@@ -19,7 +19,7 @@ Karim: (il donne à Julien un petit étui) Les cartes de visite. Arrivées ce ma
 (쥘리앵에게 작은 케이스를 건네며) 명함. 오늘 아침에 왔어. 쉰 장.
 Julien: (il en sort une, il la regarde : « Antoine Ferrand — Conseil » et un numéro) Elle est belle. Elle a l'air chère.
 (한 장을 꺼내 본다. «앙투안 페랑 — 컨설팅»과 번호) 예쁘네. 비싸 보여.
-Karim: Elle a coûté plus cher que mon loyer. Ne les perds pas.
+Karim: Elles ont coûté plus cher que mon loyer. Ne les perds pas.
 내 월세보다 비쌌어. 잃어버리지 마.
 Hélène: (elle regarde Julien, en costume, les cheveux en arrière) Rappelle-toi. Tu ne vends rien. Tu ne promets rien. Tu écoutes. (un silence) Et si tu vois Harmel…
 (정장 차림에 머리를 뒤로 넘긴 쥘리앵을 바라보며) 기억해. 아무것도 팔지 마. 아무것도 약속하지 마. 들어. (침묵) 그리고 아르멜을 보면…
@@ -34,13 +34,13 @@ Mme Bonnefoy: (dix-neuf heures, devant une grille dorée, rue de Monceau ; elle 
 Julien: (costume bleu nuit, cravate grise, les cheveux coiffés en arrière) Je ne suis pas nerveux, madame Bonnefoy.
 (짙은 남색 정장, 회색 넥타이, 머리를 뒤로 넘기고) 긴장 안 했어요, 보네푸아 부인.
 Mme Bonnefoy: (elle lui tape le bras avec sa canne) Si. Vous touchez votre cravate toutes les dix secondes. Antoine Ferrand ne touche jamais sa cravate. Il sait qu'elle est parfaite.
-(지팡이로 그의 팔을 톡 치며) 했어요. 10초마다 넥타이를 만지잖아요. 앙투안 페랑은 넥타이를 절대 안 만져요. 완벽하다는 걸 아니까.
+(지팡이로 그의 팔을 톡 치며) 긴장했어요. 10초마다 넥타이를 만지잖아요. 앙투안 페랑은 넥타이를 절대 안 만져요. 완벽하다는 걸 아니까.
 Julien: (il baisse la main) Vous avez raison.
 (손을 내리며) 맞아요.
 Mme Bonnefoy: J'ai toujours raison. Cinquante ans à Drouot, ça apprend à regarder les mains des gens. (elle sourit) Les mains ne mentent jamais.
 난 항상 맞아요. 드루오에서 50년이면 사람들 손을 보는 법을 배우죠. (웃으며) 손은 절대 거짓말을 안 해요.
 Karim: (dans l'oreillette de Julien, depuis une voiture garée au coin de la rue) Je vous entends bien. Julien, rappel : l'oreillette, tu l'enlèves avant d'entrer. Aubry a dit : rien dans les lieux privés.
-(길모퉁이에 세워 둔 차 안에서, 쥘리앵의 이어폰으로) 잘 들려요. 쥘리앵, 다시 말하지만 이어폰은 들어가기 전에 빼요. 오브리가 그랬잖아요. 사적인 장소에선 아무것도 안 된다고.
+(길모퉁이에 세워 둔 차 안에서, 쥘리앵의 이어폰으로) 잘 들려요. 쥘리앵, 다시 말하지만 이어폰은 들어가기 전에 빼. 오브리가 그랬잖아. 사적인 장소에선 아무것도 안 된다고.
 Julien: (il enlève l'oreillette, il la met dans sa poche) C'est fait.
 (이어폰을 빼서 주머니에 넣으며) 뺐어.
 Mme Bonnefoy: (elle montre la façade éclairée) L'hôtel particulier des Vauclair. Ils donnent ce cocktail tous les ans, pour la Fondation Orsenne. Pour les « amis du musée ». (un petit rire) Les amis qui donnent beaucoup d'argent.
@@ -57,8 +57,8 @@ Le majordome: (à la porte, en gants blancs) Madame Bonnefoy. Quel plaisir. Et m
 (문 앞에서, 흰 장갑을 끼고) 보네푸아 부인. 반갑습니다. 그리고 이분은…?
 Mme Bonnefoy: Monsieur Ferrand. Mon conseiller. Il m'aide à décider à qui je vais laisser mes tableaux.
 페랑 씨예요. 내 고문이죠. 내 그림을 누구한테 남길지 결정하는 걸 도와줘요.
-Le majordome: (un sourire immédiat, très large) Bienvenue, monsieur Ferrand. Donnez-moi votre manteau.
-(즉시 아주 환한 미소로) 환영합니다, 페랑 씨. 외투 주십시오.
+Le majordome: (un sourire immédiat, très large) Bienvenue, monsieur Ferrand. Je vous débarrasse de votre manteau ?
+(즉시 아주 환한 미소로) 환영합니다, 페랑 씨. 외투 받아 드릴까요?
 Julien: (à voix basse, en entrant) Vous venez de me rendre très intéressant.
 (들어가면서 작게) 방금 저를 아주 흥미로운 사람으로 만드셨네요.
 Mme Bonnefoy: (à voix basse) Dans ce monde, mon cher, on n'est intéressant que si on a quelque chose à donner. Ou à prendre.
@@ -66,7 +66,7 @@ Mme Bonnefoy: (à voix basse) Dans ce monde, mon cher, on n'est intéressant que
 Julien: (dans le grand salon : des lustres, des tableaux anciens, une centaine d'invités en costumes sombres et en robes longues, des serveurs avec des plateaux de champagne) …
 (큰 응접실: 샹들리에, 옛 그림들, 짙은 정장과 긴 드레스 차림의 손님 백여 명, 샴페인 쟁반을 든 서버들) …
 Mme Bonnefoy: (elle prend deux coupes, elle lui en donne une) Règle numéro un : ne buvez jamais plus d'une coupe. Faites semblant. Règle numéro deux : ne parlez jamais d'argent. Ici, tout le monde ne pense qu'à ça, mais personne n'en parle.
-(샴페인 두 잔을 집어 하나를 건네며) 규칙 1번: 절대 한 잔 이상 마시지 말 것. 마시는 척만. 규칙 2번: 절대 돈 얘기 하지 말 것. 여기선 다들 그 생각뿐이지만 아무도 그 얘긴 안 해요.
+(샴페인 두 잔을 집어 하나를 건네며) 규칙 1번: 절대 한 잔 이상 마시지 말 것. 마시는 척만. 규칙 2번: 절대 돈 얘기하지 말 것. 여기선 다들 그 생각뿐이지만 아무도 그 얘긴 안 해요.
 Julien: Et règle numéro trois ?
 그럼 규칙 3번은요?
 Mme Bonnefoy: Laissez-les parler. Les gens riches adorent s'écouter.
@@ -74,7 +74,7 @@ Mme Bonnefoy: Laissez-les parler. Les gens riches adorent s'écouter.
 Un invité: (un homme rougeaud, avec une rosette de la Légion d'honneur) Simone ! Toujours vivante ! Et toujours aussi belle !
 (불그스름한 얼굴에 레지옹 도뇌르 리본을 단 남자) 시몬! 아직 살아 계시네! 그리고 여전히 아름다우시고!
 Mme Bonnefoy: Toujours vivante, Gérard. Pour vous embêter encore quelques années. (elle se tourne vers Julien) Gérard Lambert-Hubert. Il a fait fortune dans les parkings. (à Gérard) Monsieur Ferrand, mon conseiller.
-여전히 살아 있지, 제라르. 몇 년 더 당신 귀찮게 하려고. (쥘리앵에게 돌아서며) 제라르 랑베르위베르. 주차장으로 돈을 벌었죠. (제라르에게) 페랑 씨, 내 고문.
+여전히 살아 있어요, 제라르. 몇 년 더 당신을 귀찮게 하려고요. (쥘리앵에게 돌아서며) 제라르 랑베르위베르. 주차장으로 돈을 벌었죠. (제라르에게) 페랑 씨예요, 내 고문.
 Julien: (il serre la main) Enchanté.
 (악수하며) 반갑습니다.
 Gérard: Ferrand… Ferrand… On ne s'est pas déjà rencontrés ? À Londres, peut-être ?
@@ -146,7 +146,7 @@ Bérénice: (son sourire se fige une seconde) Une affaire regrettable. Un employ
 Julien: Bien sûr. (un silence) C'est ce que j'ai lu dans la presse. Dans un petit journal… Le Phare, je crois ?
 물론이죠. (침묵) 언론에서 그렇게 읽었어요. 작은 신문이었는데… 르 파르였던가요?
 Bérénice: (une ombre passe sur son visage) Un journal très… militant. Monsieur Saint-Clair les appelle « les petits curieux ». (elle se reprend, elle sourit) Mais n'en parlons pas ce soir. Ce soir, on parle d'art.
-(얼굴에 그늘이 스친다) 아주… 투쟁적인 신문이죠. 생클레르 씨는 그들을 «호기심 많은 꼬마들»이라고 불러요. (정신을 차리고 웃으며) 하지만 오늘 밤엔 그 얘기 하지 말아요. 오늘 밤엔 예술 얘기를 하죠.
+(얼굴에 그늘이 스친다) 아주… 투쟁적인 신문이죠. 생클레르 씨는 그들을 «호기심 많은 꼬마들»이라고 불러요. (표정을 가다듬고 웃으며) 하지만 오늘 밤엔 그 얘기 하지 말아요. 오늘 밤엔 예술 얘기를 하죠.
 Julien: (il sourit) Avec plaisir.
 (웃으며) 기꺼이요.
 Mme Bonnefoy: (pendant que Bérénice va chercher quelqu'un, elle revient près de Julien, à voix basse) Elle vous a parlé de mes tableaux ?
@@ -154,7 +154,7 @@ Mme Bonnefoy: (pendant que Bérénice va chercher quelqu'un, elle revient près 
 Julien: (à voix basse) Elle a dit que votre collection était « remarquable ». Elle a cherché le mot longtemps.
 (작게) 부인 컬렉션이 «대단하다»고 했어요. 그 단어를 오래 찾더군요.
 Mme Bonnefoy: Elle cherchait le prix. (un petit rire sec) Vous savez comment fonctionne une fondation comme celle-ci, Antoine ? On donne un tableau. On reçoit une réduction d'impôts. Le tableau prend de la valeur, il voyage, il dort à Genève… et personne ne sait vraiment à qui il appartient.
-값을 찾고 있었던 거죠. (짧고 메마르게 웃으며) 이런 재단이 어떻게 돌아가는지 알아요, 앙투안? 그림을 기부하죠. 세금 감면을 받고. 그림 값은 오르고, 여행을 하고, 제네바에서 잠자고… 그리고 아무도 그게 진짜 누구 건지 몰라요.
+값을 찾고 있었던 거죠. (짧고 메마르게 웃으며) 이런 재단이 어떻게 돌아가는지 알아요, 앙투안? 그림을 기부하죠. 세금 감면을 받고. 그림은 값이 오르고, 여행을 하고, 제네바에서 잠자고… 그리고 아무도 그게 진짜 누구 건지 몰라요.
 Julien: (très bas) Genève. Le port franc.
 (아주 작게) 제네바. 자유항.
 Mme Bonnefoy: (elle lui serre le bras) Je n'ai rien dit. Je suis une vieille dame qui radote.
@@ -271,7 +271,7 @@ Julien: Cent cinquante-deux quoi ? Le quinze de quel mois ? Quel fichier ?
 152개가 뭘까? 몇 월 15일? 무슨 파일?
 Karim: (il démarre la voiture) Je ne sais pas. (un silence) Mais Camille commence chez Argos lundi. Elle sera assise à trois mètres de la réponse.
 (시동을 걸며) 모르겠어. (침묵) 하지만 카미유가 월요일에 아르고스 출근해. 답에서 3미터 떨어진 곳에 앉게 될 거야.
-Julien: Et autre chose. (un silence) Il a dit qu'il avait connu Bastia. Qu'il y avait eu des amis. Des hommes « très attachés à leur île ».
+Julien: Et autre chose. (un silence) Il a dit qu'il avait connu Bastia. Qu'il y avait des amis. Des hommes « très attachés à leur île ».
 그리고 또 있어. (침묵) 바스티아를 알았다고 했어. 친구들이 있었다고. «자기 섬에 아주 애착이 강한» 사람들.
 Karim: (il se tourne vers lui) Ton père ?
 (그에게 돌아서며) 너희 아버지?
@@ -290,7 +290,7 @@ Léa: (elle écrit) Mardi, treize heures. Je transmets à monsieur Ferrand. Il v
 Une voix: Merci, mademoiselle. (un silence) Votre voix est très agréable. Vous travaillez pour monsieur Ferrand depuis longtemps ?
 감사합니다, 아가씨. (침묵) 목소리가 아주 듣기 좋으시네요. 페랑 씨 밑에서 오래 일하셨어요?
 Léa: (un battement de cœur) Depuis l'ouverture du cabinet, madame. (un silence) Je vous souhaite une bonne journée.
-(심장이 한 번 쿵) 사무소를 연 이후로요. (침묵) 좋은 하루 보내세요.
+(심장이 한 번 쿵) 사무소를 열 때부터요. (침묵) 좋은 하루 보내세요.
 Léa: (elle raccroche ; elle pose le téléphone comme s'il était brûlant) Ils posent des questions. Même à la secrétaire.
 (전화를 끊는다. 뜨거운 물건처럼 전화기를 내려놓는다) 질문을 해요. 비서한테까지.
 Hélène: (très bas) Surtout à la secrétaire. (elle regarde Julien) Le loup invite l'autre loup à déjeuner.
