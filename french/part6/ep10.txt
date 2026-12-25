@@ -5,7 +5,7 @@
 ## 대화
 Karim: (lundi, onze heures, à la rédaction ; il lit une dépêche à voix haute) « Ce matin, la police judiciaire a perquisitionné les locaux d'une agence de mannequins du 8e arrondissement, Étoile Models, dans le cadre d'une enquête pour confiscation de documents d'identité et soumission à des conditions de travail indignes. Plusieurs passeports ont été saisis. »
 (월요일 오전 열한 시, 편집국. 속보를 소리 내어 읽는다) «오늘 아침 사법경찰이 신분증 압수 및 존엄성을 해치는 노동 조건 강요 혐의 수사의 일환으로 8구 모델 에이전시 에투알 모델스 사무실을 압수수색했다. 여권 여러 개가 압수됐다.»
-Léa: (elle met les mains sur sa bouche) Plusieurs passeports. (un silence) Pas seulement celui de Daria.
+Léa: (elle porte les mains à sa bouche) Plusieurs passeports. (un silence) Pas seulement celui de Daria.
 (두 손으로 입을 가리며) 여권 여러 개. (침묵) 다리아 것만이 아니라.
 Hélène: (elle sort de son bureau) Neuf passeports. Nadège vient de m'appeler. Neuf jeunes femmes. Toutes de Kharzan ou des pays voisins.
 (사무실에서 나오며) 여권 아홉 개. 나데주가 방금 전화했어. 젊은 여자 아홉 명. 다 하르잔이나 이웃 나라 출신.
@@ -27,7 +27,7 @@ Mira: (elle est assise au bureau de Thomas, devenu le sien ; elle lève la tête
 (이제 자기 자리가 된 토마의 책상에 앉아 있다. 고개를 든다) 사전? (작게 웃으며) 감옥에 있는 우리 동생처럼.
 Léa: (doucement) Elle veut apprendre. Pour rester.
 (조용히) 배우고 싶은 거예요. 남으려고.
-Mira: (elle sort un vieux dictionnaire de son sac, aux pages jaunies) Donnez-lui le mien. (un silence) J'ai traversé la montagne à pied avec ce livre. Il connaît le chemin.
+Mira: (elle sort de son sac un vieux dictionnaire aux pages jaunies) Donnez-lui le mien. (un silence) J'ai traversé la montagne à pied avec ce livre. Il connaît le chemin.
 (가방에서 누렇게 바랜 오래된 사전을 꺼낸다) 제 걸 주세요. (침묵) 이 책을 들고 산을 걸어서 넘었어요. 이 책은 길을 알아요.
 Léa: (elle prend le dictionnaire, avec précaution) Je le lui donnerai. Avec Fatou.
 (조심스럽게 사전을 받는다) 전해 줄게요. 파투랑.
@@ -84,14 +84,14 @@ Sorel: (un sourire satisfait) Vous voyez.
 Léa: C'est pour eux que je pose mes questions. (un silence) Ils méritent de savoir qui vous prête de l'argent.
 그분들을 위해 질문하는 거예요. (침묵) 그분들은 누가 의원님한테 돈을 빌려주는지 알 자격이 있어요.
 Sorel: (son sourire diminue un peu) Habile.
-(미소가 조금 줄어든다) 영리하네.
+(미소가 조금 줄어든다) 영리하군요.
 Hélène: Première question. Renouveau National a reçu, il y a dix-huit mois, un prêt de huit millions d'euros à taux zéro de la Banque Commerciale de Limassol. (un silence) Vous le confirmez ?
 첫 번째 질문. 르누보 나시오날은 18개월 전 리마솔 상업은행으로부터 800만 유로의 무이자 대출을 받았습니다. (침묵) 확인해 주시겠어요?
 Sorel: (sans hésiter) Je le confirme. Un prêt parfaitement légal, d'une banque européenne, déclaré à la Commission des comptes de campagne. (un silence) Les banques françaises refusent de nous prêter. Par idéologie. Nous sommes allés là où on voulait bien de nous.
 (망설임 없이) 확인합니다. 완벽하게 합법적인 대출이에요. 유럽 은행에서, 선거자금위원회에 신고된. (침묵) 프랑스 은행들은 이념 때문에 우리한테 대출을 거부해요. 우린 우리를 받아 주는 곳으로 간 거예요.
 Hélène: Cette banque appartient à soixante pour cent au fonds d'investissement de l'État de Kharzan. Présidé par le gendre du président de Kharzan.
 그 은행은 60퍼센트가 하르잔 국가 투자 펀드 소유입니다. 하르잔 대통령의 사위가 의장인.
-Sorel: (une très légère pause) Je ne connais pas l'actionnariat de toutes les banques d'Europe, madame. Ni vous non plus, je suppose.
+Sorel: (une très légère pause) Je ne connais pas l'actionnariat de toutes les banques d'Europe, madame. Vous non plus, je suppose.
 (아주 짧은 멈춤) 유럽 모든 은행의 주주 구성을 알지는 못해요, 부인. 당신도 모르실 거고요.
 Hélène: Celle-ci, nous la connaissons. C'est dans son rapport annuel. Page douze. (elle pose une feuille sur le bureau)
 이 은행은 알아요. 연간 보고서에 있어요. 12쪽. (책상 위에 종이 한 장을 놓는다)
@@ -118,7 +118,7 @@ Sorel: (très vite) Des milliers de gens viennent à mes meetings. Je ne connais
 Hélène: À la tribune d'honneur. Pas dans la salle.
 귀빈석이었어요. 객석이 아니라.
 Sorel: (il se lève, il va vers le drapeau, il parle comme à la tribune) Vous savez ce que je défends, mademoiselle ? La souveraineté. Le droit des Français à décider seuls de leur avenir. Sans Bruxelles. Sans Washington. Sans personne.
-(일어나서 국기 쪽으로 가 연단에서처럼 말한다) 내가 뭘 지키는지 알아요, 아가씨? 주권이에요. 프랑스 국민이 스스로 미래를 결정할 권리. 브뤼셀 없이. 워싱턴 없이. 누구 없이도.
+(일어나서 국기 쪽으로 가 연단에서처럼 말한다) 내가 뭘 지키는지 알아요, 아가씨? 주권이에요. 프랑스 국민이 스스로 미래를 결정할 권리. 브뤼셀 없이. 워싱턴 없이. 그 누구의 간섭도 없이.
 Léa: (calmement) Et sans Kharzan ?
 (차분하게) 그럼 하르잔 없이도요?
 Sorel: (il se retourne ; un silence très court) Je ne connais personne à Kharzan.
@@ -130,7 +130,7 @@ Sorel: (il se rassoit lentement) À une banque européenne, madame. Européenne.
 Hélène: Dont le premier actionnaire n'est pas européen.
 최대 주주가 유럽이 아닌.
 Sorel: (il pose ses deux mains à plat sur le bureau) Madame Vasseur. Je vois très bien ce que vous faites. (un silence) C'est une cabale médiatique. Une de plus. Contre le seul parti qui défend vraiment les Français.
-(두 손을 책상 위에 평평하게 올린다) 바쇠르 씨. 무슨 짓을 하는지 아주 잘 알겠네요. (침묵) 이건 언론의 음모예요. 또 하나의. 프랑스 국민을 진짜로 지키는 유일한 정당에 대한.
+(두 손바닥을 책상 위에 짚는다) 바쇠르 씨. 무슨 짓을 하는지 아주 잘 알겠네요. (침묵) 이건 언론의 음모예요. 또 하나의. 프랑스 국민을 진짜로 지키는 유일한 정당에 대한.
 Hélène: (calmement) Ce sont des questions, monsieur le député. Vous pouvez y répondre.
 (차분하게) 질문일 뿐이에요, 의원님. 대답하실 수 있어요.
 Sorel: (plus fort) Je n'ai de leçons à recevoir de personne ! Surtout pas d'un petit journal qui vit de subventions et de dons de bobos parisiens ! (un silence) Vous voulez parler d'argent ? Parlons de votre argent, madame.
@@ -140,9 +140,9 @@ Hélène: (sans bouger) Nos comptes sont publics aussi, monsieur le député. No
 Claire: (elle se lève à moitié) Thibault, peut-être qu'on devrait…
 (반쯤 일어서며) 티보, 아마 우리가…
 Sorel: (il lève la main ; Claire se rassoit ; il respire ; il retrouve son sourire de télévision) Pardon. La fatigue. (un silence) Posez votre dernière question.
-(손을 든다. 클레르가 다시 앉는다. 숨을 쉰다. TV용 미소를 되찾는다) 미안해요. 피곤해서. (침묵) 마지막 질문하세요.
-Léa: (elle prend une grande respiration) Monsieur le député. (un silence) Avez-vous déjà assisté à des soirées organisées par l'agence Étoile Models ?
-(크게 숨을 쉰다) 의원님. (침묵) 에투알 모델스 에이전시가 연 파티에 참석하신 적이 있나요?
+(손을 든다. 클레르가 다시 앉는다. 숨을 고른다. TV용 미소를 되찾는다) 미안해요. 피곤해서. (침묵) 마지막 질문하세요.
+Léa: (elle prend une grande inspiration) Monsieur le député. (un silence) Avez-vous déjà assisté à des soirées organisées par l'agence Étoile Models ?
+(숨을 크게 들이쉰다) 의원님. (침묵) 에투알 모델스 에이전시가 연 파티에 참석하신 적이 있나요?
 Sorel: (son visage change ; ce n'est plus le visage de la télévision ; il devient blanc, exactement comme au Cercle, quand Saint-Clair avait posé la main sur son épaule) …
 (얼굴이 변한다. 더 이상 TV용 얼굴이 아니다. 르 세르클에서 생클레르가 어깨에 손을 얹었을 때와 똑같이 하얘진다) …
 Sorel: (très bas) Pourquoi vous me demandez ça ?
@@ -201,8 +201,8 @@ Hélène: (elle se tourne vers lui) Et ça, c'est Camille. (un silence) Ce soir,
 (그에게 돌아서며) 그건 카미유 몫이야. (침묵) 오늘 밤 열 시에. 여기. 아래층에서. 전원.
 Mira: (seize heures, elle s'approche du bureau de Léa) Vous l'avez vu ? Sorel ?
 (오후 네 시, 레아 자리로 다가오며) 만났어요? 소렐?
-Léa: Je l'ai vu. (un silence) Il a dit qu'il ne savait pas ce que c'était, d'avoir une photo de soi dans un tiroir, à l'étranger. Puis il a dit qu'il plaisantait.
-만났어요. (침묵) 외국 서랍 속에 자기 사진이 있다는 게 어떤 건지 모를 거라고 했어요. 그러고는 농담이었대요.
+Léa: Je l'ai vu. (un silence) Il a dit que nous ne savions pas ce que c'était, d'avoir une photo de soi dans un tiroir, à l'étranger. Puis il a dit qu'il plaisantait.
+만났어요. (침묵) 외국 서랍 속에 자기 사진이 있다는 게 어떤 건지 우리는 모른다고 했어요. 그러고는 농담이었대요.
 Mira: (un long silence) Chez nous, tous les ministres ont une photo dans un tiroir. C'est comme ça qu'on choisit les ministres. (un silence) Je ne pensais pas que ça existait aussi en France.
 (긴 침묵) 우리 나라 장관들은 다 서랍 속에 사진이 있어요. 그렇게 장관을 고르거든요. (침묵) 프랑스에도 그런 게 있는 줄은 몰랐어요.
 Léa: (doucement) Ici, ça existe aussi. (un silence) La différence, c'est qu'ici, on peut l'écrire.
@@ -212,7 +212,7 @@ Mira: (elle sourit, tristement) Alors écrivez-le. Pour ceux qui ne peuvent pas.
 Karim: (à son bureau, sans lever les yeux) Kévin a envoyé ses bulletins de salaire. Douze mois. « Employeur : Assemblée nationale. » Et ses messages : « Fais l'affiche du meeting de Lens pour samedi. » Signé par le secrétaire de la fédération.
 (자기 책상에서 눈을 들지 않고) 케뱅이 급여 명세서를 보냈어요. 12개월 치. «고용주: 국민의회.» 그리고 메시지들. «토요일 랑스 집회 포스터 만들어.» 연맹 사무국장 서명.
 Gilles: (il lit par-dessus son épaule) Payé par l'Assemblée pour faire les affiches du parti. (un silence) Noir sur blanc.
-(그의 어깨 너머로 읽으며) 국회 돈으로 당 포스터를 만든다. (침묵) 흑백이 분명하네.
+(그의 어깨 너머로 읽으며) 국회 돈으로 당 포스터를 만든다. (침묵) 글로 똑똑히 남아 있네.
 Léa: (dix-huit heures, en sortant de la rédaction, elle appelle Nicolas) Ce soir, je rentre tard. Une réunion. (un silence) Mais je rentre.
 (저녁 여섯 시, 편집국을 나서며 니콜라에게 전화한다) 오늘 밤엔 늦게 들어가. 회의가 있어. (침묵) 하지만 들어가.
 Nicolas: (au téléphone) Je t'attends avec des pâtes. (un silence) Et Léa ? Le député… il t'a fait peur ?
@@ -242,13 +242,13 @@ Camille: Les photos. Le classeur « Étoile ». Les contrats de Kharzan. Les lis
 Hélène: (un long silence) Qu'est-ce que tu proposes, Camille ?
 (긴 침묵) 뭘 제안하는 거야, 카미유?
 Camille: (elle enlève les lunettes d'Inès ; elle les pose sur la table) Je ne propose rien d'illégal. Aubry me l'a dit le premier jour. (un silence) Mais quelqu'un doit savoir, avant jeudi minuit, que des preuves d'un crime vont disparaître.
-(이네스의 안경을 벗어 탁자 위에 놓는다) 불법적인 건 아무것도 제안 안 해요. 오브리가 첫날 그랬잖아요. (침묵) 하지만 목요일 자정 전에 누군가는 알아야 해요. 범죄 증거가 사라지려 한다는 걸.
+(이네스의 안경을 벗어 탁자 위에 놓는다) 불법적인 건 아무것도 제안 안 해. 오브리가 첫날 그랬잖아. (침묵) 하지만 목요일 자정 전에 누군가는 알아야 해. 범죄 증거가 사라지려 한다는 걸.
 Aubry: (il hoche la tête lentement) Voilà la bonne question. (un silence) Une société qui détruit des preuves au moment où une enquête commence… c'est exactement ce que la justice peut empêcher. Un juge peut ordonner une saisie. Des enquêteurs peuvent arriver avant minuit.
 (천천히 고개를 끄덕이며) 그게 맞는 질문이에요. (침묵) 수사가 시작되는 순간에 증거를 파기하는 회사라… 그게 바로 사법부가 막을 수 있는 거예요. 판사가 압수를 명령할 수 있어요. 수사관들이 자정 전에 도착할 수 있고요.
 Léa: Mais le juge d'instruction est sur la liste de Daria. Et « nos amis à la préfecture »…
 하지만 예심 판사가 다리아 명단에 있어요. 그리고 «도청의 친구들»도…
 Aubry: (il sort son portefeuille ; il en tire une carte blanche avec un numéro écrit à la main) Jean-Pierre a dit : « On ne va pas à la préfecture. On va plus haut. Ou à côté. » (un silence) Il m'a donné ce numéro pour un jour comme celui-ci.
-(지갑을 꺼내 손글씨 번호가 적힌 하얀 명함을 꺼낸다) 장피에르가 그랬죠. «도청엔 가지 않는다. 더 위로 가거나. 옆으로 간다.» (침묵) 오늘 같은 날을 위해 이 번호를 준 거예요.
+(지갑을 꺼내 손글씨 번호가 적힌 하얀 명함을 꺼낸다) 장피에르가 그랬죠. «도청엔 가지 않는다. 더 위로 간다. 아니면 옆으로.» (침묵) 오늘 같은 날을 위해 이 번호를 준 거예요.
 Hélène: (elle regarde la carte) La répression transnationale. Un État étranger qui surveille des réfugiés en France. Des élus sous chantage. (un silence) Ce n'est plus seulement une histoire pour un journal.
 (명함을 바라보며) 초국가적 탄압. 프랑스의 난민을 감시하는 외국 정부. 협박받는 선출직들. (침묵) 이건 더 이상 신문 기사로만 끝날 이야기가 아니야.
 Gilles: Si on donne tout aux enquêteurs, on perd notre exclusivité.
@@ -263,7 +263,7 @@ Aubry: Vous, si vous l'acceptez, vous serez un témoin. Entendue discrètement. 
 당신은, 받아들인다면, 증인이 되는 거예요. 조용히 진술하는. 도둑이 아니라. (침묵) 판사 앞에서도, 양심 앞에서도 아주 달라요.
 Julien: (très bas) Et jeudi soir, elle fait quoi ?
 (아주 작게) 그럼 목요일 밤엔 뭘 하는데요?
-Hélène: Ce que dit l'e-mail. (un silence) Elle quitte les locaux avant vingt et une heures. Comme tout le monde. Elle ne touche à rien. Elle rentre à Batignolles. Et elle nous appelle à vingt-deux heures.
+Hélène: Ce que dit l'e-mail. (un silence) Elle quitte les locaux avant vingt et une heures. Comme tout le monde. Elle ne touche à rien. Elle rentre aux Batignolles. Et elle nous appelle à vingt-deux heures.
 메일에 쓰인 대로. (침묵) 다른 사람들처럼 저녁 아홉 시 전에 사무실을 나와. 아무것도 건드리지 않고. 바티뇰로 가. 그리고 열 시에 전화해.
 Camille: (un long silence ; puis un petit sourire fatigué) Une assistante qui obéit à un e-mail. (un silence) C'est le rôle le plus facile que j'aie jamais joué.
 (긴 침묵. 그러고는 작고 지친 미소) 메일 지시를 따르는 비서. (침묵) 내가 연기한 역할 중 제일 쉽네.
@@ -298,7 +298,7 @@ Momo: (on frappe à la porte du sous-sol ; Momo passe la tête, avec une marmite
 Camille: (elle rit doucement) Momo, comment vous savez toujours quand on est en bas ?
 (조용히 웃으며) 모모, 우리가 아래 있는 걸 어떻게 늘 알아요?
 Momo: (il hausse les épaules) La lumière sous la porte. Et vos têtes d'enterrement, quand vous êtes passés devant mon café. (un silence) Mangez. Jeudi, vous aurez besoin de forces.
-(어깨를 으쓱하며) 문 밑 불빛. 그리고 내 카페 앞을 지나갈 때 너희 장례식 얼굴. (침묵) 먹어. 목요일엔 힘이 필요할 거야.
+(어깨를 으쓱하며) 문 밑 불빛. 그리고 내 카페 앞을 지나갈 때 너희 초상집 같은 얼굴. (침묵) 먹어. 목요일엔 힘이 필요할 거야.
 Julien: (il le regarde, surpris) Comment vous savez, pour jeudi ?
 (놀라서 그를 바라보며) 목요일 일은 어떻게 알아요?
 Momo: (un petit sourire, à la porte) Je ne sais rien. (un silence) Mais dans ce journal, il y a toujours un jeudi.
