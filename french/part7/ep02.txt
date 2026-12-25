@@ -4,7 +4,7 @@
 
 ## 대화
 Malika: (samedi, midi ; elle met la table ; elle regarde Karim) Tu as une drôle de tête. Tu as mal dormi ?
-(토요일 정오. 상을 차린다. 카림을 본다) 얼굴이 이상하다. 잠 못 잤니?
+(토요일 정오. 상을 차린다. 카림을 본다) 얼굴이 왜 그래. 잠 못 잤니?
 Karim: (il coupe le pain) Le canapé, maman. Il a vingt ans. Il connaît mon dos mieux que moi.
 (빵을 자른다) 소파 때문이에요, 엄마. 이십 년 됐잖아요. 제 허리를 저보다 더 잘 알아요.
 Malika: (elle n'est pas convaincue) Hmm. (un silence) Yanis est rentré tôt, cette nuit. À minuit. C'est la première fois depuis janvier.
@@ -29,7 +29,7 @@ Malika: (au cimetière, devant une tombe simple ; elle enlève les vieilles fleu
 (묘지. 소박한 무덤 앞. 시든 꽃을 치우고 빨간 카네이션을 놓는다) 무라드, 누가 왔는지 봐요. 큰애예요. (침묵) 말랐어요. 내가 먹이고 있어요.
 Karim: (il pose la main sur la pierre) Bonjour, papa.
 (묘석에 손을 얹는다) 안녕하세요, 아빠.
-Malika: (elle nettoie la pierre avec un chiffon) Je lui raconte tout. Le marché, les voisins, la télé. (un silence) Je lui raconte aussi Yanis. Les nuits. L'argent. (un silence) Lui, il ne me répond pas. Mais il écoute mieux que les vivants.
+Malika: (elle nettoie la pierre avec un chiffon) Je lui raconte tout. Le marché, les voisins, la télé. (un silence) Je lui parle aussi de Yanis. Les nuits. L'argent. (un silence) Lui, il ne me répond pas. Mais il écoute mieux que les vivants.
 (걸레로 묘석을 닦는다) 아버지한테 다 얘기해. 시장, 이웃들, 텔레비전. (침묵) 야니스 얘기도 해. 밤들. 돈. (침묵) 대답은 안 해. 근데 살아 있는 사람들보다 더 잘 들어.
 Karim: (doucement) Qu'est-ce qu'il te dirait, papa ?
 (조용히) 아빠라면 뭐라고 하셨을까요?
@@ -43,7 +43,7 @@ Léa: (quinze heures ; au téléphone, depuis la rédaction ; il y a du bruit de
 (오후 세 시. 편집국에서 전화. 뒤에서 소음이 들린다) 카림? 엘렌이 옆에 있어. 스피커로 할게.
 Hélène: (au téléphone) Bonjour, Karim. Comment va ta mère ?
 (전화로) 안녕, 카림. 어머님은 어떠셔?
-Karim: (sur le balcon, à voix basse) Elle va bien. Elle me nourrit comme une oie. (un silence) Hélène, Yanis veut me parler. Ce soir. Seul.
+Karim: (sur le balcon, à voix basse) Elle va bien. Elle me gave comme une oie. (un silence) Hélène, Yanis veut me parler. Ce soir. Seul.
 (발코니에서 낮은 목소리로) 잘 계세요. 저를 거위처럼 먹이세요. (침묵) 엘렌, 야니스가 저랑 얘기하고 싶대요. 오늘 밤. 단둘이.
 Hélène: (un silence) Où ?
 (침묵) 어디서?
@@ -83,7 +83,7 @@ Karim: Pourquoi un seul ?
 왜 하나만요?
 Malika: (elle rit) Parce que s'il en achetait deux, il n'avait plus de raison de revenir le lendemain. (un silence) Trois mois de beignets. Un par jour. Et puis un matin, il a dit : « Je n'ai pas faim. Je suis venu pour vous. »
 (웃는다) 두 개를 사면 다음 날 다시 올 핑계가 없잖아. (침묵) 석 달 동안 튀김. 하루에 하나씩. 그러다 어느 날 아침에 그러더라. «배 안 고파요. 당신 보러 왔어요.»
-Yanis: (malgré lui, il sourit) Et toi, tu as dit : « Alors paye quand même le beignet. »
+Yanis: (malgré lui, il sourit) Et toi, tu as dit : « Alors payez quand même le beignet. »
 (자기도 모르게 웃는다) 그리고 엄마는 그랬지. «그래도 튀김 값은 내요.»
 Malika: (fière) Parfaitement. (un silence) Votre père était un homme honnête. Il payait toujours ce qu'il prenait.
 (뿌듯하게) 그렇지. (침묵) 너희 아버지는 정직한 사람이었어. 가져간 건 늘 값을 치렀지.
@@ -92,15 +92,15 @@ Yanis: (il pose sa fourchette ; un silence lourd) Je sors. (un silence) Avec Kar
 Malika: (elle les regarde tous les deux, et ne pose aucune question) Prenez une veste. Le soir, la mer, c'est traître.
 (두 아들을 바라본다. 아무것도 묻지 않는다) 겉옷 챙겨. 밤바다는 믿을 게 못 돼.
 Pêcheur: (sur le quai, un vieux pêcheur range ses filets ; il voit Karim qui attend) Vous attendez quelqu'un, jeune homme ? Ici, à cette heure, on attend soit une fille, soit un problème.
-(부두에서 늙은 어부가 그물을 정리하다가 기다리는 카림을 본다) 누구 기다려요, 젊은이? 이 시간에 여기서 기다리는 건 여자 아니면 골칫거리지.
+(부두에서 늙은 어부가 그물을 정리하다가 기다리는 카림을 본다) 누구 기다려요, 젊은이? 이 시간에 여기서 기다리는 건 여자 아니면 골칫거리죠.
 Karim: (il sourit) Mon petit frère.
 (웃으며) 동생이요.
 Pêcheur: (il rit) Alors un peu des deux. (un silence) J'ai trois frères. Ils m'ont donné plus de problèmes que toutes les filles de Marseille.
-(웃는다) 그럼 둘 다 조금씩이네. (침묵) 나도 형제가 셋이야. 마르세유 여자들 다 합친 것보다 골치 아프게 했지.
+(웃는다) 그럼 둘 다 조금씩이네요. (침묵) 나도 형제가 셋이에요. 마르세유 여자들 다 합친 것보다 골치 아프게 했죠.
 Karim: Vous pêchez ici depuis longtemps ?
 여기서 오래 고기 잡으셨어요?
 Pêcheur: Cinquante ans. (il regarde vers le grand port, au nord, les lumières des grues) Avant, le port, c'était des hommes. Maintenant, c'est des conteneurs. (un silence) Les conteneurs, on ne sait jamais ce qu'il y a dedans. Les hommes, si.
-오십 년. (북쪽 큰 항구의 크레인 불빛을 바라본다) 예전엔 항구가 사람이었지. 지금은 컨테이너야. (침묵) 컨테이너는 안에 뭐가 있는지 절대 몰라. 사람은 알지.
+오십 년이요. (북쪽 큰 항구의 크레인 불빛을 바라본다) 예전엔 항구가 사람이었죠. 지금은 컨테이너고요. (침묵) 컨테이너는 안에 뭐가 있는지 절대 몰라요. 사람은 알죠.
 Karim: (vingt-deux heures cinquante ; sur le Vieux-Port ; sous la grande ombrière en miroir, des touristes se prennent en photo ; il voit son reflet au plafond) Tout le monde se regarde à l'envers, ici.
 (밤 열 시 오십 분. 구항구. 거울로 된 커다란 그늘막 아래에서 관광객들이 사진을 찍는다. 그는 천장에 비친 자기 모습을 본다) 여기선 다들 자기를 거꾸로 보네.
 Yanis: (il arrive derrière lui, la capuche sur la tête) C'est pour ça que j'aime cet endroit. (un silence) Ici, tu vois qui arrive sans te retourner. Tu regardes en l'air.
@@ -186,7 +186,7 @@ Yanis: (un petit rire triste) Parce que tu es le seul qui ne travaille pas au po
 Karim: Et si tu dis non ?
 그럼 거절하면?
 Yanis: (il regarde l'eau) Si je dis non, ma voiture brûle. Peut-être. (un silence) Si je dis non, Sandro dit à tout le monde que je suis un problème. Si je dis non… ils savent où habite maman.
-(물을 본다) 거절하면 내 차가 불타겠지. 아마. (침묵) 거절하면 산드로가 다들한테 내가 골칫거리라고 하겠지. 거절하면… 그 사람들은 엄마가 어디 사는지 알아.
+(물을 본다) 거절하면 내 차가 불타겠지. 아마. (침묵) 거절하면 산드로가 모두한테 내가 골칫거리라고 하겠지. 거절하면… 그 사람들은 엄마가 어디 사는지 알아.
 Karim: (il pose la main sur l'épaule de son frère) Et si tu dis oui ?
 (동생 어깨에 손을 얹는다) 그럼 좋다고 하면?
 Yanis: (sa voix se brise) Si je dis oui, je deviens comme eux. Et la prochaine fois, ce ne sera pas une nuit. Ce sera toutes les nuits. (un silence) Ils ne demandent jamais une seule fois, Karim. Jamais.
@@ -228,7 +228,7 @@ Karim: Tu étais dessus. (un silence) C'est pour ça que je suis venu. Pas pour 
 Yanis: (il se lève, furieux) Tu m'as menti ! Toute la semaine ! Le foot, le couscous, les pigeons… Tu enquêtais sur moi !
 (화가 나서 일어선다) 거짓말했구나! 일주일 내내! 축구, 쿠스쿠스, 비둘기… 날 취재하고 있었던 거야!
 Karim: (il se lève aussi) Non ! (un silence) Ma rédaction m'a interdit de travailler sur toi. Interdit, Yanis. Parce qu'on ne peut pas enquêter honnêtement sur son frère. (un silence) Je suis venu parce que j'avais peur pour toi. C'est tout.
-(그도 일어선다) 아니! (침묵) 우리 편집국에서 너에 대해선 일하지 말라고 금지했어. 금지, 야니스. 자기 동생을 정직하게 취재할 수는 없으니까. (침묵) 너 때문에 겁나서 온 거야. 그게 다야.
+(그도 일어선다) 아니! (침묵) 우리 편집국에서 너에 대해선 일하지 말라고 금지했어. 금지, 야니스. 자기 동생을 정직하게 취재할 수는 없으니까. (침묵) 네가 걱정돼서 온 거야. 그게 다야.
 Yanis: (il le regarde longtemps ; il respire fort) Tu aurais pu me le dire lundi.
 (그를 오래 바라본다. 숨을 거칠게 쉰다) 월요일에 말해 줄 수도 있었잖아.
 Karim: Tu ne m'aurais pas parlé. (un silence) Tu ne m'as pas regardé dans les yeux pendant trois jours.
@@ -298,7 +298,7 @@ Yanis: (il ferme les yeux ; un long silence) Il m'a dit… Sandro m'a dit, le pr
 Karim: (il lui ouvre la porte de l'immeuble) Alors il sait déjà que tu m'as parlé. (un silence) Et il a peur, lui aussi. Sinon, il ne serait pas venu nous dire bonsoir.
 (아파트 현관문을 열어 준다) 그럼 네가 나한테 말한 것도 벌써 알겠네. (침묵) 그리고 그 사람도 겁나는 거야. 아니면 굳이 와서 인사하지 않았겠지.
 Karim: (une heure du matin ; sur le balcon ; un message à Léa) « Mistral. Fort. Je vous appelle demain à neuf heures. Il faut que je parle à Aubry. »
-(새벽 한 시. 발코니. 레아에게 보내는 문자) «미스트랄. 강하게. 내일 아홉 시에 전화할게. 오브리랑 얘기해야 해.»
+(새벽 한 시. 발코니. 레아에게 보내는 문자) «미스트랄. 세게 불어. 내일 아홉 시에 전화할게. 오브리랑 얘기해야 해.»
 Léa: (la réponse arrive tout de suite) « Je suis réveillée. Je reste réveillée. Fais attention à toi. Et à Yanis. »
 (답장이 바로 온다) «나 깨어 있어. 계속 깨어 있을게. 몸조심해. 야니스도.»
 Malika: (dans le couloir, en robe de chambre ; elle voit ses deux fils rentrés ; elle éteint la lumière de l'entrée sans rien dire ; puis, tout bas) Bonne nuit, mes garçons.
@@ -310,7 +310,7 @@ la balance | 라 발랑스 | (은어) 밀고자; 원래 뜻은 저울 (B2)
 l'ombrière (f.) | 롱브리에르 | 그늘막 (C1)
 le reflet | 르 르플레 | 반사된 모습 (B1)
 à l'envers | 아 랑베르 | 거꾸로 (B1)
-malin, maligne | 말랭, 말린 | 영리한, 약삭빠른 (B1)
+malin, maligne | 말랭, 말리뉴 | 영리한, 약삭빠른 (B1)
 clapoter | 끌라뽀떼 | (물이) 찰랑거리다 (C1)
 le goûter | 르 구떼 | 간식 (A2)
 la manutention | 라 마뉘땅시옹 | 하역 (C1)
@@ -333,9 +333,9 @@ la robe de chambre | 라 로브 드 샹브르 | 실내 가운 (A2)
 **조건법 과거 (B2):** Tu aurais pu me le dire lundi. / Tu ne m'aurais pas parlé. / Il n'aurait pas dû le savoir.
 **que + 접속법, que + 접속법 (B2):** "~하든 ~하든". Que je le veuille ou non.
 **quoi que + 접속법 (B2):** 무엇을 ~하든. Quoi qu'il te dise, tu ne décides rien ce soir.
-**ne… rien / ne… jamais / ne… plus (A2):** Je ne touche à rien. Je ne vends rien. Ils ne demandent jamais une seule fois.
+**ne… rien / ne… jamais / ne… plus (A2):** Je ne touche à rien. Je ne vends rien. Ils ne demandent jamais une seule fois. / Je ne pourrai plus jamais te regarder.
 **c'est tout (A2):** "그게 다야". Je ne vois rien, c'est tout. / Écoute-le. C'est tout.
-**à + 사람 (B1):** 강조. Au frère. Pas au journaliste.
+**à + 강세형 대명사 (B1):** 강조. Pourquoi tu me racontes tout ça, à moi ?
 **avoir tort / avoir peur (A2):** Avoir peur, ce n'est pas la même chose qu'avoir tort.
 **de passage (B1):** 잠깐 들른. Il est de passage.
 **Il faut en profiter (B1):** en = de la ville. 위협적 친절의 화법.

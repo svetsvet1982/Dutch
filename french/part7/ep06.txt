@@ -50,9 +50,9 @@ Eloi: Pour Nouméa, huit mille francs. (un silence) Des francs Pacifique. Pas de
 Camille: (elle met sa valise dans le coffre) On est loin de la ville ?
 (가방을 트렁크에 넣는다) 시내까지 멀어요?
 Eloi: Cinquante kilomètres. Une heure. (un silence) Si les routes ne sont pas bloquées.
-오십 킬로미터. 한 시간. (침묵) 길이 막히지 않으면.
+오십 킬로미터. 한 시간. (침묵) 길이 봉쇄되지 않으면.
 Julien: (il monte à l'avant) Les routes sont bloquées, en ce moment ?
-(앞자리에 탄다) 요즘 길이 막혀요?
+(앞자리에 탄다) 요즘 길이 봉쇄돼요?
 Eloi: (il démarre) Moins qu'avant. Beaucoup moins. (un silence) Mais parfois, oui. Un barrage, des jeunes, des drapeaux. On attend. On parle. On passe.
 (시동을 건다) 예전보다 덜해요. 훨씬 덜하죠. (침묵) 근데 가끔은 그래요. 바리케이드, 젊은이들, 깃발. 기다리고. 얘기하고. 지나가죠.
 Camille: (à l'arrière, elle regarde par la fenêtre ; des collines vertes et rouges, des arbres secs, la mer au loin) La terre est rouge.
@@ -66,7 +66,7 @@ Eloi: Appelez-moi Eloi. (un silence) Je suis né à Canala. Sur la côte Est. Je
 Camille: Depuis toujours ?
 늘이요?
 Eloi: (il sourit) Depuis avant les bateaux. Avant les Français. Avant tout. (un silence) Ici, on dit : la terre ne nous appartient pas. C'est nous qui appartenons à la terre.
-(웃으며) 배들이 오기 전부터. 프랑스 사람들 오기 전부터. 무엇보다 전부터. (침묵) 여기선 이렇게 말해요. 땅이 우리 것이 아니라, 우리가 땅의 것이라고.
+(웃으며) 배들이 오기 전부터. 프랑스 사람들 오기 전부터. 세상 모든 것보다 먼저. (침묵) 여기선 이렇게 말해요. 땅이 우리 것이 아니라, 우리가 땅의 것이라고.
 Julien: (il note quelque chose dans son carnet) C'est beau.
 (수첩에 뭔가를 적는다) 아름답네요.
 Eloi: (il regarde le carnet) Vous êtes journalistes, c'est ça ? (un silence) Vous venez pour quoi ? Les émeutes ? Le référendum ? Ou le nickel ?
@@ -106,7 +106,7 @@ Jeune: (il hoche la tête lentement) De Paris. (un silence) Vous savez pourquoi 
 Julien: (honnêtement) Un peu. Pas assez. (un silence) C'est pour ça qu'on est venus. Pour écouter.
 (솔직하게) 조금요. 충분히는 아니고요. (침묵) 그래서 왔어요. 들으려고.
 Jeune: (il le regarde longtemps) Pour écouter. (un silence) Les gens de Paris parlent beaucoup. Ils écoutent peu. (un silence) Si vous écoutez vraiment, revenez nous voir. On sera là.
-(그를 오래 바라본다) 들으려고라. (침묵) 파리 사람들은 말을 많이 하죠. 듣는 건 조금 하고. (침묵) 진짜로 들을 거면 다시 와요. 우리 여기 있을 거니까.
+(그를 오래 바라본다) 들으려고라. (침묵) 파리 사람들은 말을 많이 하죠. 듣는 건 별로 안 하고. (침묵) 진짜로 들을 거면 다시 와요. 우리 여기 있을 거니까.
 Eloi: (il dit encore quelques mots dans sa langue au garçon ; le garçon rit et fait signe de passer) Allez, on passe.
 (청년에게 자기 언어로 몇 마디 더 한다. 청년이 웃으며 지나가라고 손짓한다) 자, 지나가요.
 Camille: (quand la voiture repart) Qu'est-ce que vous lui avez dit ?
@@ -207,8 +207,8 @@ Vendeuse: (elle met les fruits dans un sac) Six cents francs. (un silence) Vous 
 (과일을 봉투에 담는다) 육백 프랑. (침묵) 휴가 왔어요?
 Julien: Non. On travaille. (un silence) Vous êtes née ici, madame ?
 아니요. 일하러요. (침묵) 여기서 태어나셨어요?
-Vendeuse: Non, à Wallis. Je suis arrivée à dix-huit ans. Ça fait trente ans. (un silence) Mes enfants sont nés ici. Ils parlent wallisien à la maison, français à l'école, et ils ont des copains kanak et caldoches. (un silence) Eux, ils ne se posent pas de questions. C'est nous, les vieux, qui en posons trop.
-아니요, 왈리스에서요. 열여덟 살에 왔어요. 삼십 년 됐네요. (침묵) 우리 애들은 여기서 태어났어요. 집에선 왈리스어, 학교에선 프랑스어, 그리고 카낙이랑 칼도슈 친구들이 있어요. (침묵) 애들은 그런 질문 안 해요. 질문을 너무 많이 하는 건 우리 늙은이들이죠.
+Vendeuse: Non, à Wallis. Je suis arrivée à dix-huit ans. Ça fait trente ans. (un silence) Mes enfants sont nés ici. Ils parlent wallisien à la maison, français à l'école, et ils ont des copains kanak et caldoches. (un silence) Eux, ils ne se posent pas de questions. C'est nous, les vieux, qui nous en posons trop.
+아니요, 왈리스에서요. 열여덟 살에 왔어요. 삼십 년 됐네요. (침묵) 우리 애들은 여기서 태어났어요. 집에선 왈리스어, 학교에선 프랑스어, 그리고 카낙이랑 칼도슈 친구들이 있어요. (침묵) 애들은 그런 고민 안 해요. 고민을 너무 많이 하는 건 우리 늙은이들이죠.
 Camille: (elle donne l'argent) Merci, madame.
 (돈을 건넨다) 고마워요.
 Vendeuse: (elle ajoute une mangue dans le sac) Un cadeau. Pour la première fois ici. (un silence) La deuxième fois, vous payez.
@@ -218,7 +218,7 @@ Camille: (seize heures ; elle frappe à la porte de la chambre 12 ; elle a un pa
 Julien: (il ouvre) De qui ?
 (문을 연다) 누구한테서?
 Camille: (elle lit) « Bonjour. Je m'appelle Noémie Wahuzue. Je travaille à la mine de Wanaé, dans le Nord. Un ami de Paris m'a dit que vous veniez pour Orsenne. (un silence) Je peux vous parler. Pas ici. Chez moi. Jeudi. Ma tribu, près de Koné. Mon oncle André doit être là. Vous devez d'abord faire la coutume. »
-(읽는다) «안녕하세요. 제 이름은 노에미 와위쥐에예요. 북부의 와나에 광산에서 일해요. 파리에 있는 친구가 당신들이 오르센 일로 온다고 했어요. (침묵) 얘기할 수 있어요. 여기선 말고. 우리 집에서. 목요일에. 코네 근처 우리 부족 마을. 앙드레 삼촌이 계셔야 해요. 먼저 관습 의례를 하셔야 해요.»
+(읽는다) «안녕하세요. 제 이름은 노에미 와위쥐에예요. 북부의 와나에 광산에서 일해요. 파리에 있는 친구가 당신들이 오르센 일로 온다고 했어요. (침묵) 얘기할 수 있어요. 여기선 말고. 우리 집에서. 목요일에. 코네 근처 우리 부족 마을. 앙드레 삼촌이 계실 거예요. 먼저 관습 의례를 하셔야 해요.»
 Julien: (il prend le papier) « Un ami de Paris ». (un silence) Ariane ?
 (종이를 받아 든다) «파리에 있는 친구»라. (침묵) 아리안?
 Camille: Ou Hélène. Ou Mira. (un petit sourire) Ou n'importe qui. Tout le monde a un ami à Paris.
@@ -321,7 +321,7 @@ l'aîné(e) | 레네 | 연장자, 맏이 (B1)
 le coucher de soleil | 르 꾸셰 드 솔레이 | 일몰 (A2)
 l'igname (f.) | 리냠 | 얌(뿌리채소) (B2)
 la patate douce | 라 빠따뜨 두스 | 고구마 (A2)
-la feuille de bananier | 라 페유 드 바나니에 | 바나나잎 (B1)
+la feuille de bananier | 라 푀유 드 바나니에 | 바나나잎 (B1)
 
 ## 문법·표현 정리
 **C'est la première fois ici ? (A2):** 억양 의문문. 평서문 + 올라가는 억양. 구어에서 가장 흔한 형태.

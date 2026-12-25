@@ -15,7 +15,7 @@ Réceptionniste: (en repartant) Alors c'est encore moins un hasard.
 (돌아가면서) 그럼 더더욱 우연이 아니네요.
 Camille: (quand elle est partie, à voix basse) Tout l'hôtel sait.
 (그녀가 가자 낮은 목소리로) 호텔 사람들 다 알아.
-Julien: (il sourit enfin) Hélène savait avant nous. (un silence) Elle a signé une note de frais pour deux chambres. On a utilisé une seule. (un silence) Elle va dire qu'on a fait des économies.
+Julien: (il sourit enfin) Hélène savait avant nous. (un silence) Elle a signé une note de frais pour deux chambres. On n'en a utilisé qu'une. (un silence) Elle va dire qu'on a fait des économies.
 (마침내 웃는다) 엘렌은 우리보다 먼저 알았어. (침묵) 방 두 개 경비에 서명했는데. 하나만 썼지. (침묵) 우리가 돈 아꼈다고 하겠지.
 Camille: (elle ouvre son ordinateur) Travaillons. (un silence) Avant que je rougisse encore.
 (노트북을 연다) 일하자. (침묵) 또 얼굴 빨개지기 전에.
@@ -125,7 +125,7 @@ Camille: (doucement) Pourtant, la convention avec Orsenne Métaux, elle, est sur
 (조용히) 그런데 오르센 메토와의 협약은 종이로 되어 있죠. 선생님 서명과 함께요.
 Waheo: (un long silence) …C'est différent. C'est le droit des Blancs.
 (긴 침묵) …그건 다르지. 그건 백인들 법이니까.
-Julien: Monsieur Waheo, votre courriel mentionne aussi un véhicule et une maison. (un silence) Voulez-vous nous dire comment vous les avez acquis ? Si c'est sans lien avec la convention, nous l'écrirons.
+Julien: Monsieur Waheo, notre courriel mentionne aussi un véhicule et une maison. (un silence) Voulez-vous nous dire comment vous les avez acquis ? Si c'est sans lien avec la convention, nous l'écrirons.
 와에오 씨, 저희 이메일엔 차량과 집에 관한 질문도 있었습니다. (침묵) 어떻게 취득하셨는지 말씀해 주시겠습니까? 협약과 무관하다면 그렇게 쓰겠습니다.
 Waheo: (sa voix monte) Le 4x4, je l'ai acheté à crédit ! Comme tout le monde ! La maison, c'est celle de ma femme ! (un silence) Vous voulez voir mes relevés de banque, peut-être ?
 (목소리가 높아진다) 사륜구동차는 할부로 샀소! 다들 그러듯이! 집은 우리 마누라 거고! (침묵) 내 은행 거래 내역이라도 보고 싶은 거요?
@@ -173,8 +173,8 @@ Léa: (elle lit) « Bonjour. Merci de m'avoir répondu. Je ne donnerai pas encor
 (읽는다) «안녕하세요. 답장 감사합니다. 아직 이름은 밝히지 않겠습니다. 단조 공장 품질부서에서 일합니다. 발전소용 부품을 검사합니다. (침묵) 삼 년 전부터 절대 보지 말았어야 할 것들을 보고 있습니다.»
 Karim: Quelles choses ?
 어떤 것들?
-Léa: (elle continue) « Des certificats de qualité modifiés. Des chiffres changés à la main. Des résultats d'analyse qui ne sont pas les vrais. (un silence) J'ai fait une alerte interne. On m'a répondu que c'était "un écart documentaire sans conséquence". Et on m'a changé de bureau. »
-(계속 읽는다) «수정된 품질 증명서들. 손으로 고친 숫자들. 진짜가 아닌 분석 결과들. (침묵) 내부 경보를 울렸습니다. "영향 없는 서류상 편차"라는 답을 들었습니다. 그리고 사무실이 바뀌었습니다.»
+Léa: (elle continue) « Des certificats de qualité modifiés. Des chiffres changés à la main. Des résultats d'analyse qui ne sont pas les vrais. (un silence) J'ai lancé une alerte interne. On m'a répondu que c'était "un écart documentaire sans conséquence". Et on m'a changé de bureau. »
+(계속 읽는다) «수정된 품질 증명서들. 손으로 고친 숫자들. 진짜가 아닌 분석 결과들. (침묵) 내부 신고를 했습니다. "영향 없는 서류상 편차"라는 답을 들었습니다. 그리고 사무실이 바뀌었습니다.»
 Hélène: (après un silence) « On m'a changé de bureau. » (un silence) Comme Noémie, qu'on a mise de nuit.
 (침묵 끝에) «사무실이 바뀌었다.» (침묵) 야간으로 옮겨진 노에미처럼.
 Mira: (elle s'approche, une tasse de thé à la main) Partout pareil. (un silence) Chez moi, on vous change de ville. Ici, de bureau. Ou d'horaire. (un silence) C'est plus poli. Ce n'est pas plus juste.
@@ -195,7 +195,7 @@ Léa: Moi.
 저요.
 Aubry: (il hoche la tête) Garde-la. (un silence) Les gens qui ont peur ne parlent que s'ils savent qu'ils peuvent se taire.
 (고개를 끄덕인다) 그 문장 간직해. (침묵) 겁먹은 사람들은 입을 다물 수 있다는 걸 알 때만 말하거든.
-Gilles: (jeudi, dix heures à Paris ; il arrive avec un tableur imprimé) Un voyage en Bourgogne. Deux personnes. Un train, une voiture de location, une nuit d'hôtel. (un silence) Je peux. (un silence) Mais Karim, pas de restaurant gastronomique.
+Gilles: (jeudi, dix heures à Paris ; il arrive avec un tableur imprimé) Un voyage en Bourgogne. Deux personnes. Un train, une voiture de location, une nuit d'hôtel. (un silence) Ça passe. (un silence) Mais Karim, pas de restaurant gastronomique.
 (목요일 파리 오전 열 시. 인쇄한 엑셀 표를 들고 온다) 부르고뉴 출장. 두 명. 기차, 렌터카, 호텔 하룻밤. (침묵) 가능해. (침묵) 근데 카림, 고급 레스토랑은 안 돼.
 Karim: (en riant) En Bourgogne ? Sans un bœuf bourguignon ?
 (웃으며) 부르고뉴에서? 뵈프 부르기뇽도 없이?
