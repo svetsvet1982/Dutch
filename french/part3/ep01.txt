@@ -84,7 +84,7 @@ Agent de propreté: (il réfléchit) Je ne sais pas… Cinq minutes ? Six ? Pas 
 Léa: Merci beaucoup, monsieur. Je peux écrire votre prénom ?
 정말 감사합니다. 성함을 써도 될까요?
 Agent de propreté: Non, non. Pas de nom. Écrivez « un agent de la Ville ». Mon chef n'aime pas les journalistes.
-아니, 아니요. 이름은 안 돼요. «시청 직원 한 명»이라고 써 주세요. 우리 반장님이 기자를 싫어해요.
+아니, 아니요. 이름은 안 돼요. «시청 직원»이라고 써 주세요. 우리 반장님이 기자를 싫어해요.
 Léa: D'accord. Merci.
 알겠어요. 감사합니다.
 Karim: (il tient un café) Bien joué. Premier témoin. Maintenant, une autre personne. Pour comparer.
@@ -94,7 +94,7 @@ Léa: Pourquoi comparer ?
 Karim: Parce que chaque témoin voit une partie différente. Et parfois, ils se trompent. Si deux personnes disent la même chose, c'est plus solide.
 목격자마다 보는 부분이 다르니까. 그리고 가끔 착각도 하고. 두 사람이 같은 말을 하면 더 탄탄해지지.
 Léa: Comme Julien : on vérifie.
-쥘리앵처럼요. 확인부터 하자.
+쥘리앵처럼요. 확인하는 거죠.
 Karim: (il rit) Tu parles comme lui, maintenant. C'est inquiétant.
 (웃으며) 이제 말투까지 그 사람 같네. 걱정스럽다.
 Léa: (elle s'approche d'une femme en tenue de sport) Bonjour, madame. Vous courez ici le matin ?
@@ -168,7 +168,7 @@ Léa: Il a l'air triste.
 Camille: Il a l'air choqué. Vas-y doucement. Pas de questions difficiles. D'abord, tu l'écoutes.
 충격받은 거야. 조심스럽게 가. 어려운 질문은 하지 말고. 먼저 들어 줘.
 Léa: (elle s'assoit à côté de lui, à un mètre) Bonjour, monsieur. Vous voulez un café ? Mon collègue en a un en trop.
-(그 옆에 1미터쯤 떨어져 앉으며) 안녕하세요. 커피 드실래요? 제 동료가 하나 더 갖고 있어요.
+(그 옆에 1미터쯤 떨어져 앉으며) 안녕하세요. 커피 드실래요? 제 동료한테 남는 게 하나 있어요.
 Gardien: (il lève la tête) Vous êtes qui ?
 (고개를 들며) 누구세요?
 Léa: Léa. Je suis journaliste. Mais vous n'êtes pas obligé de me parler.
@@ -198,12 +198,12 @@ Gardien: Et ce matin, on était trois. Trois gardiens pour tout le musée. Avant
 Léa: Huit ? Et maintenant trois ?
 여덟 명이요? 그런데 지금은 세 명이요?
 Gardien: Depuis deux ans. « Économies. » (il se lève) Je dois y aller. Les policiers m'attendent. (il hésite) Ne mettez pas mon nom. J'ai une famille.
-2년 전부터요. «절감»이래요. (일어서며) 가 봐야 해요. 경찰이 기다려요. (망설이며) 제 이름은 쓰지 마세요. 가족이 있어서요.
+2년 전부터요. «예산 절감»이래요. (일어서며) 가 봐야 해요. 경찰이 기다려요. (망설이며) 제 이름은 쓰지 마세요. 가족이 있어서요.
 Léa: Promis. Merci, monsieur. Et… courage.
 약속해요. 감사합니다. 그리고… 힘내세요.
 Camille: (quand il est parti) Une caméra en panne. Trois gardiens au lieu de huit. Une alarme qui ne sonne pas.
 (그가 가자) 고장 난 카메라. 여덟 명 대신 세 명인 경비원. 안 울리는 경보.
-Karim: Les voleurs le savaient. Sinon, pourquoi choisir cette fenêtre-là ? Il y en a quarante sur ce côté.
+Karim: Les voleurs le savaient. Sinon, pourquoi choisir cette fenêtre-là ? Il y en a quarante de ce côté.
 도둑들은 알고 있었던 거야. 아니면 왜 하필 그 창문을 골랐겠어? 이쪽에만 창문이 마흔 개인데.
 Léa: Donc ils avaient des informations. De l'intérieur ?
 그럼 정보가 있었다는 거네요. 내부에서요?
@@ -218,7 +218,7 @@ Julien: La Brigade de répression du banditisme. Les spécialistes des braquages
 Karim: Combien ça vaut ?
 얼마짜리예요?
 Julien: Officiellement, « inestimable ». Officieusement, entre quatre-vingts et cent millions d'euros. Et un neuvième objet a été trouvé sur le trottoir. Une broche. Abîmée, mais entière.
-공식적으로는 «값을 매길 수 없음». 비공식적으로는 8천만에서 1억 유로 사이. 그리고 아홉 번째 물건이 인도에서 발견됐어. 브로치 하나. 망가졌지만 온전히.
+공식적으로는 «값을 매길 수 없음». 비공식적으로는 8천만에서 1억 유로 사이. 그리고 아홉 번째 물건이 인도에서 발견됐어. 브로치 하나. 손상됐지만 온전한 상태로.
 Léa: C'est ce que la joggeuse a vu tomber !
 조깅하던 분이 떨어지는 걸 본 그거네요!
 Julien: (il la regarde, impressionné) Tu as un témoin pour ça ?
@@ -236,7 +236,7 @@ Hélène: Et la salle s'appelle « salle Orsenne ».
 Julien: Et la salle s'appelle « salle Orsenne ».
 그리고 전시실 이름이 «오르센 전시실»이고.
 Hélène: (elle regarde le musée un long moment) Personne ne parle d'Ariane ici. Personne ne dit le mot « Orsenne » à voix haute. Pour l'instant, on fait du reportage. Simple, honnête. Les faits. D'accord ?
-(한참 동안 박물관을 바라보며) 여기서 아리안 얘기는 아무도 하지 마. «오르센»이라는 말도 크게 하지 말고. 지금은 현장 취재를 한다. 단순하고, 정직하게. 사실만. 알겠지?
+(한참 동안 박물관을 바라보며) 여기서 아리안 얘기는 아무도 하지 마. «오르센»이라는 말도 크게 하지 말고. 지금은 현장 취재만 하는 거야. 단순하고, 정직하게. 사실만. 알겠지?
 Tous: D'accord.
 알겠어요.
 Bouquiniste: (un vieil homme ouvre sa boîte verte sur le quai, il appelle Léa) Mademoiselle ! Oui, vous ! La petite avec le carnet !
@@ -284,7 +284,7 @@ Léa: (elle montre le livre) Et il m'a offert Arsène Lupin.
 Camille: (elle lit le titre) « Arsène Lupin, gentleman cambrioleur. » (elle sourit) Sauf que cette fois, je ne crois pas que les cambrioleurs soient des gentlemen.
 (제목을 읽으며) «괴도 신사 아르센 뤼팽.» (웃으며) 그런데 이번엔 도둑들이 신사일 것 같진 않네.
 Directrice: (une femme élégante, cheveux gris, sort du musée entourée de policiers et de caméras) Pas de commentaire. Je vous remercie. Pas de commentaire.
-(회색 머리의 우아한 여자가 경찰과 카메라에 둘러싸여 박물관에서 나온다) 논평하지 않겠습니다. 감사합니다. 논평하지 않겠습니다.
+(회색 머리의 우아한 여자가 경찰과 카메라에 둘러싸여 박물관에서 나온다) 드릴 말씀 없습니다. 감사합니다. 드릴 말씀 없습니다.
 Karim: (à voix basse) Jacqueline Morand. La directrice du musée.
 (작은 목소리로) 자클린 모랑. 박물관 관장이야.
 Léa: (elle crie, au milieu des autres journalistes) Madame Morand ! Pourquoi la caméra était-elle en panne depuis des mois ?
@@ -296,9 +296,9 @@ Julien: (doucement) Tu as vu son visage ? Elle ne savait pas que quelqu'un étai
 Léa: Alors c'est notre premier article. « Sept minutes. Une caméra en panne. Trois gardiens au lieu de huit. »
 그럼 그게 우리 첫 기사네요. «7분. 고장 난 카메라. 여덟 명 대신 세 명의 경비원.»
 Hélène: (elle hoche la tête) Et pas un mot sur Orsenne. Pas encore. Allez, on rentre. Léa, tu écris le témoignage du gardien et celui de la joggeuse. Karim, l'agence de location. Camille, le bouquiniste : tu retournes le voir cet après-midi, tu achètes un livre, et tu l'écoutes.
-(고개를 끄덕이며) 그리고 오르센에 대해선 한 마디도 없이. 아직은. 자, 돌아가자. 레아는 경비원과 조깅하던 분 증언을 써. 카림은 렌터카 업체. 카미유는 부키니스트. 오늘 오후에 다시 가서 책 한 권 사고 얘기를 들어.
+(고개를 끄덕이며) 그리고 오르센에 대해선 한마디도 없이. 아직은. 자, 돌아가자. 레아는 경비원과 조깅하던 분 증언을 써. 카림은 렌터카 업체. 카미유는 부키니스트. 오늘 오후에 다시 가서 책 한 권 사고 얘기를 들어.
 Camille: Avec plaisir. J'adore les vieux livres.
-기꺼이요. 나 오래된 책 좋아해요.
+기꺼이요. 저 오래된 책 정말 좋아해요.
 Julien: Et moi ?
 그럼 저는요?
 Hélène: Toi, tu trouves qui était l'homme au manteau élégant. Et à qui appartient la voiture noire.

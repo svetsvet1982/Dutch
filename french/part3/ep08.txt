@@ -104,7 +104,7 @@ Lenoir: (il s'arrête une seconde) Non. Avant, je peignais… autre chose. Des p
 Léa: Célèbres comment ?
 어떻게 유명한데요?
 Lenoir: Célèbres comme… les paysages de Corot. Vous connaissez Corot ?
-유명하기로 치면… 코로의 풍경처럼. 코로 알아요?
+유명하지, 그러니까… 코로의 풍경처럼. 코로 알아요?
 Léa: Un peu. Les arbres, la lumière, les étangs…
 조금요. 나무, 빛, 연못…
 Lenoir: Les arbres, la lumière, les étangs. Exactement. (il dessine) Corot a peint huit cents tableaux dans sa vie. Il y en a trois mille en Amérique. (il rit) Vous voyez le problème ?
@@ -171,7 +171,7 @@ Lenoir: (il la regarde, intéressé) Une facture de 1974 ? Pour quel bijou ?
 (흥미롭다는 듯 그녀를 보며) 1974년 송장? 어떤 보석에?
 Léa: Les boucles d'oreilles de l'impératrice. Les vraies. Elles allaient être vendues jeudi, avec un faux passé suisse.
 황후의 귀걸이요. 진짜요. 목요일에 가짜 스위스 내력을 달고 팔릴 뻔했어요.
-Lenoir: (il pose son verre, lentement) Alors c'est pire que je pensais.
+Lenoir: (il pose son verre, lentement) Alors c'est pire que ce que je pensais.
 (천천히 잔을 내려놓으며) 그럼 내가 생각했던 것보다 더 나쁘군.
 Léa: Les bijoux retrouvés à Genève sont des copies. Les vrais ont peut-être été remplacés il y a deux ans. Pendant la rénovation de la salle. Quelqu'un a fabriqué des copies parfaites.
 제네바에서 찾은 보석은 복제품이에요. 진짜는 2년 전에 바꿔치기됐을지도 몰라요. 전시실 리모델링 때요. 누군가 완벽한 복제품을 만들었어요.
@@ -187,7 +187,7 @@ Lenoir: Il y a deux ans, un homme est venu me voir. Ici. Dans cet atelier. Élé
 2년 전에 한 남자가 날 찾아왔어. 여기. 이 화실에. 세련되고 예의 바른 사람이었지. 오래된 보석 사진들을 보여 주더군. 그걸 똑같이 재현할 수 있는 사람을 아느냐고 물었어. «전시회»를 위해서라고.
 Léa: Vous vous souvenez de son nom ?
 그 사람 이름 기억하세요?
-Lenoir: Il ne l'a pas donné. Mais il avait des mains d'artisan. Des mains qui ont travaillé l'or. Et une carte de visite qu'il a laissée tomber en partant. (il ouvre un tiroir) Je l'ai gardée. Par réflexe. Les vieux faussaires gardent tout.
+Lenoir: Il ne l'a pas donné. Mais il avait des mains d'artisan. Des mains qui ont travaillé l'or. Et une carte de visite qu'il a laissé tomber en partant. (il ouvre un tiroir) Je l'ai gardée. Par réflexe. Les vieux faussaires gardent tout.
 이름은 안 말했어. 그런데 손이 장인의 손이었지. 금을 다뤄 본 손. 그리고 나가면서 명함을 하나 떨어뜨렸어. (서랍을 열며) 보관해 뒀지. 반사적으로. 늙은 위작가들은 뭐든 보관하거든.
 Camille: (elle prend la carte) « Henri Duclos. Fondation Orsenne. Direction des acquisitions. »
 (명함을 받으며) «앙리 뒤클로. 오르센 재단. 매입 담당 이사.»

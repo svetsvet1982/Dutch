@@ -1,5 +1,5 @@
 # 2부 11화. L'eau qui dort (고인 물)
-수준: A2~C1 혼합 (중심 A2) | 장소: 카날노르 현장 사무실·운하 둑·르 파르 편집국·레아의 원룸 | 시간: 위장 출근 마지막 날(금요일)~다음 주 월요일
+수준: A2~C1 혼합 (중심 A2) | 장소: 카날노르 현장 사무실·운하 둑·르 파르 편집국·레아의 원룸 | 시간: 위장 출근 마지막 날(금요일)~다음 주 화요일
 핵심 표현: J'ai une idée · C'est ton sujet · Il n'est pire eau que l'eau qui dort · Je vais l'appeler demain
 
 ## 대화
@@ -43,7 +43,7 @@ Léa: C'est très gentil. Mais je ne peux pas. J'ai déjà une autre mission lun
 정말 친절하시네요. 그런데 안 돼요. 월요일에 이미 다른 일이 잡혀 있어요.
 Brunet: (il la regarde longtemps) Dommage. (un silence) Tu as trouvé tes agrafes, finalement ?
 (그녀를 한참 보며) 아쉽군. (침묵) 그래서 스테이플러 심은 결국 찾았어?
-Léa: (calme) Oui. Dans l'armoire. Comme vous m'avez dit.
+Léa: (calme) Oui. Dans l'armoire. Comme vous me l'avez dit.
 (침착하게) 네. 캐비닛에서요. 말씀하신 대로요.
 Brunet: Bien. (il sort) Bonne continuation, Marie.
 좋아. (나가며) 앞으로 잘 지내, 마리.
@@ -77,7 +77,7 @@ Patricia: Pour une eau minérale naturelle, oui. Elle m'a expliqué. Une eau « 
 천연 광천수라면 금지야. 조카가 설명해 줬어. «천연» 물은 땅에서 나와야 하고, 그걸로 끝이래. 특수 필터도, 약품도 안 돼.
 Léa: Et elle a dit ça à qui ?
 그래서 그 얘기를 누구한테 했어요?
-Patricia: À son chef. Puis au directeur. Puis à l'agence de santé, à Nancy. (elle soupire) Et une semaine après, elle était licenciée. « Faute grave. » On lui a dit de se taire.
+Patricia: À son chef. Puis au directeur. Puis à l'agence de santé, à Nancy. (elle soupire) Et une semaine après, elle a été licenciée. « Faute grave. » On lui a dit de se taire.
 상사한테. 그다음 공장장한테. 그다음 낭시에 있는 보건청에. (한숨 쉬며) 그리고 일주일 뒤에 해고됐어. «중대한 과실.» 입 다물라는 거였지.
 Léa: Et l'agence de santé ? Elle a fait quoi ?
 그럼 보건청은요? 뭘 했어요?
@@ -165,7 +165,7 @@ Léa: La nièce de Patricia s'appelle Mathilde Vautrin. Elle était contrôleuse
 파트리시아의 조카 이름이 마틸드 보트랭이에요. 보주의 발크로즈 공장에서 품질 관리를 했어요. 공장이 금지된 필터로 몰래 물을 처리한다고 해요.
 Hélène: Et ?
 그리고?
-Léa: Elle a parlé à son chef, au directeur, à l'Agence régionale de santé. Une semaine après, elle était licenciée. L'ARS a fait une inspection deux mois plus tard. Rien trouvé.
+Léa: Elle a parlé à son chef, au directeur, à l'Agence régionale de santé. Une semaine après, elle a été licenciée. L'ARS a fait une inspection deux mois plus tard. Rien trouvé.
 상사, 공장장, 지역 보건청에 말했대요. 일주일 뒤에 해고됐고요. 보건청은 두 달 뒤에 점검했는데 아무것도 못 찾았대요.
 Camille: Deux mois après. Le temps de tout nettoyer.
 두 달 뒤라. 다 치울 시간은 충분하네.
@@ -187,7 +187,7 @@ Léa: Pour commencer ? Une semaine. Je vais appeler Mathilde. Je vais aller dans
 시작하는 데요? 일주일이요. 마틸드한테 전화할 거예요. 보주에 갈 거예요. 보건청 보고서를 읽을 거예요.
 Hélène: Et après ?
 그다음엔?
-Léa: Après, je vais revenir avec des preuves. Ou je vais revenir avec rien. Et je vais vous le dire honnêtement.
+Léa: Après, je vais revenir avec des preuves. Ou je vais revenir sans rien. Et je vais vous le dire honnêtement.
 그다음엔 증거를 갖고 돌아올 거예요. 아니면 빈손으로 돌아오겠죠. 그리고 솔직하게 말씀드릴 거예요.
 Hélène: (un silence) Bien. (elle pose la main sur la bouteille) C'est ton sujet, Léa.
 (침묵) 좋아. (물병에 손을 얹으며) 네 기사야, 레아.
@@ -210,11 +210,11 @@ Léa: (elle note) « Une étiquette, c'est une promesse. »
 Karim: Je vais chercher les rapports de l'ARS Grand Est. Et les documents publics sur l'usine. Les autorisations, les inspections.
 내가 그랑테스트 보건청 보고서를 찾아볼게. 그리고 공장 관련 공문서도. 허가, 점검 기록.
 Léa: Merci, Karim.
-고마워요, 카림.
+고마워, 카림.
 Karim: De rien. Mais tu me paies un kebab. Pas chez Ahmet.
 천만에. 대신 케밥 사. 아흐메트네 말고.
 Léa: (elle rit) Pas chez Ahmet. Promis.
-(웃으며) 아흐메트네 말고. 약속해요.
+(웃으며) 아흐메트네 말고. 약속할게.
 Hélène: Une dernière chose, Léa. Aujourd'hui, tu n'appelles pas Mathilde. Tu prépares tes questions. Tu lis. Tu réfléchis.
 마지막으로 하나, 레아. 오늘은 마틸드한테 전화하지 마. 질문을 준비하고, 읽고, 생각해.
 Léa: D'accord. Je vais l'appeler demain.
@@ -327,7 +327,7 @@ trahir → trahi | 트라이르 → 트라이 | 배신하다 (B1)
 **J'ai une idée (A2):** "아이디어가 하나 있어요". 회의에서 발언을 시작하는 간단한 표현. 비슷한 말: J'ai une proposition.(제안이 있어요)
 **C'est ton sujet (A2):** "네 기사야, 네가 맡아". 언론사에서 sujet는 "기사거리, 취재 주제". 소유 형용사 ton/ta/tes: ton sujet, ta responsabilité.
 **futur proche: aller + 동사원형 (A2):** "~할 것이다". Je vais appeler Mathilde. Je vais aller dans les Vosges. Je vais lire les rapports. 가까운 미래나 확실한 계획.
-**Je vais l'appeler demain (A2):** futur proche에서 목적 대명사는 동사원형 앞에 옵니다. Je vais l'appeler (O) / Je l'vais appeler (X). Je vais vous le dire honnêtement.
+**Je vais l'appeler demain (A2):** futur proche에서 목적 대명사는 동사원형 앞에 옵니다. Je vais l'appeler (O) / Je le vais appeler (X). Je vais vous le dire honnêtement.
 **futur proche의 부정 (A2):** ne + aller + pas + 동사원형. Je ne vais rien publier sans votre accord.(동의 없이는 아무것도 보도하지 않을 거예요)
 **Il n'est pire eau que l'eau qui dort (B2):** 속담 "고요한 물이 제일 무섭다". 조용한 사람이나 상황이 오히려 위험하다는 뜻. 고어체 Il n'est… que = Il n'y a pas de… plus… que.
 **Tu vas me manquer (A2):** "네가 보고 싶을 거야". manquer à의 주어와 목적어가 한국어와 반대: Tu me manques.(나는 네가 그리워) 주어 = 그리운 대상.

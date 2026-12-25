@@ -8,7 +8,7 @@ Patricia: (à huit heures, dans le préfabriqué) Bonjour, Marie ! Tu as bien do
 Léa: Pas beaucoup. Mais ça va. Le café est prêt ?
 많이는 못 잤어요. 그래도 괜찮아요. 커피 준비됐어요?
 Patricia: Toujours. (elle baisse la voix) Aujourd'hui, Vidal vient. Range ton bureau. Il aime que tout soit propre.
-언제나. (목소리를 낮추며) 오늘 비달이 와. 책상 치워. 그 사람은 모든 게 깔끔한 걸 좋아해.
+늘 돼 있지. (목소리를 낮추며) 오늘 비달이 와. 책상 치워. 그 사람은 모든 게 깔끔한 걸 좋아해.
 Léa: Il est comment, Vidal ?
 비달은 어떤 사람이에요?
 Patricia: Charmant. Très charmant. Trop charmant. Tu verras.
@@ -70,7 +70,7 @@ Vidal: (il signe vite, sans lire) Huit… neuf… dix. Voilà. Marie, vous pouve
 Léa: Le cabinet ? Quel cabinet ?
 비서실이요? 어느 비서실이요?
 Vidal: (il la regarde une seconde de trop) Le cabinet d'architectes, bien sûr. Quel autre cabinet ?
-(필요 이상으로 1초 더 그녀를 쳐다보며) 건축 사무소지, 당연히. 다른 무슨 사무소가 있겠어요?
+(필요 이상으로 1초 더 그녀를 쳐다보며) 건축 사무소지, 당연히. 다른 어디가 있겠어요?
 Léa: (elle prend les feuilles) Bien sûr. Trois copies.
 (종이를 받으며) 그렇죠. 세 부요.
 Léa: (devant la photocopieuse, elle règle la machine sur « 4 copies » et glisse la quatrième dans son classeur personnel)
@@ -85,7 +85,7 @@ Vidal: (au téléphone, dans le bureau, la porte entrouverte) Oui… Oui, c'est 
 (사무실에서 문을 반쯤 열어 둔 채 통화한다) 응… 응, 서명했어. 스테판한테 송금은 금요일에 나간다고 전해. 늘 하던 대로. V를 통해서.
 Léa: (elle s'arrête net, la photocopie à la main)
 (복사본을 든 채 그 자리에 멈춘다) …«V를 통해서».
-Vidal: Non, pas de problème avec la presse. Les journalistes ont autre chose à faire. Ils sont occupés avec leurs histoires de vin.
+Vidal: Non, pas de problème avec la presse. Les journalistes ont autre chose à faire. Ils sont occupés par leurs histoires de vin.
 아니, 언론은 문제없어. 기자들은 할 일이 따로 있잖아. 와인 얘기로 바쁘다고.
 Léa: (à voix basse) Pas si occupés que ça.
 (작게) 그렇게 바쁘진 않은데.
@@ -100,7 +100,7 @@ Léa: (quand il est parti, elle s'assoit, les jambes molles)
 Patricia: Tu vois ? Trop charmant.
 봤지? 너무 매력적이지.
 Léa: Beaucoup trop.
-너무 너무요.
+지나칠 정도로요.
 Léa: (à midi, dans les toilettes, message) « Vidal a signé sans lire. Deux jeux de situations : jaune pour la Ville, blanc pour l'interne. Et il a dit au téléphone : "Dis à Stéphane que le versement partira vendredi. Via V." »
 (정오, 화장실에서 메시지) «비달이 읽지도 않고 서명함. 기성 청구서 두 벌: 노란 건 시청용, 하얀 건 내부용. 그리고 통화로 "스테판한테 송금은 금요일에 나간다고 전해. V를 통해서"라고 했음.»
 Camille: (réponse) « Stéphane. Roux. Et V… Vinalux ? »
@@ -114,7 +114,7 @@ Léa: (message) « Il me faut l'enveloppe blanche. La version interne. Sans elle
 Camille: (réponse) « Seulement si c'est sûr. Promets. »
 (답장) «안전할 때만. 약속해.»
 Léa: (message) « Promis. »
-(메시지) «약속해.»
+(메시지) «약속할게.»
 Patricia: (à treize heures, elle met son manteau) Marie, je dois partir une heure. Le dentiste. Tu restes seule ? Tu réponds au téléphone ?
 (오후 한 시, 외투를 입으며) 마리, 나 한 시간 나가야 해. 치과. 혼자 있을 수 있지? 전화 좀 받아 줄래?
 Léa: Bien sûr. Ne t'inquiète pas.
@@ -139,7 +139,7 @@ Léa: (elle l'ouvre) Des relevés bancaires. BTP Horizon… virement à Vinalux 
 (펼치며) 은행 거래 내역서. BTP 오리종… 비날룩스 SA, 룩셈부르크로 송금. 3월: 31만. 4월: 28만. 5월: 35만…
 Léa: (elle photographie vite) Chaque mois. Juste après chaque situation payée par la Ville.
 (빠르게 사진을 찍으며) 매달. 시가 기성금을 지급한 직후마다.
-Léa: (elle entend une portière de voiture dehors, elle se fige)
+Léa: (elle entend une portière claquer dehors, elle se fige)
 (밖에서 차 문 닫히는 소리를 듣고 얼어붙는다) …!
 Léa: (elle remet le classeur noir, l'enveloppe, le tampon, elle ferme le tiroir) Vite, vite, vite…
 (검은 서류철, 봉투, 도장을 되돌려 놓고 서랍을 닫는다) 빨리, 빨리, 빨리…
@@ -204,7 +204,7 @@ Brunet: Je ne sais pas… Elle a l'air normale. Un peu trop calme, peut-être…
 Léa: (elle recule sans bruit et reprend sa place)
 (소리 없이 물러나 자리로 돌아간다) …
 Patricia: Ça va, Marie ? Tu es toute blanche.
-괜찮아, 마리? 얼굴이 하얘.
+괜찮아, 마리? 얼굴이 창백해.
 Léa: C'est la fatigue. Il est quelle heure ?
 피곤해서 그래요. 몇 시예요?
 Patricia: Dix-sept heures. Rentre chez toi. Tu as bien travaillé.
@@ -237,7 +237,7 @@ Aubry: Vous avez forcé une serrure ? Un code ? Un mot de passe ?
 자물쇠를 부쉈나요? 비밀번호는? 암호는?
 Léa: Non. Le tiroir n'était pas fermé. Et je suis employée sur place, avec un vrai contrat.
 아니요. 서랍은 잠겨 있지 않았어요. 그리고 전 거기 정식 계약을 맺고 고용된 직원이에요.
-Aubry: Bien. La jurisprudence protège le journaliste qui révèle des documents d'intérêt public, même obtenus de façon discutable, à condition qu'il n'y ait eu ni effraction ni violence. Ici, on parle de l'argent public. L'intérêt général est évident.
+Aubry: Bien. La jurisprudence protège le journaliste qui révèle des documents d'intérêt public, même obtenus de façon discutable, à condition qu'il n'y ait eu ni effraction ni violence. Ici, on parle d'argent public. L'intérêt général est évident.
 좋아요. 판례는 공익적 문서를 공개하는 기자를 보호합니다. 다소 논란이 될 수 있는 방식으로 얻었더라도, 무단 침입이나 폭력이 없었다면요. 여기선 공금 얘기를 하고 있죠. 공익성은 명백해요.
 Hélène: Mais ?
 그런데?
@@ -252,7 +252,7 @@ Léa: Pas complètement. À dix-sept heures, je l'ai entendu au téléphone : «
 Camille: (sérieuse) Il parlait avec qui ? Et il a vu ta main ? Elle tremblait ?
 (진지하게) 누구랑 통화했는데? 그리고 그 사람이 네 손을 봤어? 떨고 있었어?
 Léa: Je ne sais pas avec qui. Et oui, elle tremblait un peu.
-누구랑인지는 몰라요. 그리고 네, 조금 떨고 있었어요.
+누구랑인지는 몰라. 그리고 응, 조금 떨고 있었어.
 Camille: Alors il y a anguille sous roche, pour lui. Il ne dira rien aujourd'hui. Mais il va observer.
 그럼 그 사람한텐 뭔가 수상한 낌새가 있는 거야. 오늘은 아무 말 안 하겠지. 하지만 지켜볼 거야.
 Julien: (il se lève) Hélène, je propose qu'elle arrête. Elle a les documents. On a ce qu'il faut.
@@ -267,7 +267,7 @@ Léa: (elle hoche la tête) Je classe, je souris, je pars vendredi.
 (고개를 끄덕이며) 정리하고, 웃고, 금요일에 나온다.
 Aubry: Et si Brunet pose la question de l'agrafeuse une deuxième fois ?
 그리고 브뤼네가 스테이플러 얘기를 또 물으면?
-Léa: Je dirai la même chose. Mot pour mot. Comme Camille m'a appris.
+Léa: Je dirai la même chose. Mot pour mot. Comme Camille me l'a appris.
 똑같이 말할 거예요. 한 마디도 안 틀리고. 카미유가 가르쳐 준 대로요.
 Camille: (elle sourit enfin) Bonne élève.
 (마침내 웃으며) 착한 학생이네.
@@ -282,13 +282,13 @@ Léa: (elle regarde son café) Patricia m'a dit : « Tu es indispensable. » Ell
 Julien: Je sais. C'est le plus dur. Les gens qu'on trompe ne sont pas toujours les méchants.
 알아. 그게 제일 힘든 부분이야. 우리가 속이는 사람들이 늘 악당인 건 아니거든.
 Léa: Elle a classé ces factures pendant vingt-deux ans. Si on publie, elle sera interrogée par la police ?
-22년 동안 그 송장들을 정리했대요. 우리가 기사를 내면 경찰 조사를 받게 될까요?
+22년 동안 그 송장들을 정리해 왔어요. 우리가 기사를 내면 경찰 조사를 받게 될까요?
 Julien: Peut-être. Comme témoin, sans doute. On fera tout pour qu'elle ne paie pas pour les autres.
 아마도. 증인으로겠지. 그 사람이 남들 대신 대가를 치르지 않도록 우리가 할 수 있는 건 다 할 거야.
 Léa: Promis ?
 약속해요?
 Julien: Promis.
-약속해.
+약속할게.
 Patricia: (le lendemain matin, à sept heures cinquante, elle attend Léa devant le préfabriqué, seule) Marie. Viens. Marchons un peu.
 (다음 날 아침 일곱 시 오십 분, 가건물 앞에서 혼자 레아를 기다리고 있다) 마리. 이리 와. 좀 걷자.
 Léa: (inquiète) Il y a un problème ?

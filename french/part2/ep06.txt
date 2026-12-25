@@ -32,9 +32,9 @@ Sophie: Fabrice. Juste Fabrice. Il dit qu'il était comptable chez Valmont.
 Léa: Un comptable de Valmont ! C'est exactement ce qu'il nous faut !
 발몽 회계사! 우리한테 딱 필요한 사람이잖아!
 Julien: (il ne bouge pas) Peut-être. Sophie, fais-le monter dans la salle de réunion. Léa, tu viens avec moi. Karim, tu restes à côté, avec ton ordinateur.
-(움직이지 않고) 그럴지도. 소피, 회의실로 올라오게 해 줘. 레아, 너는 나랑 같이 가. 카림은 노트북 들고 옆에 있어.
+(움직이지 않고) 그럴지도. 소피, 회의실로 올라오게 해 줘. 레아, 너는 나랑 같이 가. 카림은 노트북 들고 옆방에 있어.
 Karim: Pourquoi moi à côté ?
-왜 나는 옆에 있어?
+왜 나는 옆방이야?
 Julien: Parce que s'il apporte des documents, je veux que tu les vérifies en direct. Pendant qu'il est encore là.
 문서를 가져왔다면 그 사람이 아직 여기 있을 때 바로 확인했으면 해서.
 Léa: Tu te méfies déjà ? Tu ne l'as même pas vu.
@@ -96,7 +96,7 @@ Karim: (il lit) Titulaire du compte : Gérard Pujol. Virements entrants : Valmon
 Léa: (à voix basse, à Julien) C'est la preuve de la contrepartie ! Maître Aubry a dit qu'il nous fallait une contrepartie !
 (쥘리앵에게 작은 목소리로) 이게 대가의 증거잖아! 오브리 변호사님이 대가가 필요하다고 했잖아!
 Julien: (à voix basse) Attends.
-(작은 목소리로) 기다려.
+(작은 목소리로) 잠깐만.
 Karim: (il continue de taper) Je regarde les propriétés du fichier. (un silence) Hum. C'est bizarre.
 (계속 두드리며) 파일 속성을 보고 있어. (침묵) 흠. 이상하네.
 Fabrice: Quoi ? Qu'est-ce qui est bizarre ?
@@ -110,15 +110,15 @@ Karim: Ce ne sont pas des scans. Ce sont des documents créés directement sur u
 Fabrice: Les banques envoient des PDF, maintenant. Je les ai téléchargés.
 요즘 은행들은 PDF를 보내요. 그걸 내려받은 거예요.
 Karim: Alors ils auraient été créés par le serveur de la banque. Pas par un ordinateur qui s'appelle… (il lit) « PC-Bureau-12 ».
-그럼 은행 서버가 만든 파일이어야죠. «PC-Bureau-12»라는 이름의 컴퓨터가 아니라요.
+그럼 은행 서버가 만든 파일이어야죠. (읽으며) «PC-Bureau-12»라는 이름의 컴퓨터가 아니라요.
 Léa: (elle regarde Fabrice) …
 (파브리스를 바라본다) …음.
 Karim: Et il y a autre chose. Le numéro de compte. Un IBAN suisse commence par CH, suivi de deux chiffres de contrôle. Ces deux chiffres sont calculés à partir du reste du numéro. C'est mathématique. (il tape) Celui-ci est faux. Les chiffres de contrôle ne correspondent pas. Ce compte ne peut pas exister.
 그리고 하나 더 있어요. 계좌 번호. 스위스 IBAN은 CH로 시작하고 검증 숫자 두 개가 붙어요. 그 두 숫자는 나머지 번호로 계산되는 거예요. 수학이죠. (두드리며) 이건 가짜예요. 검증 숫자가 안 맞아요. 이런 계좌는 존재할 수가 없어요.
 Fabrice: (il se lève) C'est ridicule ! Vous accusez un homme qui prend des risques énormes pour vous aider !
-(일어나며) 말도 안 돼요! 여러분을 도우려고 엄청난 위험을 감수하는 사람을 고발하는 거예요?
+(일어나며) 말도 안 돼요! 여러분을 도우려고 엄청난 위험을 감수하는 사람을 범인 취급하는 거예요?
 Julien: (calmement) Asseyez-vous, monsieur. Personne ne vous accuse. On vérifie. C'est notre travail. Je vais vous poser quelques questions simples. Vous avez travaillé combien de temps chez Valmont ?
-(침착하게) 앉으세요. 아무도 선생님을 고발하지 않습니다. 확인하는 거예요. 그게 저희 일이니까요. 간단한 질문 몇 개 드릴게요. 발몽에서 얼마나 일하셨어요?
+(침착하게) 앉으세요. 아무도 선생님을 범인 취급하지 않습니다. 확인하는 거예요. 그게 저희 일이니까요. 간단한 질문 몇 개 드릴게요. 발몽에서 얼마나 일하셨어요?
 Fabrice: (il se rassoit) Cinq ans.
 (다시 앉으며) 5년이요.
 Julien: Au siège ?
@@ -128,9 +128,9 @@ Fabrice: Oui. Au siège.
 Julien: À quel étage est la direction financière ?
 재무부는 몇 층에 있어요?
 Fabrice: (une hésitation) Au… troisième.
-(망설이다가) 3… 3층이요.
+(망설이다가) 4… 4층이요.
 Julien: Le siège de Valmont est un immeuble de deux étages, à Nanterre. Avec un grand parking. La direction financière est au rez-de-chaussée. C'est écrit sur leur propre site internet.
-발몽 본사는 낭테르에 있는 2층짜리 건물이에요. 큰 주차장이 있고요. 재무부는 1층에 있어요. 회사 웹사이트에 직접 나와 있습니다.
+발몽 본사는 낭테르에 있는 3층짜리 건물이에요. 큰 주차장이 있고요. 재무부는 1층에 있어요. 회사 웹사이트에 직접 나와 있습니다.
 Fabrice: Je… je voulais dire… On a déménagé. L'année dernière.
 저… 제 말은… 이사했어요. 작년에요.
 Léa: Et comment s'appelle le directeur financier de Valmont ? Votre chef pendant cinq ans ?
@@ -152,7 +152,7 @@ Fabrice: (il ne répond pas)
 Julien: Dites à la personne qui vous envoie que nous vérifions toujours. Toujours. Bonne journée.
 선생님을 보낸 사람한테 전해 주세요. 저희는 늘 확인한다고요. 언제나요. 좋은 하루 되세요.
 Fabrice: (il sort sans un mot)
-(말없이 나간다) …흥.
+(말없이 나간다) …
 Julien: (immédiatement, au téléphone) Camille ? Il sort. Costume gris, chaussures neuves. Tu peux le suivre ?
 (즉시 전화로) 카미유? 나간다. 회색 정장, 새 구두. 따라갈 수 있어?
 Camille: (au téléphone) Je suis au Zinc. Je le vois. Il sort de l'immeuble. Je le suis. Discrètement.
@@ -194,7 +194,7 @@ Karim: Juste en dessous de « On vérifie » ?
 Léa: Juste en dessous.
 바로 밑에.
 Julien: Et retiens bien comment il a fait. Il ne s'est pas fait passer pour n'importe qui. Il a choisi de se faire passer pour un comptable de Valmont. Exactement la source qu'on rêvait de trouver.
-그리고 그 사람이 어떻게 했는지 잘 기억해 둬. 아무나 행세한 게 아니야. 발몽 회계사인 척하기로 한 거지. 우리가 꿈에 그리던 바로 그 취재원으로.
+그리고 그 사람이 어떻게 했는지 잘 기억해 둬. 아무 사람 행세나 한 게 아니야. 발몽 회계사인 척하기로 한 거지. 우리가 꿈에 그리던 바로 그 취재원으로.
 Léa: Se faire passer pour… la personne qu'on attend. C'est intelligent. Et horrible.
 우리가 기다리던 사람인 척하기라… 똑똑하다. 그리고 끔찍해.
 Julien: C'est leur métier. Et le nôtre, c'est de ne pas tomber dans le piège.
@@ -217,8 +217,8 @@ Aubry: (il apparaît derrière elle, un journal sous le bras) Eût-on publié ce
 (신문을 옆구리에 끼고 그녀 뒤에서 나타나며) 그 문서를 보도했더라면, 엘렌, 〈Le Phare〉는 일주일도 버티지 못했을 겁니다.
 Léa: « Eût-on publié »… C'est quoi, ce temps ?
 «Eût-on publié»… 그건 무슨 시제예요?
-Aubry: Le plus-que-parfait du subjonctif, Léa, employé ici à la place du conditionnel passé, dans une hypothèse. Une forme littéraire, que plus personne n'utilise. Sauf les vieux avocats. En français courant : « Si on avait publié ces documents, Le Phare n'aurait pas survécu. »
-접속법 대과거예요, 레아. 여기서는 가정문에서 조건법 과거 대신 쓰였지요. 이제 아무도 쓰지 않는 문어체입니다. 늙은 변호사들 빼고는요. 일상 프랑스어로는: «그 문서를 보도했다면 〈Le Phare〉는 살아남지 못했을 것이다.»
+Aubry: Le plus-que-parfait du subjonctif, Léa, employé ici à la place de « si » et du plus-que-parfait, pour exprimer une hypothèse. Une forme littéraire, que plus personne n'utilise. Sauf les vieux avocats. En français courant : « Si on avait publié ces documents, Le Phare n'aurait pas survécu. »
+접속법 대과거예요, 레아. 여기서는 가정을 나타내려고 «si + 직설법 대과거» 대신 쓰였지요. 이제 아무도 쓰지 않는 문어체입니다. 늙은 변호사들 빼고는요. 일상 프랑스어로는: «그 문서를 보도했다면 〈Le Phare〉는 살아남지 못했을 것이다.»
 Léa: Pourquoi ? Expliquez-moi.
 왜요? 설명해 주세요.
 Aubry: Imaginez. Vous publiez : « Pujol a reçu six millions sur un compte suisse. » Le lendemain, Pujol prouve devant les caméras que ce compte n'existe pas. Que l'IBAN est faux. Que les documents ont été fabriqués. Que se passe-t-il ?
@@ -233,8 +233,8 @@ Aubry: Exactement. C'est une technique ancienne. On appelle cela « l'empoisonne
 바로 그겁니다. 오래된 수법이지요. «우물에 독 풀기»라고 부릅니다. 진실을 찾는 사람들에게 가짜 정보를 주는 거예요. 그들이 나중에 찾아낼 모든 걸 미리 믿지 못하게 만들려고요.
 Hélène: Qui aurait pu organiser ça ? Valmont ? Pujol ?
 누가 그런 짓을 꾸몄을까? 발몽? 퓌졸?
-Julien: Ou quelqu'un pour eux. Fabrice savait que nous enquêtions sur Canal-Nord. Nous n'avons rien publié. Ça veut dire que quelqu'un nous observe.
-아니면 그 사람들을 위한 누군가. 파브리스는 우리가 카날노르를 취재한다는 걸 알았어. 우린 아무것도 보도하지 않았는데. 누군가 우리를 지켜보고 있다는 뜻이야.
+Julien: Ou quelqu'un qui travaille pour eux. Fabrice savait que nous enquêtions sur Canal-Nord. Nous n'avons rien publié. Ça veut dire que quelqu'un nous observe.
+아니면 그 사람들 밑에서 일하는 누군가. 파브리스는 우리가 카날노르를 취재한다는 걸 알았어. 우린 아무것도 보도하지 않았는데. 누군가 우리를 지켜보고 있다는 뜻이야.
 Léa: Stéphane Roux nous a vus à l'Hôtel de Ville. Mercredi dernier. Il a dit : « Je retiendrai ce nom. »
 스테판 루가 지난 수요일 시청에서 우리를 봤잖아. «그 이름 기억해 두지요»라고 했고.
 Julien: Exactement. Cinq jours plus tard, un faux comptable arrive avec des faux documents.
@@ -248,7 +248,7 @@ Aubry: (il sourit) Les chaussures. Excellent détail. Un comptable licencié dep
 Léa: Et il avait une montre très chère. Et il n'a pas bu le café. Il a dit qu'il était nerveux. Mais ses mains ne tremblaient pas.
 그리고 아주 비싼 시계를 차고 있었어요. 커피도 안 마셨고요. 긴장된다고 했지만 손은 안 떨렸어요.
 Julien: (il regarde Léa, impressionné) Tu as vu tout ça ?
-(감탄하며 레아를 보며) 그걸 다 봤어?
+(감탄한 얼굴로 레아를 보며) 그걸 다 봤어?
 Léa: Tu m'as appris à regarder. Et Moussa dit que je regarde tout, comme un policier.
 네가 보는 법을 가르쳐 줬잖아. 그리고 무사 말로는 내가 경찰처럼 다 쳐다본대.
 Léa: Karim, comment tu as su qu'il fallait regarder les propriétés du fichier ? Moi, je n'y aurais jamais pensé.
@@ -293,7 +293,7 @@ Karim: « Recherchons consultant en gestion de crise et intelligence économique
 «위기관리 및 경제 정보 컨설턴트 구함. 연락처:» 그리고 이 번호. 라데팡스에 있는 회사가 낸 광고야. 아르고스 콩세유.
 Léa: Argos Conseil ? C'est quoi ?
 아르고스 콩세유? 그게 뭐야?
-Karim: (il lit leur site) « Argos Conseil. Intelligence économique, gestion de crise, protection de la réputation. Nous défendons nos clients contre toutes les menaces. » Une société d'intelligence privée.
+Karim: (il lit leur site) « Argos Conseil. Intelligence économique, gestion de crise, protection de la réputation. Nous défendons nos clients contre toutes les menaces. » Une société de renseignement privé.
 (웹사이트를 읽으며) «아르고스 콩세유. 경제 정보, 위기관리, 평판 보호. 저희는 모든 위협으로부터 고객을 보호합니다.» 사설 정보회사야.
 Hélène: (froidement) « Protection de la réputation »… Ça veut dire : faire taire les journalistes.
 (차갑게) «평판 보호»라… 그 말은 기자들 입을 막는다는 거지.
@@ -335,6 +335,6 @@ faire taire | 페르 떼르 | 입을 다물게 하다 (B2)
 **à partir de (B1):** "~에서부터, ~을 바탕으로". Ces deux chiffres sont calculés à partir du reste du numéro.(이 두 숫자는 나머지 번호를 바탕으로 계산된다)
 **y croire (B1):** "그것을 믿다". J'y ai cru.(나는 그걸 믿었다) croire à quelque chose → y croire. Il voulait qu'on y croie.(그는 우리가 그걸 믿기를 원했다: 접속법)
 **Que se passe-t-il ? (B2):** "무슨 일이 일어날까요?" 의문문 도치에서 모음 충돌을 피하려고 -t-를 넣습니다. Que se passe-t-il ? / A-t-il compris ?
-**le rez-de-chaussée / le premier étage (A2):** 프랑스의 rez-de-chaussée는 한국의 1층, premier étage는 한국의 2층입니다. 파브리스는 이것조차 몰랐습니다.
+**le rez-de-chaussée / le premier étage (A2):** 프랑스의 rez-de-chaussée는 한국의 1층, premier étage는 한국의 2층입니다. 따라서 immeuble de deux étages는 한국식으로 3층 건물입니다. 파브리스는 재무부가 rez-de-chaussée에 있다는 것조차 몰랐습니다.
 **faire + 동사원형: faire taire (B2):** "~을 ~하게 만들다". faire taire les journalistes(기자들의 입을 막다) · faire monter quelqu'un(누구를 올라오게 하다)
 **pour l'occasion (B1):** "이번 일을 위해, 그 자리를 위해". Des chaussures achetées pour l'occasion.(이 자리를 위해 산 구두)
