@@ -10,7 +10,7 @@ Léa: (elle hésite) Au travail. (un silence) Un rendez-vous tôt.
 Nicolas: (il la regarde, plus réveillé) Un rendez-vous à cinq heures et demie. (un silence) Sans ton téléphone ?
 (더 정신이 들어서 그녀를 본다) 다섯 시 반에 약속이라. (침묵) 휴대폰도 없이?
 Léa: (elle regarde son téléphone, éteint sur la table) Je le laisse ici. (un silence) Je ne peux pas t'expliquer, Nicolas. Pas aujourd'hui.
-(탁자 위에 꺼 둔 휴대폰을 본다) 여기 두고 갈 거야. (침묵) 설명할 수 없어, 니콜라. 오늘은.
+(탁자 위에 꺼 둔 휴대폰을 본다) 여기 두고 갈 거야. (침묵) 설명할 수 없어, 니콜라. 오늘은 안 돼.
 Nicolas: (un long silence ; il s'approche et lui met une écharpe autour du cou) Il fait frais, le matin. (un silence) Tu rentres ce soir ?
 (긴 침묵. 다가와 그녀 목에 스카프를 둘러 준다) 아침엔 쌀쌀해. (침묵) 오늘 밤에 들어와?
 Léa: (elle le serre dans ses bras) Je rentre ce soir. Tous les soirs. (un silence) Promis.
@@ -98,7 +98,7 @@ Claire: (elle secoue la tête) Pas tout. (un silence) Je vous ai donné des noms
 Léa: (un long silence) Je n'en reviens pas. (un silence) Pendant un an, on a imaginé un homme. Un vieux fonctionnaire. Un militaire à la retraite. (un silence) Hélène pensait que c'était un ancien de la DGSE.
 (긴 침묵) 믿기지가 않아요. (침묵) 일 년 동안 우린 남자를 상상했어요. 늙은 공무원. 은퇴한 군인. (침묵) 엘렌은 전직 해외정보국 요원일 거라고 생각했어요.
 Claire: (elle rit, pour la première fois vraiment) Une femme de quarante-cinq ans, avec deux enfants et un crédit immobilier à Vincennes. (un silence) Les gens ne se méfient jamais des femmes de la conformité. On croit qu'on vérifie des factures. (un silence) C'est vrai. On vérifie des factures. Toutes.
-(처음으로 진짜로 웃는다) 아이 둘에 뱅센 주택 대출이 있는 마흔다섯 살 여자예요. (침묵) 사람들은 준법감시 부서 여자들을 절대 의심하지 않아요. 영수증이나 확인하는 줄 알죠. (침묵) 맞아요. 영수증을 확인해요. 전부.
+(처음으로 진짜로 웃는다) 아이 둘에 뱅센 주택 대출이 있는 마흔다섯 살 여자예요. (침묵) 사람들은 준법감시 부서 여자들을 절대 의심하지 않아요. 청구서나 확인하는 줄 알죠. (침묵) 맞아요. 청구서를 확인해요. 전부.
 Léa: (doucement) Pourquoi vous avez commencé ? (un silence) Il y a eu un jour… un moment ?
 (조용히) 왜 시작하셨어요? (침묵) 어떤 날… 어떤 순간이 있었어요?
 Claire: (elle regarde l'eau de la fontaine ; un long silence) Oui. (un silence) C'était il y a deux ans. Un mardi d'avril. Il pleuvait. (un silence) Je vérifiais un contrat de « mécénat culturel » de la Fondation. Trois tableaux. Achetés à un prix fou. Payés par une holding kharzane.
@@ -130,7 +130,7 @@ Claire: (elle rit) Le monsieur aux croissants ? (un silence) Il a gagné souvent
 Léa: Jamais. (un silence) Une seule fois. Le neuvième.
 한 번도요. (침묵) 딱 한 번. 9구.
 Claire: (un silence ; elle regarde ses mains) Et puis il y a eu Mira. L'aéroport. (un silence) Quand j'ai lu son nom en haut de votre article, j'ai compris que des gens risquaient leur vie pendant que moi, je risquais seulement des timbres.
-(침묵. 자기 손을 내려다본다) 그러다 미라가 있었죠. 공항. (침묵) 당신들 기사 위에서 그 이름을 읽었을 때, 나는 우표만 걸고 있는 동안 다른 사람들은 목숨을 걸고 있다는 걸 알았어요.
+(침묵. 자기 손을 내려다본다) 그러다 미라 일이 생겼죠. 공항. (침묵) 당신들 기사 위에서 그 이름을 읽었을 때, 나는 우표만 걸고 있는 동안 다른 사람들은 목숨을 걸고 있다는 걸 알았어요.
 Léa: C'est pour ça que vous avez envoyé l'avocat à Étretat.
 그래서 에트르타에 변호사를 보내신 거군요.
 Claire: (elle hoche la tête) Quatre cents pages. Avec un signalement au parquet. Dans les règles. (un silence) Je savais que ce serait la fin de l'anonymat. Tôt ou tard. (un silence) Je ne pensais pas que ce serait si tôt.
@@ -158,7 +158,7 @@ Claire: (un long silence) Un homme qui laisse une clé USB en partant n'a pas to
 Léa: Et l'Italien ? Celui qui sourit ? (un silence) Luca Ferri.
 그럼 이탈리아 사람은요? 웃는 사람? (침묵) 루카 페리.
 Claire: (elle réfléchit) Je ne connais pas ce nom. (un silence) Mais il y a un homme qui vient de Milan aux réunions de Harmel avec Orsenne. Toujours en lin. Toujours souriant. Harmel l'appelle « mon cher Luca ». (un silence) Dans nos factures, il apparaît sous un autre nom. Une société de conseil à Lugano. « Benedetti Consulting ».
-(생각한다) 그 이름은 몰라요. (침묵) 하지만 아르멜이 오르센이랑 하는 회의에 밀라노에서 오는 남자가 있어요. 늘 리넨 차림. 늘 웃고. 아르멜이 «친애하는 루카»라고 불러요. (침묵) 우리 영수증엔 다른 이름으로 나와요. 루가노의 컨설팅 회사. «베네데티 컨설팅».
+(생각한다) 그 이름은 몰라요. (침묵) 하지만 아르멜이 오르센이랑 하는 회의에 밀라노에서 오는 남자가 있어요. 늘 리넨 차림. 늘 웃고. 아르멜이 «친애하는 루카»라고 불러요. (침묵) 우리 청구서엔 다른 이름으로 나와요. 루가노의 컨설팅 회사. «베네데티 컨설팅».
 Léa: (elle répète, sans écrire) Benedetti. Lugano. (un silence) Je retiens.
 (적지 않고 따라 한다) 베네데티. 루가노. (침묵) 기억할게요.
 Claire: (un petit sourire) Vous ne notez rien. (un silence) Bien.
@@ -194,7 +194,7 @@ Claire: Julien n'a rien dit sur moi. (un silence) Maintenant, c'est moi qui parl
 Léa: (après un silence) Claire… vous voulez qu'on écrive votre nom ? Un jour ?
 (침묵 끝에) 클레르… 언젠가 당신 이름을 써 주길 원하세요?
 Claire: (elle réfléchit longtemps) En septembre. Au procès. (un silence) Si Maître Pagès est d'accord, je viendrai témoigner. Pour le Phare. Contre Orsenne. (un silence) Après dix-huit ans à vérifier les factures des autres, je veux qu'une fois, une seule, quelqu'un vérifie la mienne. Et la trouve juste.
-(오래 생각한다) 구월에. 재판에서. (침묵) 파제스 변호사가 동의하면 증언하러 갈게요. 르 파르를 위해. 오르센에 맞서. (침묵) 십팔 년 동안 남의 영수증을 확인했으니, 한 번은, 딱 한 번은 누군가 내 영수증을 확인하고 정확하다고 해 줬으면 좋겠어요.
+(오래 생각한다) 구월에. 재판에서. (침묵) 파제스 변호사가 동의하면 증언하러 갈게요. 르 파르를 위해. 오르센에 맞서. (침묵) 십팔 년 동안 남의 청구서를 확인했으니, 한 번은, 딱 한 번은 누군가 내 청구서를 확인하고 정확하다고 해 줬으면 좋겠어요.
 Léa: (elle lui prend la main) Je suis heureuse que vous soyez venue. (un silence) Et que vous m'ayez choisie. En septembre. Sur une photo de stagiaire.
 (그녀의 손을 잡는다) 와 주셔서 기뻐요. (침묵) 그리고 저를 골라 주셔서. 구월에. 인턴 사진 한 장 보고.
 Claire: (elle sourit) Je ne me suis pas trompée. (un silence) Bien que j'aie eu peur tous les jours, je n'ai jamais regretté de vous avoir écrit.
@@ -293,8 +293,8 @@ Pagès: Lundi, dix heures. (un silence) Elle dira tout. Le vingt-quatre juin. Le
 월요일 열 시. (침묵) 다 말할 거야. 유월 이십사일. 이메일. 법무 책임자. «생클레르 씨의 요청에 따라».
 Aubry: (il regarde par la fenêtre) Alors l'accusation contre Julien tombera.
 (창밖을 본다) 그럼 쥘리앵에 대한 혐의는 무너지겠군.
-Pagès: Et une autre commencera. (un silence) Contre ceux qui ont fabriqué le secret. (un silence) Prépare-toi, Pierre. Saint-Clair ne recule jamais. Il avance plus fort.
-그리고 다른 혐의가 시작되겠지. (침묵) 비밀을 만들어 낸 사람들에 대한. (침묵) 각오해, 피에르. 생클레르는 절대 물러서지 않아. 더 세게 나아가지.
+Pagès: Et une autre commencera. (un silence) Contre ceux qui ont fabriqué le secret. (un silence) Prépare-toi, Pierre. Saint-Clair ne recule jamais. Il frappe plus fort.
+그리고 다른 혐의가 시작되겠지. (침묵) 비밀을 만들어 낸 사람들에 대한. (침묵) 각오해, 피에르. 생클레르는 절대 물러서지 않아. 더 세게 치고 나오지.
 Hélène: (elle entre dans son bureau au moment où il raccroche) Alors ?
 (그가 전화를 끊을 때 사무실로 들어온다) 그래서?
 Aubry: (il se retourne) Lundi, Julien n'aura plus besoin de se taire pour elle. (un silence) Elle parlera pour elle-même.
@@ -315,7 +315,7 @@ le labyrinthe | 르 라비랭뜨 | 미궁 (B1)
 dérouler | 데룰레 | (실을) 풀다 (B2)
 le millésime | 르 밀레짐 | 빈티지, 연도 (C1)
 le maître de chai | 르 메트르 드 셰 | 셀러 마스터 (C1)
-n'en pas revenir | 낭 빠 르브니르 | 믿기지 않다 (B2)
+ne pas en revenir | 느 빠 장 르브니르 | 믿기지 않다 (B2)
 le crédit immobilier | 르 크레디 이모빌리에 | 주택 담보 대출 (B2)
 frissonner | 프리소네 | 몸서리치다 (B2)
 l'addition (f.) | 라디시옹 | (식당) 계산서 (A2)

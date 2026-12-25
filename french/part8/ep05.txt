@@ -19,7 +19,7 @@ Aubry: (calmement) La carte de presse n'est pas une condition pour exercer le m�
 (차분하게) 기자증은 기자 일을 하는 조건이 아닙니다, 경찰관님. (침묵) 행정 서류일 뿐이죠. 생각하는 면허가 아니라.
 Officier: (il soupire) Je connais, maître. (un silence ; à Léa) Racontez-moi. Depuis le début.
 (한숨 쉰다) 압니다, 변호사님. (침묵. 레아에게) 말해 보세요. 처음부터.
-Léa: Je suis arrivée place de la Sorbonne à quatorze heures. J'ai interviewé des étudiants. Une mère avec sa fille. Un vieux monsieur de soixante-huit. (un silence) J'ai filmé. J'ai pris des notes. Je n'ai rien jeté. Je n'ai rien cassé. Je n'ai touché personne.
+Léa: Je suis arrivée place de la Sorbonne à quatorze heures. J'ai interviewé des étudiants. Une mère avec sa fille. Un vieux monsieur de mai soixante-huit. (un silence) J'ai filmé. J'ai pris des notes. Je n'ai rien jeté. Je n'ai rien cassé. Je n'ai touché personne.
 두 시에 소르본 광장에 도착했어요. 학생들을 인터뷰했어요. 딸을 데려온 엄마. 68년 세대 할아버지. (침묵) 촬영했어요. 메모했어요. 아무것도 안 던졌어요. 아무것도 안 부쉈어요. 아무도 안 건드렸어요.
 Officier: Et à seize heures trente ?
 그럼 네 시 반엔?
@@ -28,7 +28,7 @@ Léa: À seize heures trente, la police a fermé la rue. Devant et derrière. (u
 Officier: (il tape) Et ensuite ?
 (입력한다) 그다음엔?
 Léa: Ensuite, il y a eu du gaz. Une dame âgée s'est sentie mal. Je l'ai aidée à sortir. (un silence) Puis un policier a attrapé un étudiant, Sami. Il parlait au mégaphone. C'est tout ce qu'il faisait. J'ai filmé. Et on m'a arrêtée.
-그다음엔 가스가 있었어요. 할머니 한 분이 쓰러지셨어요. 나가시도록 도와드렸어요. (침묵) 그러고 나서 경찰관이 대학생 한 명을 잡았어요. 사미. 확성기로 말하고 있었어요. 그게 걔가 한 전부예요. 제가 찍었어요. 그리고 저를 체포했어요.
+그다음엔 가스가 있었어요. 할머니 한 분이 몸이 안 좋아지셨어요. 나가시도록 도와드렸어요. (침묵) 그러고 나서 경찰관이 대학생 한 명을 잡았어요. 사미. 확성기로 말하고 있었어요. 그게 걔가 한 전부예요. 제가 찍었어요. 그리고 저를 체포했어요.
 Officier: (il s'arrête de taper ; il la regarde) Vous avez aidé une dame à sortir de la nasse ?
 (입력을 멈춘다. 그녀를 본다) 포위망에서 할머니가 나가시도록 도왔다고요?
 Léa: Oui. Une dame qui revenait de la pharmacie. Elle habite rue Champollion. (un silence) Un jeune policier l'a laissée passer. Il a été gentil.
@@ -72,7 +72,7 @@ Jade: (elle regarde son téléphone) Si je la publie… on va voir mon visage au
 Julien: Tu peux flouter ton visage. Et rester anonyme. (un silence) Ou tu peux signer. C'est ta vidéo. Ton choix.
 얼굴은 흐리게 할 수 있어. 익명으로 남을 수도 있고. (침묵) 아니면 이름을 밝혀도 돼. 네 영상이니까. 네 선택이야.
 Jade: (un long silence ; elle relève la tête) Je la signe. (un silence) Jade Lemaître. Vingt ans. Étudiante en sociologie. (un silence) S'ils veulent mon visage, ils l'auront. Avec mon nom. Je n'ai rien à cacher.
-(긴 침묵. 고개를 든다) 이름 밝힐래요. (침묵) 자드 르메트르. 스무 살. 사회학과. (침묵) 내 얼굴을 원하면 가져가라죠. 내 이름이랑 같이. 숨길 거 없어요.
+(긴 침묵. 고개를 든다) 이름 밝힐래요. (침묵) 자드 르메트르. 스무 살. 사회학과. (침묵) 제 얼굴을 원하면 가져가라죠. 제 이름이랑 같이. 숨길 거 없어요.
 Léa: (minuit ; dans la cellule, sur le banc de béton ; il fait froid ; une couverture grise, qui sent le désinfectant ; la lumière ne s'éteint jamais) …
 (자정. 유치장 콘크리트 벤치 위. 춥다. 소독약 냄새가 나는 회색 담요. 불은 절대 꺼지지 않는다) …
 Philosophe: (de la cellule d'à côté, la voix de la professeure de philosophie, à travers le mur) Mademoiselle Morel ? Vous dormez ?
@@ -92,7 +92,7 @@ Philosophe: (un long silence) Panoptès. (un silence) Quelqu'un, quelque part, a
 Théo: (d'une autre cellule, une petite voix) Madame la prof… C'est qui, Foucault ?
 (다른 유치장에서 작은 목소리) 선생님… 푸코가 누구예요?
 Philosophe: (elle rit doucement) Un homme qui avait peur des lumières qui ne s'éteignent jamais. (un silence) Dors, Théo. Demain, ta maman viendra.
-(조용히 웃는다) 꺼지지 않는 불을 무서워했던 사람. (침묵) 자, 테오. 내일 엄마가 오실 거야.
+(조용히 웃는다) 꺼지지 않는 불을 무서워했던 사람. (침묵) 어서 자, 테오. 내일 엄마가 오실 거야.
 Théo: (un silence) Elle est déjà venue. (un silence) Elle a crié. Les policiers ont dit qu'elle pouvait revenir demain matin. (un silence) Elle m'a apporté un chocolat chaud. Ils ne me l'ont pas donné.
 (침묵) 벌써 오셨어요. (침묵) 소리 지르셨어요. 경찰관들이 내일 아침에 다시 오라고 했어요. (침묵) 핫초코를 가져오셨는데. 안 줬어요.
 Sami: (d'une autre cellule, plus loin) Je te l'avais dit, Théo ! (un silence) Elle crie, et après, le chocolat chaud.
@@ -110,7 +110,7 @@ Hélène: (un petit sourire) J'avais vingt-quatre ans. Un policier m'a dit : « 
 Nicolas: (il rit doucement, puis redevient sérieux) Je lui ai demandé de rentrer tous les soirs. (un silence) Ce soir, elle ne rentre pas.
 (조용히 웃다가 다시 진지해진다) 매일 밤 들어오라고 했어요. (침묵) 오늘 밤엔 못 들어오네요.
 Hélène: (elle pose la main sur son bras) Elle rentrera demain. (un silence) Et elle te racontera tout. Les carreaux. La lumière. Les gens. (un silence) C'est comme ça qu'on devient journaliste, Nicolas. Pas dans une école. Dans une nuit comme celle-là.
-(그의 팔에 손을 얹는다) 내일은 들어갈 거야. (침묵) 그리고 너한테 다 얘기하겠지. 타일. 불빛. 사람들. (침묵) 그렇게 기자가 되는 거야, 니콜라. 학교에서가 아니라. 이런 밤에.
+(그의 팔에 손을 얹는다) 내일은 들어올 거야. (침묵) 그리고 너한테 다 얘기하겠지. 타일. 불빛. 사람들. (침묵) 그렇게 기자가 되는 거야, 니콜라. 학교에서가 아니라. 이런 밤에.
 Nicolas: (après un silence) Je n'aime pas cette école.
 (침묵 끝에) 그런 학교는 싫어요.
 Hélène: (doucement) Moi non plus. (un silence) Mais c'est la seule qui donne des diplômes qui comptent.
@@ -128,7 +128,7 @@ Aubry: Ce n'est pas un cadeau. (un silence) C'est un petit-déjeuner. Vous avez 
 Policier: (un long silence ; il prend un croissant, regarde autour de lui) Je n'ai rien vu. (un silence) Ni rien mangé.
 (긴 침묵. 크루아상 하나를 집고 주위를 둘러본다) 아무것도 못 봤습니다. (침묵) 아무것도 안 먹었고요.
 Officier: (sept heures et quart ; dans le bureau, il a l'air encore plus fatigué ; il a dormi sur sa chaise) Asseyez-vous. (un silence) Il y a du nouveau.
-(일곱 시 십오 분. 사무실. 더 지쳐 보인다. 의자에서 잤다) 앉으세요. (침묵) 새로운 게 있습니다.
+(일곱 시 십오 분. 사무실. 더 지쳐 보인다. 의자에서 잤다) 앉으세요. (침묵) 새로운 사실이 있습니다.
 Aubry: (il pose une clé USB sur le bureau) Hier soir, une étudiante, Jade Lemaître, a remis à mon cabinet la vidéo qu'elle a filmée avec son téléphone. Sept minutes. (un silence) On y voit ma cliente filmer, aider une dame âgée, puis dire « Je suis journaliste » trois fois avant d'être interpellée.
 (USB를 책상 위에 놓는다) 어젯밤 자드 르메트르라는 대학생이 자기 휴대폰으로 찍은 영상을 제 사무실에 넘겼습니다. 칠 분. (침묵) 제 의뢰인이 촬영하고, 할머니를 돕고, 연행되기 전에 «저 기자예요»를 세 번 말하는 게 나옵니다.
 Officier: (il branche la clé ; il regarde la vidéo ; un long silence ; on entend la voix de Léa sur l'écran : « Je suis journaliste ! Je suis journaliste ! ») …
@@ -243,10 +243,10 @@ Hélène: (un très long silence) La loi n'est pas encore votée. (un silence) E
 (아주 긴 침묵) 그 법은 아직 통과되지 않았어. (침묵) 구월에 상원에 올라가야 해. (침묵) 그런데 경찰은 벌써 그 시스템을 쓰고 있어.
 Camille: Où est-ce qu'ils trouvent les noms ? (un silence) Les visages, c'est le drone. Mais les noms ? Une base de données ?
 이름은 어디서 찾는 거야? (침묵) 얼굴은 드론이고. 근데 이름은? 데이터베이스?
-Karim: (il ne répond pas ; il tape très vite sur un autre écran ; un silence) J'ai cherché depuis hier soir. Qui fabrique Panoptès. (un silence) Une société qui s'appelle Sentinelle Technologies.
+Karim: (il ne répond pas ; il tape très vite sur un autre écran ; un silence) Je cherche depuis hier soir. Qui fabrique Panoptès. (un silence) Une société qui s'appelle Sentinelle Technologies.
 (대답하지 않는다. 다른 화면에서 아주 빠르게 입력한다. 침묵) 어젯밤부터 찾았어. 누가 파놉테스를 만드는지. (침묵) 센티넬 테크놀로지라는 회사야.
 Camille: (elle se fige) Sentinelle. (un silence) Tour Hermès Sud. Vingt-sixième étage. (un silence) La porte à côté d'Argos. Je passais devant tous les jours.
-(굳는다) 센티넬. (침묵) 에르메스 쉬드 타워. 26층. (침묵) 아르고스 옆문. 매일 그 앞을 지나갔어.
+(굳는다) 센티넬. (침묵) 에르메스 쉬드 타워. 26층. (침묵) 아르고스 바로 옆 사무실. 매일 그 앞을 지나갔어.
 Karim: (il hoche la tête) Même étage. Même actionnaire. Une holding au Luxembourg. (un silence) Contrat avec le ministère de l'Intérieur : quarante millions d'euros. Signé en mars. (un silence) Trois mois avant que la loi passe à l'Assemblée.
 (고개를 끄덕인다) 같은 층. 같은 주주. 룩셈부르크 지주 회사. (침묵) 내무부와 계약: 사천만 유로. 삼월에 서명. (침묵) 법이 하원을 통과하기 석 달 전에.
 Julien: (lentement) Argos surveillait les journalistes. (un silence) Sentinelle surveille les étudiants. (un silence) Même étage.
@@ -255,7 +255,7 @@ Léa: (elle regarde le visage de Sami sur l'écran, figé, souriant, au mégapho
 (화면 속, 확성기를 들고 웃는 얼굴로 멈춘 사미의 얼굴을 본다) 그리고 이름들은… (침묵) 사천삼백만 명. 삼월의 유출. 고용청. (침묵) 증명사진까지.
 Karim: (un long silence) Je ne sais pas. (un silence) Je ne peux pas l'écrire. Pas encore. (un silence) Mais c'est la première chose que je vais chercher.
 (긴 침묵) 몰라. (침묵) 쓸 수는 없어. 아직은. (침묵) 하지만 제일 먼저 찾아볼 거야.
-Léa: (son téléphone vibre ; elle lit) Sami. (un silence) « Ils m'ont relâché à midi. Sans charges. J'ai un certificat médical pour mon front. (un silence) Je porte plainte. Avec la vidéo de Jade. Et la tienne, si tu veux bien témoigner. »
+Léa: (son téléphone vibre ; elle lit) Sami. (un silence) « Ils m'ont relâché à midi. Sans poursuites. J'ai un certificat médical pour mon front. (un silence) Je porte plainte. Avec la vidéo de Jade. Et la tienne, si tu veux bien témoigner. »
 (휴대폰이 진동한다. 읽는다) 사미야. (침묵) «정오에 풀려났어. 혐의 없이. 이마 진단서 받았어. (침묵) 고소할 거야. 자드 영상이랑. 네가 증언해 준다면 네 영상도.»
 Léa: (elle répond aussitôt) « Je témoigne. » (un silence) Et j'ai la vidéo de seize heures. Avant le bouclier. Son front était intact.
 (바로 답장한다) «증언할게.» (침묵) 그리고 나한테 네 시 영상이 있어. 방패 전. 이마가 멀쩡했어.
@@ -267,7 +267,7 @@ Camille: (elle lit la fin) « Et un chocolat chaud. » (un silence) Sami avait r
 (끝부분을 읽는다) «그리고 핫초코 한 잔.» (침묵) 사미 말이 맞았네.
 Hélène: (elle se lève) Personne n'écrit « fuite » ni « Office de l'emploi ». (un silence) On écrit ce qu'on a vu. Un camion. Un logo. Un écran avec des noms. À seize heures deux. (un silence) Et on demande au ministère de l'Intérieur comment la police peut utiliser un système qu'aucune loi n'autorise encore.
 (일어선다) 아무도 «유출»이나 «고용청»이라고 쓰지 마. (침묵) 우리가 본 걸 쓰는 거야. 트럭 하나. 로고 하나. 이름이 뜬 화면 하나. 네 시 이 분에. (침묵) 그리고 내무부에 묻는 거지. 아직 어떤 법도 허락하지 않은 시스템을 경찰이 어떻게 쓸 수 있느냐고.
-Gilles: (il entre, une lettre ouverte à la main, pâle) Hélène. (un silence) Je suis désolé. Ce n'est pas le moment. (un silence) Mais c'est arrivé ce matin. Par coursier. Un dimanche.
+Gilles: (il entre, une lettre décachetée à la main, pâle) Hélène. (un silence) Je suis désolé. Ce n'est pas le moment. (un silence) Mais c'est arrivé ce matin. Par coursier. Un dimanche.
 (뜯은 편지를 손에 들고 창백한 얼굴로 들어온다) 엘렌. (침묵) 미안해. 지금 이럴 때가 아닌데. (침묵) 오늘 아침에 왔어. 퀵으로. 일요일에.
 Hélène: (elle prend la lettre et lit) « Groupe Marcellin. (un silence) Madame, compte tenu des difficultés financières que traverse votre société, nous souhaiterions vous proposer une rencontre afin d'évoquer une solution de sauvegarde. » (un silence) Signé : Charles Marcellin.
 (편지를 받아 읽는다) «마르셀랭 그룹. (침묵) 귀사가 겪고 있는 재정적 어려움을 고려하여, 구제 방안을 논의하기 위한 만남을 제안드리고자 합니다.» (침묵) 서명: 샤를 마르셀랭.
@@ -288,7 +288,7 @@ Aubry: (calmement) Une bouée avec une corde. (un silence) Et au bout de la cord
 Léa: (épuisée, elle pose la tête sur la table, à côté de la carte mémoire tordue) Je peux dormir maintenant ? (un silence) Deux heures. Juste deux heures.
 (지쳐서 휜 메모리 카드 옆 탁자에 머리를 기댄다) 이제 자도 돼요? (침묵) 두 시간. 딱 두 시간만.
 Hélène: (elle pose sa veste sur les épaules de Léa) Dors, Léa. (un silence) Tu as passé la nuit sous une lumière qui ne s'éteint jamais. (un silence) Ici, on va éteindre.
-(레아의 어깨에 자기 재킷을 덮어 준다) 자, 레아. (침묵) 꺼지지 않는 불빛 아래서 밤을 보냈잖아. (침묵) 여기선 불 끌게.
+(레아의 어깨에 자기 재킷을 덮어 준다) 어서 자, 레아. (침묵) 꺼지지 않는 불빛 아래서 밤을 보냈잖아. (침묵) 여기선 불 끌게.
 Julien: (à voix basse, à Camille, en regardant Léa qui dort déjà, la tête sur la table) Il y a dix mois, elle demandait si on pouvait se tutoyer.
 (이미 탁자에 머리를 대고 잠든 레아를 보며 카미유에게 낮은 목소리로) 열 달 전엔 말 놓아도 되냐고 묻던 애였는데.
 Camille: (elle sourit) Et cette nuit, elle a caché une carte mémoire dans sa chaussette. Sous une lumière qui ne s'éteint jamais. (un silence) Elle n'est plus stagiaire, Julien. Même si personne ne l'a encore écrit.
@@ -336,6 +336,6 @@ le coursier | 르 꾸르시에 | 퀵서비스 배달원 (B1)
 **depuis + 기간 (A2):** Je fais ce métier depuis dix-neuf ans. / Elle est sur internet depuis hier soir.
 **compte tenu de (C1):** ~을 고려하여. 공문서 표현. compte tenu des difficultés financières.
 **afin de (B2):** ~하기 위해. afin d'évoquer une solution.
-**avant que / avant de (B1):** avant d'être interpellée.
+**avant que / avant de (B1):** avant d'être interpellée. / Trois mois avant que la loi passe à l'Assemblée. (avant que + 접속법)
 **ne… jamais (A2):** La lumière ne s'éteint jamais.
 **être + 과거분사 (수동) (B1):** La procédure est classée. / Elle a été formatée. / Il vous est rendu.
