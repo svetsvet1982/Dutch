@@ -1,5 +1,5 @@
 # 2부 15화. Le fil rouge (붉은 실)
-수준: A2~C1 혼합 (중심 C1) | 장소: 엔캥 은행 지점·편집국·퐁데자르(밤)·다음 날 아침 쥘리앵의 원룸 | 시간: 11월 둘째 주 금요일 밤 → 토요일 아침
+수준: A2~C1 혼합 (중심 C1) | 장소: 엔캥 은행 지점·편집국·퐁데자르(밤)·다음 날 아침 쥘리앵의 원룸 | 시간: 11월 둘째 주 금요일 아침 → 토요일 아침
 핵심 표현: Ce n'est que le début · Or, … · Flash spécial · Ne vous retournez pas
 
 ## 대화
@@ -49,7 +49,7 @@ Karim: Et j'ai des nouvelles. Roux et Vidal ont été présentés à un juge d'i
 그리고 소식이 있어요. 루와 비달이 오늘 아침 예심 판사 앞에 섰어요. 둘 다 피의자로 입건됐어요. 루는 수뢰, 비달은 증뢰와 회사 자산 남용 혐의로요.
 Léa: Mis en examen… Ça veut dire coupables ?
 피의자 입건… 그럼 유죄라는 뜻이에요?
-Julien: Non. Ça veut dire qu'il existe des indices graves ou concordants qu'ils aient participé aux faits. Ils restent présumés innocents. Mais un juge d'instruction a estimé que nos documents valaient une enquête judiciaire.
+Julien: Non. Ça veut dire qu'il existe des indices graves ou concordants rendant vraisemblable qu'ils aient participé aux faits. Ils restent présumés innocents. Mais un juge d'instruction a estimé que nos documents valaient une enquête judiciaire.
 아니. 그 범행에 가담했다는 중대하거나 일치하는 정황이 있다는 뜻이야. 여전히 무죄 추정이고. 하지만 예심 판사가 우리 문서가 사법 수사를 할 가치가 있다고 판단한 거지.
 Karim: Et Masson, dans les Vosges ? Convoqué par les gendarmes lundi. Leclerc aussi.
 그리고 보주의 마송은요? 월요일에 헌병대 소환이래요. 르클레르도요.
@@ -71,8 +71,8 @@ Ahmet: (il arrive avec son carnet, il regarde Léa, il fronce les sourcils) Toi�
 (수첩을 들고 와서 레아를 보며 눈썹을 찌푸린다) 너… 기자랑 같이 여기 왔었지. 라시드랑도. 한 달 전에.
 Léa: (elle rougit) Oui. C'est moi.
 (얼굴을 붉히며) 네. 저예요.
-Ahmet: (il éclate de rire) C'est toi, la petite des journaux ! Les ouvriers de Rapid'Œuvre ont été payés ce matin ! Ils ont remboursé tout mon carnet de crédit ! Tout !
-(웃음을 터뜨리며) 네가 그 신문에 나온 아가씨구나! 라피드 외브르 일꾼들이 오늘 아침 돈을 받았어! 내 외상 장부를 전부 갚았다고! 전부!
+Ahmet: (il éclate de rire) C'est toi, la petite des journaux ! Les ouvriers de Rapid'Œuvre ont été payés ce matin ! Ils ont réglé tout ce qu'ils me devaient dans mon carnet ! Tout !
+(웃음을 터뜨리며) 네가 그 신문에 나온 아가씨구나! 라피드 외브르 일꾼들이 오늘 아침 돈을 받았어! 내 장부에 달아 둔 외상을 전부 갚았다고! 전부!
 Patricia: (elle rit) Tu vois ? Tout le quartier te connaît, maintenant.
 (웃으며) 봤지? 이제 온 동네가 널 알아.
 Ahmet: Aujourd'hui, c'est la maison qui offre. Deux kebabs, deux thés. Et je ne veux pas entendre « non ».
@@ -98,7 +98,7 @@ Léa: (elle rit) Promis. Encore une promesse.
 Camille: (à vingt et une heures quarante-cinq, dans sa voiture, quai de Conti) Je vous vois tous les deux. Je reste ici. Si quelque chose ne va pas, vous dites « Il pleut à Lyon ». Je suis là en trente secondes.
 (밤 아홉 시 사십오 분, 콩티 강변의 차 안에서) 두 사람 다 보여. 난 여기 있을게. 뭔가 이상하면 «리옹에 비가 와»라고 해. 30초 안에 갈게.
 Léa: (dans son oreillette) Encore Lyon.
-(이어폰에 대고) 또 리옹이네.
+(이어폰에 대고) 또 리옹이네요.
 Camille: Ça a porté chance la dernière fois.
 지난번에 행운을 가져다줬잖아.
 Léa: (à vingt et une heures cinquante, ils marchent sur le quai vers le pont) Julien… Mercredi, sur le toit, tu as parlé de ton père. Son plus grand article.
@@ -257,7 +257,7 @@ Léa: (à minuit vingt, son téléphone vibre, elle lit) Un message de Mathilde.
 (자정 이십 분, 전화가 진동하자 읽으며) 마틸드 메시지예요. «마송 월요일 소환. 제롬이 오늘 밤 전화했어요. 고맙대요. 그리고 이제 무섭지 않대요.»
 Julien: (il sourit) Tu as rendu la vérité moins effrayante que le silence.
 (웃으며) 네가 침묵보다 진실을 덜 무섭게 만든 거야.
-Léa: (elle tape une réponse) « Merci à vous. Prenez soin de vous. Et achetez de l'eau du robinet. »
+Léa: (elle tape une réponse) « Merci à vous. Prenez soin de vous. Et buvez l'eau du robinet. »
 (답장을 치며) «저야말로 감사해요. 몸조심하세요. 그리고 수돗물 드세요.»
 Camille: (elle lit par-dessus son épaule) Une vraie journaliste. Même à minuit, elle vérifie la qualité de l'eau.
 (어깨 너머로 읽으며) 진짜 기자네. 자정에도 물 품질을 챙겨.
@@ -276,7 +276,7 @@ Présentatrice: (à la télévision, bandeau rouge « FLASH SPÉCIAL ») Flash s
 Julien: (il s'assoit sur son lit)
 (침대에 앉으며) …
 Présentatrice: Un vol spectaculaire a eu lieu ce matin au Musée Valois, quai Malaquais, à Paris. Peu après l'ouverture des portes au personnel, un commando de quatre individus casqués a pénétré dans le musée.
-오늘 아침 파리 말라케 강변의 발루아 박물관에서 대담한 절도 사건이 발생했습니다. 직원 출입문이 열린 직후, 헬멧을 쓴 4인조 특공대가 박물관에 침입했습니다.
+오늘 아침 파리 말라케 강변의 발루아 박물관에서 대담한 절도 사건이 발생했습니다. 직원 출입문이 열린 직후, 헬멧을 쓴 4인조 괴한이 박물관에 침입했습니다.
 Julien: Le Musée Valois…
 발루아 박물관…
 Présentatrice: Selon les premières informations, les malfaiteurs se sont dirigés directement vers la salle Orsenne, où sont exposés les joyaux de la couronne de France. Ils ont brisé deux vitrines et se sont enfuis à moto. L'ensemble de l'opération aurait duré moins de sept minutes.
@@ -285,8 +285,8 @@ Karim: (au téléphone) Tu as entendu ? La salle Orsenne. La salle Orsenne, Juli
 (전화로) 들었어? 오르센 전시실. 오르센 전시실이라고, 쥘리앵!
 Julien: (il se lève, il cherche ses vêtements) J'ai entendu.
 (일어나서 옷을 찾으며) 들었어.
-Présentatrice: La ministre de la Culture se rend sur place. Le préjudice est encore inestimable. Le musée restera fermé jusqu'à nouvel ordre.
-문화부 장관이 현장으로 향하고 있습니다. 피해 규모는 아직 산정이 불가능합니다. 박물관은 추후 공지가 있을 때까지 폐쇄됩니다.
+Présentatrice: La ministre de la Culture se rend sur place. Le préjudice serait inestimable. Le musée restera fermé jusqu'à nouvel ordre.
+문화부 장관이 현장으로 향하고 있습니다. 피해 규모는 값을 매길 수 없을 정도인 것으로 알려졌습니다. 박물관은 추후 공지가 있을 때까지 폐쇄됩니다.
 Julien: (au téléphone) Appelle Léa. Et Camille. On se retrouve devant le musée dans quarante minutes.
 (전화로) 레아한테 전화해. 카미유한테도. 40분 뒤에 박물관 앞에서 만나.
 Karim: Et Hélène ? Elle a dit que personne ne travaillait aujourd'hui.
@@ -335,7 +335,7 @@ inestimable | 이네스띠마블 | 값을 매길 수 없는, 산정 불가능한
 **venons-en au fait (B2):** "본론으로 들어가죠". en venir à(~에 이르다)의 nous 명령형. 비슷한 말: Allons droit au but.
 **plus tôt que vous ne le pensez (C1):** 비교 구문의 허사 ne와 중성 대명사 le. "생각하는 것보다 더 빨리". Mieux que je ne l'espérais.(기대한 것보다 더 잘)
 **sans que + 접속법 (B2):** sans que personne puisse dire si c'est raisonnable.(아무도 그것이 합리적인지 말할 수 없이) pouvoir → puisse.
-**il existe des indices… qu'ils aient participé (C1):** 사법 용어 indices graves ou concordants. 의심을 나타내는 맥락에서 que + 접속법 과거.
+**il existe des indices… rendant vraisemblable qu'ils aient participé (C1):** 사법 용어 indices graves ou concordants(형사소송법 문구). rendre vraisemblable que + 접속법 과거: 확정되지 않은 가능성.
 **Pourquoi une fondation achète-t-elle… ? (B2):** 명사 주어 복합 도치. 명사 주어 + 동사-t-대명사. 격식 있는 의문문.
 **Je n'en doutais pas (B2):** "그럴 줄 알았어요". douter de qch → en douter. 상대가 물러설 때 쓰는 우아한 승리의 한마디.
 **pas tant que (B2):** "~하는 한은 아니다". On ne cherche pas. Pas tant qu'elle nous fait confiance.(그녀가 우리를 믿는 한 찾지 않는다)

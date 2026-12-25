@@ -38,12 +38,12 @@ Hélène: (elle entre avec Aubry) Bonsoir tout le monde. Ce soir, on ne parle pa
 Karim: Pas du tout ?
 전혀요?
 Hélène: Pas du tout. Ni de bijoux, ni de Genève, ni de… tu sais qui.
-전혀. 보석도, 제네바도, 그… 누구인지 알지? 그것도.
-Aubry: (il enlève son écharpe) Une soirée sans travail. Je ne sais pas si je me souviens comment on fait.
+전혀. 보석도, 제네바도, 그… 누군지 알지? 그 사람 얘기도.
+Aubry: (il enlève son écharpe) Une soirée sans travail. Je ne sais pas si je me rappelle comment on fait.
 (목도리를 풀며) 일 없는 저녁이라. 그게 어떻게 하는 건지 기억이 날지 모르겠네.
 Julien: (il arrive, son casque à la main) Bonsoir ! Désolé, pas de place pour le scooter.
 (헬멧을 들고 도착하며) 안녕! 미안, 스쿠터 세울 데가 없어서.
-Barman: (il pose six verres sur la table) Voilà ! Six verres, une bouteille. Le premier, c'est la maison qui offre.
+Barman: (il pose six verres sur la table) Voilà ! Six verres, une bouteille. La première, c'est la maison qui offre.
 (탁자에 잔 여섯 개를 놓으며) 자! 잔 여섯 개, 병 하나. 첫 병은 가게에서 쏘는 거예요.
 Hélène: Merci, Lucas.
 고마워, 뤼카.
@@ -96,11 +96,11 @@ Julien: Je suis journaliste d'investigation. Je décris les faits. Le fait, c'es
 Aubry: (il goûte lentement, comme un expert) Je dirais… une attaque fruitée, une bouche légère, peu de tanins. Une finale courte. Un vin de plaisir, sans prétention.
 (전문가처럼 천천히 맛보며) 내가 보기엔… 과일 향이 첫맛에 오고, 입안은 가볍고, 타닌은 적고. 여운은 짧고. 부담 없이 즐기는 와인이군요.
 Léa: (elle le regarde, impressionnée) Comment vous savez tout ça ?
-(감탄하며 그를 바라보며) 그걸 다 어떻게 아세요?
+(감탄한 얼굴로 그를 바라보며) 그걸 다 어떻게 아세요?
 Aubry: Quarante ans de dîners avec des avocats. On apprend à parler du vin pour ne pas parler des procès.
 40년 동안 변호사들이랑 저녁을 먹었으니까. 소송 얘기를 안 하려고 와인 얘기하는 법을 배우게 되죠.
 Hélène: (elle rit) C'est vrai. Bernard parle du vin pendant une heure. Et puis il dit une phrase sur la loi de 1881. Et tout le monde l'écoute.
-(웃으며) 맞아. 베르나르는 한 시간 동안 와인 얘기를 하지. 그러고는 1881년 법에 대해 한 마디를 해. 그럼 다들 귀를 기울여.
+(웃으며) 맞아. 베르나르는 한 시간 동안 와인 얘기를 하지. 그러고는 1881년 법에 대해 한마디를 해. 그럼 다들 귀를 기울여.
 Aubry: Pas ce soir. Ce soir, je ne connais pas la loi de 1881.
 오늘 밤은 아니에요. 오늘 밤엔 1881년 법을 모릅니다.
 Léa: (elle regarde Karim) Qu'est-ce que tu en penses, toi, vraiment ? Tu aimes ?
@@ -118,7 +118,7 @@ Aubry: (il sourit) Ne vous excusez pas. Moi aussi, j'aime les choses simples. C'
 Barman: (il pose une planche sur la table) Et voilà ! Une planche de charcuterie et de fromages. Saucisson de Lyon, pour la Lyonnaise. Comté, saint-nectaire, et un petit chèvre.
 (탁자에 나무 접시를 놓으며) 자! 샤퀴테리와 치즈 플레이트. 리옹 아가씨를 위한 리옹 소시송. 콩테, 생넥테르, 그리고 작은 염소 치즈.
 Léa: (elle prend une tranche) Du saucisson de Lyon ! Comme chez ma grand-mère !
-(한 조각을 집으며) 리옹 소시송! 우리 할머니 집에서처럼!
+(한 조각을 집으며) 리옹 소시송! 우리 할머니 댁에서처럼!
 Karim: Ta grand-mère habite à Lyon ?
 할머니가 리옹에 사셔?
 Léa: Dans le quartier de la Croix-Rousse. Elle a quatre-vingt-sept ans. Elle fait encore les marchés tous les matins.
@@ -147,7 +147,7 @@ Léa: Ma grand-mère. Déjà dit. À toi, Camille.
 우리 할머니요. 이미 말했죠. 카미유 차례.
 Camille: (elle réfléchit) Ma sœur est devenue avocate pour défendre les gens. Moi, j'ai voulu aller voir de l'intérieur. Je n'aime pas les bureaux.
 (생각하며) 우리 언니는 사람들을 변호하려고 변호사가 됐어. 난 안에 들어가서 직접 보고 싶었어. 사무실을 싫어하거든.
-Karim: Moi, vous savez déjà. Mon immeuble, à Marseille.
+Karim: Moi, vous le savez déjà. Mon immeuble, à Marseille.
 나는 다들 알잖아요. 마르세유의 우리 건물.
 Aubry: Moi, je ne suis pas journaliste. Je suis le gardien des journalistes. Comme un chien de garde. (il rit) Avec un costume.
 나는 기자가 아니에요. 기자들의 수호자지. 경비견처럼. (웃으며) 양복 입은.
@@ -182,8 +182,8 @@ Karim: (il se lève, il sort sur le trottoir, on l'entend à travers la vitre) A
 Léa: (elle le regarde par la fenêtre) Il a l'air heureux.
 (창밖으로 그를 바라보며) 행복해 보여요.
 Julien: Il ne le dit jamais, mais sa famille lui manque. Beaucoup.
-절대 말은 안 하지만 가족을 많이 그리워해. 많이.
-Aubry: (il se penche vers Léa) Vous voulez savoir mon premier procès ? Il y a quarante ans ?
+절대 말은 안 하지만 가족을 그리워해. 많이.
+Aubry: (il se penche vers Léa) Vous voulez que je vous raconte mon premier procès ? Il y a quarante ans ?
 (레아 쪽으로 몸을 숙이며) 제 첫 소송 얘기 듣고 싶어요? 40년 전?
 Léa: Oui !
 네!
@@ -241,7 +241,7 @@ Julien: (très calme) Quel jour ?
 (아주 침착하게) 무슨 요일?
 Barman: Jeudi prochain, je crois. Pourquoi ? Vous voulez acheter un diadème ? (il rit et retourne au comptoir)
 다음 주 목요일일 거예요. 왜요? 왕관이라도 사시게요? (웃으며 카운터로 돌아간다)
-Hélène: (elle soupire, elle pose son verre) Bon. La règle est cassée.
+Hélène: (elle soupire, elle pose son verre) Bon. Pour la règle, c'est raté.
 (한숨 쉬며 잔을 내려놓는다) 좋아. 규칙은 깨졌네.
 Julien: Ce n'est pas moi. C'est le beaujolais.
 제 탓 아니에요. 보졸레 탓이에요.
@@ -311,7 +311,7 @@ un froid de canard | 앵 프루아 드 까나르 | (구어) 지독한 추위 (B1
 trinquer | 트랭께 | 건배하다 (A2)
 têtu(e) | 떼뛰 | 고집 센 (B1)
 le goût | 르 구 | 맛 (A2)
-fermenter | 페르망떼 | 발효시키다 (B1)
+fermenter | 페르망떼 | 발효하다 (B1)
 l'arôme (m.) | 라롬 | 향 (B1)
 la planche (de charcuterie) | 라 쁠랑슈 | (샤퀴테리) 나무 접시 (A2)
 le saucisson | 르 소시송 | 건조 소시지 (A2)

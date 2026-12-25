@@ -39,7 +39,7 @@ Julien: Précis, factuel, sans adjectif. Parfait. Tu ne dis pas d'où vient le m
 정확하고, 사실적이고, 형용사도 없고. 완벽해. 이메일 출처는 안 밝히지?
 Léa: Non. Je dis seulement que nous disposons d'un document.
 네. 문서를 확보하고 있다고만 해요.
-Julien: Bien. Ne jamais donner à l'adversaire la carte de ton jeu. Envoie.
+Julien: Bien. Ne montre jamais ton jeu à l'adversaire. Envoie.
 좋아. 상대에게 절대 네 패를 보여 주지 마. 보내.
 Léa: (elle clique) C'est parti.
 (클릭하며) 보냈어요.
@@ -70,7 +70,7 @@ Aubry: Sur les petits médias, malheureusement, souvent. Le juge peut sanctionne
 Hélène: On tiendra. Passons au secret des affaires. Valmont nous menace sur ce terrain.
 버틸 거예요. 영업 비밀로 넘어가죠. 발몽이 그쪽으로 우릴 위협하고 있어요.
 Aubry: C'est leur argument le plus sérieux en apparence, et le plus faible en réalité. La loi de 2018 prévoit expressément que le secret des affaires n'est pas opposable lorsque l'obtention ou la divulgation intervient pour exercer le droit à la liberté d'expression et d'information, y compris le respect de la liberté de la presse.
-겉보기엔 가장 진지한 논거지만 실제로는 가장 약해요. 2018년 법은 표현과 정보의 자유를 행사하기 위해, 언론 자유의 존중을 포함해 취득이나 공개가 이루어진 경우 영업 비밀로 대항할 수 없다고 명시하고 있어요.
+겉보기엔 가장 진지한 논거지만 실제로는 가장 약해요. 2018년 법은 언론 자유의 존중을 포함한 표현과 정보의 자유를 행사하기 위해 취득이나 공개가 이루어진 경우 영업 비밀로 대항할 수 없다고 명시하고 있어요.
 Léa: Donc des fausses situations de travaux envoyées à la Ville…
 그러니까 시에 보낸 허위 기성 청구서는…
 Aubry: Ne sont pas un « secret des affaires » protégé. Une fraude n'est pas un savoir-faire. Le contribuable a le droit de savoir comment son argent est dépensé.
@@ -89,7 +89,7 @@ Aubry: (il hausse un sourcil) Vous avez bien fait. Notez-le par écrit, avec le 
 (눈썹을 치켜올리며) 잘하셨어요. 영수증이랑 같이 서면으로 기록해 두세요. 쓸모가 있을 거예요.
 Hélène: Et Mathilde ? Elle a imprimé un mail interne. Valcroze peut la poursuivre pour vol de documents.
 그럼 마틸드는요? 내부 이메일을 출력했잖아요. 발크로즈가 문서 절도로 고소할 수 있어요.
-Aubry: C'est mon souci principal. Depuis la loi de 2022, le statut de lanceur d'alerte a été renforcé. Un lanceur d'alerte qui obtient licitement des informations, ou qui soustrait des documents dont il a eu connaissance de manière licite dans le cadre de ses fonctions, est pénalement irresponsable, à condition que ce soit nécessaire à la sauvegarde de l'intérêt en cause.
+Aubry: C'est mon souci principal. Avec la loi de 2022, le statut de lanceur d'alerte a été renforcé. Un lanceur d'alerte qui obtient licitement des informations, ou qui soustrait des documents dont il a eu connaissance de manière licite dans le cadre de ses fonctions, n'est pas pénalement responsable, à condition que ce soit nécessaire à la sauvegarde de l'intérêt en cause.
 그게 제 가장 큰 걱정이에요. 2022년 법 이후 내부 고발자의 지위가 강화됐어요. 정보를 적법하게 취득하거나, 직무 수행 중 적법하게 알게 된 문서를 빼낸 내부 고발자는, 그것이 해당 이익을 보호하는 데 필요하다면 형사 책임을 지지 않아요.
 Léa: Le mail lui a été envoyé par erreur. Elle l'a reçu dans le cadre de ses fonctions.
 그 이메일은 실수로 그녀에게 발송됐어요. 직무 수행 중에 받은 거예요.
@@ -122,7 +122,7 @@ Mathilde: (un silence) Pourquoi vous faites tout ça pour moi ?
 Léa: Parce que si vous êtes seule, ils gagnent. Et parce que vous avez pris un risque en me parlant. Ce risque, on le partage maintenant.
 당신이 혼자면 그들이 이기니까요. 그리고 저랑 얘기하면서 위험을 무릅쓰셨잖아요. 이제 그 위험은 저희도 나눠 져요.
 Mathilde: (elle respire) D'accord. Donnez-moi le nom de l'avocat.
-(숨을 쉬며) 알겠어요. 변호사 이름 알려 주세요.
+(숨을 고르며) 알겠어요. 변호사 이름 알려 주세요.
 Léa: Je vous l'envoie ce soir. Et Mathilde… la décision finale vous appartient. Si vous voulez qu'on attende, on attend.
 오늘 저녁에 보내 드릴게요. 그리고 마틸드 씨… 최종 결정은 당신 몫이에요. 기다리길 원하시면 기다릴게요.
 Mathilde: Non. Six mois, c'est assez. Publiez. Mais sans mon nom. Pour l'instant.
@@ -137,12 +137,12 @@ Hélène: Il n'y a rien d'informel dans un appel du cabinet d'un élu à une ré
 선출직 비서실에서 편집국에 거는 전화에 비공식적인 건 없어요, 가르니에 씨. 말씀하세요.
 Directeur de communication: Monsieur Pujol a bien reçu vos questions. Il souhaite y répondre de manière complète. Mais il lui faut du temps. Disons… deux semaines. En échange, il vous accorderait un entretien exclusif. Le premier depuis le début de son mandat.
 퓌졸 부시장님께서 질문지를 잘 받으셨습니다. 충실하게 답변하고 싶어 하십니다. 다만 시간이 필요합니다. 그러니까… 2주 정도. 그 대가로 단독 인터뷰를 드리겠다고 하십니다. 임기 시작 이후 처음으로요.
-Hélène: Un entretien exclusif contre un report de publication. C'est une proposition de marché.
-보도 연기의 대가로 단독 인터뷰라. 거래 제안이네요.
+Hélène: Un entretien exclusif contre un report de publication. Vous me proposez un marché.
+보도 연기의 대가로 단독 인터뷰라. 거래를 제안하시는 거네요.
 Directeur de communication: Je préfère parler de collaboration. Le Phare est un média sérieux. Vous ne voudriez pas publier des informations incomplètes.
 협력이라고 부르고 싶습니다. 르 파르는 진지한 언론사잖아요. 불완전한 정보를 보도하고 싶진 않으시겠죠.
 Hélène: Monsieur Garnier, Julien Marchetti a interviewé monsieur Pujol il y a trois semaines, pendant quarante minutes. Les questions envoyées hier sont précises. Elles appellent des réponses précises, pas un calendrier de communication. Le délai expire demain à dix-huit heures. Il ne sera pas prolongé.
-가르니에 씨, 쥘리앵 마르케티이 3주 전에 퓌졸 씨를 40분 동안 인터뷰했어요. 어제 보낸 질문은 구체적이에요. 구체적인 답이 필요하지, 홍보 일정이 필요한 게 아니에요. 기한은 내일 오후 여섯 시에 끝나요. 연장은 없어요.
+가르니에 씨, 쥘리앵 마르케티가 3주 전에 퓌졸 씨를 40분 동안 인터뷰했어요. 어제 보낸 질문은 구체적이에요. 구체적인 답이 필요하지, 홍보 일정이 필요한 게 아니에요. 기한은 내일 오후 여섯 시에 끝나요. 연장은 없어요.
 Directeur de communication: (la voix se durcit) Je me permets de vous rappeler que la Ville est un annonceur important de la presse parisienne.
 (목소리가 딱딱해지며) 외람되지만 시가 파리 언론의 중요한 광고주라는 걸 상기시켜 드리고 싶네요.
 Hélène: (calme) Et je me permets de vous rappeler que cet appel est noté, daté, et qu'il pourrait figurer dans notre article. Le Phare ne publie aucune publicité de la Ville, monsieur Garnier. Nous vivons de nos abonnés. Bonne journée.
@@ -170,7 +170,7 @@ Karim: Ça peut être une supposition. Quarante-huit heures de délai à partir 
 Hélène: Peut-être. (elle note quelque chose dans son carnet) Ou peut-être pas.
 그럴지도. (수첩에 뭔가 적으며) 아니면 아닐지도.
 Camille: On vérifie. Comme dit Julien.
-확인하자. 쥘리앵 말처럼.
+확인해 봐요. 쥘리앵 말대로요.
 Hélène: Discrètement. Et pas un mot de ceci en dehors de cette pièce.
 조용히. 그리고 이 얘기는 이 방 밖으로 한 마디도 나가면 안 돼.
 Julien: Compris.
@@ -196,7 +196,7 @@ Jérôme: Je suis dans ma voiture. Sur un parking, à Épinal. Personne ne me co
 Léa: Je suis désolée. Je comprends que vous ayez peur.
 죄송해요. 두려우신 거 이해해요.
 Jérôme: Ce n'est pas ça. (il respire) Quand il a dit « détruire l'usine », j'ai regardé mes collègues. Ils baissaient la tête. Tous. Et j'ai pensé à mes enfants. Ils boivent cette eau. Moi, je sais ce qu'il y a dedans. Eux, non.
-그게 아니에요. (숨을 쉬며) «공장을 망가뜨린다»고 할 때 동료들을 봤어요. 다들 고개를 숙이고 있었어요. 전부요. 그리고 제 아이들 생각이 났어요. 걔들이 이 물을 마셔요. 전 그 안에 뭐가 들었는지 알아요. 아이들은 모르고요.
+그게 아니에요. (숨을 고르며) «공장을 망가뜨린다»고 할 때 동료들을 봤어요. 다들 고개를 숙이고 있었어요. 전부요. 그리고 제 아이들 생각이 났어요. 걔들이 이 물을 마셔요. 전 그 안에 뭐가 들었는지 알아요. 아이들은 모르고요.
 Léa: (doucement) Qu'est-ce que vous voulez faire, Jérôme ?
 (조용히) 어떻게 하고 싶으세요, 제롬 씨?
 Jérôme: Le mail. Le transfert de Leclerc. Je l'ai encore. Pas imprimé : dans ma boîte personnelle. Je me l'étais envoyé, à l'époque. Je ne sais pas pourquoi. Par instinct.
@@ -225,8 +225,8 @@ Hélène: (mercredi matin, elle lit l'écran de Léa par-dessus son épaule) Ton
 (수요일 아침, 레아의 어깨 너머로 화면을 읽으며) 네 제목. «발크로즈 물은 불법 처리되고 있으며 보건청은 이를 알고 있었다.» 너무 길어. 너무 단정적이야.
 Léa: Mais c'est vrai.
 그런데 사실이잖아요.
-Hélène: C'est probablement vrai. Et ce que tu peux prouver, c'est autre chose. Essaie avec des noms au lieu des verbes. Un titre, c'est une étiquette, pas une phrase.
-아마 사실이겠지. 그리고 네가 증명할 수 있는 건 또 다른 문제고. 동사 대신 명사로 해 봐. 제목은 문장이 아니라 라벨이야.
+Hélène: C'est probablement vrai. Mais ce que tu peux prouver, c'est autre chose. Essaie avec des noms au lieu de verbes. Un titre, c'est une étiquette, pas une phrase.
+아마 사실이겠지. 하지만 네가 증명할 수 있는 건 또 다른 문제야. 동사 대신 명사로 해 봐. 제목은 문장이 아니라 라벨이야.
 Léa: (elle réfléchit, elle tape) « Eau Valcroze : traitements cachés et inspection annoncée. »
 (생각하다가 타이핑하며) «발크로즈 물: 숨겨진 처리와 미리 통보된 점검.»
 Hélène: Mieux. Beaucoup mieux. Deux faits, deux preuves. Pas d'adjectif, pas d'accusation directe. Le lecteur fait le lien tout seul.
@@ -288,9 +288,9 @@ Julien: (il regarde Paris) Oui. Il n'a jamais pu publier son plus grand article.
 Léa: Ce soir, je rentre et je dors. C'est l'ordre d'Hélène.
 오늘 밤엔 집에 가서 잘 거예요. 엘렌의 명령이에요.
 Julien: Pour une fois, obéis. Demain, on aura besoin de toi.
-웬일로 말 좀 들어. 내일 네가 필요할 거야.
+이번만큼은 말 좀 들어. 내일 네가 필요할 거야.
 Léa: (à vingt-deux heures, en rentrant chez elle, elle trouve une enveloppe glissée sous sa porte)
-(밤 열 시, 집에 돌아와 문 밑으로 밀어 넣어진 봉투를 발견한다) …봉투?
+(밤 열 시, 집에 돌아와 문 밑으로 밀어 넣어진 봉투를 발견한다)
 Léa: (elle l'ouvre, elle sort une photo) C'est moi… Devant le préfabriqué. Avec les lunettes. Le premier jour.
 (봉투를 열어 사진 한 장을 꺼내며) 나잖아… 가건물 앞에서. 안경 쓰고. 첫날.
 Léa: (au dos, quelques mots écrits à la main) « Bonne chance pour demain, Marie. »
