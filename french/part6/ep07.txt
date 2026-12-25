@@ -45,7 +45,7 @@ Gilles: (il montre son badge de presse à l'entrée) Le Phare. Deux journalistes
 (입구에서 기자증을 보여 주며) 르 파르. 기자 둘.
 Un agent de sécurité: (il regarde la liste, il fronce les sourcils) Le Phare… Vous n'êtes pas accrédités.
 (명단을 보고 인상을 쓴다) 르 파르… 출입 등록이 안 돼 있네요.
-Gilles: (calmement) C'est un meeting public. Nous entrons comme le public. Nous n'avons pas besoin d'aller dans l'espace presse.
+Gilles: (calmement) C'est un meeting public. Nous entrons comme tout le monde. Nous n'avons pas besoin d'aller dans l'espace presse.
 (차분하게) 공개 집회잖아요. 일반인처럼 들어갈게요. 프레스 구역엔 안 가도 돼요.
 Un agent de sécurité: (un silence ; il regarde son chef, qui hausse les épaules) Entrez. Mais pas de photos de la tribune officielle.
 (침묵. 상사를 보자 상사가 어깨를 으쓱한다) 들어가세요. 하지만 귀빈석 사진은 안 돼요.
@@ -58,7 +58,7 @@ Gilles: (il retourne une tasse, il lit l'étiquette en dessous, à voix basse) �
 Léa: (elle rit doucement, puis elle redevient sérieuse) Je ne vais pas écrire ça. Ce serait se moquer.
 (조용히 웃다가 다시 진지해진다) 그건 안 쓸래요. 비웃는 거니까.
 Gilles: (il repose la tasse) Tu as raison. (un silence) Mais tu peux le noter. Pour toi.
-(머그잔을 내려놓으며) 맞아. (침묵) 하지만 적어 둘 순 있지. 너를 위해서.
+(머그잔을 내려놓으며) 맞아. (침묵) 하지만 적어 둘 순 있지. 너 혼자 보게.
 Gilles: (à voix basse) Regarde les gens, pas la scène. La scène, on la verra à la télévision. Les gens, non.
 (작게) 무대 말고 사람들을 봐. 무대는 TV에서 볼 수 있어. 사람들은 못 보지.
 Léa: (elle s'approche d'une femme de soixante ans, un manteau usé, un petit drapeau à la main ; elle sourit) Bonsoir, madame. Je suis journaliste. Je peux vous poser une question ?
@@ -72,7 +72,7 @@ La retraitée: Jamais entendu parler. (un silence) Allez-y. Mais je ne veux pas 
 Léa: Pas de photo. (elle ouvre son carnet) Pourquoi vous votez pour eux ?
 사진 안 찍어요. (수첩을 펴며) 왜 이 사람들한테 투표하세요?
 La retraitée: (un long silence ; elle regarde la scène vide) J'ai travaillé quarante-deux ans. Caissière. Dans un supermarché de Meaux. (un silence) J'ai une retraite de neuf cent quatre-vingts euros. Mon loyer, c'est six cents. Il me reste trois cent quatre-vingts euros pour tout le mois.
-(긴 침묵. 텅 빈 무대를 바라본다) 42년 일했어요. 계산원. 모 시의 슈퍼마켓에서. (침묵) 연금이 980유로예요. 월세가 600. 한 달 내내 380유로로 살아요.
+(긴 침묵. 텅 빈 무대를 바라본다) 42년 일했어요. 계산원. 모 시의 슈퍼마켓에서. (침묵) 연금이 980유로예요. 월세가 600. 한 달 동안 쓸 돈이 380유로 남아요.
 Léa: (elle écrit, doucement) Trois cent quatre-vingts euros.
 (조용히 적으며) 380유로.
 La retraitée: Les autres partis, ils viennent tous les cinq ans. Ils disent : « On vous a compris. » Et après, ils partent. (un silence) Lui, au moins, il dit qu'il nous voit. Personne ne nous voit, nous.
@@ -96,11 +96,11 @@ Le jeune homme: (il rit) Une journaliste ! Vous allez écrire qu'on est tous des
 Léa: Non. Je vais écrire ce que tu me dis. (un silence) Pourquoi tu es là ?
 아니. 네가 말하는 걸 쓸 거야. (침묵) 왜 여기 왔어?
 Le jeune homme: (il réfléchit) J'habite à Creil. Il n'y a pas de travail. J'ai envoyé cent quarante CV. Cent quarante. (un silence) Personne ne répond. Mon père a perdu son travail quand l'usine est partie en Pologne. (un silence) Lui, Sorel, il dit qu'il va faire revenir les usines.
-(생각하며) 크레유에 살아요. 일자리가 없어요. 이력서를 140장 보냈어요. 140장. (침묵) 아무도 답이 없어요. 우리 아빠는 공장이 폴란드로 가면서 일자리를 잃었어요. (침묵) 저 사람, 소렐은 공장을 다시 데려오겠대요.
+(생각하며) 크레유에 살아요. 일자리가 없어요. 이력서를 140장 보냈어요. 140장. (침묵) 아무도 답이 없어요. 우리 아빠는 공장이 폴란드로 가면서 일자리를 잃었어요. (침묵) 저 사람, 소렐은 공장을 다시 돌아오게 하겠대요.
 Léa: Tu penses qu'il va le faire ?
 그렇게 할 거라고 생각해?
 Le jeune homme: (un silence ; il baisse les yeux) Je ne sais pas. (un silence) Mais au moins, il en parle. Les autres parlent de choses que je ne comprends pas.
-(침묵. 눈을 내리깐다) 몰라요. (침묵) 하지만 적어도 그 얘길 하잖아요. 다른 사람들은 내가 모르는 얘기만 해요.
+(침묵. 눈을 내리깐다) 몰라요. (침묵) 하지만 적어도 그 얘길 하잖아요. 다른 사람들은 내가 이해 못 하는 얘기를 해요.
 Léa: (elle note) Il en parle.
 (적으며) 그 얘길 한다.
 Le jeune homme: (il la regarde) Et vous, vous votez pour qui ?
@@ -204,7 +204,7 @@ Léa: Rien sur Étoile.
 Sorel: (il arrive, entouré de gardes du corps et de collaborateurs ; il sourit aux caméras) Une question, une seule, j'ai un train !
 (경호원과 보좌진에 둘러싸여 도착한다. 카메라를 향해 웃는다) 질문 하나, 딱 하나만요, 기차 타야 해서!
 Un journaliste de télévision: Monsieur Sorel, vous avez parlé de l'ingérence étrangère. Vous avez des exemples précis ?
-TV 기자: 소렐 의원님, 외국 개입에 대해 말씀하셨는데요. 구체적인 사례가 있습니까?
+소렐 의원님, 외국 개입에 대해 말씀하셨는데요. 구체적인 사례가 있습니까?
 Sorel: (il sourit) Nous savons tous que certains pays financent certains partis. Pas le nôtre. Les autres. (il rit) Je n'ai pas besoin de donner des noms. Les Français savent.
 (웃으며) 어떤 나라들이 어떤 정당들에 돈을 대는지 다들 알고 있죠. 우리 당은 아니고요. 다른 당들. (웃으며) 이름을 댈 필요도 없어요. 프랑스 국민들은 압니다.
 Léa: (elle lève la main, avant qu'il parte) Monsieur Sorel ! Léa Morel, du Phare.
@@ -328,7 +328,7 @@ le donateur | 르 도나뙤르 | 기부자 (B2)
 **Pourquoi vous votez pour eux ? (A2):** pourquoi + 평서문 어순(구어). 격식: Pourquoi votez-vous pour eux ? voter pour quelqu'un = ~에게 투표하다.
 **C'est lui, sur la liste (B1):** C'est + 강세형 대명사 = 강조. C'est lui. / C'est elle qui crie.
 **간접화법 (B1):** « Je ne connais pas Le Phare. » → Il m'a dit qu'il ne connaissait pas Le Phare. (현재 → 반과거)
-**간접화법 의문 (B1):** « Vous allez écrire qu'on est des fachos ? » → Il m'a demandé si j'allais écrire qu'ils étaient tous des fachos.
+**간접화법 의문 (B1):** « Vous allez écrire qu'on est tous des fachos ? » → Il m'a demandé si j'allais écrire qu'ils étaient tous des fachos.
 **간접화법 복합과거 → 대과거 (B2):** « J'ai envoyé cent quarante CV. » → Il m'a dit qu'il avait envoyé cent quarante CV.
 **의문문 세 가지 (A2):** Vous votez pour qui ? / Est-ce que vous pouvez publier… ? / Pouvez-vous publier… ?
 **ne… plus (A2):** Je ne les crois plus.(더 이상 안 믿는다)

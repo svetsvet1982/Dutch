@@ -20,12 +20,12 @@ Léa: (elle répète, très bas) Quarante-trois millions.
 Karim: Tous ceux qui se sont inscrits pour chercher un travail depuis vingt ans. (un silence) Toi. Moi. Ma mère. Nicolas, sûrement.
 20년 동안 일자리를 찾으려고 등록한 모든 사람. (침묵) 너. 나. 우리 엄마. 니콜라도 분명히.
 Léa: (elle s'assoit) J'ai cherché un stage l'année dernière. Je me suis inscrite pour une aide. Deux mois. (un silence) Et maintenant, quelqu'un sait où j'habite.
-(앉으며) 작년에 인턴 자리 찾았잖아요. 지원금 받으려고 등록했어요. 두 달. (침묵) 그리고 이제 누군가 제가 어디 사는지 알아요.
+(앉으며) 작년에 인턴 자리를 찾았어요. 지원금 받으려고 등록했어요. 두 달. (침묵) 그리고 이제 누군가 제가 어디 사는지 알아요.
 Hélène: (elle sort de son bureau, son téléphone à la main) Vous avez vu ?
 (휴대폰을 들고 사무실에서 나오며) 봤어?
 Karim: On a vu. Léa a reçu le message.
 봤어요. 레아가 메시지 받았어요.
-Hélène: Moi aussi. En 2013, j'étais au chômage pendant six mois, quand mon journal a fermé. (un silence) Je n'y avais plus pensé depuis dix ans. Eux, ils ont gardé mon dossier.
+Hélène: Moi aussi. En 2013, j'ai été au chômage pendant six mois, quand mon journal a fermé. (un silence) Je n'y avais plus pensé depuis dix ans. Eux, ils ont gardé mon dossier.
 나도. 2013년에 신문사가 문을 닫았을 때 여섯 달 실업자였어. (침묵) 10년 동안 생각도 안 했는데. 그쪽은 내 서류를 보관하고 있었네.
 Léa: (elle regarde Hélène) Quarante millions. Brac a dit « plus de quarante millions de lignes ». « Arrivé lundi. »
 (엘렌을 바라보며) 4천만. 브락이 «4천만 줄 이상»이라고 했잖아요. «월요일에 도착.»
@@ -41,7 +41,7 @@ Hélène: Deux : on appelle la CNIL. Officiellement. On veut savoir depuis quand
 둘: CNIL에 전화한다. 공식적으로. 언제부터 알고 있었는지, 뭘 할 건지 알고 싶어.
 Karim: Et trois ?
 그럼 셋은요?
-Hélène: (elle baisse la voix) Trois : on ne cherche pas le fichier. On ne le regarde pas. On ne s'approche de personne qui prétend le vendre. (un silence) Aubry a été très clair. Ce fichier, c'est la vie privée de quarante-trois millions de personnes. Nous ne sommes pas des acheteurs. Nous sommes des journalistes.
+Hélène: (elle baisse la voix) Trois : on ne cherche pas le fichier. On ne le regarde pas. On ne s'approche de personne qui prétende le vendre. (un silence) Aubry a été très clair. Ce fichier, c'est la vie privée de quarante-trois millions de personnes. Nous ne sommes pas des acheteurs. Nous sommes des journalistes.
 (목소리를 낮추며) 셋: 그 파일을 찾지 않는다. 보지도 않는다. 그걸 판다고 주장하는 누구에게도 접근하지 않는다. (침묵) 오브리가 아주 분명하게 말했어. 그 파일은 4,300만 명의 사생활이야. 우린 구매자가 아니야. 기자야.
 Karim: (il hoche la tête) De toute façon, ce n'est pas le fichier qui m'intéresse. C'est ce qu'on en fait. (un silence) Et qui.
 (고개를 끄덕이며) 어차피 제가 관심 있는 건 파일이 아니에요. 그걸로 뭘 하느냐죠. (침묵) 그리고 누가.
@@ -86,36 +86,36 @@ Mme Kessler: (elle sort une barre de céréales de sa poche, elle la pose sur le
 Momo: (dix heures, à la rédaction, il entre sans frapper, son téléphone à la main, très en colère) Karim ! Karim, regarde ça !
 (오전 열 시, 편집국에 노크도 없이 들어온다. 휴대폰을 들고 몹시 화가 나 있다) 카림! 카림, 이거 봐!
 Karim: Qu'est-ce qui se passe, Momo ?
-무슨 일이에요, 모모?
+무슨 일이야, 모모?
 Momo: (il lui tend le téléphone) Un SMS. Ce matin. Lis.
 (휴대폰을 건네며) 문자. 오늘 아침. 읽어 봐.
 Karim: (il lit à voix haute) « Bonjour Mohamed Haddad, votre dossier n° 4417… est incomplet. Votre aide sera suspendue. Pour la conserver, appelez ce numéro avant ce soir. » (il lève les yeux) Tu as eu une aide de l'Office ?
-(소리 내어 읽으며) «하다드 무함마드 님, 고객님의 서류 번호 4417…이 미비합니다. 지원금이 중단될 예정입니다. 유지하시려면 오늘 저녁 전까지 이 번호로 전화하십시오.» (눈을 들며) 고용청에서 지원금 받았었어요?
+(소리 내어 읽으며) «하다드 무함마드 님, 고객님의 서류 번호 4417…이 미비합니다. 지원금이 중단될 예정입니다. 유지하시려면 오늘 저녁 전까지 이 번호로 전화하십시오.» (눈을 들며) 고용청에서 지원금 받았었어?
 Momo: En 2009. Quand j'ai acheté le café, avant de l'ouvrir. Trois mois. (il tape sur la table) Ils ont mon vrai nom ! Mohamed ! Personne ne m'appelle Mohamed, sauf ma mère et les impôts ! Et mon vrai numéro de dossier !
 2009년에. 카페를 사고 문 열기 전에. 석 달. (탁자를 치며) 내 진짜 이름을 알아! 무함마드! 우리 엄마랑 세무서 말고는 아무도 날 무함마드라고 안 불러! 그리고 진짜 서류 번호까지!
 Léa: Vous avez appelé ?
 전화하셨어요?
-Momo: (un silence, gêné) J'ai failli. J'avais déjà le doigt sur le numéro. Et puis j'ai pensé : l'Office ne m'a jamais envoyé un SMS en quinze ans. Pourquoi aujourd'hui ?
+Momo: (un silence, gêné) J'ai failli. J'avais déjà le doigt sur le numéro. Et puis j'ai pensé : l'Office ne m'a jamais envoyé de SMS en quinze ans. Pourquoi aujourd'hui ?
 (침묵, 민망해하며) 할 뻔했지. 벌써 번호에 손가락을 댔어. 그러다 생각했지. 고용청이 15년 동안 문자를 보낸 적이 한 번도 없는데. 왜 오늘?
 Karim: (il pose une main sur son épaule) Tu as eu le bon réflexe. C'est une arnaque. Ils utilisent les vraies données volées pour avoir l'air vrais. Ton vrai nom, ton vrai numéro. Comme ça, tu fais confiance.
-(그의 어깨에 손을 얹으며) 반응 잘하셨어요. 사기예요. 진짜처럼 보이려고 훔친 진짜 데이터를 쓰는 거예요. 진짜 이름, 진짜 번호. 그래야 믿으니까요.
+(그의 어깨에 손을 얹으며) 제대로 대처했어. 사기야. 진짜처럼 보이려고 훔친 진짜 데이터를 쓰는 거야. 진짜 이름, 진짜 번호. 그래야 믿으니까.
 Léa: (elle écrit dans son carnet) C'est exactement ce qu'il faut expliquer dans l'article. Les arnaqueurs connaissent votre nom. Ça ne prouve pas qu'ils sont honnêtes.
 (수첩에 적으며) 이게 바로 기사에서 설명해야 할 거예요. 사기꾼은 당신 이름을 안다. 그게 그들이 정직하다는 증거는 아니다.
 Momo: (il se calme un peu) Mettez mon histoire. Avec mon prénom. Mohamed. (un petit sourire) Ma mère sera contente de le lire dans un journal.
 (조금 진정하며) 내 얘기 넣어. 내 이름으로. 무함마드. (작게 웃으며) 우리 엄마가 신문에서 그 이름 보면 좋아하실 거야.
 Karim: (il tape sur son ordinateur) Je signale ton SMS sur la plateforme officielle. Avec le numéro. (il clique) Voilà. Et on a prévenu la CNIL aussi, ce matin, pour les arnaques qui utilisent la fuite.
-(컴퓨터를 두드리며) 문자를 공식 플랫폼에 신고할게요. 번호까지. (클릭하며) 됐어요. 그리고 유출 정보를 이용한 사기에 대해서도 오늘 아침 CNIL에 알렸어요.
+(컴퓨터를 두드리며) 문자를 공식 플랫폼에 신고할게. 번호까지. (클릭하며) 됐어. 그리고 유출 정보를 이용한 사기에 대해서도 오늘 아침 CNIL에 알렸어.
 Momo: (il soupire) On a prévenu la CNIL. (un silence) Bon. Je me sens mieux. Un peu.
 (한숨을 쉬며) CNIL에 알렸다. (침묵) 좋아. 기분이 나아졌어. 조금.
 Karim: Et bloque ce numéro. Et si tu as un doute, tu appelles l'Office toi-même, avec le numéro de leur site. Jamais celui du SMS.
-그리고 그 번호 차단하세요. 의심이 들면 사이트에 있는 번호로 직접 고용청에 전화하시고요. 절대 문자에 있는 번호 말고.
+그리고 그 번호 차단해. 의심이 들면 사이트에 있는 번호로 고용청에 직접 전화하고. 문자에 있는 번호로는 절대 하지 말고.
 Momo: (il range son téléphone) Tu sais quoi, Karim ? Ce midi, je fais un panneau dans mon café. « Si on vous appelle Mohamed par SMS, ce n'est pas moi. »
 (휴대폰을 넣으며) 그거 알아, 카림? 오늘 점심에 카페에 안내판을 붙일 거야. «문자로 무함마드라고 부르면, 그건 내가 아니다.»
 Léa: (elle rit) Tout le quartier va comprendre.
 (웃으며) 동네 사람들 다 알아듣겠네요.
 Léa: (son téléphone vibre ; c'est Nicolas) Allô ?
 (휴대폰이 진동한다. 니콜라다) 여보세요?
-Nicolas: (au téléphone, dans le bruit d'une cour de récréation) Léa ? Les parents de l'école sont en panique. Trois mères ont reçu le même SMS. Avec leurs vrais noms. Une a déjà donné son numéro de carte bancaire.
+Nicolas: (au téléphone, dans le bruit d'une cour de récréation) Léa ? Les parents de l'école sont en panique. Trois mères ont reçu le même SMS. Avec leurs vrais noms. L'une d'elles a déjà donné son numéro de carte bancaire.
 (전화로, 운동장 소음 속에서) 레아? 학교 학부모들이 난리야. 엄마 셋이 같은 문자를 받았대. 진짜 이름으로. 한 명은 벌써 카드 번호를 알려 줬대.
 Léa: (elle ferme les yeux) Dis-lui d'appeler sa banque. Tout de suite. Pour bloquer la carte.
 (눈을 감으며) 은행에 전화하라고 해. 당장. 카드 정지하라고.
@@ -124,7 +124,7 @@ Nicolas: C'est fait. (un silence) Elle pleurait dans le couloir. Elle disait : �
 Léa: (très bas) Cet après-midi, il y aura un article avec des conseils simples. Envoie-le dans le groupe des parents.
 (아주 작게) 오늘 오후에 간단한 조언을 담은 기사가 나갈 거야. 학부모 단체방에 보내 줘.
 Nicolas: Promis. (un silence) Cette fois, je saurai qui l'a écrit.
-약속해. (침묵) 이번엔 누가 썼는지 알겠네.
+약속할게. (침묵) 이번엔 누가 썼는지 알겠네.
 Hélène: (onze heures, au téléphone, haut-parleur) Bonjour, Hélène Vasseur, rédactrice en chef du Phare. Je voudrais parler au service de presse de la CNIL.
 (오전 열한 시, 스피커폰으로) 안녕하세요, 르 파르 편집국장 엘렌 바쇠르입니다. CNIL 언론 담당과 통화하고 싶습니다.
 La chargée de presse: (au haut-parleur) Bonjour, madame. C'est moi. Vous appelez pour l'Office national de l'emploi, je suppose ?
@@ -150,7 +150,7 @@ La chargée de presse: (un silence) Je n'ai aucune information sur ce point. (un
 Hélène: (doucement) Parce que nous sommes à treize jours d'une élection. Merci, madame.
 (조용히) 선거가 13일 남았으니까요. 감사합니다.
 Karim: (il raccroche un autre téléphone) Et l'Office ? J'ai eu leur service de presse. Ils répètent le communiqué. Ils disent qu'ils ont découvert l'incident « le 24 février, grâce à une alerte interne ».
-(다른 전화를 끊으며) 그리고 고용청요? 언론 담당과 통화했어요. 보도자료를 되풀이하네요. 사고는 «2월 24일 내부 경보 덕분에» 발견했대요.
+(다른 전화를 끊으며) 그리고 고용청은요? 언론 담당과 통화했어요. 보도자료를 되풀이하네요. 사고는 «2월 24일 내부 경보 덕분에» 발견했대요.
 Hélène: Le vingt-quatre. Et notifié à la CNIL le vingt-six. Dans les délais.
 24일. 그리고 26일에 CNIL에 통보. 기한 안이네.
 Karim: Je leur ai demandé si les comptes des conseillers avaient été protégés par une double authentification. (un silence) Ils ont dit : « Nous ne communiquons pas sur nos dispositifs de sécurité. »
@@ -164,7 +164,7 @@ Hélène: (elle hoche la tête) Ça veut dire que le fichier a été volé avant
 Karim: Et on ne peut pas l'écrire.
 그리고 그걸 쓸 수 없죠.
 Hélène: Pas encore. La seule personne qui l'a entendu, c'est Camille. Derrière une porte vitrée. (un silence) On écrit ce qu'on peut prouver : l'incident, les dates officielles, les arnaques, les conseils. Le reste attend.
-아직은. 그걸 들은 사람은 카미유뿐이야. 유리문 뒤에서. (침묵) 증명할 수 있는 걸 쓰자. 사고, 공식 날짜, 사기, 조언. 나머진 기다려.
+아직은. 그걸 들은 사람은 카미유뿐이야. 유리문 뒤에서. (침묵) 증명할 수 있는 걸 쓰자. 사고, 공식 날짜, 사기, 조언. 나머진 기다려야 해.
 Jordan: (à la cantine d'Argos, midi trente, il pose son plateau à côté de Camille ; il a l'air épuisé) Salut, Inès.
 (낮 열두 시 반, 아르고스 구내식당. 카미유 옆에 쟁반을 내려놓는다. 녹초가 된 얼굴이다) 안녕, 이네스.
 Camille: Salut. Tu as une tête… Tu as dormi ?
@@ -203,8 +203,8 @@ Hélène: (elle relit sur l'écran de Léa) C'est bien, Léa. Simple. Pas de pan
 (레아의 화면으로 다시 읽으며) 좋아, 레아. 단순하고. 공포 조장 없이. 사실과 유용한 행동. (침묵) 마지막 문장 하나 추가해. «르 파르는 이 데이터를 열람하려 하지 않기로 했다.»
 Léa: Pourquoi ?
 왜요?
-Hélène: Parce que d'autres médias vont dire qu'ils ont « eu accès au fichier ». Pour faire un titre. (un silence) Nos lecteurs doivent savoir qu'on ne se sert pas de leur vie privée pour vendre un article. Même la leur. Surtout la leur.
-다른 매체들은 제목 장사하려고 «파일에 접근했다»고 할 테니까. (침묵) 우리 독자들은 우리가 기사를 팔려고 그들의 사생활을 이용하지 않는다는 걸 알아야 해. 그들 것이라도. 특히 그들 것은.
+Hélène: Parce que d'autres médias vont dire qu'ils ont « eu accès au fichier ». Pour faire un titre. (un silence) Nos lecteurs doivent savoir qu'on ne se sert pas de la vie privée des gens pour vendre un article. Même la leur. Surtout la leur.
+다른 매체들은 제목 장사하려고 «파일에 접근했다»고 할 테니까. (침묵) 우리 독자들은 우리가 기사를 팔려고 사람들의 사생활을 이용하지 않는다는 걸 알아야 해. 독자들 자신의 사생활이라도. 아니, 특히 독자들 자신의 사생활이라면.
 Léa: (elle tape la phrase) « Le Phare a choisi de ne pas chercher à consulter ces données. »
 (문장을 친다) «르 파르는 이 데이터를 열람하려 하지 않기로 했다.»
 Paul: (seize heures, au téléphone, haut-parleur) Léa ? C'est Paul Ndiaye. (sa voix est tendue) Depuis ce matin, des électeurs âgés du 19e reçoivent des messages. Pas des arnaques. Des messages politiques. Avec leur prénom.
@@ -217,10 +217,10 @@ Karim: (il se penche vers le téléphone) Josette a été inscrite à l'Office ?
 (전화기 쪽으로 몸을 숙이며) 조제트 할머니가 고용청에 등록됐었어요?
 Paul: (un silence) Dans les années quatre-vingt-dix. Avant sa retraite. Elle me l'a dit tout à l'heure. (un silence) Pourquoi ?
 (침묵) 90년대에. 은퇴 전에. 아까 말씀하셨어요. (침묵) 왜요?
-Karim: (il échange un regard avec Léa) Pour rien. Gardez une capture de chaque message. Avec la date et le numéro d'envoi.
+Karim: (il échange un regard avec Léa) Pour rien. Gardez une capture de chaque message. Avec la date et le numéro de l'expéditeur.
 (레아와 눈빛을 주고받으며) 아무것도 아니에요. 메시지마다 캡처해 두세요. 날짜랑 발신 번호까지.
-Paul: (un silence) Et Josette vous fait dire une chose. « Le prochain qui m'écrit par mon prénom sans me connaître, je lui donne un coup de parapluie. »
-(침묵) 그리고 조제트가 전해 달래요. «날 모르면서 내 이름으로 문자 보내는 다음 놈은 우산으로 한 대 맞을 거야.»
+Paul: (un silence) Et Josette vous fait dire une chose. « Le prochain qui m'écrit en m'appelant par mon prénom sans me connaître, je lui donne un coup de parapluie. »
+(침묵) 그리고 조제트가 전해 달래요. «날 모르면서 내 이름을 부르며 문자 보내는 다음 놈은 우산으로 한 대 맞을 거야.»
 Gilles: (dix-sept heures, il arrive avec une tablette) Votre article a été lu deux cent mille fois en deux heures. (un silence) Et regardez ce qu'a publié le Courrier de Paris.
 (오후 다섯 시, 태블릿을 들고 와서) 기사가 두 시간 만에 20만 번 읽혔어. (침묵) 그리고 쿠리에 드 파리가 뭘 올렸는지 봐.
 Karim: (il lit) « EXCLUSIF : nous avons pu consulter un extrait du fichier volé. » (il ferme les yeux) Avec des initiales. Des villes. Des âges.
@@ -279,8 +279,8 @@ Hélène: (elle s'arrête près du bureau de Léa, son manteau sur le bras) Tu l
 (외투를 팔에 걸고 레아 책상 옆에 멈춰 서며) 통화했어?
 Léa: Samedi. Onze heures. Au Salon de l'agriculture. Devant les vaches normandes.
 토요일. 열한 시. 농업 박람회. 노르망디 소들 앞에서.
-Hélène: (elle réfléchit) Tu n'y vas pas seule. Karim sera à vingt mètres. Il ne te parle pas, il te regarde. Et tu ne lui donnes rien d'Argos. Tu écoutes.
-(생각하며) 혼자 가지 마. 카림이 20미터 떨어진 데 있을 거야. 말은 안 걸고 지켜보기만 해. 그리고 아르고스에 관해선 아무것도 주지 마. 듣기만 해.
+Hélène: (elle réfléchit) Tu n'y vas pas seule. Karim sera à vingt mètres. Il ne te parle pas, il te regarde. Et tu ne lui dis rien sur Argos. Tu écoutes.
+(생각하며) 혼자 가지 마. 카림이 20미터 떨어진 데 있을 거야. 말은 안 걸고 지켜보기만 해. 그리고 그녀한테 아르고스 얘기는 하나도 하지 마. 듣기만 해.
 Léa: Et si elle a peur et qu'elle part ?
 그런데 겁먹고 가 버리면요?
 Hélène: Alors tu la laisses partir. (un silence) Elle a déjà perdu son travail parce qu'elle voulait parler. On ne va pas lui faire perdre autre chose.
