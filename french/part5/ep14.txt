@@ -29,7 +29,7 @@ Julien: Elle ne vient pas vers nous ?
 우리 쪽으로 안 와?
 Karim: Elle va vers le métro. Comme tous les soirs. (un silence) Fais le tour. On la prend de l'autre côté de l'esplanade, là où il n'y a pas de caméras.
 지하철 쪽으로 가. 매일 밤처럼. (침묵) 한 바퀴 돌아. 광장 반대편, 카메라 없는 데서 태우자.
-Camille: (trois minutes plus tard, de l'autre côté, elle ouvre la portière arrière, elle s'assoit, elle ferme) Roule.
+Camille: (trois minutes plus tard, de l'autre côté, elle ouvre la portière arrière, elle s'assoit, elle la referme) Roule.
 (3분 뒤, 반대편에서 뒷문을 열고 앉아서 닫는다) 출발해.
 Julien: (il démarre ; il la regarde dans le rétroviseur) Ça va ?
 (출발한다. 백미러로 그녀를 본다) 괜찮아?
@@ -37,11 +37,11 @@ Camille: (elle enlève ses lunettes d'Inès, elle détache ses cheveux ; elle so
 (이네스의 안경을 벗고 머리를 푼다. 주머니에서 라이터를 꺼내 손에 꼭 쥔다) 운전해, 쥘리앵. 멀리 가면 말할게.
 Karim: (il regarde derrière, longtemps) Personne. Pas de voiture derrière nous.
 (오래 뒤를 본다) 아무도 없어. 뒤에 차 없어.
-Camille: (un long silence ; elle regarde par la fenêtre la Seine, noire, sous le pont de Neuilly) Il m'a dit : « Bonne soirée, Inès. Merci pour aujourd'hui. Vous avez été précieuse. » (un silence) Précieuse.
+Camille: (un long silence ; elle regarde par la vitre la Seine, noire, sous le pont de Neuilly) Il m'a dit : « Bonne soirée, Inès. Merci pour aujourd'hui. Vous avez été précieuse. » (un silence) Précieuse.
 (긴 침묵. 뇌이 다리 아래 검은 센강을 창밖으로 바라본다) 나한테 «좋은 저녁 되세요, 이네스. 오늘 고마웠어요. 아주 소중한 사람이었어요»라고 했어. (침묵) 소중한.
 Karim: (sur le périphérique, il se retourne vers elle) Brac a vraiment jeté son téléphone contre le mur ?
 (순환도로 위에서 그녀 쪽으로 돌아보며) 브락이 진짜 휴대폰을 벽에 던졌어?
-Camille: (un petit rire fatigué) Deux fois. La première fois, il n'était pas cassé. Alors il l'a ramassé et il l'a jeté encore.
+Camille: (un petit rire fatigué) Deux fois. La première fois, il n'était pas cassé. Alors il l'a ramassé et il l'a relancé.
 (작고 지친 웃음) 두 번. 처음엔 안 깨졌어. 그래서 주워서 또 던졌어.
 Julien: Et Harmel ?
 그럼 아르멜은?
@@ -52,11 +52,11 @@ Karim: (très bas) Il sait que quelqu'un l'a conseillée.
 Camille: Il sait que c'est nous. Il ne sait pas comment on va si vite. (un silence) C'est pour ça qu'il a ouvert le classeur. Il cherchait.
 우리라는 걸 알아. 우리가 어떻게 그렇게 빠른지는 모르고. (침묵) 그래서 서류철을 연 거야. 찾고 있었던 거지.
 Julien: (il serre le volant) Ce qui me fait peur, c'est qu'il cherche au bon endroit.
-(운전대를 꽉 쥐며) 내가 무서운 건, 그가 맞는 곳을 찾고 있다는 거야.
+(운전대를 꽉 쥐며) 내가 무서운 건, 그가 제대로 된 곳을 뒤지고 있다는 거야.
 Camille: (elle regarde son reflet dans la vitre ; une femme aux cheveux détachés, sans lunettes) Il cherche partout, Julien. C'est son métier.
-(유리창에 비친 자기 모습을 본다. 머리를 풀고 안경을 벗은 여자) 그는 모든 곳을 찾아, 쥘리앵. 그게 그 사람 일이야.
+(유리창에 비친 자기 모습을 본다. 머리를 풀고 안경을 벗은 여자) 그는 어디든 다 뒤져, 쥘리앵. 그게 그 사람 일이야.
 Hélène: (vingt-trois heures quinze, au sous-sol de la rédaction ; une petite pièce sans fenêtre, des étagères de vieux journaux, une table, une ampoule nue ; pas de réseau, pas de téléphone) Asseyez-vous. Ici, personne ne nous entend.
-(밤 열한 시 십오 분, 편집국 지하. 창문 없는 작은 방, 옛날 신문이 꽂힌 선반, 탁자 하나, 맨 전구 하나. 네트워크도 전화도 없다) 앉아. 여기선 아무도 우리 말을 못 들어.
+(밤 열한 시 십오 분, 편집국 지하. 창문 없는 작은 방, 옛날 신문이 꽂힌 선반, 탁자 하나, 알전구 하나. 네트워크도 전화도 없다) 앉아. 여기선 아무도 우리 말을 못 들어.
 Gilles: (il regarde autour de lui) Les archives. Ça fait dix ans que personne n'est descendu ici.
 (주위를 둘러보며) 기록 보관실. 10년 동안 아무도 안 내려온 곳이야.
 Karim: C'est pour ça que c'est le meilleur endroit. (il pose tous les téléphones dans une boîte en métal, devant la porte) Pas d'ondes. Pas de micro. Rien.
@@ -70,21 +70,21 @@ Hélène: (elle s'assoit en face d'elle) Prends ton temps. Et dis-nous tout. Dan
 Camille: (elle ferme les yeux) À dix-neuf heures, Harmel m'a appelée dans son bureau. Il a ouvert le coffre. Il a sorti le classeur noir, « PHARE ». Il l'a posé ouvert sur la table. Puis son téléphone a sonné. Il est sorti dans le couloir. Il m'a dit : « Rangez-le dans le coffre, Inès. Je reviens. »
 (눈을 감으며) 저녁 일곱 시에 아르멜이 사무실로 불렀어요. 금고를 열었어요. 검은 서류철 «PHARE»를 꺼냈어요. 탁자 위에 펼쳐 놓았어요. 그때 전화가 울렸어요. 복도로 나갔어요. 나한테 «금고에 넣어 둬요, 이네스. 금방 올게요»라고 했어요.
 Gilles: Il l'a laissé ouvert. Devant toi.
-너 앞에 펼쳐 놓고 갔다.
+네 앞에 펼쳐 둔 채로 나갔구나.
 Camille: (elle ouvre les yeux) C'est ce qui me fait peur. Harmel ne laisse jamais rien ouvert. (un silence) Soit c'était un piège. Soit il était trop énervé par la journée pour faire attention.
 (눈을 뜨며) 그게 무서운 거예요. 아르멜은 절대 뭘 펼쳐 두지 않아요. (침묵) 함정이었거나. 아니면 하루 종일 너무 화가 나서 신경을 못 썼거나.
 Hélène: Et tu as regardé.
 그리고 넌 봤고.
-Camille: Je n'ai rien touché. Je n'ai pas tourné une seule page. Le classeur était ouvert au milieu, sur une double page. Avec des photos. (un silence) J'ai fermé le classeur. Je l'ai mis dans le coffre. Et j'ai regardé une seule chose de plus : la feuille qui était posée au fond du coffre.
+Camille: Je n'ai rien touché. Je n'ai pas tourné une seule page. Le classeur était ouvert au milieu, sur une double page. Avec des photos. (un silence) J'ai fermé le classeur. Je l'ai mis dans le coffre. Et je n'ai regardé qu'une seule autre chose : la feuille qui était posée au fond du coffre.
 아무것도 안 만졌어요. 한 페이지도 안 넘겼어요. 서류철이 가운데 펼친 면으로 열려 있었어요. 사진들이랑. (침묵) 서류철을 덮었어요. 금고에 넣었어요. 그리고 하나만 더 봤어요. 금고 바닥에 놓여 있던 종이.
 Karim: Commence par les photos.
 사진부터 시작해.
 Camille: (elle parle lentement, comme si elle lisait une page dans sa tête) Page de gauche. En haut : « Vasseur, Hélène. Rédactrice en chef. » Une photo de vous, devant votre immeuble, rue de la Roquette. Avec un sac de courses. En dessous : « Procès perdu en 2013. Journal fermé. Divorcée. Fille à Montréal. Point faible : la peur de tout perdre une deuxième fois. »
-(머릿속에서 페이지를 읽듯 천천히 말한다) 왼쪽 페이지. 위쪽: «바쇠르, 엘렌. 편집국장.» 로케트 거리 건물 앞의 당신 사진. 장바구니를 들고. 그 아래: «2013년 소송 패소. 신문사 폐간. 이혼. 딸은 몬트리올. 약점: 모든 걸 다시 잃을지 모른다는 두려움.»
+(머릿속에서 페이지를 읽듯 천천히 말한다) 왼쪽 페이지. 위쪽: «바쇠르, 엘렌. 편집국장.» 로케트 거리 건물 앞의 국장님 사진. 장바구니를 들고. 그 아래: «2013년 소송 패소. 신문사 폐간. 이혼. 딸은 몬트리올. 약점: 모든 걸 다시 잃을지 모른다는 두려움.»
 Hélène: (elle ne bouge pas ; seulement ses mains se serrent sur la table) …
 (움직이지 않는다. 탁자 위의 두 손만 꽉 쥐어진다) …
-Camille: « Marchetti, Julien. » Une photo devant le Phare. Une autre, plus ancienne, à Bastia. Avec votre mère, devant un cimetière. « Père : Ange Marchetti, journaliste, mort en 2003. Mère : Marie, Bastia. Sœur : Anna, deux enfants. Point faible : le père. »
-«마르케티, 쥘리앵.» 르 파르 앞에서 찍은 사진. 더 오래된 다른 사진, 바스티아. 어머니랑 묘지 앞에서. «부: 앙주 마르케티, 기자, 2003년 사망. 모: 마리, 바스티아. 누나: 안나, 자녀 둘. 약점: 아버지.»
+Camille: « Marchetti, Julien. » Une photo devant le Phare. Une autre, plus ancienne, à Bastia. Avec ta mère, devant un cimetière. « Père : Ange Marchetti, journaliste, mort en 2003. Mère : Marie, Bastia. Sœur : Anna, deux enfants. Point faible : le père. »
+«마르케티, 쥘리앵.» 르 파르 앞에서 찍은 사진. 더 오래된 다른 사진, 바스티아. 너희 어머니랑 묘지 앞에서. «부: 앙주 마르케티, 기자, 2003년 사망. 모: 마리, 바스티아. 누나: 안나, 자녀 둘. 약점: 아버지.»
 Julien: (très bas) Le cimetière. C'était à la Toussaint. Il y a deux ans.
 (아주 작게) 묘지. 만성절이었어. 2년 전.
 Camille: « Benali, Karim. » (elle regarde Karim) Ta mère, devant son immeuble, à Marseille. Le marché de Noailles. « Mère seule. Ne sait pas ce que fait son fils. Point faible : Marseille. »
@@ -112,7 +112,7 @@ Karim: (très bas) Dorval.
 Camille: Je pense. (un silence) Le post-it n'était pas là il y a une semaine. Je le sais parce que… (elle s'arrête) Non. Je ne le sais pas. Je n'avais jamais vu ce classeur ouvert avant.
 그런 것 같아. (침묵) 일주일 전엔 포스트잇이 없었어. 그걸 아는 이유는… (멈춘다) 아니. 모르지. 그 서류철이 펼쳐진 걸 본 건 처음이니까.
 Momo: (on frappe à la porte du sous-sol ; Karim ouvre ; Momo est là, une marmite dans les bras) Je savais que vous étiez en bas. Il y a de la lumière sous la porte de la cave. (il entre) Soupe de lentilles. Vous n'avez rien mangé depuis midi, je parie.
-(지하실 문을 두드린다. 카림이 연다. 모모가 냄비를 안고 서 있다) 너희 밑에 있는 줄 알았어. 지하실 문 밑으로 불빛이 보이더라. (들어온다) 렌틸콩 수프. 점심 이후로 아무것도 안 먹었지, 내기해도 좋아.
+(지하실 문을 두드린다. 카림이 연다. 모모가 냄비를 안고 서 있다) 너희가 아래에 있는 줄 알았어. 지하실 문 밑으로 불빛이 보이더라. (들어온다) 렌틸콩 수프. 점심 이후로 아무것도 안 먹었지, 내기해도 좋아.
 Léa: (elle se lève) Momo… vous ne devriez pas être là.
 (일어서며) 모모… 여기 계시면 안 돼요.
 Momo: (il pose la marmite) Pourquoi ? Parce que je suis dans le classeur ? (un silence) J'ai entendu Karim, dans l'escalier. « Momo, avec ses horaires. » (il hausse les épaules) Qu'ils regardent mes horaires. J'ouvre à six heures depuis vingt ans. Ce n'est pas un secret.
@@ -129,11 +129,11 @@ Hélène: (elle prend une feuille et un stylo ; elle écrit en lettres capitales
 (종이와 펜을 집어 대문자로 쓴다: «그들은 우리에 대해 모든 걸 안다») 그들은 우리에 대해 모든 걸 알아.
 Gilles: (il lit par-dessus son épaule) Pas tout. (un silence) Ils ne savent pas qu'Inès, c'est Camille. Pas encore. « À vérifier », ça veut dire qu'ils ne sont pas sûrs.
 (그녀 어깨 너머로 읽으며) 다는 아니야. (침묵) 이네스가 카미유라는 건 몰라. 아직은. «확인 요망»은 확실하지 않다는 뜻이야.
-Julien: Ou que quelqu'un a commencé à comparer. Une photo de il y a huit ans et une assistante qui écrit très petit.
+Julien: Ou que quelqu'un a commencé à comparer. Une photo d'il y a huit ans et une assistante qui écrit très petit.
 아니면 누군가 비교하기 시작했다는 뜻이거나. 8년 전 사진이랑 글씨를 아주 작게 쓰는 비서를.
 Hélène: (elle se tourne vers Camille) Et la feuille au fond du coffre ?
 (카미유에게 돌아서며) 그럼 금고 바닥의 종이는?
-Camille: (elle ferme encore les yeux) Une feuille imprimée. Un tableau. En haut : « Clients — priorités du trimestre ». Cinq lignes. (un silence) Première ligne : « KHZ — D. — Écho / Paris — volet 2 ». Deuxième ligne : « Orsenne Défense — gestion de crise ». Troisième : « Fondation O. — réputation ». Les deux dernières, je n'ai pas eu le temps.
+Camille: (elle referme les yeux) Une feuille imprimée. Un tableau. En haut : « Clients — priorités du trimestre ». Cinq lignes. (un silence) Première ligne : « KHZ — D. — Écho / Paris — volet 2 ». Deuxième ligne : « Orsenne Défense — gestion de crise ». Troisième : « Fondation O. — réputation ». Les deux dernières, je n'ai pas eu le temps.
 (다시 눈을 감는다) 인쇄된 종이 한 장. 표. 위쪽에: «고객 — 분기 우선순위». 다섯 줄. (침묵) 첫 줄: «KHZ — D. — 에코 / 파리 — 2단계». 둘째 줄: «오르센 데팡스 — 위기 관리». 셋째: «O. 재단 — 평판». 마지막 두 줄은 볼 시간이 없었어.
 Karim: KHZ. Kharzan. D., Davron.
 KHZ. 하르잔. D., 다브론.
@@ -180,12 +180,12 @@ Léa: Mais on ne sait pas qui, dans les autorités, est l'ami d'Argos. « Nos am
 Aubry: (un long silence) Alors d'abord, vous la prévenez, elle. Elle choisira. C'est sa vie. (un silence) Une personne adulte a le droit de décider à qui elle fait confiance.
 (긴 침묵) 그럼 먼저 그 사람한테 알리세요. 본인이 선택하게. 자기 인생이니까. (침묵) 성인은 누굴 믿을지 스스로 결정할 권리가 있어요.
 Hélène: (elle pose son stylo) Maintenant, la question. (elle regarde Camille) Demain, lundi, tu ne retournes pas à La Défense.
-(펜을 내려놓으며) 이제 질문. (카미유를 바라보며) 내일 월요일, 넌 라데팡스에 안 돌아가.
+(펜을 내려놓으며) 이제 문제는 이거야. (카미유를 바라보며) 내일 월요일, 넌 라데팡스에 안 돌아가.
 Camille: (un silence) Si.
 (침묵) 돌아가요.
 Hélène: Camille…
 카미유…
-Camille: (calmement) Si je ne retourne pas demain, je confirme le post-it. « À vérifier » devient « vérifié ». Une assistante qui disparaît le lendemain du jour où le classeur PHARE est resté ouvert devant elle. (un silence) Ils sauront que c'était moi. Et ils sauront ce que j'ai vu. Ils changeront tout. Les noms. Les comptes. Les serveurs. Et Mira Askarova disparaîtra avant qu'on ait pu la prévenir.
+Camille: (calmement) Si je n'y retourne pas demain, je confirme le post-it. « À vérifier » devient « vérifié ». Une assistante qui disparaît le lendemain du jour où le classeur PHARE est resté ouvert devant elle. (un silence) Ils sauront que c'était moi. Et ils sauront ce que j'ai vu. Ils changeront tout. Les noms. Les comptes. Les serveurs. Et Mira Askarova disparaîtra avant qu'on ait pu la prévenir.
 (차분하게) 내일 안 돌아가면 포스트잇을 확인시켜 주는 거예요. «확인 요망»이 «확인됨»이 되는 거죠. PHARE 서류철이 자기 앞에 펼쳐져 있던 다음 날 사라지는 비서. (침묵) 나였다는 걸 알게 될 거예요. 그리고 내가 뭘 봤는지도. 다 바꾸겠죠. 이름. 계좌. 서버. 그리고 미라 아스카로바는 우리가 알려 주기도 전에 사라질 거예요.
 Julien: (il se tourne vers elle) Et si c'était un piège ? S'ils t'attendent demain matin, avec Dorval, dans une petite salle avec un grand miroir ?
 (그녀에게 돌아서며) 그런데 함정이었으면? 내일 아침 도르발이랑 큰 거울 있는 작은 방에서 널 기다리고 있으면?
@@ -199,16 +199,16 @@ Julien: (il se tait ; il regarde ses mains) …
 (입을 다문다. 자기 손을 바라본다) …
 Hélène: (un long silence) Gilles ?
 (긴 침묵) 질?
-Gilles: (il réfléchit) Si elle disparaît, on perd tout. Si elle retourne et qu'on la découvre… (il ne finit pas sa phrase) C'est ta décision, Hélène. Et la sienne.
+Gilles: (il réfléchit) Si elle disparaît, on perd tout. Si elle y retourne et qu'on la découvre… (il ne finit pas sa phrase) C'est ta décision, Hélène. Et la sienne.
 (생각하며) 사라지면 우린 다 잃어. 돌아갔다가 들키면… (말을 끝내지 않는다) 네 결정이야, 엘렌. 그리고 카미유 결정이고.
 Karim: Je peux réduire le risque. Un bouton d'alarme. Un vrai. Pas un téléphone : un petit objet dans sa poche. Si elle appuie, on le sait en trois secondes. Et une voiture en bas de la tour toute la journée.
 위험은 줄일 수 있어요. 비상 버튼. 진짜. 전화기 말고, 주머니에 넣는 작은 물건. 누르면 3초 안에 알아요. 그리고 하루 종일 빌딩 아래 차 한 대.
-Hélène: (elle regarde Camille longtemps) Trois jours. Pas plus. Tu retournes trois jours. Tu ne regardes rien. Tu ne cherches rien. Tu arroses la plante et tu fais le café dans les tasses blanches. (un silence) Et mercredi soir, on refait le point ici. Si quelque chose a changé, même un détail, tu donnes ta démission. Une vraie démission, polie, avec une raison. Ta mère malade.
+Hélène: (elle regarde Camille longtemps) Trois jours. Pas plus. Tu y retournes trois jours. Tu ne regardes rien. Tu ne cherches rien. Tu arroses la plante et tu fais le café dans les tasses blanches. (un silence) Et mercredi soir, on refait le point ici. Si quelque chose a changé, même un détail, tu donnes ta démission. Une vraie démission, polie, avec une raison. Ta mère malade.
 (카미유를 오래 바라보며) 사흘. 그 이상은 안 돼. 사흘 동안 돌아가. 아무것도 보지 마. 아무것도 찾지 마. 화분에 물 주고 하얀 컵에 커피 타. (침묵) 그리고 수요일 저녁에 여기서 다시 점검해. 뭔가 바뀌었으면, 아주 사소한 거라도, 사직서를 내. 진짜 사직서, 정중하게, 이유도 달고. 어머니가 아프시다고.
 Camille: (un silence) Et si rien n'a changé ? (un silence) Une démission, ça éveille moins de soupçons qu'une disparition. Mais une assistante qui reste, ça n'en éveille aucun.
 (침묵) 아무것도 안 바뀌었으면요? (침묵) 사직은 실종보다 의심을 덜 사죠. 하지만 남아 있는 비서는 아무 의심도 안 사요.
 Hélène: (un long silence) Alors on en reparlera mercredi. Pas avant. (un silence) Et pendant ces trois jours, nous, on prévient Mira Askarova. On prévient nos familles. Et on prépare l'article.
-(긴 침묵) 그럼 수요일에 다시 얘기해. 그 전엔 안 돼. (침묵) 그리고 그 사흘 동안 우린 미라 아스카로바에게 알리고. 우리 가족들에게 알리고. 기사를 준비한다.
+(긴 침묵) 그럼 수요일에 다시 얘기해. 그 전엔 안 돼. (침묵) 그리고 그 사흘 동안 우린 미라 아스카로바에게 알리고. 우리 가족들에게 알리고. 기사를 준비하는 거야.
 Julien: (très bas) Et Antoine Ferrand ?
 (아주 작게) 그럼 앙투안 페랑은?
 Hélène: Antoine Ferrand continue de déjeuner avec Saint-Clair. (un silence) Tant que personne ne sait qu'Antoine et Inès travaillent pour le même journal, Antoine est notre deuxième porte.
@@ -225,18 +225,18 @@ Camille: (elle se lève ; elle regarde les vieux journaux sur les étagères) Il
 (일어서서 선반 위 옛날 신문들을 바라본다) 몇 시예요?
 Karim: (il regarde sa montre) Une heure dix.
 (손목시계를 보며) 한 시 십 분.
-Camille: Alors je rentre à Batignolles. Inès doit dormir chez elle. (un silence) Si Dorval est en bas de l'immeuble, il faut que la lumière s'allume avant deux heures.
+Camille: Alors je rentre aux Batignolles. Inès doit dormir chez elle. (un silence) Si Dorval est en bas de l'immeuble, il faut que la lumière s'allume avant deux heures.
 그럼 바티뇰로 돌아갈게요. 이네스는 자기 집에서 자야 하니까. (침묵) 도르발이 건물 아래 있다면, 두 시 전에 불이 켜져야 해요.
 Julien: (il se lève aussi) Je te dépose.
 (그도 일어서며) 데려다줄게.
-Hélène: Non. (un silence) Un taxi. Pris dans la rue, ici. Julien, tu ne t'approches pas de Batignolles.
+Hélène: Non. (un silence) Un taxi. Pris dans la rue, ici. Julien, tu ne t'approches pas des Batignolles.
 안 돼. (침묵) 택시. 여기 거리에서 잡아. 쥘리앵, 넌 바티뇰 근처에 가지 마.
 Julien: (il serre la mâchoire ; puis il hoche la tête) Je ne m'approche pas.
 (턱에 힘을 주다가 고개를 끄덕인다) 안 갈게요.
 Camille: (elle s'approche de Julien ; elle lui dit, très bas, pour lui seul) Le dessin sur ton frigo. « Le journalist ». (un silence) Regarde-le demain matin. Pour moi aussi.
 (쥘리앵에게 다가가 그에게만 아주 작게 말한다) 네 냉장고 그림. «기자». (침묵) 내일 아침에 봐. 나를 위해서도.
 Julien: (il la regarde) Promis. (un silence) Et toi, le briquet.
-(그녀를 바라보며) 약속해. (침묵) 그리고 넌 라이터.
+(그녀를 바라보며) 약속할게. (침묵) 그리고 넌 라이터.
 Camille: (elle touche sa poche) Le briquet. Et le caillou. (un petit sourire) Je ne pars jamais sans ma collection.
 (주머니를 만지며) 라이터. 그리고 조약돌. (작게 웃으며) 내 컬렉션 없이는 절대 안 나가.
 Camille: (à la porte, elle se retourne) Hélène ?
@@ -244,7 +244,7 @@ Camille: (à la porte, elle se retourne) Hélène ?
 Hélène: Oui ?
 응?
 Camille: Sur votre page, il y avait écrit : « Point faible : la peur de tout perdre une deuxième fois. » (un silence) Ils se trompent. Vous avez peur. Mais vous ne reculez pas. Ce n'est pas un point faible.
-당신 페이지에 «약점: 모든 걸 다시 잃을지 모른다는 두려움»이라고 쓰여 있었어요. (침묵) 그 사람들이 틀렸어요. 두려워하시긴 하죠. 하지만 물러서진 않잖아요. 그건 약점이 아니에요.
+국장님 페이지에 «약점: 모든 걸 다시 잃을지 모른다는 두려움»이라고 쓰여 있었어요. (침묵) 그 사람들이 틀렸어요. 두려워하시긴 하죠. 하지만 물러서진 않잖아요. 그건 약점이 아니에요.
 Hélène: (elle ne répond pas tout de suite ; puis elle sourit, fatiguée) Va dormir, Inès.
 (바로 대답하지 않는다. 그러고는 지친 미소를 짓는다) 가서 자, 이네스.
 Camille: (un petit sourire) Bonne nuit, patronne.
@@ -261,7 +261,7 @@ Gilles: (un petit rire) Ma femme dit depuis vingt ans que ce journal me tuera. (
 (작게 웃으며) 우리 아내는 20년 전부터 이 신문이 날 죽일 거라고 했어. (침묵) 내일은 거의 맞았다고 말해 줘야겠네.
 Karim: Et Sophie ? Le standard ? Elle est dans le classeur aussi.
 그럼 소피는요? 대표 전화요? 그 사람도 서류철에 있어요.
-Hélène: Je lui parlerai moi-même. Demain matin, avant tout le monde. (un silence) Personne au Phare ne doit apprendre qu'il est surveillé par une rumeur. Ils l'apprendront par nous.
+Hélène: Je lui parlerai moi-même. Demain matin, avant tout le monde. (un silence) Personne au Phare ne doit apprendre par une rumeur qu'il est surveillé. Ils l'apprendront par nous.
 내가 직접 얘기할게. 내일 아침, 다른 사람들보다 먼저. (침묵) 르 파르에선 아무도 자기가 감시당한다는 걸 소문으로 알게 되면 안 돼. 우리한테서 들어야 해.
 Aubry: (il se lève, il boutonne son manteau sur son pyjama) Et moi, je prépare une plainte contre X. Prête à être déposée le jour où vous publierez. (un silence) Le jour où Inès n'existera plus.
 (일어나서 잠옷 위 외투 단추를 채우며) 그리고 난 성명 불상자 상대 고소장을 준비할게요. 여러분이 보도하는 날 바로 낼 수 있게. (침묵) 이네스가 더 이상 존재하지 않는 날.
@@ -272,13 +272,13 @@ Camille: (elle le prend, elle le regarde) Dorval passe un détecteur dans la sal
 Karim: Il n'émet rien tant que tu n'appuies pas. Il dort. Comme un caillou. (un silence) Le détecteur ne trouve pas les cailloux.
 누르기 전엔 아무 신호도 안 내. 잠자고 있어. 조약돌처럼. (침묵) 탐지기는 조약돌은 못 찾아.
 Camille: (elle le met dans sa poche, à côté du briquet) Un briquet et un caillou. (un petit sourire) Je deviens une collectionneuse.
-(라이터 옆에 주머니에 넣으며) 라이터 하나랑 조약돌 하나. (작게 웃으며) 수집가가 돼 가네.
-Julien: (quand la porte s'est refermée ; il s'assoit, la tête dans les mains) Trois jours.
+(주머니 속 라이터 옆에 넣으며) 라이터 하나랑 조약돌 하나. (작게 웃으며) 수집가가 돼 가네.
+Julien: (une fois la porte refermée ; il s'assoit, la tête dans les mains) Trois jours.
 (문이 닫히자 앉아서 두 손에 머리를 묻는다) 사흘.
 Léa: (elle s'assoit à côté de lui) Trois jours. Et après, elle redevient Camille. Pour toujours.
 (그 옆에 앉으며) 사흘. 그다음엔 다시 카미유가 돼요. 영원히.
 Julien: (un silence) Tu crois qu'on redevient quelqu'un, après ? Complètement ?
-(침묵) 그 뒤에 사람이 다시 돌아온다고 생각해? 완전히?
+(침묵) 그 뒤에 원래 자신으로 다시 돌아올 수 있다고 생각해? 완전히?
 Léa: (elle réfléchit) Je ne sais pas. (un silence) Mais elle a un briquet. Et toi, tu as un dessin sur ton frigo.
 (생각하며) 모르겠어요. (침묵) 하지만 카미유한텐 라이터가 있잖아요. 그리고 쥘리앵한텐 냉장고에 그림이 있고요.
 Karim: (il ouvre la boîte en métal, il reprend les téléphones ; il regarde le sien) Ma mère m'a envoyé un message à vingt heures. « Bravo pour ton journal, j'ai vu à la télé. Tu répares toujours des ordinateurs ? » (un silence) Demain, je l'appelle. Je vais lui dire ce que je fais vraiment.
@@ -293,7 +293,7 @@ Camille: (au téléphone, très bas) Je suis chez Inès. La lumière est allumé
 (전화로, 아주 작게) 이네스 집이야. 불 켰어. (침묵) 아래에 회색 차가 있어. 시동은 꺼져 있고. 안에 누가 있어.
 Léa: (elle se lève d'un coup) Tu veux qu'on vienne ?
 (벌떡 일어서며) 갈까요?
-Camille: Non. S'ils me surveillent, c'est qu'ils doutent. S'ils doutaient vraiment, ils ne seraient pas en bas. Ils seraient à ma porte. (un silence) Je vais me coucher. Comme une assistante fatiguée.
+Camille: Non. S'ils me surveillent, c'est qu'ils doutent. S'ils étaient sûrs, ils ne seraient pas en bas. Ils seraient à ma porte. (un silence) Je vais me coucher. Comme une assistante fatiguée.
 아니. 감시한다는 건 의심한다는 거야. 정말 확신했으면 아래가 아니라 내 문 앞에 있겠지. (침묵) 잘게. 지친 비서처럼.
 Léa: Camille… neige ou pluie ?
 카미유… 눈이에요, 비예요?
@@ -327,15 +327,15 @@ la mâchoire | 라 마슈아르 | 턱 (B2)
 ## 문법·표현 정리
 **Ils savent tout de nous (B1):** savoir tout de quelqu'un = ~에 대해 모든 걸 알다. Ils ne savent rien de moi.
 **Il en ressort que… (C1):** "그로부터 ~라는 것이 드러난다". 분석의 결론을 제시하는 격식 표현. Il en ressort qu'un État étranger paie…
-**C'est nous qu'ils regardent (B1):** 강조 구문 c'est + 강세형 대명사 + que. C'est toi qui vas la prévenir.
+**C'est nous qu'ils regardent (B1):** 강조 구문 c'est + 강세형 대명사 + que(목적어 강조) / qui(주어 강조). C'est toi qui vas la prévenir.
 **Ce qui me fait peur, c'est… (B1):** ce qui + 동사 …, c'est + 명사 = 강조. Ce qui me fait peur, ce n'est pas Dorval.
 **명사화 (C1):** 동사 → 명사로 문장을 압축. démissionner → une démission / disparaître → une disparition / soupçonner → des soupçons.
 **Soit… soit… (B2):** "~이거나 ~이거나". Soit c'était un piège, soit il était trop énervé.
 **tant que (B2):** ~하는 한. Tant que personne ne sait…, Antoine est notre deuxième porte.
 **avant que + 접속법 (B1):** avant qu'on ait pu la prévenir.
 **il faut que + 접속법 (B1):** Il faut que la lumière s'allume avant deux heures.
-**미래완료 (B2):** Alors j'aurai la tête d'une assistante très fatiguée.(그땐 지친 비서 얼굴을 하고 있겠지)
+**단순미래 + avoir la tête de (B2):** Alors j'aurai la tête d'une assistante très fatiguée.(그땐 지친 비서 얼굴을 하고 있겠지) j'aurai = avoir의 단순미래, avoir la tête de = ~ 같은 얼굴을 하다.
 **ne… que (B1):** Je n'ai lu que le troisième.
 **se tromper (B1):** 틀리다. Ils se trompent.
-**faire + 대명사 + inf. (B1):** On le lui a demandé.(그녀에게 그걸 시켰다) 이중 대명사 le + lui.
+**이중 대명사 le + lui (B1):** On le lui a demandé.(그녀에게 그걸 시켰다) demander qqch à qqn → 직접목적 le가 간접목적 lui 앞에 온다.
 **ça fait + 기간 + que (A2):** Ça fait trois mois que je ne l'ai pas appelée.
