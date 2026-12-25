@@ -74,7 +74,7 @@ Responsable: Parfait. À ce soir, vingt-deux heures. Tenue blanche, charlotte, c
 Karim: (dehors, au téléphone) Julien. Je suis embauché. Je commence ce soir. Et écoute ça : « Pas de contrat, pas de questions. » Payé en liquide.
 (밖에서, 전화로) 쥘리앵. 채용됐어. 오늘 밤부터 시작이야. 그리고 이거 들어 봐. «계약서 없고, 질문 없고.» 현금으로 준대.
 Julien: (au téléphone) Le travail dissimulé. Le travail au noir. C'est un délit. Tu as enregistré ?
-(전화로) 위장 고용이네. 불법 노동. 그건 범죄야. 녹음했어?
+(전화로) 미신고 고용이네. 불법 노동. 그건 범죄야. 녹음했어?
 Karim: Tout est sur l'enregistreur, dans ma poche. Sa voix est très claire.
 주머니 속 녹음기에 다 있어. 목소리가 아주 선명해.
 Julien: Bien joué. Va dormir cet après-midi. La nuit va être longue.
@@ -115,8 +115,8 @@ Moussa: (à voix basse) Lui, c'est Bruno. Il crie, mais il n'est pas méchant. L
 (작은 목소리로) 저 사람은 브뤼노. 소리는 지르지만 못된 사람은 아니야. 못된 사람들은 여기 한 번도 안 오는 사람들이지.
 Karim: (devant une casserole géante) Oh là là. Elle est plus grande que moi.
 (거대한 냄비 앞에서) 세상에. 나보다 크다.
-Moussa: Tu prends le jet d'eau. D'abord l'eau chaude, après le produit, après encore l'eau. Fais attention, le produit brûle les mains. Mets bien tes gants.
-물 분사기를 잡아. 먼저 뜨거운 물, 그다음 세제, 그다음 다시 물. 조심해, 세제가 손을 태워. 장갑 잘 껴.
+Moussa: Tu prends le jet d'eau. D'abord l'eau chaude, puis le produit, puis de nouveau l'eau. Fais attention, le produit brûle les mains. Mets bien tes gants.
+물 분사기를 잡아. 먼저 뜨거운 물, 그다음 세제, 그다음 다시 물. 조심해, 세제가 독해서 손이 상해. 장갑 잘 껴.
 Karim: Merci, Moussa. Tu travailles ici depuis quand ?
 고마워, 무사. 여기서 일한 지 얼마나 됐어?
 Moussa: Deux ans. Avant, j'étais dans le bâtiment. Mais c'était trop dangereux, sans papiers.
@@ -145,12 +145,12 @@ Bruno: (une heure plus tard) Le nouveau ! Laisse tes casseroles. Il me manque qu
 (한 시간 뒤) 신입! 냄비는 놔둬. 블랑케트 쪽에 사람이 비어. 국자 들 줄 알아?
 Karim: Je crois, oui.
 네, 아마도요.
-Bruno: Bien. Tu verses la crème quand je te dis. Pas avant. (il montre une feuille plastifiée) Voilà la recette. La recette standard Maréchal.
+Bruno: Bien. Tu verses la crème quand je te le dis. Pas avant. (il montre une feuille plastifiée) Voilà la recette. La recette standard Maréchal.
 좋아. 내가 말하면 크림을 부어. 그 전엔 안 돼. (코팅된 종이를 보여 주며) 이게 레시피야. 마레샬 표준 레시피.
 Karim: (il lit) « Veau surgelé : quatre-vingts kilos. Fond de veau en poudre : deux kilos. Crème UHT : vingt litres. Champignons en conserve… » En poudre ? En conserve ?
 (읽는다) «냉동 송아지 고기: 80킬로. 송아지 육수 분말: 2킬로. 멸균 크림: 20리터. 통조림 버섯…» 분말? 통조림?
 Bruno: Tu t'attendais à quoi ? À des champignons cueillis à la main par des grands-mères ? On fait quarante mille repas par semaine, mon gars.
-뭘 기대했어? 할머니들이 손으로 딴 버섯? 우린 일주일에 4만 끼를 만든다고, 친구.
+뭘 기대했어? 할머니들이 손으로 딴 버섯? 우린 일주일에 4만 끼를 만든다고, 이 친구야.
 Karim: Mais sur la carte, c'est écrit « la recette de la mère de monsieur Maréchal ».
 그런데 메뉴판엔 «마레샬 씨 어머니의 레시피»라고 적혀 있잖아요.
 Bruno: (il rit) Sa mère ? Sa mère, elle est morte il y a vingt ans. Et je peux te dire qu'elle n'utilisait pas de fond de veau en poudre. Allez, la crème. Maintenant !
@@ -191,13 +191,13 @@ Karim: Trois jours après la fabrication. C'est la date à laquelle on la sert. 
 제조하고 사흘 뒤라는 거야. 그날 내놓는다는 날짜지. 레아가 어제 먹은 블랑케트는 월요일에 여기서 만든 거야.
 Julien: Elle va être ravie de l'apprendre. Et les employés ?
 레아가 알면 아주 좋아하겠네. 직원들은?
-Karim: Une quinzaine, cette nuit. Beaucoup sans papiers, je pense. Payés en liquide. Sept euros de l'heure. Il y a un garçon, Moussa. On l'a vu à Saint-Lazare, Léa et toi. Il fait le jour au restaurant et la nuit ici.
+Karim: Une quinzaine, cette nuit. Beaucoup sans papiers, je pense. Payés en liquide. Sept euros de l'heure. Il y a un garçon, Moussa. Vous l'avez vu à Saint-Lazare, Léa et toi. Il fait le jour au restaurant et la nuit ici.
 오늘 밤엔 열다섯 명쯤. 서류 없는 사람이 많은 것 같아. 현금으로 받고. 시간당 7유로. 무사라는 청년이 있어. 너랑 레아가 생라자르에서 봤던 애야. 낮엔 식당, 밤엔 여기서 일해.
 Julien: Le plongeur timide. Il va bien ?
 그 수줍던 설거지 직원. 괜찮아?
 Karim: Il est épuisé. Il dort dans le RER. Julien… il me fait penser à mon frère. Même âge, presque.
 지쳐 있어. RER에서 자. 쥘리앵… 그 애 보니까 내 동생 생각이 나. 나이도 거의 같아.
-Julien: (doucement) Protège-le. Pas de visage, pas de nom. Et ne lui promets rien que tu ne peux pas tenir.
+Julien: (doucement) Protège-le. Pas de visage, pas de nom. Et ne lui promets rien que tu ne puisses pas tenir.
 (부드럽게) 그 애를 지켜 줘. 얼굴도, 이름도 안 돼. 그리고 지키지 못할 약속은 하지 마.
 Karim: Je sais. (il entend un bruit) Attends, quelqu'un arrive. Je te rappelle.
 알아. (소리를 듣고) 잠깐, 누가 와. 다시 전화할게.
@@ -206,7 +206,7 @@ Bruno: (il sort fumer) Ah, le nouveau. Tu téléphones à ta copine ?
 Karim: À ma mère. Elle s'inquiète quand je travaille la nuit.
 엄마요. 제가 밤에 일하면 걱정하시거든요.
 Bruno: (il allume une cigarette) Elle a raison de s'inquiéter. Ce n'est pas un travail pour vivre longtemps, ici.
-(담배에 불을 붙이며) 걱정하실 만하지. 여긴 오래 살려고 하는 일이 아니야.
+(담배에 불을 붙이며) 걱정하실 만하지. 여긴 오래 살고 싶은 사람이 할 일이 아니야.
 Karim: Vous travaillez ici depuis longtemps ?
 여기서 오래 일하셨어요?
 Bruno: Dix ans. Avant, j'étais un vrai cuisinier. Dans un vrai restaurant. Avec des vraies casseroles et des vrais clients. Maintenant, je fais de la soupe pour quarante restaurants que je n'ai jamais vus.
@@ -234,7 +234,7 @@ Moussa: (il court vers la chambre froide avec trois autres) J'y vais…
 Karim: (il regarde par la fenêtre, le cœur battant) Une camionnette… Je ne vois pas bien.
 (심장이 뛰는 채로 창밖을 보며) 승합차인데… 잘 안 보여.
 Ouvrier: (après une minute) C'est bon ! Fausse alerte ! C'est le livreur de pain. Il s'est trompé d'entrée.
-(1분 뒤) 괜찮아! 오보야! 빵 배달 기사야. 입구를 잘못 찾아왔대.
+(1분 뒤) 괜찮아! 헛소동이야! 빵 배달 기사야. 입구를 잘못 찾아왔대.
 Bruno: (il ouvre la chambre froide) Sortez. C'était le pain. Allez, au travail.
 (냉동실 문을 열며) 나와. 빵 배달이었어. 자, 일해.
 Moussa: (il sort, il tremble de froid) Ça arrive… une fois par mois. Au moins.
@@ -271,7 +271,7 @@ Karim: (il hésite) Je ne peux pas te le dire ici. Mais je ne suis pas là pour 
 (망설이다가) 여기선 말할 수 없어. 하지만 너를 해치려고 온 건 아니야. 너도, 다른 사람들도. 오히려 반대야.
 Moussa: (il réfléchit, puis il sort un petit papier de sa poche) Si tu veux vraiment aider… Appelle cette femme. Elle s'appelle Nathalie. Elle était directrice d'un restaurant Maréchal. Ils l'ont licenciée parce qu'elle a posé des questions sur la caisse.
 (생각하다가 주머니에서 작은 종이를 꺼내며) 정말 돕고 싶다면… 이 여자한테 전화해. 이름은 나탈리야. 마레샬 식당 지점장이었어. 계산대에 대해 질문했다가 해고당했어.
-Karim: Sur la caisse ? Qu'est-ce qu'il y a avec la caisse ?
+Karim: Sur la caisse ? Qu'est-ce qu'elle a, la caisse ?
 계산대? 계산대가 어떤데?
 Moussa: Je ne sais pas exactement. Elle disait : « L'argent liquide disparaît chaque nuit. » Elle sait tout. Mais elle a peur, elle aussi.
 정확히는 몰라. 그 여자가 그랬어. «현금이 매일 밤 사라진다.» 그 여자는 다 알아. 그런데 그 여자도 무서워해.
@@ -310,7 +310,7 @@ la plonge | 라 쁠롱쥬 | (식당) 설거지 일 (B1)
 la période d'essai | 라 뻬리오드 데쎄 | 수습 기간 (B1)
 en liquide | 앙 리끼드 | 현금으로 (B1)
 le travail au noir | 르 트라바이 오 누아르 | 불법 노동, 미신고 노동 (B2)
-le travail dissimulé | 르 트라바이 디시뮐레 | 위장 고용, 미신고 고용 (C1)
+le travail dissimulé | 르 트라바이 디시뮐레 | 미신고 고용, 은폐 노동 (C1)
 la tenue | 라 뜨뉘 | 복장, 작업복 (B1)
 la charlotte | 라 샤를로뜨 | (주방) 위생모 (B2)
 le vestiaire | 르 베스띠에르 | 탈의실 (B1)
@@ -329,10 +329,10 @@ dénoncer → dénoncé | 데농쎄 → 데농쎄 | 고발하다, 고자질하�
 **Pas de contrat, pas de questions (A2~B1):** 동사 없이 명사만 나열한 구어체. pas de + 무관사 명사 = "~ 없음". Pas de problème.(문제없어) · Pas de photos.(사진 금지)
 **Je n'ai pas le choix (A2):** "선택의 여지가 없다". 비슷한 말: Je suis obligé(e).(어쩔 수 없다) · On n'a pas le choix.
 **Ça te pose un problème ? / Ça vous va ? (B1):** "그게 문제 돼? / 괜찮으세요?" poser un problème à quelqu'un(~에게 문제가 되다). aller à quelqu'un(~에게 맞다, 좋다): Ça me va.(좋아요)
-**depuis / il y a / pendant (A2):** Je suis en France depuis quatre ans.(4년째 프랑스에 있다) · Le plongeur est parti hier.(어제 떠났다) · pendant la pause(쉬는 시간 동안)
+**depuis / il y a / pendant (A2):** Je suis en France depuis quatre ans.(4년째 프랑스에 있다) · Sa mère est morte il y a vingt ans.(20년 전에 돌아가셨다) · pendant la pause(쉬는 시간 동안)
 **수동태 (B1):** Elle a été refusée.(그것은 거절당했다) · La blanquette a été cuisinée ici.(블랑케트는 여기서 요리되었다) être + 과거분사, 과거분사는 주어의 성·수에 맞춥니다.
 **la date à laquelle (B2):** 전치사 + lequel. C'est la date à laquelle on la sert.(그걸 내놓는 날짜다) à + laquelle(여성 단수). 남성은 auquel, 복수는 auxquels/auxquelles.
-**ne… rien que (B2):** Ne lui promets rien que tu ne peux pas tenir.(지키지 못할 약속은 아무것도 하지 마) tenir une promesse = 약속을 지키다.
+**ne… rien que (B2):** Ne lui promets rien que tu ne puisses pas tenir.(지키지 못할 약속은 아무것도 하지 마) rien처럼 부정의 선행사를 꾸미는 관계절에서는 접속법을 씁니다. tenir une promesse = 약속을 지키다.
 **avoir raison de + 동사원형 (B1):** "~하는 게 옳다". Elle a raison de s'inquiéter.(걱정하실 만하다)
 **faire penser à (B1):** "~을 떠올리게 하다". Il me fait penser à mon frère.(그 애를 보니 내 동생 생각이 난다)
 **se reprendre (B2):** "말을 바로잡다, 정신을 차리다". Il se reprend.(그는 말을 고친다) 말실수를 했을 때 쓰는 표현입니다.

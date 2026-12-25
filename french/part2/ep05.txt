@@ -39,8 +39,8 @@ Julien: C'est ici. Le bistrot des fonctionnaires de l'Hôtel de Ville depuis cin
 여기야. 50년째 시청 공무원들이 드나드는 비스트로. 고티에 씨가 수요일마다 여기서 점심을 드셔.
 Léa: Comment tu le connais ?
 그분을 어떻게 알아?
-Julien: Il était mon informateur, il y a dix ans. Pour une enquête sur les espaces verts. Il était au service de l'urbanisme pendant trente-cinq ans. Il connaît chaque bureau, chaque dossier, chaque secret.
-10년 전에 내 정보원이었어. 녹지 공간에 관한 취재 때. 35년 동안 도시계획과에 있었지. 사무실 하나하나, 서류 하나하나, 비밀 하나하나 다 알아.
+Julien: C'était mon informateur, il y a dix ans. Pour une enquête sur les espaces verts. Il a travaillé au service de l'urbanisme pendant trente-cinq ans. Il connaît chaque bureau, chaque dossier, chaque secret.
+10년 전에 내 정보원이었어. 녹지 공간에 관한 취재 때. 35년 동안 도시계획과에서 일했지. 사무실 하나하나, 서류 하나하나, 비밀 하나하나 다 알아.
 Léa: Et il est à la retraite maintenant ?
 지금은 은퇴하셨고?
 Julien: Depuis trois ans. Et depuis trois ans, il s'ennuie. Un homme qui s'ennuie et qui sait des choses, c'est un trésor pour un journaliste.
@@ -50,7 +50,7 @@ Gauthier: (à une table près de la fenêtre, il lève la main) Marchetti ! Par 
 Julien: Monsieur Gauthier ! Vous n'avez pas changé.
 고티에 씨! 하나도 안 변하셨네요.
 Gauthier: Menteur. J'ai pris dix ans et dix kilos. (il regarde Léa) Et cette jeune personne ?
-거짓말쟁이. 열 살이랑 10킬로가 늘었는데. (레아를 보며) 그리고 이 젊은이는?
+거짓말쟁이. 열 살 더 먹고 10킬로나 쪘는데. (레아를 보며) 그리고 이 젊은이는?
 Julien: Léa Morel. Elle travaille avec moi.
 레아 모렐이에요. 저랑 같이 일해요.
 Gauthier: Enchanté, mademoiselle. Asseyez-vous. Ici, on mange bien et on parle tranquillement. Les murs sont épais.
@@ -76,7 +76,7 @@ Gauthier: (quand la serveuse est partie) Une carafe d'eau… Les journalistes ne
 Julien: Les temps changent, monsieur Gauthier.
 시대가 변했죠, 고티에 씨.
 Gauthier: Pas tant que ça. (il sourit) Bon. Tu ne m'as pas invité pour parler de vin. Qu'est-ce que tu veux savoir ?
-그렇게 많이는 아니야. (웃으며) 자. 와인 얘기 하려고 날 부른 건 아닐 테고. 뭘 알고 싶나?
+그렇게까지 변하진 않았어. (웃으며) 자. 와인 얘기 하려고 날 부른 건 아닐 테고. 뭘 알고 싶나?
 Julien: Avant tout : c'est off ?
 그 전에, 이건 오프더레코드죠?
 Gauthier: C'est off. Comme toujours avec moi. Je suis à la retraite, mais j'ai encore des amis à l'Hôtel de Ville. Je ne veux pas qu'ils aient des problèmes.
@@ -108,7 +108,7 @@ Gauthier: Sur le maire, en costume. Devant toutes les caméras. Le lendemain, la
 Julien: (il rit) Et l'entreprise qui avait construit le toit ?
 (웃으며) 그럼 지붕을 지은 회사는요?
 Gauthier: Elle a payé les réparations. Et elle n'a plus jamais travaillé pour la Ville. À l'époque, quand une entreprise faisait mal son travail, elle était punie. Aujourd'hui… (il hausse les épaules) Aujourd'hui, les chantiers n'avancent pas, et les mêmes entreprises gagnent toujours.
-수리비를 냈지. 그리고 다시는 시 일을 하지 못했어. 그 시절엔 일을 제대로 못 한 회사는 벌을 받았거든. 요즘은… (어깨를 으쓱하며) 요즘은 공사가 진척이 없어도 늘 같은 회사들이 따지.
+수리비를 냈지. 그리고 다시는 시 일을 하지 못했어. 그 시절엔 일을 제대로 못 한 회사는 벌을 받았거든. 요즘은… (어깨를 으쓱하며) 요즘은 공사가 진척이 없어도 늘 같은 회사들이 일을 따내지.
 Léa: Comme Canal-Nord.
 카날노르처럼요.
 Gauthier: Comme Canal-Nord. Un an de retard, et personne ne dit rien.
@@ -157,7 +157,7 @@ Julien: Huit cent mille euros. Pour décorer un pavillon que la Ville loue à Ma
 80만 유로. 시가 시세의 3분의 1에 마레샬한테 빌려준 파비용을 꾸미는 데.
 Gauthier: Tu vois le cercle, Marchetti ? La Ville donne le pavillon à Maréchal. Maréchal paie la sœur de Pujol. Et le pavillon sert de salle à manger au cartel.
 고리가 보이나, 마르케티? 시가 마레샬한테 파비용을 주고. 마레샬은 퓌졸 여동생한테 돈을 주고. 그리고 그 파비용은 카르텔의 식당이 되지.
-Léa: (elle écrit) Un cercle… C'est comme une machine. Chaque pièce aide l'autre.
+Léa: (elle écrit) Un cercle… C'est comme une machine. Chaque pièce aide les autres.
 (적으며) 고리라… 기계 같아. 부품 하나하나가 서로를 돕는.
 Gauthier: C'est exactement ça, ma petite. Une machine. Et une machine, ça s'arrête quand on enlève une pièce.
 바로 그거야, 아가씨. 기계지. 그리고 기계는 부품 하나만 빼도 멈추지.
@@ -165,16 +165,16 @@ Julien: Monsieur Gauthier, une question précise. Le nom de Christophe Vidal, ç
 고티에 씨, 구체적인 질문 하나 드릴게요. 크리스토프 비달이라는 이름, 들어 보셨어요?
 Gauthier: (il pose sa fourchette) Vidal ? Pourquoi tu me parles de Vidal ?
 (포크를 내려놓으며) 비달? 왜 나한테 비달 얘기를 하나?
-Julien: C'est le gérant d'une entreprise qui s'appelle BTP Horizon. Sous-traitant de Valmont sur Canal-Nord.
+Julien: C'est le gérant d'une entreprise qui s'appelle BTP Horizon. Sous-traitante de Valmont sur Canal-Nord.
 BTP 오리종이라는 회사의 대표예요. 카날노르에서 발몽의 하청 업체고요.
 Gauthier: (il rit doucement, sans joie) Alors vous avez trouvé. Vous avez trouvé plus vite que je ne le pensais.
 (즐거움 없이 조용히 웃으며) 그럼 찾았군. 생각보다 빨리 찾았네.
 Léa: Trouvé quoi ?
 뭘 찾았다는 거예요?
 Gauthier: Christophe Vidal est le beau-frère de Gérard Pujol.
-크리스토프 비달은 제라르 퓌졸의 처남이야.
+크리스토프 비달은 제라르 퓌졸의 매제야.
 Léa: Le beau-frère ?
-처남이요?
+매제요?
 Gauthier: Il a épousé la sœur de Pujol, Martine, en 1998. J'étais au mariage. Toute la mairie était au mariage. C'était à Saint-Germain-des-Prés. Très chic.
 1998년에 퓌졸의 여동생 마르틴과 결혼했지. 나도 그 결혼식에 갔었어. 시청 사람들이 다 갔지. 생제르맹데프레에서 했어. 아주 고급스러웠지.
 Julien: Vous êtes sûr ?
@@ -200,7 +200,7 @@ Gauthier: Ça veut dire que Pujol peut donner à Roux le droit de signer à sa p
 Julien: Malin.
 영리하네요.
 Gauthier: Très malin. Et le fonctionnaire qui vérifie, il voit bien que BTP Horizon n'a aucun salarié. Mais quand le cabinet de l'adjoint dit « C'est urgent, signez », il signe.
-아주 영리하지. 그리고 확인하는 공무원은 BTP 오리종에 직원이 하나도 없다는 걸 뻔히 봐. 그래도 부시장 비서실에서 «급하니까 서명해»라고 하면 서명하지.
+아주 영리하지. 그리고 확인하는 공무원은 BTP 오리종에 직원이 하나도 없다는 걸 뻔히 봐. 그래도 부시장 비서실에서 «급하니까 서명하세요»라고 하면 서명하지.
 Léa: Et s'il refuse ?
 거부하면요?
 Gauthier: Il est muté. Dans un service où il n'y a rien à signer. Je l'ai vu arriver deux fois. Deux collègues. Deux bons fonctionnaires.
@@ -218,7 +218,7 @@ Léa: J'aime déjà Françoise.
 Gauthier: (il rit) Tout le monde aime Françoise. Sauf ses chefs.
 (웃으며) 다들 프랑수아즈를 좋아하지. 상사들만 빼고.
 Léa: (elle écrit vite) « Christophe Vidal, gérant de BTP Horizon, beau-frère de Pujol. Marié à Martine Pujol en 1998. »
-(빠르게 적으며) «BTP 오리종 대표 크리스토프 비달, 퓌졸의 처남. 1998년 마르틴 퓌졸과 결혼.»
+(빠르게 적으며) «BTP 오리종 대표 크리스토프 비달, 퓌졸의 매제. 1998년 마르틴 퓌졸과 결혼.»
 Julien: Colonne de gauche ou de droite, Léa ?
 왼쪽 칸이야, 오른쪽 칸이야, 레아?
 Léa: Euh… De droite. Pour l'instant. Il faut vérifier. L'acte de mariage, par exemple.
@@ -233,7 +233,7 @@ Léa: Ça sent très bon ! Il y a des poivrons ?
 냄새 너무 좋아요! 피망이 들어갔어요?
 Serveuse: Des poivrons, des tomates, des oignons, et du piment d'Espelette. C'est la recette de ma grand-mère. Elle était basque.
 피망, 토마토, 양파, 그리고 에스플레트 고춧가루요. 우리 할머니 레시피예요. 바스크 분이셨거든요.
-Léa: Une recette de grand-mère… Vraiment faite maison ?
+Léa: Une recette de grand-mère… Vraiment fait maison ?
 할머니 레시피라… 진짜 수제예요?
 Serveuse: (elle rit) Vous avez lu l'article sur Maréchal, vous aussi ? Oui, vraiment fait maison. Dans la petite cuisine, là-bas. Venez voir si vous voulez.
 (웃으며) 손님도 마레샬 기사 읽으셨구나? 네, 진짜 수제예요. 저기 작은 주방에서요. 원하시면 와서 보세요.
@@ -241,7 +241,7 @@ Gauthier: Ici, tout le monde a lu votre article. Même à la mairie. Surtout à 
 여기선 다들 너희 기사를 읽었어. 시청에서도. 특히 시청에서.
 Julien: Comment les gens ont réagi, à la mairie ?
 시청 사람들 반응은 어땠어요?
-Gauthier: Il y a eu une réunion d'urgence au cabinet de Pujol, lundi. Mon ami au service courrier m'a raconté. Stéphane Roux est sorti de la réunion tout blanc. Et le soir, il a commandé une broyeuse à papier. Une grosse.
+Gauthier: Il y a eu une réunion d'urgence au cabinet de Pujol, lundi. Mon ami au service courrier me l'a raconté. Stéphane Roux est sorti de la réunion tout blanc. Et le soir, il a commandé une broyeuse à papier. Une grosse.
 월요일에 퓌졸 비서실에서 긴급회의가 있었어. 우편과에 있는 내 친구가 얘기해 줬지. 스테판 루가 회의실에서 하얗게 질려서 나왔대. 그리고 저녁에 문서 파쇄기를 주문했다더군. 큰 걸로.
 Léa: Une broyeuse ? Pour détruire des documents ?
 파쇄기요? 서류를 없애려고요?
@@ -282,7 +282,7 @@ Gauthier: (il rit) Alors je prends aussi un petit cognac. Pour fêter ça.
 Léa: (elle mange sa tarte) Monsieur Gauthier, pourquoi vous nous aidez ?
 (타르트를 먹으며) 고티에 씨, 왜 저희를 도와주세요?
 Gauthier: (il réfléchit) Parce que j'ai passé trente-cinq ans à dessiner des écoles et des parcs pour les Parisiens. Avec mon crayon. Avec amour, même. Et quand je vois ce qu'ils font de mon métier aujourd'hui… (il secoue la tête) Ça me fait mal.
-(생각하다가) 35년 동안 파리 사람들을 위해 학교랑 공원을 그렸거든. 연필로. 애정을 담아서. 그런데 오늘날 그들이 내 직업을 어떻게 만들었는지 보면… (고개를 저으며) 마음이 아파.
+(생각하다가) 35년 동안 파리 사람들을 위해 학교랑 공원을 그렸거든. 연필로. 애정을 담아서. 그런데 요즘 그 사람들이 내 일을 어떤 꼴로 만들고 있는지 보면… (고개를 저으며) 마음이 아파.
 Léa: Je comprends.
 이해해요.
 Gauthier: Et puis, je vais vous dire la vérité : je m'ennuie. La retraite, c'est long. (il sourit) Aider deux journalistes à attraper des voleurs, c'est mieux que les mots croisés.
@@ -319,7 +319,7 @@ le témoin de mariage | 르 떼무앵 드 마리아쥬 | 결혼 증인, 들러�
 épouser → épousé | 에뿌제 → 에뿌제 | ~와 결혼하다 (B1)
 la broyeuse (à papier) | 라 브루아예즈 | 문서 파쇄기 (B2)
 l'arrangement (m.) | 라랑쥬망 | 뒷거래, 합의 (B2)
-l'acte de mariage | 락뜨 드 마리아쥬 | 혼인 증명서 (B2)
+l'acte de mariage (m.) | 락뜨 드 마리아쥬 | 혼인 증명서 (B2)
 la tarte Tatin | 라 따르뜨 따땡 | 타르트 타탱(사과 타르트) (A2)
 les mots croisés | 레 모 크루아제 | 십자말풀이 (A2)
 

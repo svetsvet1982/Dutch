@@ -4,7 +4,7 @@
 
 ## 대화
 Hélène: (le dimanche, à vingt heures, à la rédaction) Bon. Tout le monde est là. On fait le dernier point. Les réponses ?
-(일요일 밤 여덟 시, 편집국에서) 좋아. 다 모였네. 마지막 점검 하자. 답변은?
+(일요일 밤 여덟 시, 편집국에서) 좋아. 다 모였네. 마지막 점검하자. 답변은?
 Julien: Le comte a répondu hier soir, par l'intermédiaire de Maître Fabre. Trois lignes.
 백작은 어젯밤에 파브르 변호사를 통해 답했어. 세 줄.
 Hélène: Lis.
@@ -30,7 +30,7 @@ Hélène: Bernard, dernière lecture ?
 Aubry: (il pose son stylo) J'ai relu chaque phrase. Chaque conditionnel est à sa place. Chaque visage est flouté. Chaque source est protégée. Ce texte est juste. Et il est défendable.
 (펜을 내려놓으며) 문장 하나하나 다시 읽었습니다. 조건법은 전부 제자리에 있습니다. 얼굴은 전부 흐리게 처리됐고, 취재원은 전부 보호됐습니다. 이 글은 정확합니다. 그리고 방어할 수 있습니다.
 Hélène: (elle respire) Merci, Bernard. Karim, le site ?
-(숨을 쉬며) 고마워요, 베르나르. 카림, 사이트는?
+(한숨 돌리며) 고마워요, 베르나르. 카림, 사이트는?
 Karim: Notre hébergeur a doublé les serveurs pour la nuit. Les vidéos sont prêtes. Les deux articles sont programmés pour vingt-deux heures pile.
 호스팅 업체가 오늘 밤 서버를 두 배로 늘렸어. 영상은 준비됐고. 두 기사 모두 열 시 정각에 올라가게 예약해 뒀어.
 Léa: Les deux titres, je peux les lire ?
@@ -52,7 +52,7 @@ Léa: (elle prend une part) Je peux vous poser une question ? Votre premier gran
 Camille: Moi ? Une maison de retraite à Lille. Les résidents mangeaient la même soupe froide tous les soirs. Je me suis fait embaucher comme aide-soignante. J'avais vingt-cinq ans.
 나? 릴의 요양원. 입소자들이 매일 저녁 똑같은 차가운 수프를 먹었어. 요양 보호사로 취직해서 들어갔지. 스물다섯 살 때였어.
 Léa: Déjà infiltrée !
-그때부터 위장잠입이네!
+그때부터 위장 잠입이네!
 Camille: Déjà. Et déjà terrifiée.
 그때부터. 그리고 그때부터 겁에 질려 있었지.
 Karim: Moi, c'était une carte des écoles de Marseille. J'ai montré, avec des chiffres, que les écoles des quartiers nord recevaient deux fois moins d'argent par élève que celles du centre.
@@ -92,7 +92,7 @@ Camille: (elle serre Léa dans ses bras) Bienvenue dans le vrai journalisme, Lé
 Hélène: (doucement) Bravo. Bravo à tous.
 (조용히) 잘했어. 다들 잘했어.
 Julien: (il regarde l'écran, sans rien dire, pendant un long moment)
-(아무 말 없이 한참 동안 화면을 바라본다) …됐다.
+(아무 말 없이 한참 동안 화면을 바라본다)
 Karim: (après cinq minutes) Oh là là. Regardez les chiffres. Deux mille lecteurs en même temps. Cinq mille. Dix mille !
 (5분 뒤) 와. 숫자 좀 봐. 동시 접속자 2천 명. 5천. 만 명!
 Léa: Dix mille personnes lisent notre article en ce moment ?
@@ -136,7 +136,7 @@ Léa: (elle lit un autre message) « J'ai pleuré en lisant la phrase : "La dire
 Hélène: (elle détourne la tête) Bon. Il est tard. Tout le monde… (sa voix tremble un peu) Tout le monde rentre dormir. Demain va être une très longue journée.
 (고개를 돌리며) 자. 늦었어. 다들… (목소리가 조금 떨린다) 다들 가서 자. 내일은 아주 긴 하루가 될 거야.
 Julien: Tu pleures, Hélène ?
-울어, 엘렌?
+엘렌, 우는 거야?
 Hélène: J'ai une poussière dans l'œil. Rentre chez toi, Marchetti.
 눈에 먼지가 들어갔어. 집에 가, 마르케티.
 Julien: (plus tard, seul dans la rue, au téléphone) Allô, maman ? C'est moi. Je ne te réveille pas ?
@@ -150,7 +150,7 @@ Mère: Je sais. Ta tante Marie-Josée m'a appelée. Elle l'a vu sur internet. To
 Julien: Déjà ? À Bastia ?
 벌써? 바스티아에서?
 Mère: Tu crois que les Corses ne lisent pas ? (un silence) Ton père… il aurait été fier, tu sais.
-코르시카 사람들은 글도 안 읽는 줄 아니? (침묵) 네 아버지는… 자랑스러워했을 거야, 알지.
+코르시카 사람들은 글도 안 읽는 줄 아니? (침묵) 네 아버지는… 자랑스러워했을 거야, 너도 알지?
 Julien: (la voix serrée) Tu crois ?
 (목이 메어) 그렇게 생각해?
 Mère: Je le sais. Il disait toujours : « Un journaliste, c'est quelqu'un qui pose les questions que les autres ont peur de poser. » Tu as posé les questions.
@@ -195,12 +195,12 @@ Julien: Bonjour. Pendant cinq semaines, nous avons enquêté sur un grand cru de
 안녕하세요. 저희는 5주 동안 생테밀리옹의 그랑크뤼인 샤토 벨카스텔을 취재했습니다. 그리고 이 샤토가 생산할 수 있는 양의 약 세 배를 팔고 있다는 걸 알게 됐습니다.
 Journaliste TV: Trois fois plus ? Comment est-ce possible ?
 세 배요? 어떻게 그럴 수 있죠?
-Julien: Grâce à du vin espagnol, acheminé de nuit en camion-citerne et mis en bouteille sous l'étiquette du château. Nous l'avons filmé. Et un laboratoire indépendant a confirmé l'origine espagnole d'une bouteille achetée à Paris.
-밤에 탱크로리로 들여와 샤토 라벨을 붙여 병에 담은 스페인 와인 덕분이지요. 저희가 그걸 찍었습니다. 그리고 독립 연구소가 파리에서 산 병 하나가 스페인산이라는 걸 확인했고요.
+Julien: Avec du vin espagnol, acheminé de nuit en camion-citerne et mis en bouteille sous l'étiquette du château. Nous l'avons filmé. Et un laboratoire indépendant a confirmé l'origine espagnole d'une bouteille achetée à Paris.
+밤에 탱크로리로 들여와 샤토 라벨을 붙여 병에 담은 스페인 와인으로요. 저희가 그걸 찍었습니다. 그리고 독립 연구소가 파리에서 산 병 하나가 스페인산이라는 걸 확인했고요.
 Journaliste TV: Achetée où ?
 어디서 산 병인가요?
 Julien: Dans une brasserie du groupe Maréchal. Qui est le principal client de ce vin en France. Et notre deuxième enquête montre que, dans ces brasseries, les plats présentés comme « faits maison » sont fabriqués en usine, souvent par des travailleurs sans papiers payés au noir.
-마레샬 그룹의 브라스리에서요. 그 그룹이 프랑스에서 이 와인의 최대 고객입니다. 그리고 두 번째 기사를 보면, 그 브라스리들에서 «수제»라고 내놓는 요리는 공장에서 만들어지고, 대개 불법으로 돈을 받는 미등록 노동자들이 만듭니다.
+마레샬 그룹의 브라스리에서요. 그 그룹이 프랑스에서 이 와인의 최대 고객입니다. 그리고 두 번째 기사를 보면, 그 브라스리들에서 «수제»라고 내놓는 요리는 공장에서, 그것도 흔히 임금을 뒷돈으로 받는 미등록 노동자들 손으로 만들어집니다.
 Journaliste TV: Ce matin, un autre journal affirme que vous avez tenté de faire chanter monsieur Maréchal. Que répondez-vous ?
 오늘 아침 다른 신문은 당신들이 마레샬 씨를 협박하려 했다고 주장합니다. 어떻게 답하시겠습니까?
 Julien: Que c'est l'inverse. C'est monsieur Maréchal qui nous a proposé un partenariat rémunéré, pendant un déjeuner, alors que nous enquêtions sur lui. Nous avons refusé. Nous avons des notes datées et horodatées. Le Phare n'accepte aucune publicité. Jamais.
@@ -215,8 +215,8 @@ Léa: (à la rédaction, devant la télévision) Il était parfait !
 (편집국에서 텔레비전 앞에서) 완벽했어!
 Camille: Il n'a même pas dit « euh ». Pas une fois.
 «어»라는 말도 한 번 안 했어. 단 한 번도.
-Karim: Il a même gardé la chemise propre. C'est un miracle.
-깨끗한 셔츠도 끝까지 깨끗하게 유지했어. 기적이야.
+Karim: Il a même gardé sa chemise propre. C'est un miracle.
+셔츠까지 끝까지 깨끗하게 지켰어. 기적이야.
 Camille: (à dix heures, le téléphone collé à l'oreille) Julien, c'est un journaliste du Quotidien. Il veut te parler. Il dit que c'est urgent.
 (오전 열 시, 휴대폰을 귀에 댄 채) 쥘리앵, 〈르 코티디앵〉 기자야. 너랑 통화하고 싶대. 급하대.
 Julien: (il prend le téléphone) Oui, Julien Marchetti.
@@ -230,32 +230,32 @@ Journaliste: On entend parler d'un élu de la mairie. Un adjoint. On pourrait tr
 Julien: Merci pour la proposition. Mais pour l'instant, nous travaillons seuls. Bonne journée.
 제안 감사합니다. 하지만 지금은 저희끼리 작업하겠습니다. 좋은 하루 되세요.
 Léa: (quand il raccroche) Pourquoi tu as refusé ? Ils sont plus grands que nous.
-(전화를 끊자) 왜 거절했어? 그 사람들이 우리보다 크잖아.
+(전화를 끊자) 왜 거절했어? 그쪽이 우리보다 큰 신문사잖아.
 Julien: Justement. S'ils publient avant nous sur Pujol avec la moitié des preuves, Pujol aura le temps de tout cacher. On ira jusqu'au bout. À notre rythme.
 그러니까. 그쪽이 반쪽짜리 증거로 퓌졸에 대해 우리보다 먼저 보도하면, 퓌졸이 다 숨길 시간을 벌게 돼. 우린 끝까지 갈 거야. 우리 속도로.
 Hélène: (au téléphone, dans son bureau, la porte ouverte) Maître Fabre, je comprends votre colère. … Non, nous ne retirerons pas l'article. … Alors portez plainte. Nous vous attendons. Bonne journée.
 (사무실 문을 열어 둔 채 전화로) 파브르 변호사님, 화나신 건 이해합니다. … 아니요, 기사는 내리지 않을 겁니다. … 그럼 고소하세요. 기다리고 있겠습니다. 좋은 하루 되세요.
 Karim: (à voix basse) Elle vient de raccrocher au nez de l'avocat du comte ?
-(작은 목소리로) 방금 백작 변호사한테 전화를 끊어 버린 거야?
+(작은 목소리로) 방금 백작 변호사 전화를 그냥 끊어 버린 거야?
 Camille: Poliment. Elle a dit « bonne journée ».
 정중하게. «좋은 하루 되세요»라고 했잖아.
 Léa: Hélène est mon héroïne.
 엘렌은 내 영웅이야.
-Karim: Ça non plus, ne lui dis jamais.
+Karim: Ça non plus, ne le lui dis jamais.
 그 말도 절대 하지 마.
 Camille: (elle lit un message) Oh… Un message de Yasmine. La vendangeuse de Saint-Émilion.
 (메시지를 읽으며) 어… 야스민한테서 메시지 왔어. 생테밀리옹의 포도 수확꾼.
 Léa: Qu'est-ce qu'elle dit ?
 뭐래?
 Camille: « Sarah ! Les gendarmes sont au château depuis ce matin. Les vendanges sont arrêtées. Ludovic est parti. J'ai lu l'article. Tu es journaliste ?! Je n'en reviens pas. Tu aurais pu me le dire ! »
-«사라! 아침부터 헌병들이 샤토에 와 있어. 수확은 중단됐어. 뤼도빅은 떠났고. 기사 읽었어. 너 기자였어?! 믿을 수가 없다. 말해 줄 수도 있었잖아!»
+«사라! 아침부터 헌병들이 샤토에 와 있어. 수확은 중단됐어. 뤼도빅은 떠났고. 기사 읽었어. 너 기자였어?! 믿기지가 않아. 말해 줄 수도 있었잖아!»
 Karim: Elle est fâchée ?
 화났대?
 Camille: (elle continue de lire) « Andrei va bien. Grégory lui a trouvé du travail dans un château à Pomerol. Avec un vrai contrat. Grégory dit : "Dis à la curieuse que j'avais raison." »
-(계속 읽으며) «안드레이는 괜찮아. 그레고리가 포므롤의 샤토에 일자리를 구해 줬어. 진짜 계약서도 있고. 그레고리가 그러는데: "그 호기심쟁이한테 내 말이 맞았다고 전해."»
+(계속 읽으며) «안드레이는 괜찮아. 그레고리가 포므롤의 샤토에 일자리를 구해 줬어. 진짜 계약서도 있고. 그레고리가 이러더라. "그 호기심쟁이한테 내 말이 맞았다고 전해."»
 Léa: Avec un vrai contrat !
 진짜 계약서까지!
-Camille: (elle sourit, les yeux brillants) Il avait raison. Ici, le vin, ce n'était pas le raisin qui le faisait.
+Camille: (elle sourit, les yeux brillants) Il avait raison. Là-bas, le vin, ce n'était pas le raisin qui le faisait.
 (눈을 반짝이며 웃는다) 그 사람 말이 맞았어. 거기선 와인을 만드는 게 포도가 아니었지.
 Hélène: (le téléphone à la main, à onze heures) Silence, tout le monde ! Une dépêche de l'AFP. (elle lit) « Le parquet de Bordeaux annonce qu'une enquête a été ouverte pour tromperie aggravée et usage frauduleux d'une appellation d'origine, visant le Château Belcastel. »
 (오전 열한 시, 휴대폰을 들고) 다들 조용! AFP 속보야. (읽는다) «보르도 검찰은 샤토 벨카스텔을 대상으로 가중 기만 및 원산지 명칭 부정 사용 혐의에 대한 수사에 착수했다고 발표했다.»
@@ -270,11 +270,11 @@ Léa: Et Moussa ? Les autres travailleurs ? Ils ne vont pas avoir de problèmes 
 Hélène: L'inspection du travail protège les travailleurs. Elle sanctionne l'employeur. Et en cas de travail dissimulé, les travailleurs sans papiers peuvent même demander une régularisation.
 노동 감독관은 노동자를 보호해. 처벌받는 건 고용주야. 그리고 위장 고용인 경우엔 미등록 노동자들이 체류 자격을 신청할 수도 있어.
 Léa: Une régularisation ? Moussa pourrait avoir des papiers ?
-체류 자격? 무사가 서류를 받을 수도 있다는 거야?
+체류 자격? 무사가 체류증을 받을 수도 있다는 거야?
 Hélène: Ce n'est pas automatique. Mais c'est possible. Nathalie l'a demandé. On l'a écrit dans l'article.
 자동으로 되는 건 아니야. 하지만 가능해. 나탈리가 그걸 부탁했잖아. 우리도 기사에 썼고.
 Karim: (il lit encore) Et voilà la réaction de Maréchal. Un communiqué. « Le groupe Maréchal découvre avec stupeur ces informations. S'il s'avère que notre fournisseur, Belcastel Négoce, nous a trompés, nous porterons plainte contre lui. »
-(계속 읽으며) 그리고 이게 마레샬의 반응이야. 성명서. «마레샬 그룹은 이 정보를 접하고 경악을 금치 못하고 있습니다. 공급업체 벨카스텔 네고스가 우리를 속인 것으로 드러난다면, 그를 상대로 고소할 것입니다.»
+(계속 읽으며) 그리고 이게 마레샬의 반응이야. 성명서. «마레샬 그룹은 이 정보를 접하고 경악을 금치 못하고 있습니다. 공급업체 벨카스텔 네고스가 우리를 속인 것으로 드러난다면, 해당 업체를 고소할 것입니다.»
 Camille: Il lâche le comte ! Son « ami de trente ans » !
 백작을 버렸네! «30년 지기»를!
 Julien: (il rentre à la rédaction) Évidemment. Quand le bateau coule, chacun pour soi.
@@ -292,9 +292,9 @@ Léa: (elle rougit) Je suis toujours stagiaire.
 Hélène: Sur le papier, oui. Dans les faits, non. Tu as fait du très bon travail, Léa.
 서류상으론 그렇지. 실제론 아니야. 정말 잘했어, 레아.
 Léa: Merci… Mais Julien, il reste Vinalux. On n'a pas fini.
-고마워요… 그런데 쥘리앵, 아직 비날룩스가 남았어. 우린 끝나지 않았어.
+고마워요… 그런데 쥘리앵, 아직 비날룩스가 남았어. 우리 일 아직 안 끝났어.
 Julien: Non. On n'a pas fini. (son téléphone vibre) Tiens. Un message. Numéro masqué.
-아니. 끝나지 않았지. (휴대폰이 울린다) 어. 메시지야. 발신자 번호 없음.
+응. 아직 안 끝났지. (휴대폰이 울린다) 어. 메시지야. 발신자 번호 없음.
 Karim: Ariane ?
 아리안?
 Julien: (il lit) « Bravo. Vous avez vu le vin et la cuisine. Maintenant, suivez l'argent. Rue Philippe II, Luxembourg. Ariane. »
