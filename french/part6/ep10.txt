@@ -15,8 +15,8 @@ Hélène: Entendue par la police. Libre pour l'instant. Elle dit que les passepo
 경찰 조사받았어. 지금은 풀려났고. 여권은 «도난 방지를 위해 모델들이 요청해서 보관한 것»이래. (침묵) 변호사는 «행정상의 오해»라고 하고.
 Julien: (un rire amer) Un malentendu. Neuf fois.
 (씁쓸하게 웃으며) 오해. 아홉 번이나.
-Hélène: (elle regarde Léa) Et cet après-midi, le bureau de Thibault Sorel a appelé. (un silence) Il accepte de nous recevoir. Demain, à l'Assemblée. À dix heures.
-(레아를 바라보며) 그리고 오늘 오후에 티보 소렐 사무실에서 전화가 왔어. (침묵) 우릴 만나 주겠대. 내일 국회에서. 열 시에.
+Hélène: (elle regarde Léa) Et tout à l'heure, le bureau de Thibault Sorel a appelé. (un silence) Il accepte de nous recevoir. Demain, à l'Assemblée. À dix heures.
+(레아를 바라보며) 그리고 아까 티보 소렐 사무실에서 전화가 왔어. (침묵) 우릴 만나 주겠대. 내일 국회에서. 열 시에.
 Léa: (surprise) Il accepte ? Après la perquisition ?
 (놀라서) 만나 준대요? 압수수색 이후에?
 Hélène: Surtout après la perquisition. (un silence) Un homme qui a peur veut savoir ce que nous savons. Et un homme politique pense toujours qu'il peut gagner une conversation.
@@ -75,8 +75,8 @@ Hélène: (elle s'assoit, elle pose un dossier sur ses genoux) Merci de nous rec
 (앉아서 무릎 위에 서류철을 놓는다) 만나 주셔서 감사합니다, 의원님. (침묵) 몇 가지 질문이 있어요. 사실관계에 대해.
 Sorel: (il s'assoit derrière son bureau ; derrière lui, un drapeau français et une photo de lui avec des agriculteurs) Je vous écoute. J'aime les faits. (un petit sourire) Les journalistes, beaucoup moins.
 (책상 뒤에 앉는다. 그의 뒤엔 프랑스 국기와 농민들과 함께 찍은 사진) 듣고 있어요. 사실을 좋아하거든요. (작게 웃으며) 기자들은 훨씬 덜 좋아하지만.
-Sorel: (il croise les mains, il parle avec la voix des débats) Avant de commencer, permettez-moi un mot. (un silence) Je suis élu par cent douze mille électeurs. Des ouvriers, des retraités, des agriculteurs. Des gens que votre journal n'interroge jamais.
-(두 손을 깍지 끼고 토론용 목소리로 말한다) 시작하기 전에 한마디만 하죠. (침묵) 저는 유권자 11만 2천 명이 뽑았어요. 노동자, 은퇴자, 농민. 당신 신문이 절대 인터뷰하지 않는 사람들.
+Sorel: (il croise les mains, il parle avec la voix des débats) Avant de commencer, permettez-moi un mot. (un silence) Je suis élu par quarante-deux mille électeurs. Des ouvriers, des retraités, des agriculteurs. Des gens que votre journal n'interroge jamais.
+(두 손을 깍지 끼고 토론용 목소리로 말한다) 시작하기 전에 한마디만 하죠. (침묵) 저는 유권자 4만 2천 명이 뽑았어요. 노동자, 은퇴자, 농민. 당신 신문이 절대 인터뷰하지 않는 사람들.
 Léa: (calmement) Je les ai interrogés, monsieur le député. À votre meeting. Une retraitée de Meaux. Un jeune homme de Creil. Un ancien ouvrier. (un silence) Ils m'ont dit qu'ils vous faisaient confiance.
 (차분하게) 제가 인터뷰했어요, 의원님. 의원님 집회에서. 모 시의 은퇴한 할머니. 크레유 청년. 전직 노동자. (침묵) 의원님을 믿는다고 했어요.
 Sorel: (un sourire satisfait) Vous voyez.
@@ -177,8 +177,8 @@ Un journaliste: (il court à côté d'elle) Une seule phrase !
 (그녀 옆에서 뛰며) 한 문장만요!
 Hélène: (elle sourit, sans ralentir) Vérifiez les comptes publics. Tout est dedans. (un silence) Ça vous fera du travail.
 (속도를 늦추지 않고 웃으며) 공개 회계를 확인해 보세요. 다 그 안에 있어요. (침묵) 할 일이 생길 거예요.
-Léa: (dans le couloir aux tapis rouges, très bas, en marchant vite) Hélène… il a dit « dans un tiroir, à l'étranger ».
-(빨간 카펫 복도에서 빠르게 걸으며 아주 작게) 엘렌… «서랍 속에, 외국에»라고 했어요.
+Léa: (dans la rue, très bas, en marchant vite) Hélène… il a dit « dans un tiroir, à l'étranger ».
+(거리에서 빠르게 걸으며 아주 작게) 엘렌… «서랍 속에, 외국에»라고 했어요.
 Hélène: (elle ne ralentit pas) Il a dit la vérité pendant cinq secondes. Puis il s'en est souvenu. (un silence) Ce sont les cinq secondes les plus importantes de l'année.
 (속도를 늦추지 않는다) 5초 동안 진실을 말했지. 그러고는 정신을 차렸고. (침묵) 올해 가장 중요한 5초야.
 Léa: Il a peur.
@@ -241,8 +241,8 @@ Camille: Les photos. Le classeur « Étoile ». Les contrats de Kharzan. Les lis
 사진. «Étoile» 서류철. 하르잔 계약. 명단. «Phare». 전부. (침묵) 목요일 자정이면 아무것도 안 남아. 증거가 하나도. 그리고 소렐이랑 판사랑 다른 사람들 전부 외국 서랍 속에 남겠지. 영원히.
 Hélène: (un long silence) Qu'est-ce que tu proposes, Camille ?
 (긴 침묵) 뭘 제안하는 거야, 카미유?
-Camille: (elle enlève les lunettes d'Inès ; elle les pose sur la table) Je ne propose rien d'illégal. Aubry me l'a dit le premier jour. (un silence) Mais quelqu'un doit savoir, avant jeudi minuit, que des preuves d'un crime vont disparaître.
-(이네스의 안경을 벗어 탁자 위에 놓는다) 불법적인 건 아무것도 제안 안 해. 오브리가 첫날 그랬잖아. (침묵) 하지만 목요일 자정 전에 누군가는 알아야 해. 범죄 증거가 사라지려 한다는 걸.
+Camille: (elle enlève les lunettes d'Inès ; elle les pose sur la table) Je ne propose rien d'illégal. (elle regarde Aubry) Vous me l'avez dit le premier jour. (un silence) Mais quelqu'un doit savoir, avant jeudi minuit, que des preuves d'un crime vont disparaître.
+(이네스의 안경을 벗어 탁자 위에 놓는다) 불법적인 건 아무것도 제안 안 해. (오브리를 보며) 첫날 말씀하셨죠. (침묵) 하지만 목요일 자정 전에 누군가는 알아야 해. 범죄 증거가 사라지려 한다는 걸.
 Aubry: (il hoche la tête lentement) Voilà la bonne question. (un silence) Une société qui détruit des preuves au moment où une enquête commence… c'est exactement ce que la justice peut empêcher. Un juge peut ordonner une saisie. Des enquêteurs peuvent arriver avant minuit.
 (천천히 고개를 끄덕이며) 그게 맞는 질문이에요. (침묵) 수사가 시작되는 순간에 증거를 파기하는 회사라… 그게 바로 사법부가 막을 수 있는 거예요. 판사가 압수를 명령할 수 있어요. 수사관들이 자정 전에 도착할 수 있고요.
 Léa: Mais le juge d'instruction est sur la liste de Daria. Et « nos amis à la préfecture »…
