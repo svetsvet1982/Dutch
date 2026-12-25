@@ -6,7 +6,7 @@
 Momo: (lundi, huit heures ; Julien et Camille entrent ensemble dans le café du rez-de-chaussée ; il pose les mains sur le comptoir, très sérieux) Bonjour. (un silence) Un café pour deux, ou deux cafés ?
 (월요일 아침 여덟 시. 쥘리앵과 카미유가 함께 일 층 카페로 들어온다. 그는 아주 진지하게 카운터에 두 손을 얹는다) 안녕. (침묵) 커피 한 잔을 둘이서, 아니면 두 잔?
 Camille: (sans hésiter) Deux cafés.
-(망설임 없이) 두 잔요.
+(망설임 없이) 두 잔이요.
 Julien: (il pose la main sur l'épaule de Camille) Et un croissant pour deux.
 (카미유의 어깨에 손을 얹는다) 그리고 크루아상 하나를 둘이서.
 Momo: (il reste immobile trois secondes, puis éclate de rire et frappe le comptoir) Enfin ! (il crie vers l'escalier) Hélène ! Gilles ! Ils ont commandé un croissant pour deux !
@@ -25,13 +25,13 @@ Mira: (elle descend l'escalier avec un petit paquet) Julien. Camille. (un silenc
 (작은 꾸러미를 들고 계단을 내려온다) 쥘리앵. 카미유. (침묵) 어서 와요. (카미유에게 꾸러미를 건넨다) 우리나라 차예요. 사촌이 독일을 거쳐서 보내 줬어요. (침묵) 우리나라에선 긴 여행에서 돌아온 사람들한테 차를 선물해요. 함께 돌아온 사람들한테.
 Camille: (elle rit, touchée) Toi aussi, tu sais ?
 (감동해서 웃는다) 너도 알아?
-Mira: (un petit sourire) Toute la rédaction sait, Camille. (un silence) Même Daria. Elle m'a écrit hier : « Dis à Camille que je suis contente. Avec trois fautes d'orthographe. »
+Mira: (un petit sourire) Toute la rédaction sait, Camille. (un silence) Même Daria. Elle m'a écrit hier : « Dis à Camille que je suis contente. » Avec trois fautes d'orthographe.
 (작게 웃으며) 편집국 사람 다 알아요, 카미유. (침묵) 다리아까지. 어제 문자 왔어요. «카미유한테 내가 기쁘다고 전해 줘.» 맞춤법 세 개 틀려서요.
 Julien: (il rit) Trois fautes ? C'est un progrès énorme.
 (웃는다) 세 개? 엄청 늘었네.
 Mira: Elle apprend vite. (un silence) Elle a commencé l'école de couture la semaine dernière. Avec la machine de Fatou.
 빨리 배워요. (침묵) 지난주에 봉제 학교 시작했어요. 파투 재봉틀로.
-Fatou: (elle passe avec une pile de journaux) Ma machine est en de bonnes mains. (un silence) Elle m'a fait une robe. Pour me remercier. Une robe avec des poches. Je n'ai jamais eu de robe avec des poches.
+Fatou: (elle passe avec une pile de journaux) Ma machine est entre de bonnes mains. (un silence) Elle m'a fait une robe. Pour me remercier. Une robe avec des poches. Je n'ai jamais eu de robe avec des poches.
 (신문 더미를 들고 지나간다) 내 재봉틀이 좋은 손에 갔어요. (침묵) 고맙다고 나한테 원피스를 만들어 줬어요. 주머니 달린 원피스. 주머니 달린 원피스는 처음이에요.
 Karim: (la bouche pleine de croissant dur) Daria fait des robes. Mira écrit en français. Yanis parle à une juge. (un silence) On a fait du bon travail, cette année.
 (딱딱한 크루아상을 입에 문 채) 다리아는 원피스를 만들고. 미라는 프랑스어로 글을 쓰고. 야니스는 판사한테 말하고. (침묵) 올해 우리 일 잘했네.
@@ -55,7 +55,7 @@ Hélène: Toi, tu écris Nouméa. La mine, la rivière, la convention, André, N
 넌 누메아를 써. 광산, 강, 협약, 앙드레, 노에미. 전부. (침묵) 두 이야기는 같은 날 나갈 거야. 광석과 단조 공장. 하나의 사슬로.
 Aubry: (depuis le fond de la pièce) Et personne n'écrit le mot « catastrophe ». (un silence) Si je le trouve dans un brouillon, je le raye. Au stylo bleu. (un petit sourire) Comme à Saint-Vallier.
 (방 뒤쪽에서) 그리고 아무도 «재앙»이라는 단어 쓰지 마. (침묵) 초고에서 보이면 줄을 그어 버릴 거야. 파란 펜으로. (작게 웃으며) 생발리에에서처럼.
-Léa: (lundi soir ; devant le vieil ordinateur hors réseau, elle écrit) « Hugo, demain nous montrons vos trois documents à un expert. Indépendant. Il ne saura ni votre nom, ni celui de la forge par nous. (un silence) Est-ce que vous êtes toujours d'accord ? »
+Léa: (lundi soir ; devant le vieil ordinateur hors réseau, elle écrit) « Hugo, demain nous montrons vos trois documents à un expert. Indépendant. Par nous, il ne saura ni votre nom ni celui de la forge. (un silence) Est-ce que vous êtes toujours d'accord ? »
 (월요일 밤. 네트워크에 연결 안 된 낡은 컴퓨터 앞에서 쓴다) «위고 씨, 내일 세 문서를 전문가에게 보여 줄 거예요. 독립적인 분이에요. 저희를 통해선 당신 이름도 공장 이름도 모를 거예요. (침묵) 여전히 동의하세요?»
 Léa: (vingt minutes plus tard, la réponse arrive ; elle la lit à Karim) « Oui. (un silence) Aujourd'hui, mon chef m'a demandé pourquoi j'avais acheté du pain si tard samedi. La boulangère lui a dit qu'elle m'avait vu à midi vingt-neuf. (un silence) Je lui ai dit que j'aimais le pain du soir. Il n'a pas ri. »
 (이십 분 뒤 답장이 온다. 카림에게 읽어 준다) «네. (침묵) 오늘 상사가 토요일에 왜 그렇게 늦게 빵을 샀냐고 묻더군요. 빵집 주인이 열두 시 이십구 분에 날 봤다고 했대요. (침묵) 저녁 빵을 좋아한다고 했어요. 웃지 않더군요.»
@@ -160,7 +160,7 @@ Julien: (il regarde la carte de France pleine de petits points rouges) Et quelqu
 Léa: (elle prend une photo de la carte) Karim va savoir lesquels.
 (지도를 사진 찍는다) 카림이 어느 건지 알아낼 거야.
 Julien: (il reste silencieux un moment) Léa. Si elle dit qu'il n'y a aucun risque… et qu'un jour il y en a un…
-(잠시 말이 없다) 레아. 국장이 위험이 없다고 했는데… 언젠가 위험이 생기면…
+(잠시 말이 없다) 레아. 국장이 위험은 없다고 하고… 언젠가 위험이 생기면…
 Léa: (doucement) Alors on aura écrit qu'elle l'a dit. Avec la date. (un silence) C'est pour ça qu'on écrit. Pour que les gens sachent qui a dit quoi, et quand.
 (조용히) 그럼 그 사람이 그렇게 말했다고 우리가 써 놓은 거지. 날짜랑 같이. (침묵) 그래서 쓰는 거야. 누가 언제 뭘 말했는지 사람들이 알도록.
 Delmas: (une femme d'une cinquantaine d'années, cheveux courts, regard précis ; elle les fait asseoir dans une salle de réunion blanche) Monsieur Marchetti, madame Morel. (un silence) Vous m'avez écrit au sujet d'une forge. Je vous écoute.
@@ -228,7 +228,7 @@ Léa: (sur le trottoir, à Montrouge ; elle respire profondément) « Nous aurio
 Julien: (il regarde l'immeuble de verre) Vingt-cinq minutes de phrases parfaites. (un silence) Et une phrase vraie. Comme à Nouméa.
 (유리 건물을 바라본다) 이십오 분 동안 완벽한 문장들. (침묵) 그리고 진짜 문장 하나. 누메아에서처럼.
 Léa: Comme à Nouméa. (un silence) Peut-être que c'est toujours comme ça. Il faut attendre la fin. Quand l'attachée dit « il reste cinq minutes ».
-누메아에서처럼. (침묵) 어쩌면 늘 그런가 봐요. 끝까지 기다려야 해요. 비서가 «오 분 남았습니다»라고 할 때까지.
+누메아에서처럼. (침묵) 어쩌면 늘 그런가 봐. 끝까지 기다려야 해. 비서가 «오 분 남았습니다»라고 할 때까지.
 Léa: (mercredi, dix-sept heures ; dans le métro, un message de Hugo) « Aujourd'hui, le directeur qualité a réuni tout le service. Il a dit qu'une "rumeur malveillante" circulait. Qu'il faudrait "rester solidaires". (un silence) Tout le monde m'a regardé. Personne ne m'a parlé. (un silence) À la cantine, j'ai mangé seul. Comme votre ami de Marseille, il y a vingt-cinq ans. »
 (수요일 오후 다섯 시. 지하철 안. 위고의 문자) «오늘 품질 책임자가 부서 전체를 모았어요. "악의적인 소문"이 돈다고 했어요. "단결해야 한다"고. (침묵) 다들 날 쳐다봤어요. 아무도 말을 안 걸었어요. (침묵) 구내식당에서 혼자 먹었어요. 이십오 년 전 당신 마르세유 친구분처럼.»
 Julien: (il lit par-dessus son épaule) Comme le père de Karim.
@@ -254,7 +254,7 @@ Julien: Et « nous aurions pu aller plus vite » ?
 Aubry: (il lève les yeux) En titre ? Non. (un silence) En dernière phrase de l'article. Là où le lecteur s'arrête et réfléchit.
 (고개를 든다) 제목으로? 아니. (침묵) 기사 마지막 문장으로. 독자가 멈춰서 생각하는 자리에.
 Hélène: (elle entre avec une feuille imprimée) La réponse de la forge. Et celle d'Orsenne Métaux. Envoyées à la même minute. Par le même cabinet d'avocats. (elle lit) « Les Forges de Saint-Vallier contestent fermement toute allégation de falsification. Les écarts évoqués relèvent de corrections administratives sans aucun impact sur la sûreté. Toute publication contraire fera l'objet de poursuites. »
-(인쇄한 종이 한 장을 들고 들어온다) 단조 공장 답변. 그리고 오르센 메토 답변. 같은 분에 보냈어. 같은 로펌을 통해서. (읽는다) «생발리에 단조 공장은 위조 주장을 단호히 부인합니다. 언급된 편차는 안전에 아무런 영향이 없는 행정적 정정에 해당합니다. 이에 반하는 보도에 대해서는 법적 조치를 취할 것입니다.»
+(인쇄한 종이 한 장을 들고 들어온다) 단조 공장 답변. 그리고 오르센 메토 답변. 같은 시각에 보냈어. 같은 로펌을 통해서. (읽는다) «생발리에 단조 공장은 위조 주장을 단호히 부인합니다. 언급된 편차는 안전에 아무런 영향이 없는 행정적 정정에 해당합니다. 이에 반하는 보도에 대해서는 법적 조치를 취할 것입니다.»
 Gilles: (un silence) « Fera l'objet de poursuites. » (un silence) Saint-Clair voulait attendre l'automne. Il risque d'avancer la date.
 (침묵) «법적 조치를 취할 것.» (침묵) 생클레르는 가을까지 기다리려고 했는데. 날짜를 앞당길지도 모르겠네.
 Aubry: (calmement) Qu'il avance. (un silence) Nous avons un expert qui signe avec son nom. Une directrice de l'autorité qui signe avec son nom. Et trois documents qui parlent tout seuls. (un silence) « Corrections administratives. » J'aimerais voir un juge regarder une rature à l'encre bleue et dire « correction administrative ».
@@ -273,8 +273,8 @@ Hélène: (un long silence) Un consortium. (un silence) Plus lent. Mais plus for
 (긴 침묵) 컨소시엄이라. (침묵) 더 느리지. 하지만 더 강하고. (침묵) 오르센은 파리의 작은 신문사 하나는 공격할 수 있어. 다섯 나라 신문사 다섯 곳은 못 하지.
 Gilles: (il soupire) Un voyage à Bruxelles. (un silence) Je refais mon tableur.
 (한숨 쉰다) 브뤼셀 출장이라. (침묵) 엑셀 표 다시 짜야겠네.
-Léa: (jeudi, sept heures du matin ; son téléphone vibre ; un message de Hugo ; elle le lit à voix haute dans la rédaction encore vide, devant Julien qui arrive avec deux cafés) « Ils sont là. Trois voitures. Des inspecteurs de l'autorité de sûreté. Sans prévenir. (un silence) Ils demandent les archives. Le directeur qualité est blanc comme un mur. »
-(목요일 아침 일곱 시. 휴대폰이 진동한다. 위고의 문자. 아직 비어 있는 편집국에서, 커피 두 잔을 들고 들어오는 쥘리앵 앞에서 소리 내어 읽는다) «왔어요. 차 세 대. 안전 당국 점검관들. 예고도 없이. (침묵) 기록 보관소를 요구해요. 품질 책임자 얼굴이 벽처럼 하얘요.»
+Léa: (jeudi, sept heures du matin ; son téléphone vibre ; un message de Hugo ; elle le lit à voix haute dans la rédaction encore vide, devant Julien qui arrive avec deux cafés) « Ils sont là. Trois voitures. Des inspecteurs de l'autorité de sûreté. Sans prévenir. (un silence) Ils demandent les archives. Le directeur qualité est blanc comme un linge. »
+(목요일 아침 일곱 시. 휴대폰이 진동한다. 위고의 문자. 아직 비어 있는 편집국에서, 커피 두 잔을 들고 들어오는 쥘리앵 앞에서 소리 내어 읽는다) «왔어요. 차 세 대. 안전 당국 점검관들. 예고도 없이. (침묵) 기록 보관소를 요구해요. 품질 책임자 얼굴이 백지장처럼 하얘요.»
 Julien: (il pose les cafés) « Une inspection est programmée. » (un silence) Elle ne nous a pas menti. Elle ne nous a pas donné la date.
 (커피를 내려놓는다) «점검이 예정되어 있습니다.» (침묵) 거짓말은 안 했네. 날짜를 안 알려 줬을 뿐이지.
 Léa: (un deuxième message arrive) « Ils m'ont demandé qui avait les clés des archives. (un silence) J'ai levé la main. »
@@ -282,7 +282,7 @@ Léa: (un deuxième message arrive) « Ils m'ont demandé qui avait les clés de
 Julien: (un long silence) Il a levé la main.
 (긴 침묵) 손을 들었대.
 Léa: (sa voix tremble) Ils l'ont mis aux archives pour le punir. (un silence) Et ce matin, c'est lui qui ouvre la porte.
-(목소리가 떨린다) 벌주려고 기록 보관소에 보냈는데. (침묵) 오늘 아침엔 그 사람이 문을 여네요.
+(목소리가 떨린다) 벌주려고 기록 보관소에 보냈는데. (침묵) 오늘 아침엔 그 사람이 문을 여네.
 Camille: (elle entre, voit leurs visages) Qu'est-ce qui se passe ?
 (들어오다가 그들의 얼굴을 본다) 무슨 일이야?
 Julien: (il lui tend le téléphone de Léa) Saint-Vallier. Une inspection inopinée. (un silence) Hugo a les clés.
@@ -298,7 +298,7 @@ Momo: (il monte avec un plateau ; il a entendu) Le soir des pommes. (un silence)
 Hélène: (un petit sourire) Pas encore, Momo. (un silence) Le jus de pomme, c'est quand l'histoire est finie. Celle-là commence seulement.
 (작게 웃으며) 아직, 모모. (침묵) 사과 주스는 이야기가 끝날 때야. 이건 이제 막 시작이고.
 Léa: (onze heures ; un troisième message de Hugo) « Ils ont emporté vingt-trois cartons d'archives. Scellés. (un silence) En partant, l'inspectrice m'a serré la main. Elle a dit : "Merci d'avoir gardé les clés." (un silence) Personne ne m'avait jamais remercié pour les archives. »
-(오전 열한 시. 위고의 세 번째 문자) «기록 보관소 상자 스물세 개를 가져갔어요. 봉인해서. (침묵) 떠나면서 점검관이 내 손을 잡았어요. 그러더군요. "열쇠를 지켜 줘서 고맙습니다." (침묵) 기록 보관소 일로 고맙다는 말을 들은 건 처음이에요.»
+(오전 열한 시. 위고의 세 번째 문자) «기록 보관소 상자 스물세 개를 가져갔어요. 봉인해서. (침묵) 떠나면서 점검관이 나랑 악수했어요. 그러더군요. "열쇠를 지켜 줘서 고맙습니다." (침묵) 기록 보관소 일로 고맙다는 말을 들은 건 처음이에요.»
 Karim: (doucement) Ils l'ont mis aux archives pour le faire disparaître. (un silence) Et les archives l'ont sauvé.
 (조용히) 그 사람을 사라지게 하려고 기록 보관소에 보냈는데. (침묵) 기록 보관소가 그 사람을 구했네.
 Aubry: (il range la retranscription dans une chemise rouge, à côté de celle marquée « Automne ») Les archives sauvent toujours ceux qui les respectent. (un silence) C'est pour ça que les menteurs les détestent.
