@@ -4,7 +4,7 @@
 
 ## 대화
 Aubry: (mercredi cinq août, quatorze heures ; tribunal judiciaire de Paris, une petite salle d'audience au dixième étage ; il ajuste sa robe noire) Ils ont attaqué hier soir à vingt-deux heures. (un silence) Un référé. Pour interdire la publication. Avant même qu'elle existe.
-(8월 5일 수요일 오후 두 시. 파리 법원, 10층의 작은 법정. 검은 법복을 고쳐 입는다) 어젯밤 열 시에 공격해 왔어. (침묵) 가처분. 보도를 금지해 달라고. 기사가 나오기도 전에.
+(8월 5일 수요일 오후 두 시. 파리 법원, 11층의 작은 법정. 검은 법복을 고쳐 입는다) 어젯밤 열 시에 공격해 왔어. (침묵) 가처분. 보도를 금지해 달라고. 기사가 나오기도 전에.
 Julien: (assis au premier rang, à côté d'Hélène) Comment ils savent, pour demain ?
 (첫 줄에 엘렌 옆에 앉아서) 내일 일을 어떻게 알았죠?
 Aubry: Le contradictoire. (un silence) Nous avons envoyé nos questions à Orsenne, à Argos, à Sentinelle, au ministère. Avec un délai. (un silence) Quand on pose des questions à tout le monde, tout le monde sait qu'un article arrive.
@@ -220,7 +220,7 @@ Léa: (elle retourne la carte ; au dos, trois mots) « Bon travail. Prudence. »
 Karim: (midi ; il lit à voix haute ; sa voix monte) « Les sites du réseau Écho… cent cinquante-deux faux journaux locaux… suspendus ce matin par l'hébergeur. » (un silence) Ils ont coupé Écho. Tout le réseau. En une matinée.
 (정오. 소리 내어 읽는다. 목소리가 높아진다) «에코 네트워크 사이트들… 가짜 지역 신문 백오십이 개… 오늘 아침 호스팅 업체가 중단시켰다.» (침묵) 에코를 끊었어. 네트워크 전체를. 오전 한나절 만에.
 Camille: (elle ferme les yeux) Six mois de ma vie au vingt-sixième étage. (un silence) Et ça disparaît en une matinée.
-(눈을 감는다) 26층에서 보낸 내 인생 여섯 달. (침묵) 그게 오전 한나절 만에 사라지네.
+(눈을 감는다) 27층에서 보낸 내 인생 여섯 달. (침묵) 그게 오전 한나절 만에 사라지네.
 Julien: (il lui prend la main) Ça ne disparaît pas. (un silence) C'est écrit. C'est archivé. (un silence) Quelqu'un l'a gardé.
 (그녀의 손을 잡는다) 사라지는 게 아니야. (침묵) 기록됐어. 보관됐고. (침묵) 누군가 남겨 뒀어.
 Hélène: (elle prend enfin un croissant ; elle mord dedans) Il est bon, Momo. (un silence) Il manque de la menthe.
@@ -285,8 +285,8 @@ Léa: (elle lit le message à voix haute ; un long silence) Sa fille a raison.
 (메시지를 소리 내어 읽는다. 긴 침묵) 딸 말이 맞네요.
 Momo: (vingt et une heures ; au Zinc ; toute l'équipe est là, épuisée, heureuse ; sur le comptoir, une pile du journal papier arrivé de Lille ; il en prend un et le pose debout contre la machine à café) Celui-là, je le garde. (un silence) Je l'encadre. À côté du poisson d'avril de Nicolas.
 (밤 아홉 시. 르 쟁. 팀 전원이 지치고 행복한 얼굴로 모였다. 카운터 위에 릴에서 온 종이 신문 더미. 한 부를 집어 커피 머신에 세워 둔다) 이건 내가 간직할래. (침묵) 액자에 넣을 거야. 니콜라의 만우절 물고기 옆에.
-Gilles: (il arrive, les yeux rouges, de l'encre sur les mains, un sac plein de journaux) Lille, Paris. Deux heures et demie de train. (un silence) J'ai dormi debout. (un silence) Un contrôleur m'a demandé un exemplaire. Je lui ai donné.
-(빨간 눈, 손에 잉크를 묻힌 채 신문이 가득한 가방을 들고 도착한다) 릴에서 파리. 기차로 두 시간 반. (침묵) 서서 잤어. (침묵) 검표원이 한 부 달라고 하더라. 줬지.
+Gilles: (il arrive, les yeux rouges, de l'encre sur les mains, un sac plein de journaux) Lille, Paris. Une heure de train. (un silence) J'ai dormi debout. (un silence) Un contrôleur m'a demandé un exemplaire. Je lui ai donné.
+(빨간 눈, 손에 잉크를 묻힌 채 신문이 가득한 가방을 들고 도착한다) 릴에서 파리. 기차로 한 시간. (침묵) 서서 잤어. (침묵) 검표원이 한 부 달라고 하더라. 줬지.
 Hélène: (elle lève son verre ; tout le monde se tait) Ce matin, à six heures, on a publié. (un silence) À neuf heures, une fondation a été perquisitionnée. À midi, cent cinquante-deux faux journaux ont disparu. À dix-sept heures, un ministre est parti.
 (잔을 든다. 모두 조용해진다) 오늘 아침 여섯 시에 우리가 보도했어. (침묵) 아홉 시에 재단 하나가 압수 수색을 당했고. 정오에 가짜 신문 백오십이 개가 사라졌고. 다섯 시에 장관 한 명이 떠났어.
 Hélène: (un silence) Mais rien de tout ça n'est notre victoire. (un silence) Les juges ont fait leur travail. Les hébergeurs ont fait le leur. Le ministre a fait… ce qu'il a fait. (un silence) Nous, on a fait le nôtre. On a écrit ce qui était vrai. (un silence) C'est tout. Et c'est énorme.

@@ -20,13 +20,13 @@ Karim: Clara Benhamou a dit oui. Elle vient chez moi à sept heures. Avec son ma
 Hélène: Pourquoi chez toi ?
 왜 너희 집이야?
 Karim: Parce que si Argos nous surveille, ils regardent la rédaction. Pas un sixième étage sans ascenseur dans le vingtième.
-아르고스가 우릴 감시한다면 편집국을 보겠죠. 20구 엘리베이터 없는 6층이 아니라.
+아르고스가 우릴 감시한다면 편집국을 보겠죠. 20구 엘리베이터 없는 7층이 아니라.
 Hélène: (elle hoche la tête) Léa, tu y vas aussi. Moi, je reste ici avec Gilles. Si ça sort, je veux que notre réponse soit en ligne avant midi.
 (고개를 끄덕이며) 레아, 너도 가. 난 질랑 여기 있을게. 그게 나오면 정오 전에 우리 반박이 올라가 있었으면 해.
 Karim: (samedi, six heures quarante, dans son appartement du sixième étage ; trois écrans allumés, une cafetière pleine) Ils sont où ? Il est presque sept heures.
-(토요일 오전 여섯 시 사십 분, 6층 아파트. 화면 세 대가 켜져 있고 커피포트가 가득하다) 다들 어디야? 거의 일곱 시인데.
+(토요일 오전 여섯 시 사십 분, 7층 아파트. 화면 세 대가 켜져 있고 커피포트가 가득하다) 다들 어디야? 거의 일곱 시인데.
 Léa: (elle entre, essoufflée, deux sacs de croissants à la main) Six étages à six heures du matin. Tu es un monstre, Karim.
-(숨을 헐떡이며 크루아상 봉지 두 개를 들고 들어오며) 새벽 여섯 시에 6층이라니. 카림, 괴물이에요.
+(숨을 헐떡이며 크루아상 봉지 두 개를 들고 들어오며) 새벽 여섯 시에 7층이라니. 카림, 괴물이에요.
 Karim: Le meilleur système de sécurité de Paris. (il prend un croissant) Clara arrive. Elle se gare.
 파리 최고의 보안 시스템이야. (크루아상을 집으며) 클라라 오고 있어. 주차 중이래.
 Léa: Tu es sûr que c'est ce matin ?
@@ -34,7 +34,7 @@ Léa: Tu es sûr que c'est ce matin ?
 Karim: Camille a dit hier soir : dans l'agenda de Harmel, samedi, sept heures, une seule lettre. « N. » (un silence) Et sous la lettre, un mot : « Lancement ».
 카미유가 어젯밤에 그랬어. 아르멜 일정에 토요일 일곱 시, 글자 하나. «N.» (침묵) 그리고 그 아래 단어 하나. «출시».
 Clara: (une femme de quarante-cinq ans, des cheveux gris très courts, un grand casque audio autour du cou, une valise métallique à la main) Bonjour. Clara Benhamou. (elle regarde l'escalier derrière elle) Six étages, avec quinze kilos de matériel. Vous me devez un très bon café.
-(마흔다섯 살쯤, 아주 짧은 회색 머리, 목에 큰 헤드폰을 걸고 금속 가방을 든 여자) 안녕하세요. 클라라 벤하무예요. (뒤의 계단을 보며) 15킬로 장비 들고 6층이라니. 아주 좋은 커피 한 잔 빚지셨어요.
+(마흔다섯 살쯤, 아주 짧은 회색 머리, 목에 큰 헤드폰을 걸고 금속 가방을 든 여자) 안녕하세요. 클라라 벤하무예요. (뒤의 계단을 보며) 15킬로 장비 들고 7층이라니. 아주 좋은 커피 한 잔 빚지셨어요.
 Karim: (il lui tend une tasse) Le meilleur de Paris.
 (잔을 건네며) 파리 최고로.
 Clara: (elle ouvre sa valise : un ordinateur, des câbles, deux petits haut-parleurs) Bon. Expliquez-moi ce que je vais écouter.
@@ -118,7 +118,7 @@ Karim: Une erreur.
 Clara: Une petite erreur. (un silence) Mais une petite erreur ne suffit pas. Leurs avocats diront que c'est un problème de compression. D'enregistrement. De téléphone. Il me faut plus.
 작은 실수죠. (침묵) 하지만 작은 실수 하나로는 부족해요. 그쪽 변호사들은 압축 문제라고 할 거예요. 녹음 문제. 휴대폰 문제. 더 필요해요.
 Paul: (sept heures quarante, il entre, rouge, essoufflé, un vieux dictaphone et un ordinateur portable dans les bras) Six étages ! Qui habite au sixième étage sans ascenseur ? (il voit Clara) Pardon. Paul Ndiaye. J'ai tout. Toutes les interviews de Nadia depuis décembre. Quarante-trois heures.
-(일곱 시 사십 분, 빨개진 얼굴로 숨을 헐떡이며 낡은 녹음기와 노트북을 안고 들어온다) 6층! 엘리베이터 없는 6층에 누가 살아요? (클라라를 보고) 죄송해요. 폴 은디아예예요. 다 가져왔어요. 12월부터 나디아 인터뷰 전부. 43시간.
+(일곱 시 사십 분, 빨개진 얼굴로 숨을 헐떡이며 낡은 녹음기와 노트북을 안고 들어온다) 7층! 엘리베이터 없는 7층에 누가 살아요? (클라라를 보고) 죄송해요. 폴 은디아예예요. 다 가져왔어요. 12월부터 나디아 인터뷰 전부. 43시간.
 Clara: (ses yeux brillent) Et la fausse radio ? Début février ?
 (눈이 반짝이며) 그럼 가짜 라디오는요? 2월 초?
 Paul: (il ouvre son ordinateur) Le quatre février. Une heure et sept minutes. « Radio Quartiers Nord ». (un silence) Nadia était dans son bureau. J'étais à côté. Le dictaphone était sur la table.
@@ -136,7 +136,7 @@ Léa: Elle est où ?
 Paul: Chez elle. Avec Yasmine. Elle ne veut parler à personne avant qu'on ait une preuve. (un silence) Elle m'a dit : « Si je dis seulement "c'est faux", personne ne me croira. Tout le monde dit "c'est faux". »
 집에요. 야스민이랑. 증거가 나오기 전엔 아무하고도 얘기 안 하겠대요. (침묵) 이렇게 말했어요. «그냥 "가짜예요"라고만 하면 아무도 안 믿을 거야. 다들 "가짜예요"라고 하니까.»
 Julien: (huit heures trente, il entre à son tour, essoufflé, sans cravate, un bonnet sur la tête) Six étages. Encore.
-(여덟 시 반, 그도 숨을 헐떡이며 들어온다. 넥타이 없이 비니를 쓰고) 6층. 또.
+(여덟 시 반, 그도 숨을 헐떡이며 들어온다. 넥타이 없이 비니를 쓰고) 7층. 또.
 Léa: Julien ? Tu ne devrais pas être ici. Si quelqu'un te suit…
 쥘리앵? 여기 오면 안 되잖아요. 누가 따라오면…
 Julien: Personne ne suit Antoine Ferrand un samedi matin. Antoine dort jusqu'à onze heures. (il regarde l'écran) Alors ?

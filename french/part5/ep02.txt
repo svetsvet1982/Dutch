@@ -12,9 +12,9 @@ Karim: Parfait. Moi, j'ai le beurre, le sucre, et trois ordinateurs.
 Camille: (elle arrive derrière Léa, avec une bouteille de cidre) Bonsoir ! Joyeuse Chandeleur ! J'ai apporté du cidre breton. Le vrai.
 (레아 뒤로 사과주 한 병을 들고 오며) 안녕! 즐거운 샹들뢰르! 브르타뉴 시드르 가져왔어. 진짜배기로.
 Julien: (il arrive en dernier, essoufflé) Six étages sans ascenseur, Karim. Tu veux nous tuer ?
-(마지막으로 숨을 헐떡이며 도착해서) 엘리베이터 없는 6층, 카림. 우리 죽이려고?
+(마지막으로 숨을 헐떡이며 도착해서) 엘리베이터 없는 7층, 카림. 우리 죽이려고?
 Karim: Personne ne monte six étages pour écouter à une porte. C'est le meilleur système de sécurité de Paris.
-엿들으려고 6층을 올라오는 사람은 없어. 파리 최고의 보안 시스템이지.
+엿들으려고 7층을 올라오는 사람은 없어. 파리 최고의 보안 시스템이지.
 Léa: (elle met son tablier) Bon. Qui sait faire la pâte à crêpes ?
 (앞치마를 두르며) 자. 크레프 반죽 할 줄 아는 사람?
 Camille: Pas moi. Je les achète toujours.
@@ -260,7 +260,7 @@ Julien: (il la regarde) Tu ne me l'avais jamais dit.
 Camille: (elle hausse les épaules) Personne ne me l'avait demandé.
 (어깨를 으쓱하며) 아무도 안 물어봤잖아.
 Hélène: (vingt-deux heures, elle sonne ; Karim ouvre ; elle est essoufflée par les six étages) Six étages, Karim…
-(밤 열 시, 초인종을 누른다. 카림이 연다. 6층 때문에 숨을 헐떡인다) 6층이라니, 카림…
+(밤 열 시, 초인종을 누른다. 카림이 연다. 7층 때문에 숨을 헐떡인다) 7층이라니, 카림…
 Karim: C'est le meilleur système de sécurité de Paris.
 파리 최고의 보안 시스템이에요.
 Hélène: (elle entre, elle sent l'odeur du beurre) Il reste des crêpes ?

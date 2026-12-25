@@ -32,9 +32,9 @@ Léa: (elle lit la plaque dorée de l'autre côté de la rue) « Association cul
 Karim: « Bienvenue à tous. » (un silence) Sauf aux gens qui parlent trop.
 «누구나 환영합니다.» (침묵) 말 많은 사람들 빼고.
 Léa: (elle regarde la façade : trois étages, des rideaux blancs à toutes les fenêtres, une caméra au-dessus de la porte, un interphone) Une caméra. Pour une association de danse.
-(건물 정면을 본다. 3층짜리, 모든 창문에 흰 커튼, 문 위에 카메라, 인터폰) 카메라. 춤 협회에.
+(건물 정면을 본다. 4층짜리, 모든 창문에 흰 커튼, 문 위에 카메라, 인터폰) 카메라. 춤 협회에.
 Karim: Deux caméras. Regarde le coin, en haut, à droite. (un silence) Et les fenêtres du deuxième étage ont des films réfléchissants. On ne voit pas l'intérieur.
-카메라 두 대. 오른쪽 위 모서리 봐. (침묵) 그리고 2층 창문엔 반사 필름이 붙어 있어. 안이 안 보여.
+카메라 두 대. 오른쪽 위 모서리 봐. (침묵) 그리고 3층 창문엔 반사 필름이 붙어 있어. 안이 안 보여.
 Léa: (elle regarde une mère qui entre dans l'association avec deux petites filles en tutu) Il y a des enfants. Un cours de danse.
 (튀튀를 입은 어린 여자아이 둘을 데리고 협회에 들어가는 엄마를 바라보며) 아이들이 있어요. 춤 수업.
 Karim: (il hoche la tête) C'est ça qui est intelligent. Des vrais cours. Des vrais enfants. Des vraies mères. (un silence) Ils se font passer pour une association de quartier. Et la plupart des gens à l'intérieur le croient. Parce que c'est vrai, à moitié.
@@ -42,7 +42,7 @@ Karim: (il hoche la tête) C'est ça qui est intelligent. Des vrais cours. Des v
 Léa: À moitié vrai. Comme l'enregistrement de Nadia.
 반은 사실. 나디아 녹음처럼.
 Karim: Exactement. Le mensonge le plus solide, c'est celui qui est construit sur de la vérité. (un silence) Les petites filles dansent vraiment. Et pendant ce temps, au deuxième étage, derrière les films réfléchissants, quelqu'un écoute leurs parents.
-정확해. 가장 단단한 거짓말은 진실 위에 세운 거짓말이야. (침묵) 여자아이들은 진짜로 춤을 춰. 그리고 그동안 2층 반사 필름 뒤에서 누군가 그 부모들 얘기를 듣고.
+정확해. 가장 단단한 거짓말은 진실 위에 세운 거짓말이야. (침묵) 여자아이들은 진짜로 춤을 춰. 그리고 그동안 3층 반사 필름 뒤에서 누군가 그 부모들 얘기를 듣고.
 Léa: Tu as trouvé quoi, hier soir ?
 어젯밤에 뭘 찾았어요?
 Karim: (il ouvre son carnet) D'abord, le registre officiel des associations. C'est public. Tout le monde peut le consulter. (il lit) « Association culturelle de Kharzan ». Déclarée à la préfecture en 2019. Objet : « promouvoir la culture kharzane et l'amitié entre les peuples ».
@@ -216,7 +216,7 @@ Karim: (il efface « antenne », il écrit « à vérifier ») À vérifier.
 Aubry: (un petit rire) Voilà. Vous apprenez vite. (un silence) Et n'oubliez pas : un diplomate a l'immunité. On ne peut pas le poursuivre. On peut seulement l'expulser. Et ça, c'est le gouvernement qui décide. Pas un journal.
 (작게 웃으며) 그렇죠. 빨리 배우네요. (침묵) 그리고 잊지 마세요. 외교관은 면책 특권이 있어요. 기소할 수 없어요. 추방만 할 수 있죠. 그리고 그건 정부가 결정해요. 신문이 아니라.
 Karim: (dix-sept heures, dans son appartement du sixième étage ; Mira est assise sur le canapé, une couverture sur les épaules ; Léa est à côté d'elle) Mira, je vais vous montrer une photo. Dites-moi seulement si vous reconnaissez quelqu'un.
-(오후 다섯 시, 6층 아파트. 미라가 어깨에 담요를 두르고 소파에 앉아 있다. 레아가 옆에 있다) 미라, 사진 한 장 보여 드릴게요. 아는 사람이 있는지만 말해 주세요.
+(오후 다섯 시, 7층 아파트. 미라가 어깨에 담요를 두르고 소파에 앉아 있다. 레아가 옆에 있다) 미라, 사진 한 장 보여 드릴게요. 아는 사람이 있는지만 말해 주세요.
 Mira: (elle prend le téléphone ; une photo de la fête du Navrouz de l'année dernière, sur le site de l'association) …
 (휴대폰을 받는다. 협회 사이트에 올라온 작년 나브루즈 축제 사진) …
 Mira: (elle touche l'écran) Lui. Au deuxième rang. (un silence) C'est lui qui m'a dit le numéro de la cellule de mon frère.
@@ -300,7 +300,7 @@ Léa: (un petit rire nerveux) Rien. Une serveuse vietnamienne. Je t'expliquerai.
 Camille: (un silence) Alors l'association et Argos, c'est le même monde. (un silence) Une façade pour danser. Une façade pour conseiller. Et derrière, les mêmes listes.
 (침묵) 그럼 협회랑 아르고스는 같은 세계야. (침묵) 춤추기 위한 위장. 컨설팅하기 위한 위장. 그리고 그 뒤엔 같은 명단들.
 Léa: Et le serveur du vingt-sixième étage ?
-그럼 26층 서버는요?
+그럼 27층 서버는요?
 Camille: (un long silence) Il dort dans une pièce fermée, avec un lecteur d'empreintes. Je passe devant tous les jours. (un silence) Neige, Léa. Pour l'instant.
 (긴 침묵) 지문 인식기가 달린 잠긴 방에서 잠자고 있지. 매일 그 앞을 지나가. (침묵) 눈이야, 레아. 지금은.
 

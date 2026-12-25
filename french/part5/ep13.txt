@@ -20,7 +20,7 @@ Léa: (elle sort le téléphone prépayé de sa poche) Rien depuis hier soir. «
 Karim: Normalement, elle ne travaillait pas le samedi non plus.
 원래 토요일에도 출근 안 했었지.
 Léa: (le téléphone vibre dans sa main ; elle lit, à voix haute) « Il m'a appelée à six heures. Comme samedi dernier. Je suis au vingt-six. Brac est là aussi. Il a dit : "Huit heures cinq." »
-(손에서 전화기가 진동한다. 소리 내어 읽는다) «여섯 시에 전화했어. 지난 토요일처럼. 26층이야. 브락도 있어. "여덟 시 오 분"이래.»
+(손에서 전화기가 진동한다. 소리 내어 읽는다) «여섯 시에 전화했어. 지난 토요일처럼. 27층이야. 브락도 있어. "여덟 시 오 분"이래.»
 Karim: (il se lève, il allume ses trois écrans) Huit heures cinq. Cinq minutes après l'ouverture des bureaux.
 (일어나서 화면 세 대를 켜며) 여덟 시 오 분. 투표소 문 열고 5분 뒤.
 Karim: (en attendant, il regarde Léa) Et ton cours de langue ? Avenue d'Ivry ?
@@ -54,7 +54,7 @@ Gilles: Et le délai ?
 Hélène: Il faut publier avant midi. Après midi, la moitié de Paris aura déjà voté. (un silence) Les personnes âgées votent le matin. Ce sont elles qu'ils ont ciblées.
 정오 전에 보도해야 해. 정오가 지나면 파리 절반은 이미 투표를 마쳤을 거야. (침묵) 노인들은 아침에 투표해. 그들이 노린 게 바로 그분들이야.
 Clara: (sept heures vingt, elle entre avec sa valise métallique) Bonjour. (elle regarde autour d'elle) Pas de sixième étage aujourd'hui ? Je suis presque déçue.
-(일곱 시 이십 분, 금속 가방을 들고 들어오며) 안녕하세요. (주위를 둘러보며) 오늘은 6층 아니에요? 좀 섭섭하네요.
+(일곱 시 이십 분, 금속 가방을 들고 들어오며) 안녕하세요. (주위를 둘러보며) 오늘은 7층 아니에요? 좀 섭섭하네요.
 Karim: (il sourit) Aujourd'hui, on n'a plus besoin de se cacher. Aujourd'hui, on a besoin d'aller vite.
 (웃으며) 오늘은 숨을 필요가 없어요. 오늘은 빨라야 해요.
 Clara: (elle installe son matériel) Audio ou vidéo, cette fois ?
@@ -286,7 +286,7 @@ Léa: (elle lit, à voix haute, très lentement) « Pluie. »
 Hélène: (elle prend le téléphone des mains de Léa ; elle appelle ; ça sonne une fois ; Camille décroche, elle chuchote) Camille ?
 (레아 손에서 전화기를 받아 건다. 신호가 한 번 간다. 카미유가 받아서 속삭인다) 카미유?
 Camille: (au téléphone, très bas, on entend un couloir vide derrière elle) Je suis dans les toilettes du vingt-six. Il m'a demandé de ranger le classeur noir dans le coffre. « PHARE ». (un silence) Il était ouvert. Je n'ai pas cherché. Il était ouvert sur la table.
-(전화로, 아주 작게, 뒤로 텅 빈 복도 소리) 26층 화장실이야. 검은 서류철을 금고에 넣으라고 했어. «PHARE». (침묵) 열려 있었어. 찾아본 거 아니야. 탁자 위에 펼쳐져 있었어.
+(전화로, 아주 작게, 뒤로 텅 빈 복도 소리) 27층 화장실이야. 검은 서류철을 금고에 넣으라고 했어. «PHARE». (침묵) 열려 있었어. 찾아본 거 아니야. 탁자 위에 펼쳐져 있었어.
 Hélène: Qu'est-ce que tu as vu ?
 뭘 봤어?
 Camille: (sa voix tremble pour la première fois) La mère de Karim, devant son immeuble à Marseille. Anna et ses enfants, devant l'école. Nicolas, devant son collège à Montreuil. (un silence) Et une photo de moi. Pas d'Inès. De moi. Il y a huit ans. Avec les cheveux rouges. Et un post-it jaune dessus : « À vérifier. »

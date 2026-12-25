@@ -12,7 +12,7 @@ Léa: Tu as la voix d'Inès. Déjà ?
 Camille: Depuis ce matin, six heures. Je me suis brossé les dents en étant Inès. (un silence) C'est plus facile si on commence tôt.
 오늘 아침 여섯 시부터. 이네스가 돼서 양치했어. (침묵) 일찍 시작하면 더 쉬워.
 Karim: (à côté de Léa, un ordinateur portable ouvert, un écouteur dans l'oreille) Tour Hermès Sud. Vingt-sixième étage. Argos occupe tout l'étage. Sentinelle Sûreté est au vingt-sixième aussi. Même adresse.
-(레아 옆에서 노트북을 열어 놓고 이어폰을 끼고) 에르메스 남쪽 타워. 26층. 아르고스가 층 전체를 써. 상티넬 쉬르테도 26층이고. 같은 주소.
+(레아 옆에서 노트북을 열어 놓고 이어폰을 끼고) 에르메스 남쪽 타워. 27층. 아르고스가 층 전체를 써. 상티넬 쉬르테도 27층이고. 같은 주소.
 Léa: Sentinelle ? La société de sécurité du musée ?
 상티넬이요? 박물관 보안 회사?
 Karim: La même. Garnaud a disparu, mais la plaque est toujours sur la porte.
@@ -50,11 +50,11 @@ L'agent d'accueil: (il hoche la tête, gêné) Pardon, madame. Ça ne me regarde
 Camille: (doucement) Je vous en prie.
 (부드럽게) 별말씀을요.
 L'agent d'accueil: (il lui rend la carte avec un badge) Vingt-sixième étage. L'ascenseur de droite. Vous laisserez votre téléphone dans le casier, en haut.
-(카드와 출입증을 돌려주며) 26층입니다. 오른쪽 엘리베이터요. 위층에서 휴대폰은 사물함에 두세요.
+(카드와 출입증을 돌려주며) 27층입니다. 오른쪽 엘리베이터요. 위층에서 휴대폰은 사물함에 두세요.
 Camille: (dans l'ascenseur, seule, elle regarde son reflet dans le miroir ; lunettes fines, cheveux châtains, tailleur gris) Je suis Inès. Je suis Inès. Maître Vogt. Maître Vogt.
 (혼자 엘리베이터 안에서 거울에 비친 자기 모습을 본다. 얇은 안경, 밤색 머리, 회색 정장) 나는 이네스. 나는 이네스. 포크트 변호사. 포크트 변호사.
 Mme Kessler: (au vingt-sixième étage, une femme d'une cinquantaine d'années, un tailleur noir, un sourire qui ne monte pas jusqu'aux yeux) Madame Garnier ? Sabine Kessler. Ressources humaines. Bienvenue chez Argos.
-(26층, 쉰 살 정도의 여자, 검은 정장, 눈은 웃지 않는 미소) 가르니에 씨? 사빈 케슬러입니다. 인사 담당이에요. 아르고스에 오신 걸 환영해요.
+(27층, 쉰 살 정도의 여자, 검은 정장, 눈은 웃지 않는 미소) 가르니에 씨? 사빈 케슬러입니다. 인사 담당이에요. 아르고스에 오신 걸 환영해요.
 Camille: Bonjour, madame. Merci de me recevoir.
 안녕하세요. 만나 주셔서 감사합니다.
 Mme Kessler: Votre téléphone, s'il vous plaît. Dans ce casier. (elle tend une petite clé) Nous sommes très attachés à la confidentialité. Vous comprendrez.

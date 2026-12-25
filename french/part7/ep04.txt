@@ -78,9 +78,9 @@ Aubry: Ensuite, elle a reçu des menaces pendant un an. On lui a proposé une pr
 Karim: (il regarde les grandes colonnes) Elle a quel âge, maintenant ?
 (커다란 기둥들을 바라본다) 지금은 몇 살이세요?
 Aubry: Cinquante-trois ans. Toujours dans le même bureau. Toujours au troisième étage. (un silence) L'ascenseur ne marche plus depuis 2015. Elle dit que ça fait le tri entre les visiteurs.
-쉰셋. 여전히 같은 방. 여전히 삼 층. (침묵) 엘리베이터가 2015년부터 고장이야. 방문객을 걸러 주는 장치래.
+쉰셋. 여전히 같은 방. 여전히 사 층. (침묵) 엘리베이터가 2015년부터 고장이야. 방문객을 걸러 주는 장치래.
 Achard: (quatorze heures ; un bureau étroit au troisième étage du palais de justice, des dossiers empilés jusqu'au plafond ; une femme d'une cinquantaine d'années, cheveux gris coupés court, lunettes sur le front) Pierre. (elle se lève et lui serre la main) Tu as vieilli.
-(오후 두 시. 법원 삼 층의 좁은 집무실. 서류가 천장까지 쌓여 있다. 짧게 자른 회색 머리에 이마에 안경을 올린 오십 대 여성) 피에르. (일어나 악수한다) 늙었네.
+(오후 두 시. 법원 사 층의 좁은 집무실. 서류가 천장까지 쌓여 있다. 짧게 자른 회색 머리에 이마에 안경을 올린 오십 대 여성) 피에르. (일어나 악수한다) 늙었네.
 Aubry: Toi, non. C'est injuste. (un silence) Florence, je te présente Léa Morel et Karim Benali. Du Phare.
 넌 안 늙었고. 불공평하군. (침묵) 플로랑스, 레아 모렐과 카림 벤알리야. 르 파르 기자들.
 Achard: (elle les regarde un par un, sans sourire) Asseyez-vous. (un silence) Je vous préviens tout de suite : je ne parle pas d'un dossier en cours à des journalistes. Jamais. Même devant Pierre.
@@ -213,8 +213,8 @@ Léa: (dix-sept heures ; sur la plage des Catalans, elle tend à Karim un cornet
 (오후 다섯 시. 카탈랑 해변에서 따뜻한 파니스 봉지를 카림에게 내민다) 먹어. 규칙 육 번.
 Karim: (il prend une panisse, sans appétit) Tu sais ce qui est le plus dur ? (un silence) Ce n'est pas la peur. C'est d'avoir découvert mon père à trente et un ans. Dans le bureau d'une juge.
 (입맛 없이 파니스를 하나 집는다) 뭐가 제일 힘든지 알아? (침묵) 무서운 게 아니야. 서른한 살에 판사 사무실에서 우리 아버지를 처음 알게 된 거야.
-Léa: (elle s'assoit à côté de lui sur le sable) Moi, j'ai découvert ma grand-mère à vingt ans. Elle avait caché des enfants juifs pendant la guerre, à la Croix-Rousse. Elle me l'a dit le jour de mon anniversaire. Comme ça. En coupant le gâteau.
-(모래 위 그 옆에 앉는다) 난 스무 살에 우리 할머니를 처음 알았어. 전쟁 때 크루아루스에서 유대인 아이들을 숨겨 줬대. 내 생일날 말해 줬어. 그냥 그렇게. 케이크 자르면서.
+Léa: (elle s'assoit à côté de lui sur le sable) Moi, j'ai découvert ma grand-mère à vingt ans. Avec sa mère, elle avait caché des enfants juifs pendant la guerre, à la Croix-Rousse. Elle me l'a dit le jour de mon anniversaire. Comme ça. En coupant le gâteau.
+(모래 위 그 옆에 앉는다) 난 스무 살에 우리 할머니를 처음 알았어. 전쟁 때 크루아루스에서 자기 엄마랑 같이 유대인 아이들을 숨겨 줬대. 내 생일날 말해 줬어. 그냥 그렇게. 케이크 자르면서.
 Karim: (il la regarde, surpris) Tu ne me l'avais jamais dit.
 (놀라서 그녀를 본다) 한 번도 말 안 했잖아.
 Léa: (un petit sourire) Les gens bien ne racontent pas ce qu'ils ont fait de bien. (un silence) Ils racontent les gâteaux et les tempêtes.

@@ -24,7 +24,7 @@ Rachid: Depuis un an. Depuis que la Ville a fait partir les habitants. Pour le p
 Léa: (elle montre un immeuble) C'est le vôtre ? Celui avec les grilles ?
 (건물 하나를 가리키며) 저게 라시드 씨 건물이에요? 철망 두른 거?
 Rachid: Oui. Rue de l'Écluse, numéro douze. Troisième étage, la fenêtre avec le volet bleu. C'était notre salon.
-네. 에클뤼즈 거리 12번지. 3층, 파란 덧문 달린 창문. 우리 거실이었어요.
+네. 에클뤼즈 거리 12번지. 4층, 파란 덧문 달린 창문. 우리 거실이었어요.
 Léa: Il est toujours là. Ils ne l'ont pas détruit.
 아직 그대로네요. 안 허물었어요.
 Rachid: Non. On est partis il y a un an. Ils ont dit : « Les travaux commencent dans un mois. » Un mois ! Et regardez. Rien.
@@ -162,7 +162,7 @@ Retraité: Toujours ! J'ai quatre-vingt-deux ans. Je suis né dans cette rue. Je
 Léa: Bonjour, monsieur. Vous habitez toujours ici ?
 안녕하세요, 할아버지. 아직 여기 사세요?
 Retraité: Au cinquième, sans ascenseur. Mon immeuble n'est pas dans le projet. Pour l'instant. Mais tous mes amis sont partis. Je joue aux cartes tout seul, maintenant.
-엘리베이터 없는 5층에. 우리 건물은 사업에 안 들어가 있거든. 지금은. 그런데 친구들은 다 떠났어. 이제 혼자 카드놀이를 하지.
+엘리베이터 없는 6층에. 우리 건물은 사업에 안 들어가 있거든. 지금은. 그런데 친구들은 다 떠났어. 이제 혼자 카드놀이를 하지.
 Julien: Vous vous souvenez de la réunion publique sur le projet ?
 그 사업에 관한 주민 설명회 기억나세요?
 Retraité: Si je m'en souviens ! Un monsieur de la mairie, avec une belle cravate. Pujol, il s'appelait. Il nous a dit : « Ce projet est pour vous. Vous resterez dans le quartier. » Et regardez. Qui est resté ? Moi. Et le chat de la boulangère.

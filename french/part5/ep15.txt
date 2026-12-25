@@ -42,7 +42,7 @@ Camille: Il dit bonjour à Jordan depuis janvier. Et Jordan est toujours là. (u
 Hélène: (un long silence) Tu veux rester.
 (긴 침묵) 남고 싶구나.
 Camille: Je veux savoir qui a demandé le nom de Mira à quelqu'un d'autre. Je veux savoir combien il y a de noms sur cette liste. (un silence) Et tout ça est dans le serveur du vingt-sixième étage. Pas dans ma mémoire.
-누가 다른 사람한테 미라 이름을 물었는지 알고 싶어요. 그 명단에 이름이 몇 개인지 알고 싶어요. (침묵) 그리고 그건 다 26층 서버에 있어요. 제 기억 속이 아니라.
+누가 다른 사람한테 미라 이름을 물었는지 알고 싶어요. 그 명단에 이름이 몇 개인지 알고 싶어요. (침묵) 그리고 그건 다 27층 서버에 있어요. 제 기억 속이 아니라.
 Gilles: (doucement) Aubry a dit : pas de documents. Pas de fichiers.
 (조용히) 오브리가 그랬잖아. 서류 금지. 파일 금지.
 Camille: Je sais. (un silence) Je ne touche à rien. Pas encore. Je regarde. J'écoute. Et le jour où il faudra choisir, on en reparlera. Ici. Avec Aubry.
@@ -188,7 +188,7 @@ Hélène: Nous sommes un journal. Et un journal a des amis. (un silence) Notre a
 Mira: Où ?
 어디요?
 Léa: (elle sort son téléphone) Je vais appeler quelqu'un. Une vieille dame. Elle a quatre-vingt-trois ans. Elle s'ennuie terriblement. Et elle a une chambre de bonne vide, au septième étage, dans le 8e.
-(휴대폰을 꺼내며) 누구한테 전화할게요. 할머니 한 분이요. 여든세 살이에요. 심심해서 못 견뎌 하세요. 그리고 8구 7층에 빈 하녀 방이 있어요.
+(휴대폰을 꺼내며) 누구한테 전화할게요. 할머니 한 분이요. 여든세 살이에요. 심심해서 못 견뎌 하세요. 그리고 8구 8층에 빈 하녀 방이 있어요.
 Gilles: (il rit doucement) Madame Bonnefoy.
 (조용히 웃으며) 보네푸아 부인.
 Léa: (au téléphone) Madame Bonnefoy ? C'est Léa, du Phare. (un silence) Est-ce que vous vous ennuyez toujours ? … Oui ? … Alors j'ai quelqu'un à vous présenter.
@@ -266,7 +266,7 @@ Mira: (elle sourit, intimidée) Bonsoir, madame. Merci de m'accueillir.
 Mme Bonnefoy: Ne me remerciez pas. Je m'ennuyais à mourir. (elle montre un portrait au mur) Lui, c'est mon mari. Il est mort en 1994. Il disait toujours : « Simone, une maison sans invités est un musée. » (un silence) Ma maison est un musée depuis trente ans. Ce soir, ça change.
 고마워하지 마요. 심심해 죽는 줄 알았어요. (벽에 걸린 초상화를 가리키며) 이 사람이 우리 남편이에요. 1994년에 죽었어요. 늘 그랬죠. «시몬, 손님 없는 집은 박물관이야.» (침묵) 우리 집은 30년째 박물관이었어요. 오늘 밤 바뀌네요.
 Le concierge: (un homme de soixante ans, une moustache grise ; il porte le sac de Mira) La chambre est prête, madame Simone. Au septième. J'ai mis un radiateur et des couvertures.
-(회색 콧수염의 예순 살 남자. 미라의 가방을 들고) 방 준비됐습니다, 시몬 마님. 7층에요. 난로랑 이불 넣어 뒀어요.
+(회색 콧수염의 예순 살 남자. 미라의 가방을 들고) 방 준비됐습니다, 시몬 마님. 8층에요. 난로랑 이불 넣어 뒀어요.
 Mme Bonnefoy: Merci, Fernando. (à Mira) Fernando ne laisse entrer personne. Même pas le facteur. Il garde le courrier en bas, et il le monte lui-même.
 고마워요, 페르난도. (미라에게) 페르난도는 아무도 안 들여보내요. 우체부도요. 우편물은 아래에 두고 직접 올려 줘요.
 Le concierge: (il regarde Mira, très sérieux) Si quelqu'un demande, madame, vous n'existez pas. (un petit sourire) Au Portugal, avant 1974, mon père a connu ça. Je sais ce que c'est.
@@ -288,13 +288,13 @@ Léa: (vingt-deux heures, à la rédaction, presque vide ; le téléphone prépa
 Camille: (au téléphone) Neige. (un silence) Et Mira ?
 (전화로) 눈. (침묵) 그럼 미라는?
 Léa: Chez Madame Bonnefoy. Au septième étage. Avec du thé, des gâteaux, et un concierge portugais. (un silence) Elle a une avocate. Elle va demander l'asile. Elle reste.
-보네푸아 부인 댁이요. 7층. 차랑 과자랑 포르투갈인 관리인이랑. (침묵) 변호사가 생겼어요. 망명 신청할 거예요. 남는대요.
+보네푸아 부인 댁이요. 8층. 차랑 과자랑 포르투갈인 관리인이랑. (침묵) 변호사가 생겼어요. 망명 신청할 거예요. 남는대요.
 Camille: (un long silence ; on entend qu'elle sourit) Elle reste. (un silence) Et moi aussi, Léa. Je reste encore un peu à La Défense. Hélène a dit oui. Mercredi, rien n'avait changé.
 (긴 침묵. 웃고 있는 게 들린다) 남는구나. (침묵) 그리고 나도, 레아. 라데팡스에 조금 더 있을게. 엘렌이 허락했어. 수요일에 아무것도 안 바뀌었거든.
 Léa: (elle ferme les yeux) Tu es sûre ?
 (눈을 감으며) 확실해요?
 Camille: Non. (un petit rire) Mais il y a une jeune fille, Daria, quelque part dans le 8e, qui ne répond plus au téléphone. Et il y a un serveur, au vingt-sixième étage, où sont tous les noms. (un silence) Je ne pars pas avant de savoir.
-아니. (작게 웃으며) 하지만 8구 어딘가에 더 이상 전화를 안 받는 다리아라는 아가씨가 있어. 그리고 26층엔 모든 이름이 들어 있는 서버가 있고. (침묵) 알기 전엔 안 떠나.
+아니. (작게 웃으며) 하지만 8구 어딘가에 더 이상 전화를 안 받는 다리아라는 아가씨가 있어. 그리고 27층엔 모든 이름이 들어 있는 서버가 있고. (침묵) 알기 전엔 안 떠나.
 Léa: (un silence) Neige, alors.
 (침묵) 그럼 눈이네요.
 Camille: Neige. (un silence) Et dimanche, il y a le second tour. Va voter, Léa. Pour qui tu veux. Mais va voter.
@@ -341,5 +341,5 @@ soulever | 술르베 | 들어 올리다 (B1)
 
 ## 완결
 🎉 5부 완결
-15화에 걸쳐 〈Le Phare〉 탐사팀은 토마가 남긴 USB 속 한 단어, «Écho»에서 출발해 사설 정보회사 아르고스의 안쪽으로 들어갔습니다. 카미유는 샹들뢰르에 크레프를 부치며 만든 신분 «이네스 가르니에»로 빅토르 아르멜의 비서가 되었고, 쥘리앵은 «앙투안 페랑»이 되어 보네푸아 부인의 팔을 잡고 몽소 공원 옆 저택에 들어가 오르센 재단 이사장 에두아르 생클레르와 처음 악수했습니다. 팡탱의 붉은 벽돌 창고에서는 152개의 가짜 동네 신문과 8천 개의 가짜 계정이 19구 구청장 출신 후보 나디아 사이디를 겨냥하고 있었고, 국가고용청에서 유출된 4,300만 명의 개인정보는 노인과 실직자 한 사람 한 사람에게 맞춤형 공포를 보내는 데 쓰였습니다. 레아와 카림, 법원 음향 전문가 클라라는 폴의 낡은 녹음기와 «p»에서 닫히지 않는 입술로 두 번의 딥페이크를 몇 시간 만에 뒤집었고, 투표일 아침 우산을 든 조제트 할머니와 빨간 외투의 생중계 덕분에 사이디는 18.4퍼센트로 결선에 올랐습니다. 그러나 회의실에서 «정밀 타깃팅»과 «문화 후원»을 말하던 고객 다브론의 나라는 하르잔이었고, 금고 속 «PHARE» 파일에는 팀원들의 가족 사진과, 카미유의 8년 전 빨간 머리 사진 위에 붙은 노란 포스트잇 «확인 요망»이 있었습니다. 감시 명단 세 번째 줄에 밑줄 그어진 망명 기자 미라 아스카로바는 레아가 건넨 쪽지를 들고 스스로 편집국 문을 두드렸고, 지금은 보네푸아 부인의 7층 하녀 방에서 망명 신청을 준비합니다.
-6부 «L'Ombre»에서는 하르잔 정보기관이 파리에 둔 두 개의 그림자, 톨비악 거리의 «하르잔 문화협회»와 8구의 모델 에이전시 «에투알 모델스»가 모습을 드러냅니다. 레아는 연락이 끊긴 다리아를 찾아 나서고, 같은 돈줄이 극우 정당과 국회 보좌관 허위 채용으로 흘러가는 길을 따라가게 됩니다. 한편 «확인 요망»이라는 포스트잇을 남겨 둔 채 26층에 남은 카미유는 모든 이름이 담긴 아르고스의 서버를 향해 다가가고, 아르고스는 거꾸로 «우리 안의 두더지»를 찾기 시작합니다.
+15화에 걸쳐 〈Le Phare〉 탐사팀은 토마가 남긴 USB 속 한 단어, «Écho»에서 출발해 사설 정보회사 아르고스의 안쪽으로 들어갔습니다. 카미유는 샹들뢰르에 크레프를 부치며 만든 신분 «이네스 가르니에»로 빅토르 아르멜의 비서가 되었고, 쥘리앵은 «앙투안 페랑»이 되어 보네푸아 부인의 팔을 잡고 몽소 공원 옆 저택에 들어가 오르센 재단 이사장 에두아르 생클레르와 처음 악수했습니다. 팡탱의 붉은 벽돌 창고에서는 152개의 가짜 동네 신문과 8천 개의 가짜 계정이 19구 구청장 출신 후보 나디아 사이디를 겨냥하고 있었고, 국가고용청에서 유출된 4,300만 명의 개인정보는 노인과 실직자 한 사람 한 사람에게 맞춤형 공포를 보내는 데 쓰였습니다. 레아와 카림, 법원 음향 전문가 클라라는 폴의 낡은 녹음기와 «p»에서 닫히지 않는 입술로 두 번의 딥페이크를 몇 시간 만에 뒤집었고, 투표일 아침 우산을 든 조제트 할머니와 빨간 외투의 생중계 덕분에 사이디는 18.4퍼센트로 결선에 올랐습니다. 그러나 회의실에서 «정밀 타깃팅»과 «문화 후원»을 말하던 고객 다브론의 나라는 하르잔이었고, 금고 속 «PHARE» 파일에는 팀원들의 가족 사진과, 카미유의 8년 전 빨간 머리 사진 위에 붙은 노란 포스트잇 «확인 요망»이 있었습니다. 감시 명단 세 번째 줄에 밑줄 그어진 망명 기자 미라 아스카로바는 레아가 건넨 쪽지를 들고 스스로 편집국 문을 두드렸고, 지금은 보네푸아 부인의 8층 하녀 방에서 망명 신청을 준비합니다.
+6부 «L'Ombre»에서는 하르잔 정보기관이 파리에 둔 두 개의 그림자, 톨비악 거리의 «하르잔 문화협회»와 8구의 모델 에이전시 «에투알 모델스»가 모습을 드러냅니다. 레아는 연락이 끊긴 다리아를 찾아 나서고, 같은 돈줄이 극우 정당과 국회 보좌관 허위 채용으로 흘러가는 길을 따라가게 됩니다. 한편 «확인 요망»이라는 포스트잇을 남겨 둔 채 27층에 남은 카미유는 모든 이름이 담긴 아르고스의 서버를 향해 다가가고, 아르고스는 거꾸로 «우리 안의 두더지»를 찾기 시작합니다.

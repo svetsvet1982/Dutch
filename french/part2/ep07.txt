@@ -82,7 +82,7 @@ Agent: Vous avez quelque chose en métal ? Des clés ? Une ceinture ?
 Léa: Ah, oui ! Mes clés. Pardon. (elle les pose) Voilà.
 아, 네! 열쇠요. 죄송해요. (내려놓으며) 여기요.
 Agent: C'est bon. Voilà vos badges. Troisième étage, aile droite. Vous rendez les badges en sortant.
-됐습니다. 출입증 여기 있어요. 3층, 오른쪽 동. 나가실 때 출입증 반납하세요.
+됐습니다. 출입증 여기 있어요. 4층, 오른쪽 동. 나가실 때 출입증 반납하세요.
 Julien: Merci beaucoup.
 감사합니다.
 Léa: (dans l'escalier, à voix basse) Même pour entrer, c'est compliqué.

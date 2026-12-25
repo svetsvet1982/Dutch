@@ -4,7 +4,7 @@
 
 ## 대화
 Mme Kessler: (lundi, huit heures trente, au vingt-sixième étage) Bonjour, Inès. Bienvenue. Voici votre badge. Et votre bureau.
-(월요일 오전 여덟 시 반, 26층에서) 안녕하세요, 이네스. 환영해요. 여기 출입증이요. 그리고 자리요.
+(월요일 오전 여덟 시 반, 27층에서) 안녕하세요, 이네스. 환영해요. 여기 출입증이요. 그리고 자리요.
 Camille: (elle regarde : un petit bureau blanc, devant la porte de Harmel ; un ordinateur, un téléphone, une plante verte) Merci, Sabine. C'est très joli.
 (바라본다. 아르멜 사무실 문 앞의 작은 하얀 책상. 컴퓨터, 전화기, 초록 화분) 고마워요, 사빈. 아주 예쁘네요.
 Mme Kessler: La plante était à Margaux. Arrosez-la le mardi et le vendredi. Monsieur Harmel n'aime pas les plantes mortes.
@@ -24,7 +24,7 @@ Mme Kessler: Votre ordinateur. Votre mot de passe. (elle lui donne un papier) Vo
 Camille: Bien sûr.
 물론이죠.
 Mme Kessler: La cantine est au troisième étage. Midi à quatorze heures. (elle regarde sa montre) Je vous laisse. Bonne journée, Inès.
-구내식당은 3층이에요. 열두 시부터 두 시까지. (시계를 보며) 이만 갈게요. 좋은 하루 보내요, 이네스.
+구내식당은 4층이에요. 열두 시부터 두 시까지. (시계를 보며) 이만 갈게요. 좋은 하루 보내요, 이네스.
 Camille: (seule, elle s'assoit ; elle regarde autour d'elle : un grand open space avec quinze personnes devant des écrans ; personne ne parle ; on entend seulement les claviers) …
 (혼자 앉는다. 주위를 둘러본다. 화면 앞에 열다섯 명이 앉은 큰 오픈 스페이스. 아무도 말하지 않는다. 키보드 소리만 들린다) …
 Jordan: (un jeune homme de vingt-sept ans, un sweat à capuche noir sous une veste, des baskets blanches ; il roule sur sa chaise jusqu'à elle) Salut ! T'es la nouvelle ?
@@ -94,7 +94,7 @@ Harmel: Parfait. (il reprend sa lecture) Fermez la porte en sortant.
 Camille: (elle ferme la porte ; elle s'assoit à son bureau ; ses mains sont parfaitement calmes ; son cœur ne l'est pas) …
 (문을 닫는다. 자기 자리에 앉는다. 손은 완벽하게 차분하다. 심장은 그렇지 않다) …
 Camille: (midi trente, à la cantine du troisième étage, avec un plateau) Où est-ce que je m'assois ?
-(열두 시 반, 3층 구내식당에서 쟁반을 들고) 어디 앉지?
+(열두 시 반, 4층 구내식당에서 쟁반을 들고) 어디 앉지?
 Jordan: (il lui fait signe) Inès ! Viens ! Viens avec nous !
 (손짓하며) 이네스! 이리 와! 우리랑 같이 앉아!
 Camille: (elle s'assoit avec Jordan, Chloé et deux autres jeunes analystes) Merci.
@@ -194,7 +194,7 @@ L'agent d'accueil: (il rit) Bienvenue à La Défense. Le RER A est toujours en r
 Camille: La ligne 1. Merci du conseil.
 1호선. 조언 고마워요.
 Camille: (au vingt-sixième étage, elle prend un verre d'eau et arrose la plante de Margaux) Mardi. Arroser la plante.
-(26층에서 물 한 잔을 받아 마르고의 화분에 물을 준다) 화요일. 화분 물 주기.
+(27층에서 물 한 잔을 받아 마르고의 화분에 물을 준다) 화요일. 화분 물 주기.
 Chloé: (elle passe avec un dossier) Tu viens d'où, en vrai, Inès ? Tu as un petit accent.
 (서류를 들고 지나가며) 너 진짜 어디 출신이야, 이네스? 억양이 살짝 있네.
 Camille: D'Annecy. Près du lac. (un petit sourire) On dit qu'on parle doucement, là-bas.
