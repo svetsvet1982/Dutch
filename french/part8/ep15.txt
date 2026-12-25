@@ -39,7 +39,7 @@ Momo: (sans se retourner) J'entends tout, Léa. (un silence) Comme la mère de J
 (돌아보지도 않고) 다 들려, 레아. (침묵) 쥘리앵 어머님처럼.
 Ambre: (elle mange un morceau de croissant, timide) Tu travailles là depuis longtemps ?
 (수줍게 크루아상 한 조각을 먹는다) 거기서 일한 지 오래됐어?
-Léa: (un silence) Deux ans. (un silence) Un an comme stagiaire. Un an comme journaliste. (un silence) J'ai l'impression que c'est dix ans.
+Léa: (un silence) Deux ans. (un silence) Un an comme stagiaire. Un an comme journaliste. (un silence) J'ai l'impression que ça fait dix ans.
 (침묵) 이 년. (침묵) 일 년은 인턴으로. 일 년은 기자로. (침묵) 십 년 같아.
 Ambre: Pourquoi tu as choisi Le Phare ? (un silence) Tu avais d'autres offres, non ? Après le procès, tout le monde parlait de toi.
 왜 르 파르를 골랐어? (침묵) 다른 제안도 있었잖아? 재판 끝나고 다들 네 얘기만 했는데.
@@ -52,9 +52,9 @@ Léa: Ton père est journaliste ?
 Ambre: Non. (un silence) Il est ouvrier dans une imprimerie. À Lille. Une coopérative. (un silence) L'année dernière, ils ont voté pour imprimer votre journal. À l'unanimité. (un silence) Mon père a levé la main le premier.
 아니. (침묵) 인쇄소 노동자야. 릴에서. 협동조합. (침묵) 작년에 거기서 너희 신문을 인쇄하자고 투표했어. 만장일치로. (침묵) 우리 아빠가 제일 먼저 손을 들었대.
 Léa: (elle pose sa tasse ; un long silence) Le six août. (un silence) Gilles a eu le premier exemplaire encore chaud dans les mains. Ton père était là ?
-(잔을 내려놓는다. 긴 침묵) 8월 6일. (침묵) 질이 첫 부수를 아직 따뜻할 때 손에 들었지. 너희 아버지도 거기 계셨어?
+(잔을 내려놓는다. 긴 침묵) 8월 6일. (침묵) 질이 첫 부를 아직 따뜻할 때 손에 들었지. 너희 아버지도 거기 계셨어?
 Ambre: (elle hoche la tête, les yeux brillants) C'est lui qui a lancé la rotative. (un silence) Il a gardé le dixième exemplaire. Il est encadré dans notre salon. (un silence) À côté de la photo de mariage de mes parents.
-(눈을 반짝이며 고개를 끄덕인다) 윤전기를 돌린 게 우리 아빠야. (침묵) 열 번째 부수를 간직하셨어. 우리 집 거실에 액자로 걸려 있어. (침묵) 엄마 아빠 결혼사진 옆에.
+(눈을 반짝이며 고개를 끄덕인다) 윤전기를 돌린 게 우리 아빠야. (침묵) 열 번째 부를 간직하셨어. 우리 집 거실에 액자로 걸려 있어. (침묵) 엄마 아빠 결혼사진 옆에.
 Momo: (il s'essuie les yeux avec un torchon) C'est la vapeur de la machine. (un silence) Elle pique.
 (행주로 눈을 훔친다) 커피 머신 증기 때문이야. (침묵) 따가워.
 Léa: (elle prend son sac) Allez. (un silence) Viens. Je te présente l'équipe.
@@ -79,7 +79,7 @@ Karim: (il lève les yeux de trois écrans ; il a un peu de barbe, et un badge d
 (화면 세 개에서 눈을 든다. 수염이 조금 났고, 책상엔 컨소시엄 배지) 안녕. (침묵) 여기선 «vous» 안 써. (침묵. 레아를 본다) 벌써 말해 줬어?
 Léa: Au Zinc. (un silence) Avant le croissant.
 르 쟁에서. (침묵) 크루아상 먹기 전에.
-Karim: (il rit) Elle a appris vite. (un silence ; à Ambre) Tu sais compter ?
+Karim: (il rit) Elle a vite appris. (un silence ; à Ambre) Tu sais compter ?
 (웃는다) 빨리 배웠네. (침묵. 앙브르에게) 숫자 셀 줄 알아?
 Ambre: (surprise) Euh… Oui ?
 (놀라서) 어… 네?
@@ -94,7 +94,7 @@ Karim: (il hausse les épaules) C'était les chiffres. (un silence) Moi, je les 
 Léa: (elle avance) Mira. Les affaires internationales. (un silence) Et la meilleure plume de la maison. Ne lui dis pas que je l'ai dit.
 (앞으로 간다) 미라. 국제 담당. (침묵) 그리고 이 집 최고의 문장가. 내가 그랬다고 말하지 마.
 Mira: (elle sourit ; sur son bureau, une petite photo encadrée : une vieille femme qui rit, dans un aéroport) Elle le dit à tout le monde. (un silence ; à Ambre) Bienvenue. Tu parles quelles langues ?
-(웃는다. 책상 위에 작은 사진 액자: 공항에서 웃는 노부인) 다들한테 그렇게 말하고 다녀. (침묵. 앙브르에게) 환영해. 어떤 언어 해?
+(웃는다. 책상 위에 작은 사진 액자: 공항에서 웃는 노부인) 모두한테 그렇게 말하고 다녀. (침묵. 앙브르에게) 환영해. 어떤 언어 해?
 Ambre: Anglais. Un peu d'espagnol. (un silence) Et le ch'ti. Mon grand-père était mineur.
 영어. 스페인어 조금. (침묵) 그리고 슈티. 우리 할아버지가 광부셨어.
 Mira: (elle rit) Le ch'ti ! (un silence) Parfait. Ici, chaque langue est une porte. Même celle-là.
@@ -190,19 +190,19 @@ Ambre: (elle prend le badge, les mains un peu tremblantes) Merci, madame.
 Hélène: (un petit sourire) Hélène. (un silence) Ici, on se tutoie. Même avec la directrice. Surtout quand elle a tort.
 (작게 웃으며) 엘렌. (침묵) 여기선 말 놔. 국장한테도. 국장이 틀렸을 땐 더더욱.
 Léa: (onze heures ; à son bureau ; elle montre à Ambre son vieux carnet, couvert de notes) Règle numéro un. (un silence) Tu écris tout. Les noms. Les dates. Les plaques des voitures. La couleur des cravates.
-(오전 열한 시. 자기 책상에서. 메모로 가득한 낡은 수첩을 앙브르에게 보여 준다) 규칙 하나. (침묵) 전부 적어. 이름. 날짜. 차 번호판. 넥타이 색깔.
+(오전 열한 시. 자기 책상에서. 메모로 가득한 낡은 수첩을 앙브르에게 보여 준다) 첫 번째 규칙. (침묵) 전부 적어. 이름. 날짜. 차 번호판. 넥타이 색깔.
 Ambre: (elle sort un carnet neuf, encore sous plastique) La couleur des cravates ?
 (아직 비닐에 싸인 새 수첩을 꺼낸다) 넥타이 색깔까지?
 Léa: Le père de Julien écrivait tout. (un silence) Un journaliste qui n'écrit pas tout, c'est un journaliste qui oublie. (un silence) Et un journaliste qui oublie, c'est un journaliste qui pardonne trop vite.
 쥘리앵 아버지는 전부 적으셨어. (침묵) 전부 적지 않는 기자는 잊어버리는 기자야. (침묵) 그리고 잊어버리는 기자는 너무 빨리 용서하는 기자고.
 Ambre: (elle écrit, sur la première page de son carnet neuf) « Tout écrire. » (un silence) Règle numéro deux ?
-(새 수첩 첫 장에 적는다) «전부 적기.» (침묵) 규칙 둘은?
+(새 수첩 첫 장에 적는다) «전부 적기.» (침묵) 두 번째 규칙은?
 Léa: (un silence) Avant de publier quoi que ce soit sur quelqu'un, tu lui poses la question. Par écrit. Avec un délai. (un silence) Même si c'est le pire homme du monde. Surtout si c'est le pire homme du monde.
 (침묵) 누군가에 대해 뭐든 보도하기 전에, 그 사람한테 질문해. 서면으로. 기한을 주고. (침묵) 세상에서 제일 나쁜 사람이라도. 세상에서 제일 나쁜 사람이면 더더욱.
 Ambre: (elle note) « Toujours demander. » (un silence) Et numéro trois ?
-(적는다) «항상 물어보기.» (침묵) 그럼 셋은?
+(적는다) «항상 물어보기.» (침묵) 그럼 세 번째는?
 Léa: (elle sourit) Numéro trois, tu l'apprendras quand ça arrivera. (un silence) Personne ne peut te l'expliquer. Il faut le vivre.
-(웃는다) 셋은 그 일이 생기면 배우게 될 거야. (침묵) 아무도 설명해 줄 수 없어. 겪어 봐야 해.
+(웃는다) 세 번째는 그 일이 생기면 배우게 될 거야. (침묵) 아무도 설명해 줄 수 없어. 겪어 봐야 해.
 Marie: (midi ; sur le téléphone de Julien, en haut-parleur ; on entend des mouettes) Julien ? (un silence) Elle est arrivée, la nouvelle ?
 (정오. 쥘리앵 휴대폰 스피커폰. 갈매기 소리가 들린다) 쥘리앵? (침묵) 새로 온 아가씨 왔니?
 Julien: (il rit) Oui, maman. Elle s'appelle Ambre. (un silence) Tu veux lui parler ?
@@ -267,7 +267,7 @@ Léa: (elle rit et l'embrasse) Tu dis ça depuis deux ans. (un silence) Tous les
 (웃으며 그에게 입 맞춘다) 이 년째 그 말이야. (침묵) 매일 저녁.
 Nicolas: (il lui donne des tournesols) Je t'avais dit : tous les soirs. (un silence) Même la première semaine de la nouvelle.
 (해바라기를 건넨다) 말했잖아. 매일 저녁. (침묵) 새 인턴 오는 첫 주에도.
-Mira: (elle regarde Paris ; à côté d'elle, Daria, en robe qu'elle a cousue elle-même, et Fatou) Il y a deux ans, je suis arrivée dans ce pays avec un dictionnaire. (un silence) Ce soir, j'ai un passeport, une mère qui me téléphone tous les jours, et une rubrique.
+Mira: (elle regarde Paris ; à côté d'elle, Daria, dans une robe qu'elle a cousue elle-même, et Fatou) Il y a deux ans, je suis arrivée dans ce pays avec un dictionnaire. (un silence) Ce soir, j'ai un passeport, une mère qui me téléphone tous les jours, et une rubrique.
 (파리를 본다. 옆에 직접 지은 원피스를 입은 다리아, 그리고 파투) 이 년 전에 사전 한 권 들고 이 나라에 왔어요. (침묵) 오늘 밤엔 여권이 있고, 매일 전화하는 엄마가 있고, 내 지면이 있어요.
 Daria: (elle sourit) Et moi, j'ai mon diplôme de couture. (un silence) Et je danse. Le samedi. Dans un petit théâtre de Belleville. (un silence) Personne ne l'a fermé.
 (웃는다) 그리고 난 재봉 자격증을 땄어요. (침묵) 그리고 춤춰요. 토요일마다. 벨빌의 작은 극장에서. (침묵) 아무도 그 극장을 안 닫았어요.
