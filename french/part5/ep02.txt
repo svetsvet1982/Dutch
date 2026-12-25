@@ -59,7 +59,7 @@ Camille: (elle sourit) Je sais. Tu en as parlé trois fois en novembre. J'ai pri
 (웃으며) 알아. 11월에 세 번이나 얘기했잖아. 메모해 뒀지.
 Karim: Après les études ?
 학교 졸업하고는?
-Camille: J'ai travaillé pendant six ans dans un cabinet d'avocats, à Genève. Assistante d'un associé. Droit des affaires. Puis je suis rentrée en France l'année dernière.
+Camille: J'ai travaillé pendant six ans dans un cabinet d'avocats, à Genève. Assistante d'une associée. Droit des affaires. Puis je suis rentrée en France l'année dernière.
 제네바의 법률사무소에서 6년 동안 일했어. 파트너 변호사 비서. 기업법. 그리고 작년에 프랑스로 돌아왔지.
 Julien: Pourquoi tu es rentrée ?
 왜 돌아왔어?
@@ -105,7 +105,7 @@ Camille: Le lycée Berthollet. À Annecy.
 베르톨레 고등학교요. 안시에 있는.
 Léa: Votre dernier poste ?
 마지막 직장은요?
-Camille: Assistante d'un associé, cabinet Vogt, à Genève. Pendant six ans.
+Camille: Assistante d'une associée, cabinet Vogt, à Genève. Pendant six ans.
 파트너 변호사 비서, 포크트 사무소, 제네바. 6년 동안요.
 Léa: Pourquoi êtes-vous partie ?
 왜 그만두셨어요?
@@ -181,8 +181,8 @@ Camille: (en riant) C'est un banquier. Il a l'habitude.
 (웃으며) 은행가잖아. 익숙하겠지.
 Karim: (il pose deux crêpes au sucre sur la table) Bon. On mange, et on passe à Antoine. Julien, assieds-toi.
 (설탕 크레프 두 장을 탁자에 놓으며) 자. 먹으면서 앙투안으로 넘어가자. 쥘리앵, 앉아.
-Julien: (il s'assoit, une crêpe au citron à la main) Antoine Ferrand. Quarante ans. Né à Bastia.
-(레몬 크레프를 손에 들고 앉으며) 앙투안 페랑. 마흔 살. 바스티아 출생.
+Julien: (il s'assoit, une crêpe au sucre à la main) Antoine Ferrand. Quarante ans. Né à Bastia.
+(설탕 크레프를 손에 들고 앉으며) 앙투안 페랑. 마흔 살. 바스티아 출생.
 Karim: Bastia ? Comme toi ?
 바스티아? 너처럼?
 Julien: Règle numéro un : le vrai partout où c'est possible. Je connais Bastia par cœur. Et un Corse qui ne parle pas de sa famille, personne ne trouve ça bizarre.

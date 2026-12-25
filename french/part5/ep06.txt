@@ -3,8 +3,8 @@
 핵심 표현: polariser le débat · des contenus générés par l'IA · Ça a été écrit par une machine · Ils se font passer pour…
 
 ## 대화
-Léa: (jeudi, huit heures, à la rédaction, elle pose son téléphone devant Karim) Regarde. Nicolas m'a envoyé ça hier soir. C'est le groupe des parents d'élèves de son école, à Montreuil.
-(목요일 오전 여덟 시, 편집국에서 카림 앞에 휴대폰을 내려놓으며) 이거 봐요. 니콜라가 어젯밤에 보내 줬어요. 몽트뢰유 니콜라 학교의 학부모 단체방이에요.
+Léa: (jeudi, neuf heures moins le quart, à la rédaction, elle pose son téléphone devant Karim) Regarde. Nicolas m'a envoyé ça hier soir. C'est le groupe des parents d'élèves de son école, à Montreuil.
+(목요일 오전 여덟 시 사십오 분, 편집국에서 카림 앞에 휴대폰을 내려놓으며) 이거 봐요. 니콜라가 어젯밤에 보내 줬어요. 몽트뢰유 니콜라 학교의 학부모 단체방이에요.
 Karim: (il lit) « Vous avez vu ? Cette Saïdi n'a jamais été infirmière ! Et son frère a volé des logements sociaux ! » (il lève les yeux) Avec un lien. « Le Petit Journal du 19e ».
 (읽으며) «봤어요? 그 사이디는 간호사였던 적이 없대요! 그리고 남동생이 공공주택을 빼돌렸대요!» (눈을 들며) 링크도 있네. «19구 작은 신문».
 Léa: Montreuil, ce n'est même pas Paris. Ils ne votent pas pour elle. Mais ils partagent quand même.
@@ -149,10 +149,10 @@ Dorval: (il regarde le carnet de Camille, par-dessus son épaule) Vous écrivez 
 (그녀 어깨 너머로 수첩을 보며) 글씨를 아주 작게 쓰시네요, 가르니에 씨.
 Camille: (sans s'arrêter d'écrire) Une habitude de Genève, monsieur. Chez Maître Vogt, on écrivait petit. Les clients lisaient à l'envers sur notre bureau.
 (적는 걸 멈추지 않고) 제네바 습관이에요. 포크트 변호사 사무실에선 작게 썼거든요. 고객들이 책상 위 글씨를 거꾸로 읽어서요.
-Harmel: (un petit sourire) Laissez-la, Marc. Elle prend les notes pour moi. (à Brac) Et trois ?
-(작게 웃으며) 놔둬요, 마크. 나를 위해 메모하는 거요. (브락에게) 그리고 셋은?
-Harmel: (il pose sa canne contre la table) Et le fichier ? Il est arrivé ?
-(지팡이를 탁자에 기대 놓으며) 그럼 파일은? 도착했소?
+Harmel: (un petit sourire) Laissez-la, Marc. Elle prend les notes pour moi.
+(작게 웃으며) 놔둬요, 마크. 나를 위해 메모하는 거요.
+Dorval: (il se tourne vers Brac) Et le fichier ? Il est arrivé ?
+(브락 쪽으로 돌아서며) 그럼 파일은? 도착했어요?
 Brac: (un sourire satisfait) Lundi. Le vendeur a été très professionnel. (il baisse la voix) Plus de quarante millions de lignes. Noms, adresses, numéros de téléphone, situation familiale… tout.
 (만족스러운 미소로) 월요일에요. 판매자가 아주 프로페셔널했어요. (목소리를 낮추며) 4천만 줄이 넘어요. 이름, 주소, 전화번호, 가족 관계… 전부.
 Harmel: (il jette un regard à Camille) Pas de détails, Stéphane.

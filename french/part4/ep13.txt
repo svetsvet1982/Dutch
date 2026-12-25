@@ -153,8 +153,8 @@ Camille: (elle entre dans l'église ; à voix très basse, dans l'oreillette) Il
 (성당에 들어가며 이어폰에 아주 작게) 어두워. 촛불들. 열 명쯤. (침묵) 보여. 앉아 있어. 셋째 줄. 왼쪽.
 Karim: Il est seul ?
 혼자예요?
-Camille: Seul. Il regarde le tableau. Delacroix. Le combat de Jacob avec l'ange.
-혼자. 그림을 보고 있어. 들라크루아. 천사와 싸우는 야곱.
+Camille: Seul. Il regarde le tableau. Delacroix. La Lutte de Jacob avec l'Ange.
+혼자. 그림을 보고 있어. 들라크루아. 천사와 씨름하는 야곱.
 Karim: (un silence) C'est presque trop beau.
 (침묵) 너무 상징적인데요.
 Camille: (cinq minutes passent) Un homme s'assoit derrière lui. Quatrième rang. Cheveux blancs. Long manteau gris. Une canne.
@@ -179,8 +179,8 @@ Camille: Comme ça. Et ne regarde pas la porte toutes les trois secondes.
 그렇게. 그리고 3초마다 문 쳐다보지 마.
 Camille: (deux minutes plus tard) L'homme aux cheveux blancs se lève. Il marche vers… la porte principale. Léa, il vient vers toi.
 (2분 뒤) 흰머리 남자가 일어났어. 걸어가… 정문 쪽으로. 레아, 너 쪽으로 가.
-Léa: (elle s'assoit sur les marches, elle sort son téléphone, elle fait semblant d'écrire un message ; son appareil est posé sur ses genoux, l'objectif vers la porte)
-(계단에 앉아 휴대폰을 꺼내 메시지를 쓰는 척한다. 카메라는 무릎 위에, 렌즈는 문을 향해 있다) …
+Léa: (elle s'assoit sur les marches, les yeux sur son téléphone, elle fait semblant d'écrire un message ; son appareil est posé sur ses genoux, l'objectif vers la porte)
+(계단에 앉아 휴대폰을 보며 메시지를 쓰는 척한다. 카메라는 무릎 위에, 렌즈는 문을 향해 있다) …
 Léa: (à voix très basse) Je le vois. Soixante ans. Grand. Il met un chapeau. Il descend les marches.
 (아주 작게) 보여요. 예순 살쯤. 키가 커요. 모자를 써요. 계단을 내려가요.
 Karim: Prends-le ! Prends-le !
@@ -199,10 +199,10 @@ Léa: (très bas) Bonne soirée.
 (아주 작게) 좋은 저녁 되세요.
 Léa: (quand il est parti, elle respire enfin) Karim… il m'a parlé.
 (그가 가자 마침내 숨을 쉬며) 카림… 저한테 말을 걸었어요.
-Karim: J'ai entendu. Tu as été parfaite. Ne bouge pas. Il monte dans une voiture noire. Une berline. Avec chauffeur.
-들었어. 완벽했어. 움직이지 마. 검은 차에 타네. 세단. 기사 딸린.
-Julien: (au coin de la rue) J'ai la plaque. Je la note.
-(길모퉁이에서) 번호판 확보. 적을게.
+Karim: J'ai entendu. Tu as été parfaite. Ne bouge pas. Julien, tu le vois ?
+들었어. 완벽했어. 움직이지 마. 쥘리앵, 보여요?
+Julien: (au coin de la rue) Il monte dans une voiture noire. Une berline. Avec chauffeur. J'ai la plaque. Je la note.
+(길모퉁이에서) 검은 차에 타. 세단. 기사 딸린. 번호판 확보. 적을게.
 Camille: (dans l'église) Thomas est toujours assis. Il a ouvert l'enveloppe. Il compte quelque chose. (un silence) Des billets.
 (성당 안에서) 토마는 아직 앉아 있어. 봉투를 열었어. 뭔가를 세. (침묵) 지폐.
 Karim: (très bas) De l'argent liquide.
@@ -265,8 +265,8 @@ Julien: (à Karim) Il a regardé Léa une seconde de trop. Il l'a peut-être rec
 (카림에게) 레아를 1초 더 오래 봤어. 알아봤을 수도 있어.
 Karim: (un silence) Alors il faut agir vite. Avant que Thomas apprenne qu'on l'a suivi.
 (침묵) 그럼 빨리 움직여야 해요. 토마가 우리가 미행한 걸 알기 전에.
-Hélène: (sa voix arrive dans l'oreillette ; elle écoutait depuis le début, dans le bureau de Karim) Ça suffit. Rentrez. Tous les trois.
-(이어폰에 그녀 목소리가 들린다. 처음부터 카림 자리에서 듣고 있었다) 됐어. 돌아와. 셋 다.
+Hélène: (sa voix arrive dans l'oreillette ; elle écoutait depuis longtemps, dans le bureau de Karim) Ça suffit. Rentrez. Tous les trois.
+(이어폰에 그녀 목소리가 들린다. 한참 전부터 카림 자리에서 듣고 있었다) 됐어. 돌아와. 셋 다.
 Julien: Hélène ? Vous étiez là ?
 엘렌? 계셨어요?
 Hélène: Depuis Bonne-Nouvelle. (un silence) Léa, tu vas bien ?
@@ -297,8 +297,8 @@ Léa: (elle regarde une dernière fois Thomas à travers la vitre ; il boit, seu
 (유리창 너머 토마를 마지막으로 바라본다. 등을 구부리고 혼자 마신다) 자백할 거라고 생각하세요?
 Hélène: (doucement) Un homme qui allume une bougie après avoir compté de l'argent sale… (un silence) Oui. Je crois qu'il attend que quelqu'un lui pose la question.
 (조용히) 더러운 돈을 세고 나서 촛불을 켜는 사람이라면… (침묵) 응. 누군가 물어봐 주길 기다리고 있다고 생각해.
-Camille: (elle remet son bonnet, elle prend Léa par le bras) Viens. On rentre. Et on ne se retourne pas.
-(다시 비니를 쓰고 레아의 팔을 잡으며) 가자. 돌아가자. 그리고 뒤돌아보지 말고.
+Camille: (elle enfonce son bonnet sur ses oreilles, elle prend Léa par le bras) Viens. On rentre. Et on ne se retourne pas.
+(비니를 귀까지 눌러쓰고 레아의 팔을 잡으며) 가자. 돌아가자. 그리고 뒤돌아보지 말고.
 Léa: (elle marche ; au coin de la rue, malgré elle, elle se retourne une seconde) …
 (걷는다. 길모퉁이에서 저도 모르게 1초간 뒤돌아본다) …
 Thomas: (dans le café, il lève les yeux vers la vitre ; la rue est vide ; il regarde longtemps son reflet) …

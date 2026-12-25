@@ -1,5 +1,5 @@
 # 5부 9화. La fuite (유출)
-수준: A2~C1 혼합 (중심 B1) | 장소: 편집국·모모의 카페 «Le Zinc»·라데팡스 Argos 사무실 | 시간: 3월 2일 월요일
+수준: A2~C1 혼합 (중심 B1) | 장소: 편집국·라데팡스 Argos 사무실 | 시간: 3월 2일 월요일
 핵심 표현: Vos données ont peut-être été volées · Combien de personnes sont concernées ? · On a prévenu la CNIL · Qui a eu accès à… ?
 
 ## 대화
@@ -25,8 +25,8 @@ Hélène: (elle sort de son bureau, son téléphone à la main) Vous avez vu ?
 (휴대폰을 들고 사무실에서 나오며) 봤어?
 Karim: On a vu. Léa a reçu le message.
 봤어요. 레아가 메시지 받았어요.
-Hélène: Moi aussi. En 2013, j'ai été au chômage pendant six mois, quand mon journal a fermé. (un silence) Je n'y avais plus pensé depuis dix ans. Eux, ils ont gardé mon dossier.
-나도. 2013년에 신문사가 문을 닫았을 때 여섯 달 실업자였어. (침묵) 10년 동안 생각도 안 했는데. 그쪽은 내 서류를 보관하고 있었네.
+Hélène: Moi aussi. En 2013, j'ai été au chômage pendant six mois, quand mon journal a fermé. (un silence) Je n'y avais plus pensé depuis treize ans. Eux, ils ont gardé mon dossier.
+나도. 2013년에 신문사가 문을 닫았을 때 여섯 달 실업자였어. (침묵) 13년 동안 생각도 안 했는데. 그쪽은 내 서류를 보관하고 있었네.
 Léa: (elle regarde Hélène) Quarante millions. Brac a dit « plus de quarante millions de lignes ». « Arrivé lundi. »
 (엘렌을 바라보며) 4천만. 브락이 «4천만 줄 이상»이라고 했잖아요. «월요일에 도착.»
 Hélène: (un long silence) Lundi seize février. Et l'agence le découvre seulement aujourd'hui.
@@ -95,8 +95,8 @@ Momo: En 2009. Quand j'ai acheté le café, avant de l'ouvrir. Trois mois. (il t
 2009년에. 카페를 사고 문 열기 전에. 석 달. (탁자를 치며) 내 진짜 이름을 알아! 무함마드! 우리 엄마랑 세무서 말고는 아무도 날 무함마드라고 안 불러! 그리고 진짜 서류 번호까지!
 Léa: Vous avez appelé ?
 전화하셨어요?
-Momo: (un silence, gêné) J'ai failli. J'avais déjà le doigt sur le numéro. Et puis j'ai pensé : l'Office ne m'a jamais envoyé de SMS en quinze ans. Pourquoi aujourd'hui ?
-(침묵, 민망해하며) 할 뻔했지. 벌써 번호에 손가락을 댔어. 그러다 생각했지. 고용청이 15년 동안 문자를 보낸 적이 한 번도 없는데. 왜 오늘?
+Momo: (un silence, gêné) J'ai failli. J'avais déjà le doigt sur le numéro. Et puis j'ai pensé : l'Office ne m'a jamais envoyé de SMS en dix-sept ans. Pourquoi aujourd'hui ?
+(침묵, 민망해하며) 할 뻔했지. 벌써 번호에 손가락을 댔어. 그러다 생각했지. 고용청이 17년 동안 문자를 보낸 적이 한 번도 없는데. 왜 오늘?
 Karim: (il pose une main sur son épaule) Tu as eu le bon réflexe. C'est une arnaque. Ils utilisent les vraies données volées pour avoir l'air vrais. Ton vrai nom, ton vrai numéro. Comme ça, tu fais confiance.
 (그의 어깨에 손을 얹으며) 제대로 대처했어. 사기야. 진짜처럼 보이려고 훔친 진짜 데이터를 쓰는 거야. 진짜 이름, 진짜 번호. 그래야 믿으니까.
 Léa: (elle écrit dans son carnet) C'est exactement ce qu'il faut expliquer dans l'article. Les arnaqueurs connaissent votre nom. Ça ne prouve pas qu'ils sont honnêtes.
@@ -157,8 +157,8 @@ Karim: Je leur ai demandé si les comptes des conseillers avaient été protég�
 상담원 계정이 2단계 인증으로 보호돼 있었는지 물어봤어요. (침묵) «저희는 보안 장치에 대해 말씀드리지 않습니다»래요.
 Hélène: (un petit sourire amer) Ça veut dire non.
 (작고 씁쓸한 미소로) 그건 아니라는 뜻이지.
-Léa: (quand Hélène raccroche) Le vingt-six février. Mais Brac l'avait le seize. Dix jours avant.
-(엘렌이 전화를 끊자) 2월 26일. 하지만 브락은 16일에 가지고 있었어요. 열흘 전에.
+Léa: (à Hélène) Le vingt-six février. Mais Brac l'avait le seize. Dix jours avant.
+(엘렌에게) 2월 26일. 하지만 브락은 16일에 가지고 있었어요. 열흘 전에.
 Hélène: (elle hoche la tête) Ça veut dire que le fichier a été volé avant que l'Office s'en rende compte. Et qu'il était déjà entre les mains de quelqu'un… quand personne ne savait encore rien.
 (고개를 끄덕이며) 그건 고용청이 알아채기 전에 파일이 도난당했다는 뜻이야. 그리고 아무도 아무것도 모를 때… 이미 누군가의 손에 있었다는 거고.
 Karim: Et on ne peut pas l'écrire.
@@ -261,12 +261,12 @@ Léa: Devant les vaches normandes. Onze heures. (un silence) Merci, Margaux.
 노르망디 소들 앞. 열한 시. (침묵) 고마워요, 마르고.
 Margaux: Ne me remerciez pas encore. (elle raccroche)
 아직 고마워하지 마세요. (끊는다)
-Julien: (vingt heures, il passe à la rédaction par la porte de derrière, sans cravate, un bonnet sur la tête) J'ai lu ton article, Léa. Deux fois. (un silence) Ma mère m'a appelé. Elle a reçu le SMS aussi. À Bastia.
-(저녁 여덟 시, 넥타이 없이 비니를 쓰고 뒷문으로 편집국에 들른다) 네 기사 읽었어, 레아. 두 번. (침묵) 엄마가 전화했어. 그 문자 받았대. 바스티아에서.
+Julien: (vingt et une heures quarante-cinq, il passe à la rédaction par la porte de derrière, sans cravate, un bonnet sur la tête) J'ai lu ton article, Léa. Deux fois. (un silence) Ma mère m'a appelé. Elle a reçu le SMS aussi. À Bastia.
+(밤 아홉 시 사십오 분, 넥타이 없이 비니를 쓰고 뒷문으로 편집국에 들른다) 네 기사 읽었어, 레아. 두 번. (침묵) 엄마가 전화했어. 그 문자 받았대. 바스티아에서.
 Léa: Elle n'a pas appelé le numéro ?
 그 번호로 전화 안 하셨죠?
-Julien: (un petit sourire) Ma mère ne répond même pas aux numéros qu'elle connaît. (il redevient sérieux) Demain, je déjeune chez Saint-Clair. Avenue Foch. (un silence) Après ce que Jordan a dit à Camille… je crois que je sais de quel « projet » il veut me parler.
-(작게 웃으며) 우리 엄마는 아는 번호도 안 받으셔. (다시 진지해지며) 내일 생클레르 집에서 점심 먹어. 포슈 대로. (침묵) 조르당이 카미유한테 한 말을 듣고 나니… 그가 무슨 «프로젝트» 얘기를 하려는지 알 것 같아.
+Julien: (un petit sourire) Ma mère ne répond même pas aux numéros qu'elle connaît. (il redevient sérieux) Demain, je déjeune chez Saint-Clair. Avenue Foch. (un silence) Après cette fuite… je crois que je sais de quel « projet » il veut me parler.
+(작게 웃으며) 우리 엄마는 아는 번호도 안 받으셔. (다시 진지해지며) 내일 생클레르 집에서 점심 먹어. 포슈 대로. (침묵) 이번 유출을 보고 나니… 그가 무슨 «프로젝트» 얘기를 하려는지 알 것 같아.
 Hélène: (derrière lui) Tu n'achètes rien. Tu ne promets rien. Et tu ne touches à aucun fichier, même si on te le tend sur un plateau d'argent.
 (그의 뒤에서) 아무것도 사지 마. 아무것도 약속하지 마. 그리고 은쟁반에 담아 내밀어도 어떤 파일에도 손대지 마.
 Julien: (il hoche la tête) Antoine Ferrand écoute. Antoine Ferrand sourit. Antoine Ferrand dit qu'il doit consulter ses clients.
