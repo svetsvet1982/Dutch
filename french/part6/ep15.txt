@@ -70,14 +70,14 @@ Pagès: Ma cliente occupe chez Orsenne un poste de contrôle. Ces documents, ell
 Camille: Et elle a fait quoi, quand elle les a lus ?
 그리고 그걸 읽고 나서 뭘 했대요?
 Pagès: Ce que la loi demande. (un silence) Un signalement interne, l'an dernier. Classé sans suite par sa direction. Puis un signalement au parquet national financier, en janvier. Accusé de réception. Et depuis… rien.
-법이 요구하는 걸 했죠. (침묵) 작년에 내부 신고. 경영진이 무혐의 종결했습니다. 그다음 일월에 국가금융검찰청에 신고. 접수 확인서를 받았고요. 그리고 그 뒤로… 아무것도 없습니다.
+법이 요구하는 걸 했죠. (침묵) 작년에 내부 신고. 경영진이 아무 조치 없이 종결했습니다. 그다음 일월에 국가금융검찰청에 신고. 접수 확인서를 받았고요. 그리고 그 뒤로… 아무것도 없습니다.
 Julien: (lentement) Et quand l'autorité ne fait rien pendant des mois…
 (천천히) 그리고 당국이 몇 달 동안 아무것도 안 하면…
 Pagès: …la loi sur les lanceurs d'alerte lui permet de rendre l'information publique. Par la presse. (un silence) Elle est protégée. Vous aussi, si vous faites votre travail honnêtement : vérifier, donner la parole, ne publier que ce qui sert l'intérêt général.
 …내부고발자 보호법에 따라 그녀는 그 정보를 공개할 수 있습니다. 언론을 통해서요. (침묵) 그녀는 보호받습니다. 당신들도 정직하게 일한다면 그렇고요. 확인하고, 반론 기회를 주고, 공익에 도움이 되는 것만 보도한다면.
 Camille: (elle regarde l'enveloppe) Pourquoi maintenant ? Elle nous envoie des noms depuis un an. Par morceaux.
 (봉투를 본다) 왜 지금이에요? 일 년 동안 이름을 조각조각 보내 왔잖아요.
-Pagès: (il regarde la mer) Parce que jeudi, elle a lu votre article sur Kharzan. Et elle a vu le nom d'une femme qui a failli monter dans un avion. (un silence) Elle m'a dit : « Je ne veux plus envoyer des morceaux pendant que d'autres risquent tout. »
+Pagès: (il regarde la mer) Parce que jeudi, elle a lu votre article sur Kharzan. Et elle a vu le nom d'une femme qui a failli monter dans un avion. (un silence) Elle m'a dit : « Je ne veux plus envoyer de morceaux pendant que d'autres risquent tout. »
 (바다를 본다) 목요일에 그녀가 당신들의 하르잔 기사를 읽었거든요. 그리고 비행기에 탈 뻔한 여자의 이름을 봤죠. (침묵) 나한테 그러더군요. «다른 사람들이 모든 걸 거는 동안 조각만 보내고 싶지 않다.»
 Pagès: (il donne enfin l'enveloppe à Julien) Copies. Pas d'originaux. Et la copie du signalement au parquet, avec la date. (un silence) Votre avocat voudra la voir en premier.
 (마침내 봉투를 쥘리앵에게 건넨다) 사본입니다. 원본은 없어요. 그리고 검찰 신고서 사본도, 날짜와 함께. (침묵) 당신들 변호사가 그걸 제일 먼저 보고 싶어 할 겁니다.
@@ -91,7 +91,7 @@ Julien: (il serre l'enveloppe contre lui) Le messager des dieux. (un silence) Le
 (봉투를 끌어안는다) 신들의 전령이지. (침묵) 변호사들은 유머 감각이 이상해.
 Camille: (dimanche, midi ; elle ramasse un galet blanc, rond, parfait, et le met dans sa poche) « La mer les use tous de la même façon. » (un silence) Je crois que je comprends. Elle parle d'elle. De nous. De tous ceux qui restent trop longtemps dans une tour.
 (일요일 정오. 둥글고 완벽한 흰 조약돌 하나를 주워 주머니에 넣는다) «바다는 모두를 똑같이 닳게 한다.» (침묵) 알 것 같아. 자기 얘기야. 우리 얘기고. 빌딩 안에 너무 오래 머무는 모든 사람 얘기.
-Julien: Un lanceur d'alerte qui fait de la poésie. (un silence) Ça change des enveloppes tapées à la machine.
+Julien: Une lanceuse d'alerte qui fait de la poésie. (un silence) Ça change des enveloppes tapées à la machine.
 시를 쓰는 내부고발자라. (침묵) 타자로 친 봉투들보다는 낫네.
 Camille: Un lanceur d'alerte, c'est quelqu'un qui reste à l'intérieur pour dire ce qui se passe à l'intérieur. (un silence) Moi, j'y suis restée trois mois avec un faux nom. Elle, ça fait des années. Avec le sien.
 내부고발자는 안에서 일어나는 일을 말하려고 안에 남는 사람이야. (침묵) 난 가짜 이름으로 석 달을 버텼어. 그 사람은 몇 년째야. 자기 이름으로.
@@ -191,7 +191,7 @@ Julien: Et quel rapport avec Argos ?
 그게 아르고스랑 무슨 상관이야?
 Camille: « Audit de réputation du site de Saint-Vallier, suite aux alertes internes d'un ingénieur qualité. Objectif : identifier, documenter, contenir. » (un silence) Contenir un ingénieur.
 «품질 엔지니어의 내부 경고에 따른 생발리에 공장 평판 감사. 목표: 식별, 기록, 억제.» (침묵) 엔지니어 한 명을 억제한다니.
-Hélène: (elle note) On met ça de côté. Ce n'est pas pour ce mois-ci. (un silence) Mais quelqu'un, quelque part en Bourgogne, a sonné une alarme. Et personne ne l'a entendue.
+Hélène: (elle note) On met ça de côté. Ce n'est pas pour ce mois-ci. (un silence) Mais quelqu'un, quelque part en Bourgogne, a sonné l'alarme. Et personne ne l'a entendue.
 (메모한다) 그건 따로 빼 두자. 이번 달 일은 아니야. (침묵) 하지만 부르고뉴 어딘가에서 누군가 경보를 울렸어. 그리고 아무도 듣지 못했지.
 Camille: (elle continue de lire) Et le nickel des pièces vient de Nouvelle-Calédonie. Via le port de Marseille. (un silence) Tout passe par Marseille.
 (계속 읽는다) 그리고 부품에 들어가는 니켈은 뉴칼레도니아에서 와. 마르세유 항을 거쳐서. (침묵) 다 마르세유를 거쳐.
@@ -284,7 +284,7 @@ Léa: (pendant le repas, elle sort dans l'escalier et appelle) Nicolas ? (un sil
 Léa: (elle écoute, sourit) Le Jura, cet été ? (un silence) Oui. Je n'ai pas oublié. Le comté de vingt-quatre mois.
 (듣다가 웃는다) 이번 여름에 쥐라? (침묵) 응. 안 잊었어. 이십사 개월 숙성 콩테.
 Léa: (plus bas) Nicolas… tu sais ce que j'ai appris cette année ? (un silence) Que le plus difficile, ce n'est pas d'avoir peur. C'est de rentrer le soir et de dire « ça va » quand ça ne va pas.
-(더 낮게) 니콜라… 내가 올해 뭘 배웠는지 알아? (침묵) 제일 어려운 건 겁나는 게 아니라는 거. 저녁에 집에 가서 괜찮지 않은데 «괜찮아»라고 말하는 거래.
+(더 낮게) 니콜라… 내가 올해 뭘 배웠는지 알아? (침묵) 제일 어려운 건 겁나는 게 아니라는 거. 저녁에 집에 가서 괜찮지 않은데 «괜찮아»라고 말하는 거라는 거.
 Léa: (elle écoute longtemps ; ses yeux brillent) Alors ce soir, je te dirai la vérité. Tout. (un silence) Fais des pâtes. Beaucoup.
 (오래 듣는다. 눈이 반짝인다) 그럼 오늘 밤엔 사실대로 말할게. 전부. (침묵) 파스타 만들어 놔. 많이.
 Hélène: (après le repas ; elle reste debout devant le tableau blanc ; elle efface « Argos ? » et écrit en grand : ARGOS — ORSENNE — KHZ — MARSEILLE) Voilà. (un silence) On a commencé cette année avec du vin trafiqué dans un château de Saint-Émilion. On la termine avec une forge, un port et un gendre de président.
@@ -329,9 +329,9 @@ coriace | 꼬리아스 | 질긴, 끈질긴 (C1)
 **조건법 과거 (B2):** avoir/être 조건법 현재 + 과거분사. 과거 사실의 반대·후회. Si elle n'était pas revenue, je n'aurais jamais goûté ses pâtes.
 **Il en ressort que… (C1):** "그로부터 ~라는 결론이 나온다". 분석·보고서의 결론 도입. Il en ressort que la société sert de façade.
 **C'est mon frère. (A2):** 가장 단순한 문장이 가장 무거울 때. c'est + 소유형용사 + 명사.
-**명사화 (C1):** 동사를 명사로 압축하는 보고서 문체. signaler → le signalement / classer → le classement / diffamer → la diffamation / recevoir → l'accusé de réception.
+**명사화 (C1):** 동사를 명사로 압축하는 보고서 문체. signaler → le signalement / classer → le classement / diffamer → la diffamation / recevoir → la réception (l'accusé de réception).
 **어휘 대구 (C1):** 아르고스의 완곡어. « veille stratégique » (= 사찰) / « certains milieux locaux » (= 범죄 조직) / « contenir » (= 입을 막다).
-**ne… que (B1):** Ne publier que ce qui sert l'intérêt général. / Copies. Pas d'originaux.
+**ne… que (B1):** Ne publier que ce qui sert l'intérêt général. (= 공익에 도움이 되는 것만 보도하다)
 **faillir + inf. (B2):** "하마터면 ~할 뻔하다". J'ai failli répondre… / une femme qui a failli monter dans un avion.
 **au point de + inf. (B2):** ~할 정도로. avoir besoin de quelqu'un au point d'avoir peur.
 **dans le cadre de (C1):** ~의 범위에서. dans le cadre normal de ses fonctions.
