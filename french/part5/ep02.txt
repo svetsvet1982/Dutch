@@ -8,11 +8,11 @@ Karim: (dix-neuf heures, il ouvre la porte de son petit appartement, un tablier 
 Léa: (elle entre avec un sac) J'ai apporté la farine, les œufs et le lait. Et du Nutella.
 (봉지를 들고 들어오며) 밀가루, 달걀, 우유 가져왔어요. 그리고 누텔라도.
 Karim: Parfait. Moi, j'ai le beurre, le sucre, et trois ordinateurs.
-완벽해. 난 버터, 설탕, 그리고 컴퓨터 세 대.
+완벽해. 난 버터랑 설탕, 그리고 컴퓨터 세 대가 있지.
 Camille: (elle arrive derrière Léa, avec une bouteille de cidre) Bonsoir ! Joyeuse Chandeleur ! J'ai apporté du cidre breton. Le vrai.
-(레아 뒤로 사과주 한 병을 들고 오며) 안녕! 즐거운 샹들뢰르! 브르타뉴 시드르 가져왔어. 진짜로.
+(레아 뒤로 사과주 한 병을 들고 오며) 안녕! 즐거운 샹들뢰르! 브르타뉴 시드르 가져왔어. 진짜배기로.
 Julien: (il arrive en dernier, essoufflé) Six étages sans ascenseur, Karim. Tu veux nous tuer ?
-(마지막으로 숨을 헐떡이며 도착하며) 엘리베이터 없는 6층, 카림. 우리 죽이려고?
+(마지막으로 숨을 헐떡이며 도착해서) 엘리베이터 없는 6층, 카림. 우리 죽이려고?
 Karim: Personne ne monte six étages pour écouter à une porte. C'est le meilleur système de sécurité de Paris.
 엿들으려고 6층을 올라오는 사람은 없어. 파리 최고의 보안 시스템이지.
 Léa: (elle met son tablier) Bon. Qui sait faire la pâte à crêpes ?
@@ -54,21 +54,21 @@ Léa: Lyon ! Comme moi. Tu étais dans quel quartier ?
 Camille: (sans hésiter) La Croix-Rousse. Rue d'Austerlitz. Au-dessus d'une librairie.
 (망설임 없이) 크루아루스. 오스테를리츠 거리. 서점 위층.
 Léa: (bouche bée) C'est la rue de ma grand-mère.
-(입을 벌리며) 거기 우리 할머니 사는 거리예요.
+(입을 벌리며) 거기 우리 할머니가 사시는 거리예요.
 Camille: (elle sourit) Je sais. Tu en as parlé trois fois en novembre. J'ai pris des notes.
 (웃으며) 알아. 11월에 세 번이나 얘기했잖아. 메모해 뒀지.
 Karim: Après les études ?
-학교 다음엔?
+학교 졸업하고는?
 Camille: J'ai travaillé pendant six ans dans un cabinet d'avocats, à Genève. Assistante d'un associé. Droit des affaires. Puis je suis rentrée en France l'année dernière.
 제네바의 법률사무소에서 6년 동안 일했어. 파트너 변호사 비서. 기업법. 그리고 작년에 프랑스로 돌아왔지.
 Julien: Pourquoi tu es rentrée ?
 왜 돌아왔어?
 Camille: (elle réfléchit une seconde) Ma mère est malade. Elle habite à Paris. Je voulais être près d'elle.
-(1초 생각하며) 엄마가 아파. 파리에 사셔. 가까이 있고 싶었어.
+(1초 생각하며) 엄마가 아프셔. 파리에 사셔. 가까이 있고 싶었어.
 Karim: (il arrête de taper) C'est vrai ?
 (타이핑을 멈추며) 그거 진짜야?
 Camille: (un silence) Non. Ma mère va très bien. Elle fait du yoga à Montpellier. (un petit sourire) Mais une mère malade, personne ne pose de questions. C'est triste, et c'est poli.
-(침묵) 아니. 우리 엄마는 아주 건강해. 몽펠리에에서 요가 하셔. (작게 웃으며) 하지만 엄마가 아프다고 하면 아무도 더 묻지 않아. 슬픈 얘기니까, 예의상.
+(침묵) 아니. 우리 엄마는 아주 건강해. 몽펠리에에서 요가 하셔. (작게 웃으며) 하지만 엄마가 아프다고 하면 아무도 더 묻지 않아. 슬프면서도 예의 바른 핑계지.
 Karim: (il note) Et le cabinet ? Le nom ?
 (적으며) 그럼 사무실은? 이름은?
 Camille: Ça, c'est ton travail.
@@ -196,7 +196,7 @@ Camille: (elle fait la grimace) « Des problèmes délicats. » Je te déteste d
 Julien: (il sourit) C'est le but.
 (웃으며) 그게 목표야.
 Karim: Les cartes de visite arrivent jeudi. Papier épais, lettres grises. Un numéro de téléphone qui sonne ici, sur un vieux portable. (il regarde Léa) Et c'est toi qui répondras.
-명함은 목요일에 와. 두꺼운 종이, 회색 글씨. 여기, 낡은 휴대폰으로 울리는 전화번호. (레아를 바라보며) 그리고 그 전화는 네가 받을 거야.
+명함은 목요일에 와. 두꺼운 종이, 회색 글씨. 여기 있는 낡은 휴대폰으로 연결되는 전화번호. (레아를 바라보며) 그리고 그 전화는 네가 받을 거야.
 Léa: Moi ?
 저요?
 Karim: « Cabinet Ferrand, bonjour. Monsieur Ferrand est en rendez-vous. Puis-je prendre un message ? »
@@ -206,7 +206,7 @@ Léa: (elle répète, avec une voix très professionnelle) « Cabinet Ferrand, b
 Camille: (impressionnée) Pas mal du tout.
 (감탄하며) 꽤 괜찮은데.
 Léa: J'ai travaillé deux étés dans un hôtel, à Lyon. À la réception. (elle sourit) Le vrai partout où c'est possible.
-리옹 호텔 프런트에서 두 번 여름 동안 일했어요. (웃으며) 가능한 곳은 다 진짜로.
+리옹의 한 호텔 프런트에서 두 해 여름 동안 일했어요. (웃으며) 가능한 곳은 다 진짜로.
 Karim: Alors, l'entraînement. Camille, à toi de poser les questions. Et ne sois pas gentille.
 그럼 훈련. 카미유, 이번엔 네가 질문해. 그리고 친절하게 굴지 마.
 Camille: (elle croise les jambes, elle prend un air froid) Monsieur Ferrand. D'où venez-vous ?
@@ -232,7 +232,7 @@ Julien: (il soupire) Tu as raison.
 Karim: (il tape) Je l'ajoute. « Rachetée par Calloway Partners, New York. » Une banque inventée, rachetée par une banque inventée. Retiens-le.
 (타이핑하며) 추가할게. «뉴욕 캘러웨이 파트너스가 인수.» 가짜 은행을 인수한 가짜 은행. 외워 둬.
 Camille: (elle reprend son rôle) Recommençons. Par qui votre banque a-t-elle été rachetée, monsieur Ferrand ?
-(다시 역할로 돌아와서) 다시 하죠. 페랑 씨, 당신 은행은 누가 인수했죠?
+(다시 역할로 돌아와서) 다시 하죠. 페랑 씨, 다니시던 은행은 누가 인수했죠?
 Julien: (sans hésiter, avec une grimace) Par Calloway. Des cow-boys de New York. Ils ont tout cassé en six mois. (un silence) C'est pour ça que je suis parti.
 (망설임 없이, 얼굴을 찡그리며) 캘러웨이요. 뉴욕 카우보이들. 6개월 만에 다 망가뜨렸죠. (침묵) 그래서 나왔어요.
 Camille: (elle sourit, satisfaite) Voilà. Là, je te crois.
@@ -244,9 +244,9 @@ Julien: (très vite) À la rédaction… (il s'arrête, il ferme les yeux) …
 Karim: (doucement) À ton bureau. Rue de Rivoli. Un espace de coworking.
 (조용히) 네 사무실에서. 리볼리 거리. 공유 오피스.
 Julien: (il se frotte le visage) « La rédaction. » Après quinze ans, c'est le premier mot qui sort.
-(얼굴을 문지르며) «편집국.» 15년이 지나니까 그게 제일 먼저 튀어나오네.
-Camille: (doucement, plus du tout froide) C'est normal. Ça prend du temps. Le premier jour, moi aussi, je disais encore « on » au lieu de « je ». Un journaliste dit toujours « on ».
-(조용히, 전혀 차갑지 않게) 정상이야. 시간이 걸려. 첫날엔 나도 «나» 대신 «우리»라고 했어. 기자들은 항상 «우리»라고 하잖아.
+(얼굴을 문지르며) «편집국.» 15년을 일했더니 그게 제일 먼저 튀어나오네.
+Camille: (doucement, plus du tout froide) C'est normal. Ça prend du temps. Les premiers jours, moi aussi, je disais encore « on » au lieu de « je ». Un journaliste dit toujours « on ».
+(조용히, 전혀 차갑지 않게) 정상이야. 시간이 걸려. 처음 며칠은 나도 «나» 대신 «우리»라고 했어. 기자들은 항상 «우리»라고 하잖아.
 Julien: Combien de temps, pour que ça devienne naturel ?
 자연스러워지려면 얼마나 걸려?
 Camille: (un silence) Trop longtemps. Et après, c'est l'inverse qui est difficile.
@@ -257,7 +257,7 @@ Camille: Redevenir soi-même. (elle regarde sa crêpe) Après les vignes, j'ai r
 다시 자기 자신이 되는 거. (자기 크레프를 바라보며) 포도밭 이후로 2주 동안 누가 부르면 «사라»라고 대답했어.
 Julien: (il la regarde) Tu ne me l'avais jamais dit.
 (그녀를 바라보며) 그 얘긴 한 번도 안 했잖아.
-Camille: (elle hausse les épaules) Personne ne m'avait demandé.
+Camille: (elle hausse les épaules) Personne ne me l'avait demandé.
 (어깨를 으쓱하며) 아무도 안 물어봤잖아.
 Hélène: (vingt-deux heures, elle sonne ; Karim ouvre ; elle est essoufflée par les six étages) Six étages, Karim…
 (밤 열 시, 초인종을 누른다. 카림이 연다. 6층 때문에 숨을 헐떡인다) 6층이라니, 카림…
@@ -273,7 +273,7 @@ Karim: Inès est presque prête. Antoine a encore des grumeaux.
 이네스는 거의 준비됐어요. 앙투안은 아직 덩어리가 있고요.
 Hélène: (elle regarde Camille) La candidature ?
 (카미유를 바라보며) 지원서는?
-Camille: (elle tourne l'écran vers elle : un CV propre, une photo — cheveux châtains, lunettes fines, un sourire poli) Prête. Lettre de motivation, CV, références. Il manque seulement un clic.
+Camille: (elle tourne l'écran vers elle : un CV propre, une photo — cheveux châtains, lunettes fines, un sourire poli) Prête. Lettre de motivation, CV, références. Il ne manque plus qu'un clic.
 (화면을 그녀 쪽으로 돌린다. 깔끔한 이력서, 사진 한 장 — 밤색 머리, 얇은 안경, 공손한 미소) 준비됐어요. 자기소개서, 이력서, 추천인. 클릭 한 번만 남았어요.
 Hélène: (elle regarde la photo longtemps) Je ne te reconnais pas.
 (사진을 오래 바라보며) 널 못 알아보겠어.

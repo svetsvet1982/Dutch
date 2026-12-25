@@ -11,7 +11,7 @@ Léa: Villacoublay. Regarde. Il y a de la neige sur la piste.
 빌라쿠블레. 봐. 활주로에 눈이 있어.
 Le journaliste: (à la télévision) « … l'avion militaire vient de se poser. Pierre-Yves Lemaire, otage pendant vingt-six jours au Kandara, va apparaître dans quelques instants… »
 (TV에서) «…군용기가 방금 착륙했습니다. 칸다라에서 26일 동안 인질로 잡혀 있던 피에르이브 르메르 씨가 잠시 후 모습을 드러낼 예정입니다…»
-Léa: (la porte de l'avion s'ouvre ; un homme maigre, une barbe grise, descend lentement l'escalier) C'est lui.
+Léa: (la porte de l'avion s'ouvre ; un homme maigre à la barbe grise descend lentement l'escalier) C'est lui.
 (비행기 문이 열린다. 마르고 회색 수염의 남자가 천천히 계단을 내려온다) 저 사람이에요.
 Karim: Il a tellement maigri.
 엄청 말랐다.
@@ -42,7 +42,7 @@ Léa: (très bas) Avec lui ?
 Hélène: Peut-être. J'espère. (elle regarde l'heure) Quatorze heures. Sur le toit. Tout le monde. J'ai appelé Julien et Camille.
 아마도. 그러길 바라. (시계를 보며) 오후 두 시. 옥상. 전원. 쥘리앵이랑 카미유한테도 연락했어.
 Karim: Sur le toit ? Avec la neige ?
-옥상에서요? 눈 오는데?
+옥상에서요? 눈 쌓였는데?
 Hélène: Sur le toit. Depuis hier soir, je ne parle plus de rien d'important à l'intérieur. (elle regarde les murs, les plafonds) Ils savent à quelle heure Momo ouvre son café, Karim.
 옥상에서. 어젯밤부터 중요한 얘긴 안에서 안 해. (벽과 천장을 바라보며) 그들은 모모가 몇 시에 카페를 여는지 알아, 카림.
 Karim: (un silence) Je fais vérifier les bureaux par une société de détection demain. Une vraie. Pas une société de La Défense.
@@ -52,7 +52,7 @@ Léa: (son téléphone vibre ; elle lit, elle sourit) Un message d'Anne Lemaire.
 Karim: (il sourit aussi) Et les trois clignements des yeux, dans la vidéo ? Elle a dit ce que ça voulait dire ?
 (그도 웃으며) 그럼 영상에서 눈 세 번 깜빡인 건? 무슨 뜻인지 말했어?
 Léa: (elle lit la suite) « Trois clignements, c'était notre code depuis vingt ans. Ça veut dire : je ne crois pas un mot de ce qu'on me fait dire. »
-(이어서 읽으며) «세 번 깜빡임은 20년 된 우리 암호예요. 뜻은: 내가 억지로 하는 말은 한 마디도 믿지 마.»
+(이어서 읽으며) «세 번 깜빡임은 20년 된 우리 암호예요. 뜻은: 내가 억지로 하는 말은 나도 한 마디도 안 믿어.»
 Karim: (doucement) Vingt ans de code. Pour un seul jour.
 (조용히) 20년 된 암호. 딱 하루를 위한.
 Julien: (à voix basse, à Camille, dans l'escalier qui mène au toit, à quatorze heures moins cinq) Vendredi soir. Le restaurant de Belleville. (un silence) C'était bien.
@@ -101,7 +101,7 @@ Camille: (elle pose son gobelet sur le rebord enneigé) Hier soir, vous avez dit
 (눈 쌓인 난간에 컵을 내려놓으며) 어젯밤에 «그들 안으로 들어가야 한다»고 하셨잖아요. 진심이었어요?
 Hélène: (elle ne répond pas tout de suite) Je le pensais hier soir. À minuit. Avec un otage libéré et un verre de champagne. (un silence) Ce matin, je ne sais plus.
 (바로 대답하지 않는다) 어젯밤엔 진심이었지. 자정에. 인질이 풀려나고 샴페인 한 잔을 들고. (침묵) 오늘 아침엔 모르겠어.
-Camille: Moi, je sais. (elle sort une feuille de sa poche) Karim a trouvé ça hier, sur un site de recrutement. Argos Conseil cherche une assistante de direction. Pour le bureau de La Défense. Entrée immédiate.
+Camille: Moi, je sais. (elle sort une feuille de sa poche) Karim a trouvé ça hier, sur un site de recrutement. Argos Conseil cherche une assistante de direction. Pour le bureau de La Défense. Poste à pourvoir immédiatement.
 전 알아요. (주머니에서 종이 한 장을 꺼내며) 카림이 어제 채용 사이트에서 찾았어요. 아르고스 콩세유가 임원 비서를 구해요. 라데팡스 사무실. 즉시 입사.
 Léa: (elle lit par-dessus l'épaule de Camille) « Discrétion absolue. Excellente présentation. Anglais courant. Disponibilité. » C'est vous.
 (카미유 어깨 너머로 읽으며) «절대적 신중함. 훌륭한 용모. 유창한 영어. 근무 시간 유연.» 카미유잖아요.
@@ -114,7 +114,7 @@ Camille: Hélène…
 Hélène: Non. C'est trop dangereux. Ce ne sont pas des voleurs de bijoux ni des patrons d'atelier. Ce sont d'anciens espions. Ils savent comment on vérifie une identité. Ils savent comment on fait parler quelqu'un.
 안 돼. 너무 위험해. 보석 도둑이나 작업장 사장이 아니야. 전직 스파이들이야. 신원 확인하는 법을 알아. 사람 입을 여는 법도 알고.
 Camille: Et c'est pour ça qu'il faut quelqu'un à l'intérieur. De l'extérieur, ils verront venir chaque question. Comme Pradel.
-그래서 안에 사람이 필요한 거예요. 밖에서는 질문 하나하나를 다 미리 볼 거예요. 프라델 때처럼.
+그래서 안에 사람이 필요한 거예요. 밖에서는 질문 하나하나를 다 미리 알아챌 거예요. 프라델 때처럼.
 Hélène: Ils ont un dossier sur nous, Camille. Sur toi.
 그들한테 우리에 관한 파일이 있어, 카미유. 너에 관한 것도.
 Karim: (il consulte son carnet) Pas tout à fait. J'ai regardé le dossier « Phare » ligne par ligne. Pour Camille, il y a son nom. Son âge. « Spécialiste de l'infiltration. » (un silence) Et une photo. De sa carte de presse. Il y a huit ans.
@@ -143,7 +143,7 @@ Karim: (il lit) Pour Julien, la photo date de… 2016. Barbe, cheveux longs, lun
 (읽으며) 쥘리앵 사진은… 2016년 거예요. 수염, 긴 머리, 동그란 안경.
 Léa: (elle regarde Julien, rasé, les cheveux courts) Ce n'est pas du tout vous.
 (면도하고 머리가 짧은 쥘리앵을 보며) 전혀 쥘리앵이 아니네요.
-Julien: J'avais une période poète. (il hausse les épaules) Elle est finie.
+Julien: J'ai eu ma période poète. (il hausse les épaules) Elle est finie.
 시인 시절이 있었지. (어깨를 으쓱하며) 끝났어.
 Hélène: (elle marche dans la neige, jusqu'au bord du toit) Vous ne comprenez pas. (elle se retourne) Si on se fait prendre, ce n'est pas un article qui tombe. Ce n'est pas un procès. C'est vous. Vos corps. Vos familles. Ils ont déjà la photo de la mère de Karim.
 (옥상 끝까지 눈 위를 걸어간다) 너희는 이해 못 해. (뒤돌아서며) 들키면 기사 하나가 날아가는 게 아니야. 소송도 아니고. 너희야. 너희 몸. 너희 가족. 이미 카림 어머니 사진도 갖고 있어.
@@ -250,7 +250,7 @@ Hélène: Même à deux minutes. (elle la regarde dans les yeux) Promets-le.
 Camille: (un long silence) Je le promets.
 (긴 침묵) 약속해요.
 Hélène: Quatre : Aubry relit chaque note avant qu'elle entre dans un article. Chaque ligne. (un silence) Et cinq…
-넷: 오브리가 모든 메모를 기사에 들어가기 전에 다시 읽는다. 한 줄 한 줄. (침묵) 그리고 다섯…
+넷: 오브리가 모든 메모를 기사에 들어가기 전에 다시 읽어. 한 줄 한 줄. (침묵) 그리고 다섯…
 Léa: Et cinq ?
 그리고 다섯은요?
 Hélène: (un petit sourire fatigué) Et cinq : personne ne fume. Je ne veux pas que Camille reprenne à cause d'Argos.
@@ -279,7 +279,7 @@ Karim: On fabrique deux vies. Et on fait des crêpes. Chez moi. Personne ne vien
 두 사람의 인생을 만들자. 그리고 크레프도 굽고. 우리 집에서. 아무도 우리 부엌에 엿들으러 안 올 거야.
 Camille: (elle ramasse son thermos) Inès Garnier. Trente-trois ans. Née à Annecy. Ça sonne bien ?
 (보온병을 챙기며) 이네스 가르니에. 서른세 살. 안시 출생. 괜찮게 들려?
-Julien: (il réfléchit) Antoine Ferrand. Consultant. Ancien banquier d'affaires. Quarante ans. (un silence) Ça sonne comme quelqu'un que je n'aimerais pas.
+Julien: (il réfléchit) Antoine Ferrand. Consultant. Ancien banquier d'affaires. Quarante ans. (un silence) On dirait quelqu'un que je n'aimerais pas.
 (생각하며) 앙투안 페랑. 컨설턴트. 전직 투자은행가. 마흔 살. (침묵) 내가 싫어할 만한 사람 같네.
 Camille: (elle sourit) Parfait. C'est exactement l'homme qu'ils aimeront.
 (웃으며) 완벽해. 그게 바로 그들이 좋아할 남자야.
@@ -301,7 +301,7 @@ Hélène: (elle regarde la neige qui recommence à tomber) Et si un soir tu n'en
 (다시 내리기 시작한 눈을 바라보며) 그리고 어느 날 밤 아무 소리도 안 들리면…
 Léa: (doucement) Ça n'arrivera pas.
 (조용히) 그런 일은 없을 거예요.
-Hélène: (un silence) Dis-moi ça encore dans six semaines.
+Hélène: (un silence) Redis-moi ça dans six semaines.
 (침묵) 6주 후에도 그렇게 말해 줘.
 
 ## 주요 단어
@@ -337,4 +337,4 @@ le rebord | 르 르보르 | 가장자리, 난간 (B2)
 **On se croirait à… (B2):** "~에 와 있는 것 같다". On se croirait à Moscou.
 **la question n'est pas de savoir si… (C1):** 논점 정리. La question n'est pas de savoir si nous sommes en danger.
 **Avant que + 접속법 / avant de + inf. (B1):** Avant qu'on entre. / avant de partir.
-**Dis-moi ça encore dans… (B1):** 명령형 + 대명사 + 시간 표현. dans six semaines = 6주 후에.
+**Redis-moi ça dans… (B1):** 명령형 + 대명사 + 시간 표현. redire = 다시 말하다. dans six semaines = 6주 후에.

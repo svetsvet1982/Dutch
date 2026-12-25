@@ -3,7 +3,7 @@
 핵심 표현: Je ne voudrais pas mettre sa vie en danger · Il faut que vous sachiez · à moins que · Si j'avais su
 
 ## 대화
-Léa: (samedi, à dix heures, dans le RER A, une tasse de café à emporter à la main) Elle t'a appelé quand ?
+Léa: (samedi, à dix heures, dans le RER A, un café à emporter à la main) Elle t'a appelé quand ?
 (토요일 오전 열 시, RER A선 안에서 테이크아웃 커피를 든 채) 그분이 언제 전화했어요?
 Julien: Hier soir. À minuit. Après la vidéo. Elle a dit : « Vous êtes le journaliste qui a posé la question sur le contrat. Je veux vous voir. Demain. Seul. »
 어젯밤에. 자정에. 영상이 나간 뒤에. «계약에 대해 질문한 기자 맞죠. 만나고 싶어요. 내일. 혼자.»라고 했어.
@@ -24,7 +24,7 @@ Léa: (elle sort le petit livre de son sac) Thomas m'a offert ça. Albert Londre
 Julien: (il lit le mot, longtemps) C'est un avertissement. Ou une moquerie. Ou un conseil sincère.
 (오랫동안 쪽지를 읽으며) 경고네. 아니면 조롱이거나. 아니면 진심 어린 조언이거나.
 Léa: Avec lui, c'est toujours les trois à la fois.
-그 사람이랑은 늘 세 개가 동시에예요.
+그 사람이랑은 늘 셋 다예요.
 Léa: (à dix heures quarante, en sortant de la gare de Vincennes, son téléphone sonne) Mamie !
 (오전 열 시 사십 분, 뱅센역을 나서는데 전화가 울린다) 할머니!
 Grand-mère de Léa: (au téléphone) Joyeux anniversaire, ma chérie ! Vingt-cinq ans ! Un quart de siècle !
@@ -79,7 +79,7 @@ Anne: (elle prend un verre, elle sent la menthe, elle ferme les yeux) Ça sent B
 (잔을 받아 민트 향을 맡고 눈을 감는다) 바마로 냄새가 나요. 토요일 아침 냄새. (목소리가 떨린다) 고마워요, 레아.
 Léa: Ce n'est rien.
 별거 아니에요.
-Anne: Si. C'est beaucoup. Depuis douze jours, les gens du ministère m'apportent des plats sous plastique. Personne ne m'a fait un thé.
+Anne: Si. C'est beaucoup. Depuis douze jours, les gens du ministère m'apportent des plats sous plastique. Personne ne m'a fait de thé.
 아니요. 큰 거예요. 12일 동안 외교부 사람들이 비닐에 싼 음식을 가져왔어요. 차를 끓여 준 사람은 아무도 없었어요.
 Léa: Ce n'est pas grave. On n'a besoin de rien.
 괜찮아요. 저희는 아무것도 필요 없어요.
@@ -92,21 +92,21 @@ Anne: Depuis douze jours, ils me disent la même chose. « Tout est mis en œuvr
 Léa: Ils vous ont demandé de ne pas parler à la presse ?
 언론과 얘기하지 말라고 했어요?
 Anne: Ils me l'ont demandé dix fois. Ils disent que chaque mot peut mettre sa vie en danger. (elle regarde Léa) Et c'est peut-être vrai. C'est pour ça que j'ai attendu douze jours.
-열 번은 말했어요. 말 한마디가 그의 목숨을 위험하게 할 수 있다고요. (레아를 바라보며) 그리고 그게 사실일지도 모르죠. 그래서 12일을 기다린 거예요.
+열 번은 말했어요. 말 한마디가 그의 목숨을 위험에 빠뜨릴 수 있다고요. (레아를 바라보며) 그리고 그게 사실일지도 모르죠. 그래서 12일을 기다린 거예요.
 Julien: Et aujourd'hui, vous nous appelez.
 그리고 오늘 저희를 부르셨고요.
 Anne: Aujourd'hui, j'ai vu la vidéo. (elle ferme les yeux) Il a lu un texte. Mais ce n'était pas sa voix. Pierre-Yves ne parle pas comme ça. Et à un moment, il a cligné des yeux. Trois fois. Lentement.
 오늘 영상을 봤어요. (눈을 감으며) 글을 읽었어요. 그런데 그건 그 사람 목소리가 아니었어요. 피에르이브는 그렇게 말하지 않아요. 그리고 어느 순간 눈을 깜빡였어요. 세 번. 천천히.
 Léa: Trois fois ?
 세 번이요?
-Anne: C'est un code. Entre nous. Depuis vingt ans. Quand on était dans un dîner ennuyeux, avec des ambassadeurs, il clignait trois fois des yeux. Ça voulait dire : « Je pense à toi. Tiens bon. » (sa voix se brise) Il m'a parlé, à travers cette vidéo. À moi.
+Anne: C'est un code. Entre nous. Depuis vingt ans. Quand on était à un dîner ennuyeux, avec des ambassadeurs, il clignait trois fois des yeux. Ça voulait dire : « Je pense à toi. Tiens bon. » (sa voix se brise) Il m'a parlé, à travers cette vidéo. À moi.
 그건 암호예요. 우리 둘 사이의. 20년째. 대사들이랑 지루한 저녁 자리에 있을 때 그 사람이 눈을 세 번 깜빡이곤 했어요. «당신 생각하고 있어. 버텨.»라는 뜻이었죠. (목소리가 갈라지며) 그 영상을 통해 저한테 말한 거예요. 저한테요.
 Léa: (émue, elle ne dit rien)
 (감동해서 아무 말도 하지 않는다) …
 Julien: (doucement) Madame Lemaire, qu'est-ce que vous attendez de nous ?
 (조용히) 르메르 부인, 저희에게 무엇을 바라세요?
 Anne: (elle ouvre les yeux) Il faut que vous sachiez quelque chose. Quelque chose que le ministère ne vous dira jamais. (elle se lève, elle va vers un petit bureau, elle ouvre un tiroir) Le mois dernier, Pierre-Yves m'a donné ça. Une enveloppe fermée. Il m'a dit : « Si quelque chose m'arrive, ne la donne pas au ministère. Donne-la à un journaliste en qui tu as confiance. »
-(눈을 뜨며) 알아 두셔야 할 게 있어요. 외교부가 절대 말해 주지 않을 거예요. (일어나서 작은 책상으로 가 서랍을 연다) 지난달에 피에르이브가 이걸 줬어요. 봉한 봉투예요. 그러더라고요. «나한테 무슨 일이 생기면 외교부에 주지 마. 당신이 믿는 기자한테 줘.»
+(눈을 뜨며) 알아 두셔야 할 게 있어요. 외교부가 절대 말해 주지 않을 일이에요. (일어나서 작은 책상으로 가 서랍을 연다) 지난달에 피에르이브가 이걸 줬어요. 봉한 봉투예요. 그러더라고요. «나한테 무슨 일이 생기면 외교부에 주지 마. 당신이 믿는 기자한테 줘.»
 Julien: (il ne bouge pas) Et vous avez confiance en moi ?
 (움직이지 않고) 그럼 저를 믿으세요?
 Anne: (elle le regarde longtemps) Je ne vous connais pas. Mais mardi, au Quai d'Orsay, vous avez été le seul à poser la bonne question. Celle que personne ne voulait entendre.
@@ -138,7 +138,7 @@ Julien: Pour certaines personnes, en France ou au Kandara, un homme qui sait tro
 Anne: (elle porte la main à sa bouche) Mon Dieu.
 (손으로 입을 막으며) 맙소사.
 Léa: (doucement) Nous ne voudrions pas mettre sa vie en danger, madame. Ni vous. C'est pour ça que Julien vous dit la vérité, même si elle fait mal.
-(조용히) 저희는 남편분의 목숨을 위험하게 하고 싶지 않아요, 부인. 부인도요. 그래서 쥘리앵이 아프더라도 사실을 말씀드리는 거예요.
+(조용히) 저희는 남편분의 목숨을 위험에 빠뜨리고 싶지 않아요, 부인. 부인도요. 그래서 쥘리앵이 아프더라도 사실을 말씀드리는 거예요.
 Anne: (son téléphone sonne sur la table ; elle regarde l'écran) Le centre de crise. (elle hésite, puis elle met le haut-parleur, elle fait signe à Julien et Léa de se taire) Allô ?
 (탁자 위 전화가 울린다. 화면을 보며) 위기 센터예요. (망설이다 스피커를 켜고 쥘리앵과 레아에게 조용히 하라고 손짓한다) 여보세요?
 Lacroix: (au téléphone, une voix calme et professionnelle) Madame Lemaire, c'est François Lacroix, du centre de crise. Je voulais prendre de vos nouvelles. Après la vidéo d'hier.
@@ -148,7 +148,7 @@ Anne: Je tiens le coup, monsieur Lacroix. Vous avez des nouvelles, vous ?
 Lacroix: Les contacts se poursuivent. Je ne peux pas vous en dire plus. (un temps) Madame Lemaire, nous avons appris que des journalistes cherchaient à vous joindre. Je me permets de vous rappeler notre recommandation.
 접촉은 계속되고 있습니다. 더는 말씀드릴 수 없습니다. (잠시 뒤) 르메르 부인, 기자들이 부인께 연락하려 한다는 걸 알게 됐습니다. 저희 권고를 다시 한번 상기시켜 드리고 싶습니다.
 Anne: (elle regarde Julien) Je sais. Je ne voudrais pas mettre sa vie en danger. Vous me l'avez dit dix fois.
-(쥘리앵을 바라보며) 알아요. 남편의 목숨을 위험하게 하고 싶진 않아요. 열 번은 말씀하셨잖아요.
+(쥘리앵을 바라보며) 알아요. 남편의 목숨을 위험에 빠뜨리고 싶진 않아요. 열 번은 말씀하셨잖아요.
 Lacroix: Exactement. Le silence est la meilleure protection pour votre mari. À moins que vous ne vouliez compliquer les négociations, bien sûr.
 그렇습니다. 침묵이 남편분을 지키는 최선의 방법입니다. 물론 협상을 복잡하게 만들고 싶으신 게 아니라면요.
 Anne: (sa voix se durcit) Compliquer les négociations ? Quelles négociations, monsieur Lacroix ? Celles de monsieur Malaurie ?
@@ -167,7 +167,7 @@ Julien: J'ai entendu. Trois secondes de silence.
 들었어요. 3초 동안의 침묵.
 Anne: (elle regarde Léa, les larmes aux yeux) Mais si personne ne dit rien, il restera là-bas. Le gouvernement ne fera rien. Malaurie fera ce qu'il veut. (elle crie presque) Je ne peux pas rester ici à attendre !
 (눈물을 글썽이며 레아를 바라보며) 하지만 아무도 아무 말도 안 하면 그 사람은 거기 남게 될 거예요. 정부는 아무것도 안 할 거고요. 말로리는 제멋대로 할 거고요. (거의 소리치며) 여기서 기다리고만 있을 수는 없어요!
-Julien: Je sais. (un silence) Je vous propose autre chose. Nous gardons ces documents. Nous les vérifions. Nous préparons l'article. Tout. Chaque phrase. Et le jour où votre mari est libre, nous publions. Le jour même.
+Julien: Je sais. (un silence) Je vous propose autre chose. Nous gardons ces documents. Nous les vérifions. Nous préparons l'article. Tout. Chaque phrase. Et le jour où votre mari sera libre, nous publions. Le jour même.
 알아요. (침묵) 다른 걸 제안할게요. 저희가 이 문서들을 보관할게요. 확인하고. 기사를 준비할게요. 전부. 문장 하나하나. 그리고 남편분이 풀려나는 날, 보도할게요. 바로 그날.
 Anne: Et si ce jour n'arrive jamais ?
 그 날이 영영 오지 않으면요?
@@ -205,7 +205,7 @@ Julien: (il range l'enveloppe dans la poche intérieure de son manteau) Madame L
 (봉투를 외투 안주머니에 넣으며) 르메르 부인, 아주 중요한 것 하나. 토마 게랭이 다시 오거나, 다른 누군가가 이 서류에 대해 물으면, 아무 말도 하지 마세요. 아무것도 없다고 하세요. 그 사람한테도요.
 Anne: (elle pâlit) Vous me faites peur.
 (창백해지며) 무섭게 하시네요.
-Julien: Je préfère vous faire peur que vous mettre en danger.
+Julien: Je préfère vous faire peur plutôt que de vous mettre en danger.
 위험에 빠뜨리는 것보다는 겁을 드리는 게 나아요.
 Anne: (à la porte, au moment où ils partent) Léa… Vous avez dit dans le train… Non. Monsieur Marchetti m'a dit au téléphone que c'était un jour spécial pour vous ?
 (그들이 떠나려는 순간 문간에서) 레아… 혹시… 아니. 마르케티 씨가 전화로 오늘이 당신한테 특별한 날이라고 했던가요?
@@ -221,7 +221,7 @@ Léa: (émue, elle serre la boîte contre elle) C'est une promesse.
 (감동해서 상자를 꼭 껴안으며) 약속할게요.
 Anne: (elle sourit, pour la première fois vraiment) Joyeux anniversaire, Léa.
 (처음으로 진심으로 웃으며) 생일 축하해요, 레아.
-Léa: (dans le bois de Vincennes, à treize heures, elles marchent tous les deux sous les arbres nus) Il est venu la voir jeudi. Le jour de Pradel. Et il ne nous a rien dit.
+Léa: (dans le bois de Vincennes, à treize heures, ils marchent tous les deux sous les arbres nus) Il est venu la voir jeudi. Le jour de Pradel. Et il ne nous a rien dit.
 (오후 한 시, 뱅센 숲에서 앙상한 나무들 사이를 함께 걸으며) 목요일에 그분을 만나러 갔대요. 프라델 일이 있던 날. 그런데 우리한테 아무 말도 안 했어요.
 Julien: Il lui a demandé si Lemaire gardait des documents. Exactement les documents qui sont dans ma poche.
 르메르가 서류를 보관하고 있냐고 물었대. 지금 내 주머니에 있는 바로 그 서류들을.
@@ -267,8 +267,8 @@ Julien: (il la regarde) Tu as appris ça chez Patricia, je crois.
 (그녀를 바라보며) 그건 파트리시아한테 배웠지, 아마.
 Léa: (un petit sourire triste) Vingt-deux ans à faire comme si de rien n'était. Je n'ai que vingt-cinq ans. J'espère que ça ne durera pas aussi longtemps.
 (작고 슬픈 미소를 지으며) 22년 동안 아무 일 없는 척했다고 했죠. 저는 이제 겨우 스물다섯이에요. 그렇게 오래가지 않았으면 좋겠어요.
-Julien: (il pose la main sur son épaule) Moi aussi. (un silence) Joyeux anniversaire, Léa. Je suis désolé qu'il ressemble à ça.
-(그녀의 어깨에 손을 얹으며) 나도. (침묵) 생일 축하해, 레아. 생일이 이런 모습이라 미안하다.
+Julien: (il pose la main sur son épaule) Moi aussi. (un silence) Joyeux anniversaire, Léa. Je suis désolé qu'il se passe comme ça.
+(그녀의 어깨에 손을 얹으며) 나도. (침묵) 생일 축하해, 레아. 생일이 이렇게 돼서 미안하다.
 Léa: (elle regarde les arbres) Ce n'est pas grave. On fera la fête samedi prochain. Avec tout le monde. (un silence) Avec tout le monde ?
 (나무들을 바라보며) 괜찮아요. 다음 주 토요일에 파티하면 되죠. 다 같이. (침묵) 다 같이요?
 Julien: (il réfléchit longtemps) Avec tout le monde. Il faut que tout ait l'air normal.
@@ -280,7 +280,7 @@ Léa: (elle souffle la bougie) Merci. (elle sourit) Tu as fait un vœu pour moi 
 Nicolas: J'ai souhaité que tu dormes une nuit complète. Une seule. Cette année.
 네가 하룻밤 푹 자기를 빌었어. 딱 한 번. 올해 안에.
 Léa: (elle rit) Tu es trop ambitieux.
-(웃으며) 너무 야심차다.
+(웃으며) 야심이 너무 크다.
 Nicolas: (il goûte le gâteau) Au fait… Thomas m'a écrit cet après-midi. Il me propose un café mardi. À Montreuil. Près de mon collège.
 (케이크를 맛보며) 그런데 말이야… 토마가 오늘 오후에 문자 보냈어. 화요일에 커피 마시재. 몽트뢰유에서. 우리 학교 근처.
 Léa: (elle pose sa cuillère) Mardi ?
@@ -320,7 +320,7 @@ précieux / précieuse | 프레시외 / 프레시외즈 | 귀중한 (B1)
 l'étagère (f.) | 레따제르 | 선반 (A2)
 l'intuition (f.) | 랭뛰이시옹 | 직감 (B2)
 nu(e) | 뉘 | 앙상한; 벌거벗은 (B1)
-s'accroupir | 사크루삐르 | 쪼그려 앉다 (B1)
+le ravisseur | 르 라비쇠르 | 납치범 (B2)
 
 ## 문법·표현 정리
 **Je ne voudrais pas mettre sa vie en danger (B2):** vouloir의 조건법 voudrais = 완곡한 의지. "~하고 싶지 않다". Nous ne voudrions pas mettre sa vie en danger. mettre en danger = 위험에 빠뜨리다.
@@ -330,10 +330,10 @@ s'accroupir | 사크루삐르 | 쪼그려 앉다 (B1)
 **Si j'avais su, je lui aurais demandé (B2):** 과거 사실의 반대. si + 대과거, 조건법 과거. "알았더라면 물어봤을 텐데".
 **Il serait d'accord avec vous (B1):** 조건법 = 추측. "그도 동의할 거예요".
 **Pour que personne ne puisse dire (B2):** pour que + 접속법. pouvoir → puisse. "아무도 말할 수 없도록".
-**Je préfère A que B (B2):** préférer + 동사원형 + que (de) + 동사원형. Je préfère vous faire peur que vous mettre en danger.
+**Je préfère A plutôt que B (B2):** préférer + 동사원형 + plutôt que (de) + 동사원형. Je préfère vous faire peur plutôt que de vous mettre en danger.
 **Si tu lis ceci, c'est que (B2):** "네가 이걸 읽는다면 그건 ~라는 뜻이다". c'est que = 결과 설명.
 **Qu'est-ce qui vous fait dire ça ? (B1):** "왜 그렇게 말씀하세요?" faire + 동사원형 사역. 상대 주장의 근거를 묻는 질문.
 **avoir confiance en (B1):** "~을 믿다". Vous avez confiance en moi ? 비교: faire confiance à qn.
-**n'oser pas + 동사원형 (B1):** "감히 ~하지 못하다". Je n'ose pas les défaire.(풀 엄두가 안 난다)
+**ne pas oser + 동사원형 (B1):** "감히 ~하지 못하다". Je n'ose pas les défaire.(풀 엄두가 안 난다)
 **Il faut que tout ait l'air normal (B2):** il faut que + 접속법 avoir → ait. "모든 게 평범해 보여야 한다".
 **comme si de rien n'était (B2):** 2부 10화 복습. "아무 일 없는 척".
