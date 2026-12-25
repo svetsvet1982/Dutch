@@ -7,7 +7,7 @@ Hélène: (mardi, à huit heures, dans son bureau) Elle a accepté. Madame Moran
 (화요일 아침 여덟 시, 국장실에서) 수락했어. 모랑 관장이 열한 시에 만나 준대. 45분.
 Julien: Elle a accepté ? Je pensais qu'elle refuserait.
 수락했다고요? 거절할 줄 알았는데요.
-Hélène: Avec une condition. Un conseiller du ministère de la Culture sera présent. Arnaud de Villiers. Conseiller presse de la ministre.
+Hélène: À une condition. Un conseiller du ministère de la Culture sera présent. Arnaud de Villiers. Conseiller presse de la ministre.
 조건이 하나 있어. 문화부 자문관 한 명이 배석한대. 아르노 드 빌리에. 장관 언론 담당 자문관.
 Julien: Donc on n'interviewe pas la directrice. On interviewe le ministère à travers la directrice.
 그러니까 관장을 인터뷰하는 게 아니네요. 관장을 통해 문화부를 인터뷰하는 거지.
@@ -18,9 +18,9 @@ Léa: Comme Pujol ?
 Hélène: En plus poli. Pujol citait Victor Hugo. Villiers citera le Code du patrimoine. (elle regarde Léa) Tu viens avec Julien.
 더 예의 바르게. 퓌졸은 빅토르 위고를 인용했지. 빌리에는 문화유산법을 인용할 거야. (레아를 보며) 넌 쥘리앵이랑 같이 가.
 Léa: Moi ? Pour un entretien officiel ?
-제가요? 공식 인터뷰에요?
+제가요? 공식 인터뷰예요?
 Hélène: C'est toi qui as posé la question de la caméra samedi. Elle t'a regardée. Elle se souvient de toi. Et c'est toi qui as la note de service de Sandrine.
-토요일에 카메라 질문을 한 게 너잖아. 관장이 널 쳐다봤어. 널 기억할 거야. 그리고 상드린의 업무 지시서를 가진 것도 너고.
+토요일에 카메라 질문을 한 게 너잖아. 관장이 널 쳐다봤어. 널 기억하고 있어. 그리고 상드린의 업무 지시서를 가진 것도 너고.
 Julien: On se répartit les rôles. Moi, le budget et l'audit. Toi, l'heure d'ouverture et le cabinet extérieur. À la fin.
 역할을 나누자. 나는 예산이랑 감사 보고서. 넌 개관 시간이랑 외부 회사. 마지막에.
 Léa: Pourquoi à la fin ?
@@ -34,14 +34,14 @@ Léa: Traduire ? Du français en français ?
 Hélène: Du français administratif en français tout court. Quand Villiers dira « des arbitrages budgétaires ont été rendus », toi, tu demanderas : « Qui a décidé de couper l'argent ? »
 행정 프랑스어를 그냥 프랑스어로. 빌리에가 «예산 조정이 이루어졌습니다»라고 하면, 넌 «돈을 깎자고 결정한 게 누구예요?»라고 묻는 거야.
 Léa: (elle note) « Arbitrages budgétaires » égale « qui a coupé l'argent ».
-(메모하며) «예산 조정» 은 «누가 돈을 깎았나».
+(메모하며) «예산 조정»은 «누가 돈을 깎았나».
 Julien: Tu apprends vite. Trop vite.
 빨리 배우네. 너무 빨리.
 Aubry: (à dix heures, au téléphone, haut-parleur dans le taxi) Un rappel avant d'entrer. Un entretien officiel, enregistré avec l'accord des personnes, est publiable. Sauf si, avant une réponse, quelqu'un dit clairement : « Ceci est off. »
-(오전 열 시, 택시 안에서 스피커폰으로) 들어가기 전에 다시 알려 드리죠. 당사자 동의 하에 녹음되는 공식 인터뷰는 보도할 수 있어요. 답변 전에 누군가 «이건 비보도예요»라고 분명히 말하지 않는 한요.
+(오전 열 시, 택시 안에서 스피커폰으로) 들어가기 전에 다시 알려 드리죠. 당사자 동의하에 녹음되는 공식 인터뷰는 보도할 수 있어요. 답변 전에 누군가 «이건 비보도예요»라고 분명히 말하지 않는 한요.
 Léa: Et si Villiers dit « off » après avoir répondu ?
 그럼 빌리에가 답변한 다음에 «비보도»라고 하면요?
-Aubry: Alors c'est trop tard pour lui. On ne retire pas un « off » après coup. Mais, par courtoisie, notez précisément le moment où il l'a dit.
+Aubry: Alors c'est trop tard pour lui. On ne décrète pas un « off » après coup. Mais, par courtoisie, notez précisément le moment où il l'a dit.
 그럼 그 사람한텐 너무 늦은 거죠. 비보도는 나중에 소급해서 걸 수 없어요. 그래도 예의상 그 말을 한 정확한 순간을 기록해 두세요.
 Julien: Et les documents qu'on montre ?
 그럼 우리가 보여 주는 문서는요?
@@ -54,7 +54,7 @@ Aubry: Et Léa ? Restez polie. Toujours. La politesse est une armure. Celui qui 
 Léa: (elle respire) Polie. Calme. Comme une armure.
 (숨을 쉬며) 예의 바르게. 침착하게. 갑옷처럼.
 Assistante: (à onze heures, au musée, devant une porte en bois sculpté) Madame la directrice va vous recevoir. Veuillez me suivre.
-(오전 열한 시, 박물관의 조각된 나무 문 앞에서) 관장님께서 곧 만나 주실 겁니다. 따라오세요.
+(오전 열한 시, 박물관의 조각된 나무 문 앞에서) 관장님께서 곧 만나 주실 겁니다. 따라와 주십시오.
 Léa: (à voix basse, en regardant les plafonds peints) C'est magnifique.
 (채색된 천장을 바라보며 작은 목소리로) 정말 아름답네요.
 Julien: (à voix basse) Ne te laisse pas impressionner. Ça aussi, c'est fait pour ça.
@@ -87,12 +87,12 @@ Léa: Léa Morel. Oui. Je vous ai posé une question sur la caméra.
 레아 모렐입니다. 네. 카메라에 대해 질문을 드렸죠.
 Morand: (un léger sourire) À laquelle je n'ai pas répondu. Je m'en souviens. Asseyez-vous. Je vous présente monsieur de Villiers, du cabinet de la ministre.
 (옅은 미소를 지으며) 제가 답하지 않았던 질문이죠. 기억해요. 앉으세요. 장관 비서실의 드 빌리에 씨를 소개할게요.
-Villiers: (élégant, souriant, il ne se lève pas) Enchanté. Je précise d'emblée que je suis là pour accompagner madame la directrice, dans un contexte que vous comprendrez sensible. L'enquête judiciaire est en cours. Certaines questions ne pourront pas recevoir de réponse.
+Villiers: (élégant, souriant, il ne se lève pas) Enchanté. Je précise d'emblée que je suis là pour accompagner madame la directrice, dans un contexte dont vous comprendrez qu'il est sensible. L'enquête judiciaire est en cours. Certaines questions ne pourront pas recevoir de réponse.
 (세련되고 웃는 얼굴로, 일어서지 않고) 반갑습니다. 처음부터 분명히 해 두자면, 저는 관장님을 보좌하기 위해 이 자리에 있습니다. 민감한 상황이라는 걸 이해하시리라 믿습니다. 사법 수사가 진행 중이니 일부 질문에는 답변을 드릴 수 없을 겁니다.
 Julien: Nous en sommes conscients. Madame Morand, première question, simple : comment qualifiez-vous ce qui s'est passé samedi ?
 알고 있습니다. 모랑 관장님, 첫 질문은 간단합니다. 토요일에 일어난 일을 어떻게 규정하시겠습니까?
-Morand: (elle prend une inspiration) Comme une défaillance grave. Je ne vais pas utiliser d'autre mot. Huit objets inestimables, qui appartiennent à la Nation, ont été dérobés dans un musée dont j'ai la charge. C'est une blessure pour le patrimoine français. Et pour moi.
-(숨을 들이쉬며) 중대한 결함이라고요. 다른 말은 쓰지 않겠어요. 국가 소유의 값을 매길 수 없는 유물 여덟 점이 제가 책임지는 박물관에서 도난당했어요. 프랑스 문화유산에 대한 상처예요. 그리고 저에게도요.
+Morand: (elle prend une inspiration) C'est une défaillance grave. Je ne vais pas utiliser d'autre mot. Huit objets inestimables, qui appartiennent à la Nation, ont été dérobés dans un musée dont j'ai la charge. C'est une blessure pour le patrimoine français. Et pour moi.
+(숨을 들이쉬며) 중대한 결함이에요. 다른 말은 쓰지 않겠어요. 국가 소유의 값을 매길 수 없는 유물 여덟 점이 제가 책임지는 박물관에서 도난당했어요. 프랑스 문화유산에 대한 상처예요. 그리고 저에게도요.
 Villiers: (il intervient doucement) Madame la directrice veut dire que l'ensemble de la chaîne de sûreté fera l'objet d'une analyse approfondie, dans le cadre de l'inspection diligentée par la ministre.
 (부드럽게 끼어들며) 관장님 말씀은, 장관께서 지시하신 감찰의 틀 안에서 보안 체계 전반에 대한 심층 분석이 이루어질 것이라는 뜻입니다.
 Julien: Madame Morand a dit « défaillance grave ». Monsieur de Villiers, vous avez dit « chaîne de sûreté ». Je vais m'en tenir aux mots de la directrice.
@@ -165,7 +165,7 @@ Morand: (elle regarde la note, longuement)
 (지시서를 한참 바라본다) …
 Léa: Or, c'est précisément à partir de sept heures et demie que les alarmes cessent d'être reliées directement à la police. Les voleurs sont entrés à sept heures trente-deux.
 그런데 정확히 일곱 시 반부터 경보가 경찰에 직접 연결되지 않습니다. 도둑들은 7시 32분에 들어왔고요.
-Villiers: (il se redresse) Où avez-vous obtenu ce document ?
+Villiers: (il se redresse) D'où tenez-vous ce document ?
 (몸을 바로 세우며) 그 문서는 어디서 구했습니까?
 Léa: Il était affiché dans un vestiaire. Il n'a rien de confidentiel. Ma question est simple : quel cabinet ?
 탈의실에 붙어 있었어요. 기밀이 아니에요. 제 질문은 간단해요. 어느 회사죠?
@@ -186,7 +186,7 @@ Morand: (elle reste assise, très droite) Je ne suis pas fatiguée, Arnaud. Et j
 Villiers: (à Julien, sèchement) Je vous demande de ne pas publier ce dernier échange sans validation du ministère.
 (쥘리앵에게 딱딱하게) 이 마지막 대화는 문화부 승인 없이 보도하지 말아 주십시오.
 Julien: (il se lève aussi) Monsieur de Villiers, l'entretien était officiel, enregistré avec votre accord, en présence de témoins. Nous publierons les propos de madame Morand. Avec, bien sûr, toute réponse que le ministère souhaitera y apporter.
-(그도 일어서며) 드 빌리에 씨, 이 인터뷰는 공식적이었고, 당신의 동의 하에 녹음됐고, 증인들 앞에서 이뤄졌습니다. 모랑 관장님의 발언을 보도할 겁니다. 물론 문화부가 덧붙이고 싶은 답변이 있다면 모두 함께요.
+(그도 일어서며) 드 빌리에 씨, 이 인터뷰는 공식적이었고, 선생님의 동의하에 녹음됐고, 증인들 앞에서 이뤄졌습니다. 모랑 관장님의 발언을 보도할 겁니다. 물론 문화부가 덧붙이고 싶은 답변이 있다면 모두 함께요.
 Villiers: (froid) Vous aurez de nos nouvelles.
 (차갑게) 저희 쪽에서 연락드리겠습니다.
 Julien: Nous n'en doutons pas.
@@ -223,7 +223,7 @@ Léa: (elle sourit, puis redevient sérieuse) Tu as remarqué ? Villiers a dit �
 (웃다가 다시 진지해지며) 눈치챘어요? 빌리에가 «틀린 말은 아닙니다»라고 했어요. «맞습니다»라고 하지 않았어요.
 Julien: La double négation. L'arme préférée des conseillers. Elle permet de confirmer sans jamais avoir rien confirmé.
 이중 부정. 자문관들이 제일 좋아하는 무기지. 아무것도 확인해 준 적 없이 확인해 줄 수 있게 해 주거든.
-Julien: (à midi et demi, dans une brasserie, il pose le menu) Bon. Jeu. Je te dis une phrase de Villiers, tu la traduis en français normal.
+Julien: (à midi et demi, dans une brasserie, il pose le menu) Bon. Petit jeu. Je te dis une phrase de Villiers, tu la traduis en français normal.
 (열두 시 반, 브라스리에서 메뉴판을 내려놓으며) 자. 게임이야. 빌리에 문장을 말하면, 넌 그걸 보통 프랑스어로 번역해.
 Léa: D'accord.
 좋아요.
@@ -261,7 +261,7 @@ Camille: (elle se penche sur l'écran, puis prend la photo floue des touristes e
 (화면 쪽으로 몸을 숙이고, 관광객의 흐릿한 사진을 집어 옆에 놓으며) 짧게 자른 회색 머리. 마른 체형. 턱선…
 Léa: (à voix basse) C'est lui. L'homme au manteau. L'homme à l'appareil photo.
 (작은 목소리로) 그 사람이에요. 외투 입은 남자. 카메라 든 남자.
-Karim: Ressemblance forte. Pas certitude. (il compare) Mais la forme du nez, l'oreille, la ligne des cheveux… Je dirais quatre-vingt-cinq pour cent.
+Karim: Ressemblance forte. Pas de certitude. (il compare) Mais la forme du nez, l'oreille, la ligne des cheveux… Je dirais quatre-vingt-cinq pour cent.
 상당히 닮았어. 확실하진 않지만. (비교하며) 그래도 코 모양, 귀, 머리선… 85퍼센트라고 하겠어.
 Karim: (son ordinateur sonne) Attendez. Un communiqué du ministère de la Culture. Envoyé il y a deux minutes à toutes les rédactions.
 (컴퓨터 알림이 울리자) 잠깐만요. 문화부 보도자료예요. 2분 전에 모든 언론사에 보냈어요.
@@ -298,7 +298,7 @@ Camille: Une parade d'identification. Comme la police.
 Hélène: Comme la police. Mais en mieux. Parce que nous, si on se trompe, personne ne nous protège.
 경찰처럼. 하지만 더 잘. 우리는 틀리면 아무도 우리를 보호해 주지 않으니까.
 Julien: (il regarde l'écran) Un mécène qui paie un cabinet de sûreté. Un cabinet qui recommande d'ouvrir à sept heures et demie. Un président de cabinet qui photographie la fenêtre la veille du vol.
-(화면을 바라보며) 경비 컨설팅 회사에 돈을 대는 후원자. 일곱 시 반에 문을 열라고 권고하는 회사. 도난 전날 창문 사진을 찍는 그 회사 대표.
+(화면을 바라보며) 보안 컨설팅 회사에 돈을 대는 후원자. 일곱 시 반에 문을 열라고 권고하는 회사. 도난 전날 창문 사진을 찍는 그 회사 대표.
 Léa: Si c'est lui, ce n'est pas un vol. C'est…
 그 사람이 맞다면, 이건 절도가 아니에요. 이건…
 Hélène: Ne le dis pas. (un silence) Pas encore. Mais pense-le très fort.

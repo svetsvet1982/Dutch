@@ -66,9 +66,9 @@ Fatou: (à voix très basse) Ta place est là. À côté de Rokia. Elle va te mo
 Rokia: (une femme d'une quarantaine d'années, la main gauche bandée, elle sourit timidement) Bonsoir, ma fille. Assieds-toi.
 (왼손에 붕대를 감은 마흔 살쯤 된 여자가 수줍게 웃으며) 안녕, 아가. 앉아.
 Léa: Bonsoir, madame.
-안녕하세요.
+안녕하세요, 아주머니.
 Rokia: Pas « madame ». Rokia. (elle lui donne de petits ciseaux) Tu prends le sac. Tu regardes les coutures. Tu coupes les fils qui dépassent. Très près. Sans toucher le cuir. Si tu abîmes le cuir, il retient sur ta paie.
-«아줌마» 말고. 로키아. (작은 가위를 건네며) 가방을 들어. 바느질을 봐. 삐져나온 실을 잘라. 아주 바짝. 가죽은 건드리지 말고. 가죽을 망가뜨리면 월급에서 깎아.
+«아주머니» 말고. 로키아. (작은 가위를 건네며) 가방을 들어. 바느질을 봐. 삐져나온 실을 잘라. 아주 바짝. 가죽은 건드리지 말고. 가죽을 망가뜨리면 일당에서 깎아.
 Léa: (elle prend un sac, elle regarde l'intérieur, le logo doré MD) D'accord.
 (가방 하나를 들고 안쪽의 금색 MD 로고를 본다) 알겠어요.
 Rokia: (elle regarde la porte, puis chuchote) Fatou m'a dit que tu étais gentille. Elle m'a dit que tu avais besoin d'argent.
@@ -90,7 +90,7 @@ Rokia: (elle montre une porte au fond) Là. Mais il compte les minutes.
 Léa: (dans les toilettes, elle regarde autour d'elle ; une deuxième porte, métallique, avec un panneau vert « Sortie de secours ») Une sortie de secours…
 (화장실에서 주위를 둘러본다. 초록색 «비상구» 표지판이 붙은 두 번째 철문이 있다) 비상구…
 Léa: (elle pousse la barre ; la porte ne bouge pas ; une grosse chaîne et un cadenas la bloquent de l'intérieur)
-(밀대를 민다. 문이 꿈쩍도 하지 않는다. 굵은 쇠사슬과 자물쇠가 안쪽에서 막고 있다) …!
+(비상문 손잡이를 민다. 문이 꿈쩍도 하지 않는다. 굵은 쇠사슬과 자물쇠가 안쪽에서 막고 있다) …!
 Léa: (elle sort discrètement le petit téléphone, elle prend une photo de la chaîne, elle le remet dans sa doublure)
 (작은 휴대폰을 몰래 꺼내 쇠사슬 사진을 찍고 다시 안감 속에 넣는다) …찰칵.
 Rodier: (il frappe à la porte des toilettes) Trois minutes ! Dehors !
@@ -145,7 +145,7 @@ Fatou: (elle passe à côté d'elle, en chuchotant) Fais attention. Il te regard
 (그녀 옆을 지나가며 속삭인다) 조심해. 사장이 너 보고 있어.
 Rodier: (il sort de son bureau, il s'approche) Qu'est-ce que tu fais ?
 (사무실에서 나와 다가오며) 뭐 해?
-Léa: Je range les rouleaux, monsieur. Comme vous m'avez dit.
+Léa: Je range les rouleaux, monsieur. Comme vous me l'avez dit.
 두루마리 정리하고 있어요, 사장님. 말씀하신 대로요.
 Rodier: (il regarde l'étiquette, puis Léa) Tu lis beaucoup, toi.
 (라벨을 보고 다시 레아를 보며) 너 글 많이 읽는구나.
@@ -156,9 +156,9 @@ Rodier: (il la regarde un long moment, puis il rit) Les pauvres petits veaux. (i
 Léa: (quand il est reparti, à Rokia, en chuchotant) C'est pour quelle marque, tous ces sacs ?
 (그가 돌아가자 로키아에게 속삭이며) 이 가방들 다 어느 브랜드 거예요?
 Rokia: (elle chuchote sans lever les yeux) Une grande marque. Il ne dit jamais le nom. Mais le logo est à l'intérieur. Tu l'as vu.
-(눈을 들지 않고 속삭이며) 큰 브랜드야. 사장은 이름을 절대 안 말해. 그래도 로고가 안에 있잖아. 너도 봤지.
+(눈을 들지 않고 속삭이며) 큰 브랜드야. 사장은 이름을 절대 말 안 해. 그래도 로고가 안에 있잖아. 너도 봤지.
 Léa: Et monsieur Rodier, il travaille pour eux directement ?
-그럼 로디에 사장님은 그 브랜드를 위해 직접 일해요?
+그럼 로디에 사장님은 그 브랜드 일을 직접 받는 거예요?
 Rokia: Non. Fatou dit qu'il y a une autre société entre lui et la marque. Une société avec un bureau propre, des papiers propres. Il dit qu'eux, ils ont des contrats. Lui, il n'en a pas.
 아니. 파투 말로는 사장이랑 브랜드 사이에 다른 회사가 있대. 깨끗한 사무실, 깨끗한 서류를 가진 회사. 사장 말로는 그 사람들은 계약서가 있대. 사장은 없고.
 Léa: Comment vous savez ?
@@ -171,8 +171,8 @@ Rokia: (elle hausse les épaules) Les filles, c'est nous.
 (어깨를 으쓱하며) 여자애들이 바로 우리야.
 Léa: (mercredi, troisième nuit, à trois heures, Rokia s'assoit à côté d'elle pendant la pause de dix minutes) Votre main, ça va mieux ?
 (수요일, 셋째 날 밤, 새벽 세 시, 10분 휴식 동안 로키아가 그녀 옆에 앉는다) 손은 좀 나아졌어요?
-Rokia: (elle regarde son bandage) Un peu. Je ne peux pas fermer les doigts. Je ne peux plus couper le cuir. Alors il m'a donné les finitions. Il me paie moins.
-(붕대를 보며) 조금. 손가락을 오므릴 수가 없어. 가죽은 더 이상 못 잘라. 그래서 마무리 일을 줬어. 돈은 덜 주고.
+Rokia: (elle regarde son bandage) Un peu. Je ne peux pas plier les doigts. Je ne peux plus couper le cuir. Alors il m'a donné les finitions. Il me paie moins.
+(붕대를 보며) 조금. 손가락을 구부릴 수가 없어. 가죽은 더 이상 못 잘라. 그래서 마무리 일을 줬어. 돈은 덜 주고.
 Léa: Il ne vous a pas emmenée à l'hôpital ?
 병원에 안 데려갔어요?
 Rokia: Il m'a dit que si j'allais à l'hôpital, ils allaient me demander mes papiers. Il m'a dit que la police viendrait. Il m'a dit que je serais renvoyée au Mali, et que mes enfants n'auraient plus rien.
@@ -186,7 +186,7 @@ Léa: C'est vrai. Il vous a menti.
 Rokia: (un long silence, ses yeux se remplissent de larmes) Il m'a menti… Un mois que j'ai mal. Un mois.
 (긴 침묵, 눈에 눈물이 차오른다) 거짓말을 했구나… 한 달 동안 아팠는데. 한 달이나.
 Fatou: (elle s'assoit de l'autre côté, elle chuchote) Marie dit la vérité, Rokia. Ma sœur travaille dans une association. Elle peut t'accompagner. Sans police.
-(반대편에 앉으며 속삭인다) 마리 말이 맞아, 로키아 언니. 우리 언니가 단체에서 일해. 언니랑 같이 가 줄 수 있어. 경찰 없이.
+(반대편에 앉으며 속삭인다) 마리 말이 맞아, 로키아 언니. 우리 언니가 단체에서 일해. 언니가 같이 가 줄 수 있어. 경찰 없이.
 Rodier: (il tape dans ses mains) Pause finie ! Au travail !
 (손뼉을 치며) 휴식 끝! 일해!
 Nirmala: (pendant la pause de la troisième nuit, une jeune femme sri-lankaise offre un biscuit à Léa) Tiens. Pour toi. Tu es nouvelle.
@@ -229,7 +229,7 @@ Ouvrière: (une femme crie) Le feu ! Le feu !
 (한 여자가 소리친다) 불이야! 불이야!
 Fatou: (elle court vers la presse, elle débranche la prise) Elle a surchauffé ! Les rouleaux commencent à brûler !
 (프레스로 달려가 플러그를 뽑으며) 과열됐어! 두루마리에 불이 붙기 시작했어!
-Léa: (elle prend un extincteur sur le mur ; elle appuie ; rien ne sort) Il est vide ! L'extincteur est vide !
+Léa: (elle décroche un extincteur du mur ; elle appuie ; rien ne sort) Il est vide ! L'extincteur est vide !
 (벽에서 소화기를 집어 누른다. 아무것도 안 나온다) 비었어! 소화기가 비었어!
 Rokia: (elle tousse) La porte ! Ouvrez la porte !
 (기침하며) 문! 문 열어!
@@ -280,10 +280,10 @@ Léa: (elle pleure enfin) J'ai eu tellement peur, Camille.
 Camille: Je sais. Moi aussi. (elle regarde Rokia, que les pompiers soignent dans le camion) Mais regarde. Elle est soignée. Enfin.
 알아. 나도. (소방차 안에서 소방관들에게 치료받는 로키아를 바라보며) 그래도 봐. 치료받고 있어. 드디어.
 Julien: (il arrive en courant, essoufflé, en pyjama sous son manteau) Léa ! Léa, ça va ?
-(외투 밑에 잠옷 차림으로 숨을 헐떡이며 뛰어오며) 레아! 레아, 괜찮아?
+(외투 밑에 잠옷 차림으로 숨을 헐떡이며 뛰어온다) 레아! 레아, 괜찮아?
 Léa: (elle tousse, elle sourit) Tu es en pyjama.
 (기침하며 웃는다) 잠옷 입었네요.
-Julien: (il regarde son pyjama, puis elle) Je dormais avec mon téléphone dans la main. (il s'accroupit devant elle) Tu es blessée ?
+Julien: (il regarde son pyjama, puis la regarde) Je dormais avec mon téléphone dans la main. (il s'accroupit devant elle) Tu es blessée ?
 (자기 잠옷을 보고 그녀를 보며) 휴대폰을 손에 쥐고 자고 있었어. (그녀 앞에 쪼그려 앉으며) 다쳤어?
 Léa: Non. Juste de la fumée. Tout le monde est sorti. Tout le monde.
 아니요. 연기만 마셨어요. 다 나왔어요. 다요.
@@ -296,7 +296,7 @@ Chef des pompiers: (il s'approche, un carnet à la main) Qui est responsable de 
 Camille: Un certain monsieur Rodier. Il vient de s'enfuir en vous voyant. J'ai une photo.
 로디에라는 사람이요. 소방관들을 보자마자 도망쳤어요. 사진 있어요.
 Chef des pompiers: (il note) Porte d'entrée verrouillée de l'extérieur. Issue de secours condamnée par une chaîne. Extincteur vide. Seize personnes enfermées. (il lève les yeux) Je transmets mon rapport au procureur dès ce matin. Ce que j'ai vu ici, en vingt ans de métier, je ne l'avais jamais vu.
-(적으며) 정문 외부에서 잠금. 비상구 쇠사슬로 폐쇄. 소화기 비어 있음. 16명 감금. (눈을 들며) 오늘 아침 바로 검찰에 보고서를 보내겠습니다. 20년 동안 일하면서 여기서 본 건 처음 봅니다.
+(적으며) 정문 외부에서 잠금. 비상구 쇠사슬로 폐쇄. 소화기 비어 있음. 16명 감금. (눈을 들며) 오늘 아침 바로 검찰에 보고서를 보내겠습니다. 20년 동안 일하면서 이런 건 처음 봅니다.
 Aïssatou: Et les femmes ? Elles n'ont pas de papiers. Elles ont peur.
 그럼 이 여자분들은요? 서류가 없어요. 무서워해요.
 Chef des pompiers: (il regarde les femmes sous les couvertures) Mon travail, c'est de sauver des vies, madame. Pas de vérifier des papiers. (un silence) Votre association peut les accompagner ce matin ?
