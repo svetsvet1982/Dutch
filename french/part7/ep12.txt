@@ -28,15 +28,15 @@ Julien: Bien sûr.
 Lucienne: (pendant qu'ils partent, elle crie) Et apportez des verres ! Les grands ! Pas les petits !
 (그들이 가는 동안 소리친다) 그리고 컵도 가져와! 큰 거! 작은 거 말고!
 Madame Chen: (dix-huit heures trente ; une femme de quarante ans arrive avec un grand plat couvert) Bonsoir ! J'ai apporté des raviolis. Il y en a cent.
-(여섯 시 반. 사십 대 여성이 뚜껑 덮인 큰 접시를 들고 온다) 안녕하세요! 만두 가져왔어요. 백 개예요.
+(여섯 시 반. 마흔 살 여성이 뚜껑 덮인 큰 접시를 들고 온다) 안녕하세요! 만두 가져왔어요. 백 개예요.
 Lucienne: Cent ! (un silence) Madame Chen a un restaurant, en bas de la rue. Ses raviolis sont les meilleurs de Belleville.
 백 개! (침묵) 첸 부인은 길 아래에서 식당을 해. 이 집 만두가 벨빌 최고야.
 Madame Chen: (elle rit) Madame Lucienne dit ça à tout le monde. (un silence ; à Julien) Vous habitez au combien, vous ? Je ne vous vois jamais.
-(웃는다) 뤼시엔 할머니는 다들한테 그렇게 말씀하세요. (침묵. 쥘리앵에게) 몇 층 사세요? 한 번도 못 봤는데.
+(웃는다) 뤼시엔 할머니는 누구한테나 그렇게 말씀하세요. (침묵. 쥘리앵에게) 몇 층 사세요? 한 번도 못 봤는데.
 Julien: Au cinquième. Le petit studio, à gauche.
 오 층이요. 왼쪽 작은 원룸.
 Madame Chen: Ah ! C'est vous, le vélo pliant dans le couloir ! (un silence) Mon fils dit que c'est le vélo le plus moche de l'immeuble.
-아! 복도에 접이식 자전거가 당신 거구나! (침묵) 우리 아들이 이 건물에서 제일 못생긴 자전거래요.
+아! 복도에 있는 접이식 자전거가 당신 거구나! (침묵) 우리 아들이 이 건물에서 제일 못생긴 자전거래요.
 Julien: (il rit) Votre fils a raison. (un silence) Mais il roule vite.
 (웃는다) 아드님 말이 맞아요. (침묵) 그래도 빨리 달려요.
 Adam: (un garçon de huit ans court vers la table) Maman ! Il y a des chips ?
@@ -71,7 +71,7 @@ Lucienne: (elle prend la tarte) Une tarte aux abricots. (elle la sent) Avec de l
 (타르트를 받는다) 살구 타르트라. (냄새를 맡는다) 프랑지판 들어갔어?
 Camille: Avec de la frangipane. La recette de ma grand-mère bretonne.
 프랑지판 들어갔어요. 브르타뉴 할머니 레시피예요.
-Lucienne: (elle hoche la tête, très sérieuse) Elle est bien, celle-là, Julien. (un silence) Garde-la.
+Lucienne: (elle hoche la tête, très sérieuse) Elle est bien, celle-là, Julien. (un silence) Gardez-la.
 (아주 진지하게 고개를 끄덕인다) 이 아가씨 괜찮다, 쥘리앵. (침묵) 놓치지 마.
 Julien: (en riant) Oui, madame Lucienne.
 (웃으며) 네, 뤼시엔 할머니.
@@ -87,9 +87,9 @@ Bakary: (gêné) J'ai dit « ma femme l'a préparé ». (un silence) Je le jure.
 (민망해하며) «우리 마누라가 만들었다»고 했어. (침묵) 맹세해.
 Aïssata: (elle pose la casserole et serre la main de Camille) Aïssata. (un silence) Lui, il coupe les oignons. Et il pleure. C'est tout ce qu'il fait.
 (솥을 내려놓고 카미유와 악수한다) 아이사타예요. (침묵) 이 사람은 양파만 썰어요. 그리고 울죠. 하는 건 그게 다예요.
-Camille: (en riant) Il pleure pour les oignons ?
+Camille: (en riant) Il pleure à cause des oignons ?
 (웃으며) 양파 때문에 울어요?
-Aïssata: Pour les oignons, et pour les matchs du Mali. (un silence) C'est un homme sensible.
+Aïssata: À cause des oignons, et des matchs du Mali. (un silence) C'est un homme sensible.
 양파 때문에, 그리고 말리 축구 경기 때문에. (침묵) 감성적인 남자예요.
 Sarah: (une jeune femme descend avec un bébé dans les bras, suivie d'un jeune homme qui porte un sac de chips) Bonsoir ! On est nouveaux. Deuxième étage. (un silence) Je m'appelle Sarah. Lui, c'est Mehdi. Et elle, c'est Nour. Trois mois.
 (젊은 여성이 아기를 안고 내려온다. 감자칩 봉지를 든 젊은 남자가 뒤따른다) 안녕하세요! 새로 이사 왔어요. 이 층이에요. (침묵) 전 사라예요. 이 사람은 메디. 그리고 이 아이는 누르. 석 달 됐어요.
@@ -136,7 +136,7 @@ Bakary: (il regarde les panisses) C'est quoi ?
 Karim: De la farine de pois chiches. Frite. (un silence) Goûtez. Si vous n'aimez pas, je mange tout.
 병아리콩 가루를 튀긴 거예요. (침묵) 드셔 보세요. 맛없으면 제가 다 먹을게요.
 Bakary: (il goûte ; un silence) Ça ressemble à quelque chose de chez nous. (un silence) C'est sympa !
-(맛본다. 침묵) 우리 고향 음식이랑 비슷하네요. (침묵) 괜찮다!
+(맛본다. 침묵) 우리 고향 음식이랑 비슷하네요. (침묵) 괜찮네요!
 Mira: (elle arrive timidement, avec une théière) Bonsoir. Je suis une collègue de Julien. (un silence) J'ai apporté du thé. Et des petits gâteaux aux noix. De chez moi.
 (주전자를 들고 수줍게 온다) 안녕하세요. 쥘리앵 동료예요. (침묵) 차 가져왔어요. 그리고 호두 과자. 우리나라 거예요.
 Lucienne: (elle la regarde avec curiosité) Et vous, vous êtes d'où, mademoiselle ?
@@ -183,7 +183,7 @@ Camille: (elle rit) Moi, je sais. Tu veux qu'on dessine un cheval ensemble ?
 (웃는다) 난 그릴 줄 알아. 같이 말 그려 볼래?
 Zoé: (elle lui prend la main) Oui ! Un cheval bleu !
 (그녀의 손을 잡는다) 응! 파란 말!
-Anna: (elle regarde Camille et Zoé partir, puis Julien) Tu vois ? Je t'avais dit. (un silence) Au dîner, en mars. Je t'avais dit qu'elle était bien.
+Anna: (elle regarde Camille et Zoé partir, puis Julien) Tu vois ? Je te l'avais dit. (un silence) Au dîner, en mars. Je t'avais dit qu'elle était bien.
 (카미유와 조에가 가는 걸 보고 쥘리앵을 본다) 봤지? 내가 그랬잖아. (침묵) 삼월 저녁 식사 때. 괜찮은 사람이라고 했잖아.
 Julien: (il sourit) Tu as toujours raison, Anna.
 (웃는다) 누나는 늘 옳지.
@@ -209,7 +209,7 @@ Karim: (la bouche pleine) Je vais déménager ici.
 (입에 음식이 가득한 채) 여기로 이사 와야겠다.
 Bakary: (en riant) Il n'y a pas d'appartement libre. (un silence) Mais il y a la cave. Avec les tables.
 (웃으며) 빈집이 없어요. (침묵) 근데 지하실은 있어요. 탁자들이랑.
-Monsieur Duval: (un homme d'une soixantaine d'années, au troisième étage, s'approche avec une assiette vide et un air sévère) Excusez-moi. (un silence) Qui a laissé un vélo pliant dans le couloir du cinquième ? On ne peut plus passer avec les poubelles.
+Monsieur Duval: (un homme d'une soixantaine d'années, du troisième étage, s'approche avec une assiette vide et un air sévère) Excusez-moi. (un silence) Qui a laissé un vélo pliant dans le couloir du cinquième ? On ne peut plus passer avec les poubelles.
 (삼 층에 사는 육십 대 남자가 빈 접시를 들고 엄한 얼굴로 다가온다) 실례합니다. (침묵) 오 층 복도에 접이식 자전거 세워 둔 사람 누구예요? 쓰레기통 들고 지나갈 수가 없어요.
 Julien: (il lève la main) C'est moi, monsieur Duval. Pardon.
 (손을 든다) 저예요, 뒤발 씨. 죄송해요.
@@ -244,7 +244,7 @@ Monsieur Duval: Le port Est. Trente ans. (un silence) Il disait : « Un docker p
 Karim: (il le regarde, très ému) Mon père disait presque la même chose. (un silence) À Marseille.
 (아주 감동해서 그를 본다) 우리 아버지도 거의 같은 말을 하셨어요. (침묵) 마르세유에서.
 Lucienne: (à Camille, à voix basse) Monsieur Duval n'a jamais souri depuis la mort de sa femme. (un silence) Ce soir, il a souri. Votre Julien a fait un miracle.
-(카미유에게 낮은 목소리로) 뒤발 씨는 부인 돌아가신 뒤로 한 번도 웃은 적이 없어. (침묵) 오늘 밤엔 웃었네. 당신의 쥘리앵이 기적을 일으켰어.
+(카미유에게 낮은 목소리로) 뒤발 씨는 부인 돌아가신 뒤로 한 번도 웃은 적이 없어. (침묵) 오늘 밤엔 웃었네. 아가씨의 쥘리앵이 기적을 일으켰어.
 Camille: (elle regarde Julien, qui rit avec Monsieur Duval) Ce n'est pas lui. (un silence) C'est Léa et Karim.
 (뒤발 씨와 웃고 있는 쥘리앵을 본다) 그 사람이 아니에요. (침묵) 레아랑 카림이죠.
 Lucienne: (elle hausse les épaules) C'est pareil. (un silence) Une équipe, c'est une famille qui ne dort pas assez.
@@ -278,7 +278,7 @@ Mira: (elle sourit, les yeux brillants) Chez moi, on fait des fêtes comme ça. 
 Lucienne: À Paris, on fait semblant d'être pressés. (un silence) Mais une fois par an, on s'assoit. Et on se rappelle qu'on habite ensemble.
 파리 사람들은 바쁜 척하지. (침묵) 그래도 일 년에 한 번은 앉아. 그리고 우리가 같이 산다는 걸 기억하는 거야.
 Camille: (vingt-deux heures ; elle aide à ranger les chaises ; Julien porte une table) C'était sympa.
-(밤 열 시. 의자 정리를 돕는다. 쥘리앵은 탁자를 나른다) 좋았다.
+(밤 열 시. 의자 정리를 돕는다. 쥘리앵은 탁자를 나른다) 좋았어.
 Julien: (il pose la table) C'était la première fois depuis six ans que je descendais. (un silence) D'habitude, je travaille. Je les entends rire par la fenêtre.
 (탁자를 내려놓는다) 육 년 만에 처음 내려왔어. (침묵) 보통은 일하거든. 창문으로 사람들 웃는 소리만 들어.
 Camille: (elle le regarde) Et ce soir ?
