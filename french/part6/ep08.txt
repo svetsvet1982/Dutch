@@ -7,7 +7,7 @@ Daria: (mercredi, sept heures vingt-cinq, sur le banc du square ; Boris le pigeo
 (수요일 오전 일곱 시 이십오 분, 공원 벤치. 발치에 비둘기 보리스. 레아가 쉰 살쯤 된 여자, 흰머리 남자와 함께 오는 걸 본다) 왔구나.
 Léa: (elle s'assoit à côté d'elle) Je t'avais promis. (un silence) Voici Nadège. Elle est avocate. Et Bernard. Il est avocat aussi. Ils sont gentils. Je te le promets.
 (그 옆에 앉으며) 약속했잖아. (침묵) 이분은 나데주. 변호사야. 그리고 베르나르. 이분도 변호사야. 좋은 분들이야. 약속해.
-Me Koffi: (elle s'assoit sur le banc d'à côté, doucement, sans s'approcher trop) Bonjour, Daria. Je ne vais rien vous demander de difficile. Je vais seulement vous expliquer vos droits. Ensuite, c'est vous qui décidez.
+Me Koffi: (elle s'assoit sur le banc d'à côté, doucement, sans trop s'approcher) Bonjour, Daria. Je ne vais rien vous demander de difficile. Je vais seulement vous expliquer vos droits. Ensuite, c'est vous qui décidez.
 (너무 다가가지 않고 조용히 옆 벤치에 앉는다) 안녕하세요, 다리아. 어려운 건 아무것도 묻지 않을게요. 당신 권리만 설명할게요. 그다음엔 당신이 결정하는 거예요.
 Daria: (elle regarde Léa, puis Me Koffi) Mes droits ? (un rire triste) Je n'ai pas de passeport. Je n'ai pas de droits.
 (레아를, 그리고 코피 변호사를 본다) 내 권리? (슬프게 웃으며) 나 여권 없어. 권리 없어.
@@ -48,17 +48,17 @@ Daria: (un vrai rire, court) Il était gros. Et il dormait toute la journée sur
 Aubry: (il rit aussi, doucement) J'ai connu des directeurs comme ça.
 (그도 조용히 웃으며) 그런 원장 나도 알아요.
 Daria: (elle regarde Aubry, plus détendue) Vous êtes vieux. Mais gentil.
-(더 편안해진 얼굴로 오브리를 보며) 나이 많아요. 하지만 친절해.
+(더 편안해진 얼굴로 오브리를 보며) 나이 많아요. 하지만 친절해요.
 Aubry: (il sourit) C'est le plus beau compliment qu'on m'ait fait cette année.
 (웃으며) 올해 들은 칭찬 중에 제일 멋지네요.
 Me Koffi: (doucement) Daria, d'ici samedi, ne changez rien. Faites tout comme d'habitude. Les pigeons, le ménage, le sourire. (un silence) Et samedi, vous ne prenez rien. Pas de valise. Seulement ce que vous portez.
 (조용히) 다리아, 토요일까지 아무것도 바꾸지 마세요. 평소처럼 다 하세요. 비둘기, 청소, 미소. (침묵) 그리고 토요일엔 아무것도 챙기지 마세요. 가방도. 입고 있는 것만.
 Daria: (elle hoche la tête) Seulement le papier de Mira. Dans ma chaussure.
 (고개를 끄덕이며) 미라 언니 종이만. 신발 속에.
-Momo: (neuf heures, à la rédaction ; il entre avec un plateau de croissants ; derrière lui, sur son dos, un poisson en papier collé avec du scotch) Bonjour, tout le monde !
+Momo: (neuf heures, à la rédaction ; il entre avec un plateau de croissants ; dans son dos, un poisson en papier collé avec du scotch) Bonjour, tout le monde !
 (오전 아홉 시, 편집국. 크루아상 쟁반을 들고 들어온다. 그의 등에 테이프로 붙은 종이 물고기) 다들 안녕!
 Léa: (elle arrive juste derrière lui, encore pâle de l'émotion du square ; elle voit le poisson ; elle éclate de rire) Momo… tu as un poisson dans le dos !
-(공원의 감정으로 아직 창백한 채 바로 뒤따라 들어온다. 물고기를 보고 폭소한다) 모모… 등에 물고기 붙었어요!
+(공원에서의 일로 아직 얼굴이 창백한 채 바로 뒤따라 들어온다. 물고기를 보고 폭소한다) 모모… 등에 물고기 붙었어요!
 Momo: (il se retourne, il cherche, il tourne en rond) Quoi ? Où ?
 (돌아보며 찾느라 빙빙 돈다) 뭐? 어디?
 Karim: (derrière son écran, innocent) Poisson d'avril !
@@ -115,12 +115,12 @@ Karim: (il sourit) J'y arrive. (il dessine une deuxième flèche) Les comptes de
 (웃으며) 지금 가요. (두 번째 화살표를 그린다) 작년 르누보 나시오날 선거 회계. 지출. (읽으며) «연말 갈라, 개인 저택, 파리 16구. 기획: 에투알 모델스. 청구 금액: 1,200유로.»
 Julien: Mille deux cents euros ? Pour un gala dans un hôtel particulier ?
 1,200유로? 개인 저택 갈라에?
-Karim: Pour trois cents invités. Un orchestre. Du champagne. Vingt mannequins en robe de soirée. (un silence) Un gala comme ça coûte au moins quatre-vingts mille euros. Alors qui a payé la différence ?
+Karim: Pour trois cents invités. Un orchestre. Du champagne. Vingt mannequins en robe de soirée. (un silence) Un gala comme ça coûte au moins quatre-vingt mille euros. Alors qui a payé la différence ?
 초대 손님 300명. 오케스트라. 샴페인. 이브닝드레스 입은 모델 스무 명. (침묵) 그런 갈라는 최소 8만 유로가 들어. 그럼 차액은 누가 냈지?
 Aubry: (son visage change) Si une entreprise paie les dépenses d'un parti, c'est un don déguisé. Et un parti n'a pas le droit de recevoir de dons d'entreprises. Encore moins d'entreprises financées par un État étranger.
 (얼굴이 바뀐다) 기업이 정당 비용을 대면 위장 기부예요. 그리고 정당은 기업 기부를 받을 수 없어요. 외국 정부가 돈을 대는 기업이라면 더더욱.
-Karim: (il montre les comptes d'Étoile Models) Et voilà la suite. L'agence, elle, reçoit chaque année des « prestations marketing » d'une société de Chypre. (un silence) « Les Jardins de Samarra Holding ». Deux millions d'euros par an. Pour du « marketing ».
-(에투알 모델스 회계를 보여 주며) 그리고 그다음. 에이전시는 매년 키프로스 회사로부터 «마케팅 용역비»를 받아. (침묵) «사마라 정원 홀딩». 연간 200만 유로. «마케팅» 명목으로.
+Karim: (il montre les comptes d'Étoile Models) Et voilà la suite. L'agence, elle, facture chaque année des « prestations marketing » à une société de Chypre. (un silence) « Les Jardins de Samarra Holding ». Deux millions d'euros par an. Pour du « marketing ».
+(에투알 모델스 회계를 보여 주며) 그리고 그다음. 에이전시는 매년 키프로스 회사에 «마케팅 용역»을 청구해. (침묵) «사마라 정원 홀딩». 연간 200만 유로. «마케팅» 명목으로.
 Léa: Deux millions pour une agence qui gagne presque rien avec ses mannequins.
 모델로는 거의 못 버는 에이전시에 200만이라니.
 Karim: Exactement. L'argent arrive de Chypre comme du « marketing ». Il ressort sous forme de soirées. Pour Sorel. Pour le Cercle. Pour les noms de la liste de Daria. (un silence) L'agence est un tuyau.
@@ -133,7 +133,7 @@ Léa: (elle sort son carnet ; elle lit les notes de l'appel de la veille) Camill
 (수첩을 꺼내 전날 밤 통화 메모를 읽는다) 카미유가 화요일 아르멜 일정에서 봤대요. «사마라 — 1분기 수수료». 그리고 숫자 하나. «4%».
 Gilles: Quatre pour cent de quoi ?
 뭐의 4퍼센트?
-Karim: (il calcule) Quatre pour cent de deux millions, c'est quatre-vingts mille euros. Par an. (un silence) Le prix d'un gala.
+Karim: (il calcule) Quatre pour cent de deux millions, c'est quatre-vingt mille euros. Par an. (un silence) Le prix d'un gala.
 (계산하며) 200만의 4퍼센트면 8만 유로. 1년에. (침묵) 갈라 한 번 값.
 Julien: (très bas) Argos prend une commission sur l'argent qui passe par l'agence. (un silence) Argos est l'intermédiaire. Comme Malaurie pour les armes.
 (아주 작게) 아르고스가 에이전시를 거치는 돈에서 수수료를 떼는 거야. (침묵) 아르고스가 중개인이야. 무기 때 말로리처럼.
@@ -148,7 +148,7 @@ Léa: Et maintenant ?
 Gilles: Maintenant, c'est interdit. Les entreprises ne peuvent pas donner. Les étrangers non plus. Les comptes sont contrôlés. (un silence) Alors l'argent ne vient plus dans des valises. Il vient dans des prêts. Dans des galas à mille deux cents euros. Dans des « prestations marketing ».
 지금은 금지야. 기업은 기부할 수 없어. 외국인도. 회계는 감사받고. (침묵) 그래서 돈이 더 이상 가방에 담겨 오지 않아. 대출로 와. 1,200유로짜리 갈라로. «마케팅 용역»으로.
 Karim: (sans lever les yeux) Les lois avancent. Les montages aussi. (un silence) C'est une course. Comme Clara avec les deepfakes.
-(눈을 들지 않고) 법이 발전하면. 구조도 발전하지. (침묵) 경주예요. 클라라랑 딥페이크처럼.
+(눈을 들지 않고) 법은 발전해요. 구조도 발전하고요. (침묵) 경주예요. 클라라랑 딥페이크처럼.
 Karim: (il dessine une ligne du temps sur le tableau) Et regardez les dates. Le prêt de Limassol est signé en octobre, il y a dix-huit mois. (un silence) Mais quand le parti a signé le prêt, Sorel avait déjà assisté à trois soirées d'Étoile Models. Les photos de l'agence le montrent de dos, en juin, en juillet, en septembre.
 (화이트보드에 시간선을 그리며) 그리고 날짜를 봐요. 리마솔 대출은 18개월 전 10월에 서명됐어요. (침묵) 그런데 정당이 대출에 서명했을 때, 소렐은 이미 에투알 모델스 파티에 세 번 갔었어요. 에이전시 사진에 6월, 7월, 9월에 뒷모습이 찍혀 있어요.
 Léa: Il avait déjà… avant le prêt.
@@ -242,7 +242,7 @@ Léa: (elle prend sa main) Je vais bien. Je ne suis jamais seule. (un silence) K
 Nicolas: (il hoche la tête) Dis merci à Karim de ma part. (un silence) Et dis-lui que la prochaine fois, c'est moi qui te raccompagne.
 (고개를 끄덕이며) 나 대신 카림한테 고맙다고 전해 줘. (침묵) 그리고 다음엔 내가 바래다준다고 해.
 Momo: (il pose deux croque-monsieur sur la table) Pour les amoureux. Offert par la maison. (il regarde Nicolas) Toi, le prof, tu as un poisson dans le dos.
-(탁자에 크로크무슈 두 개를 놓으며) 연인들을 위해. 가게에서 쏘는 거야. (니콜라를 보며) 선생님, 당신 등에 물고기 붙었어.
+(탁자에 크로크무슈 두 개를 놓으며) 연인들을 위해. 가게에서 쏘는 거야. (니콜라를 보며) 선생님, 등에 물고기 붙었어.
 Nicolas: (il se retourne, il trouve un septième poisson) Encore un ! (il rit) Mes élèves sont des génies.
 (돌아보다가 일곱 번째 물고기를 발견한다) 또 있네! (웃으며) 우리 반 애들은 천재야.
 Léa: (elle enlève le poisson du dos de Nicolas et le colle sur la vitre du café) Voilà. Le poisson du Zinc.
@@ -253,7 +253,7 @@ Nicolas: (doucement, à Léa) Et ce soir ? Tu rentres ?
 (레아에게 조용히) 그럼 오늘 밤엔? 들어와?
 Léa: (elle sourit) Ce soir, je rentre. (un silence) Tous les soirs. Je te l'ai promis.
 (웃으며) 오늘 밤엔 들어가. (침묵) 매일 밤. 약속했잖아.
-Julien: (quinze heures ; son téléphone prépayé d'Antoine Ferrand sonne ; il regarde l'écran, il met le haut-parleur) Antoine Ferrand.
+Julien: (quinze heures ; le téléphone prépayé d'Antoine Ferrand sonne ; il regarde l'écran, il met le haut-parleur) Antoine Ferrand.
 (오후 세 시. 앙투안 페랑 선불폰이 울린다. 화면을 보고 스피커를 켠다) 앙투안 페랑입니다.
 Bérénice: (au haut-parleur) Monsieur Ferrand ! Bérénice Hautval. Le président vous invite vendredi soir. Une soirée privée. Un hôtel particulier, dans le 16e. (un silence) Monsieur Sorel sera là. Il a beaucoup apprécié votre conversation.
 (스피커로) 페랑 씨! 베레니스 오발이에요. 이사장님이 금요일 밤에 초대하세요. 사적인 파티. 16구의 개인 저택. (침묵) 소렐 씨도 오세요. 대화를 아주 즐거워하셨대요.
@@ -269,7 +269,7 @@ Julien: Hélène, je serais à l'intérieur. Je verrais qui vient. Qui parle à 
 엘렌, 안에 있게 되는 거예요. 누가 오는지 볼 수 있어요. 누가 누구랑 얘기하는지. 사진사도…
 Hélène: Et le photographe te verrait, toi. (un silence) Une photo d'Antoine Ferrand dans le classeur « Étoile ». À côté de Sorel. Avec une coupe de champagne et une jeune femme en robe noire. (un silence) Le jour où ils découvrent qui est Antoine, cette photo devient une arme contre le Phare.
 그리고 사진사는 널 보겠지. (침묵) «Étoile» 서류철 속 앙투안 페랑 사진. 소렐 옆에서. 샴페인 잔이랑 검은 드레스 입은 젊은 여자랑. (침묵) 그들이 앙투안의 정체를 알아내는 날, 그 사진은 르 파르를 겨누는 무기가 돼.
-Aubry: (doucement) Elle a raison, Julien. Et il y a autre chose. (un silence) Samedi matin, Daria part. Si le vendredi soir, un « invité » nouveau pose des questions, Lana fera attention. Elle se réveillera peut-être plus tôt.
+Aubry: (doucement) Elle a raison, Julien. Et il y a autre chose. (un silence) Samedi matin, Daria part. Si le vendredi soir, un nouvel « invité » pose des questions, Lana fera attention. Elle se réveillera peut-être plus tôt.
 (조용히) 엘렌 말이 맞아요, 쥘리앵. 그리고 또 있어요. (침묵) 토요일 아침에 다리아가 떠나요. 금요일 밤에 새 «손님»이 질문을 하면 라나가 조심하겠죠. 더 일찍 일어날지도 몰라요.
 Julien: (un long silence ; il pose le téléphone) Daria d'abord.
 (긴 침묵. 전화기를 내려놓는다) 다리아가 먼저.
@@ -291,9 +291,9 @@ Léa: (vingt-deux heures ; le téléphone prépayé sonne) Allô ?
 (밤 열 시. 선불폰이 울린다) 여보세요?
 Camille: (au téléphone) Neige. (un silence) Alors, « 4 % » ?
 (전화로) 눈. (침묵) 그래서, «4%»는?
-Léa: Quatre pour cent de deux millions. Quatre-vingts mille euros par an. Le prix d'un gala. (un silence) Et Samarra, c'est le prénom de la fille du président de Kharzan.
+Léa: Quatre pour cent de deux millions. Quatre-vingt mille euros par an. Le prix d'un gala. (un silence) Et Samarra, c'est le prénom de la fille du président de Kharzan.
 200만의 4퍼센트. 1년에 8만 유로. 갈라 한 번 값. (침묵) 그리고 사마라는 하르잔 대통령 딸 이름이에요.
-Camille: (un long silence) La fille du président. (un silence) Aujourd'hui, Harmel a reçu un bouquet de fleurs. Des roses jaunes. Avec une carte. Je l'ai mise dans un vase. La carte disait seulement : « Merci, Victor. S. R. »
+Camille: (un long silence) La fille du président. (un silence) Aujourd'hui, Harmel a reçu un bouquet de fleurs. Des roses jaunes. Avec une carte. Je les ai mises dans un vase. La carte disait seulement : « Merci, Victor. S. R. »
 (긴 침묵) 대통령 딸. (침묵) 오늘 아르멜이 꽃다발을 받았어. 노란 장미. 카드랑. 내가 꽃병에 꽂았어. 카드엔 딱 이것만 쓰여 있었어. «고마워요, 빅토르. S. R.»
 Léa: (très bas) S. R. Samarra Rakhimova.
 (아주 작게) S. R. 사마라 라히모바.
@@ -334,7 +334,7 @@ le poisson d'avril | 르 뿌아송 다브릴 | 만우절 장난(종이 물고기
 **encore moins (B2):** 더더욱 아니다. Un parti n'a pas le droit de recevoir de dons d'entreprises. Encore moins d'entreprises étrangères.
 **sous forme de (B2):** ~의 형태로. Il ressort sous forme de soirées.
 **c'est-à-dire / donc (B1):** 논리 연결. Donc : un fonds d'État possède une banque…
-**au moins (A2):** 최소한. Un gala coûte au moins quatre-vingts mille euros.
+**au moins (A2):** 최소한. Un gala coûte au moins quatre-vingt mille euros.
 **ne… que (B1):** La carte disait seulement… = La carte ne disait que…
 **dans lequel / dans laquelle (B2):** 전치사 + lequel. l'eau dans laquelle il nage / l'argent dans lequel il nage.
 **ce sont… qui (B1):** 강조. Ce sont eux qui paieront.
