@@ -7,7 +7,7 @@ Hélène: (vendredi, sept heures ; dans son bureau, la porte fermée ; Camille e
 (금요일 아침 일곱 시. 문을 닫은 사무실. 맞은편에 다크서클이 진 카미유가 앉아 있다) 잤어?
 Camille: Trois heures. Peut-être quatre. (elle tient une tasse sans la boire) J'ai rêvé que je prenais l'ascenseur et qu'il ne s'arrêtait jamais.
 세 시간. 어쩌면 네 시간. (마시지도 않고 컵을 쥐고 있다) 엘리베이터를 탔는데 절대 멈추지 않는 꿈을 꿨어요.
-Aubry: (debout près de la fenêtre) La question est simple. Si tu ne vas pas travailler aujourd'hui, qu'est-ce qu'ils pensent ?
+Aubry: (debout près de la fenêtre) La question est simple. Si tu ne vas pas travailler aujourd'hui, qu'est-ce qu'ils vont penser ?
 (창가에 서서) 질문은 간단해. 오늘 출근하지 않으면 그쪽에선 뭐라고 생각할까?
 Camille: Qu'Inès Garnier a disparu le lendemain de la perquisition. (un silence) Ils n'auront plus besoin de chercher.
 이네스 가르니에가 압수수색 다음 날 사라졌다고요. (침묵) 더 찾을 필요도 없겠죠.
@@ -28,11 +28,11 @@ Julien: Je sais. (un silence) Je le dis quand même.
 Hélène: (elle pose les mains à plat sur le bureau) Voilà ce que je propose. Tu y vas aujourd'hui. Tu fais ta journée. Tu ne regardes rien, tu ne poses aucune question. Lundi, tu donnes ta démission. Une lettre polie. Une mère malade à Annecy.
 (책상 위에 두 손을 펴서 올려놓는다) 내 제안은 이래. 오늘은 출근해. 하루 일과를 보내. 아무것도 보지 말고, 아무것도 묻지 마. 월요일에 사직서를 내. 정중한 편지로. 안시에 계신 편찮은 어머니 핑계로.
 Camille: (un petit sourire) Ma vraie mère fait du yoga à Montpellier.
-(작게 웃으며) 진짜 엄마는 몽펠리에에서 요가하는데.
+(작게 웃으며) 진짜 엄마는 몽펠리에에서 요가하시는데요.
 Hélène: Ta vraie mère ne travaille pas chez Argos. (un silence) Et au premier signe de pluie…
 진짜 어머니는 아르고스에서 일하지 않으니까. (침묵) 그리고 비가 올 조짐이 조금이라도 보이면…
 Camille: Je sors. Je connais la chanson.
-나온다. 그 노래 알아요.
+나올게요. 귀에 못이 박히도록 들었어요.
 Karim: (il entre à son tour et pose sur le bureau un petit galet gris) Ton caillou. Pile neuve. (un silence) Trois secondes, et on est là. Julien et moi.
 (그도 들어와 책상 위에 작은 회색 조약돌을 놓는다) 네 조약돌. 새 배터리. (침묵) 삼 초 누르면 우리가 간다. 쥘리앵이랑 나.
 Camille: (elle le met dans la poche de son manteau) Merci, Karim.
@@ -71,8 +71,8 @@ Harmel: (dix heures ; il entre dans la salle du conseil ; soixante personnes se 
 (열 시. 회의실에 들어선다. 예순 명이 입을 다문다. 그는 앉지 않는다) 안녕하십니까. (침묵) 짧게 하겠습니다. 긴 연설은 좋아하지 않습니다. 할 말이 없다는 걸 숨기려고 하는 거니까요.
 Harmel: Hier soir, à vingt-trois heures vingt et une, des enquêteurs sont entrés dans cette tour. Ils avaient une commission rogatoire. Ils ont saisi notre matériel. Ils en avaient le droit. Nous avons coopéré.
 어젯밤 열한 시 이십일 분, 수사관들이 이 빌딩에 들어왔습니다. 수사 위임장을 갖고 있었습니다. 우리 장비를 압수했습니다. 그럴 권리가 있었습니다. 우리는 협조했습니다.
-Harmel: (un silence ; il regarde lentement les visages) Mais ils sont arrivés pendant une opération de maintenance que personne, en dehors de ce bâtiment, ne connaissait. Une opération dont la date avait été avancée de trente minutes à vingt-trois heures cinq.
-(침묵. 천천히 얼굴들을 훑어본다) 하지만 그들은 이 건물 밖에선 아무도 몰랐던 유지 보수 작업 도중에 도착했습니다. 열한 시 오 분에 삼십 분 앞당겨진 작업이었죠.
+Harmel: (un silence ; il regarde lentement les visages) Mais ils sont arrivés pendant une opération de maintenance que personne, en dehors de ce bâtiment, ne connaissait. Une opération dont l'heure avait été avancée de trente minutes à vingt-trois heures cinq.
+(침묵. 천천히 얼굴들을 훑어본다) 하지만 그들은 이 건물 밖에선 아무도 몰랐던 유지 보수 작업 도중에 도착했습니다. 삼십 분 앞당겨져 열한 시 오 분에 시작된 작업이었죠.
 Harmel: (très calme) Je ne crois pas aux coïncidences. Je n'y ai jamais cru. C'est pour cela que vous travaillez ici. (un silence) Il y a une fuite chez nous.
 (아주 차분하게) 저는 우연을 믿지 않습니다. 한 번도 믿은 적이 없습니다. 그래서 여러분이 여기서 일하는 겁니다. (침묵) 우리 안에 누수가 있습니다.
 Camille: (en tant qu'Inès ; elle prend des notes, comme toujours ; son stylo ne tremble pas)
@@ -91,7 +91,7 @@ Brac: (au fond de la salle, en veste de velours) Et Pantin ? La ferme ?
 (회의실 뒤쪽, 벨벳 재킷 차림으로) 그럼 팡탱은요? 농장은요?
 Harmel: (sans se retourner) Pantin est fermé depuis ce matin, Stéphane. Les loyers sont payés jusqu'en juin. (un silence) Les murs ne parlent pas. Les gens, si.
 (돌아보지도 않고) 팡탱은 오늘 아침부로 닫았네, 스테판. 임대료는 유월까지 냈고. (침묵) 벽은 말을 안 하지. 사람은 하고.
-Harmel: Une dernière chose. (il regarde la salle entière, longtemps) Celui ou celle qui a fait ça croit avoir agi par conscience. Je le comprends. J'ai eu une conscience, moi aussi, autrefois. (un silence) Elle coûte cher. Je lui souhaite d'avoir les moyens de la payer.
+Harmel: Une dernière chose. (il regarde la salle entière, longtemps) Celui ou celle qui a fait ça croit avoir agi en conscience. Je le comprends. J'ai eu une conscience, moi aussi, autrefois. (un silence) Elle coûte cher. Je lui souhaite d'avoir les moyens de la payer.
 마지막으로 하나. (회의실 전체를 오래 바라본다) 이 일을 한 사람은 양심에 따라 행동했다고 믿겠지요. 이해합니다. 저도 예전엔 양심이란 게 있었습니다. (침묵) 그건 비쌉니다. 그 사람이 그 값을 치를 능력이 있길 바랍니다.
 Harmel: (il se tourne vers la porte) Merci. Bonne journée. (il s'arrête) Inès, dans mon bureau. Avec votre bloc.
 (문 쪽으로 돌아선다) 고맙습니다. 좋은 하루 보내십시오. (멈춘다) 이네스, 내 사무실로. 메모장 들고.
@@ -125,7 +125,7 @@ Harmel: En réfléchissant. C'est tout. Et en me disant si quelque chose vous re
 생각하면서요. 그게 다예요. 그리고 뭔가 떠오르면 나한테 말해 주면서. 사소한 것. 눈빛 하나. (그녀를 응시한다) 이 빌딩에서 내가 질문하지 않는 사람은 당신뿐입니다. 계속 그랬으면 좋겠군요.
 Camille: (en tant qu'Inès, elle soutient son regard) Moi aussi, monsieur.
 (이네스로서, 그 시선을 마주한다) 저도요, 사장님.
-Brac: (dix heures quarante ; il s'arrête devant le bureau de Camille, les mains dans les poches de sa veste de velours) Il est d'humeur, le Vieux ?
+Brac: (dix heures quarante ; il s'arrête devant le bureau de Camille, les mains dans les poches de sa veste de velours) Il est de quelle humeur, le Vieux ?
 (열 시 사십 분. 벨벳 재킷 주머니에 손을 넣은 채 카미유 책상 앞에 멈춘다) 영감님 기분 어때?
 Camille: (en tant qu'Inès) Il a trouvé son discours trop théâtral.
 (이네스로서) 연설이 너무 연극적이었대요.
@@ -160,7 +160,7 @@ Dorval: (sans lever la tête) C'est un conseil. À titre volontaire.
 Jordan: (devant le bureau de Camille, à voix basse, la voix brisée) Il croit que c'est moi. Parce que j'ai refusé de fouiller la vie d'une femme. (un silence) Je fais quoi, moi ? Je suis pas un héros. J'ai un prêt étudiant.
 (카미유 책상 앞, 낮게 갈라진 목소리로) 나라고 생각해. 내가 어떤 여자 사생활 뒤지는 걸 거절했다고. (침묵) 나 어떡해? 난 영웅 아니야. 학자금 대출도 있는데.
 Camille: (en tant qu'Inès ; un long silence ; elle pose la main sur son bras) Tu n'as rien fait, Jordan. Ils n'ont rien contre toi. S'ils avaient quelque chose, tu ne serais pas sorti de cette salle.
-(이네스로서. 긴 침묵. 그의 팔에 손을 얹는다) 넌 아무것도 안 했어, 조르당. 그 사람들은 너한테 아무것도 없어. 뭔가 있었으면 넌 그 방에서 못 나왔을 거야.
+(이네스로서. 긴 침묵. 그의 팔에 손을 얹는다) 넌 아무것도 안 했어, 조르당. 그 사람들은 너한테 걸 만한 게 아무것도 없어. 뭔가 있었으면 넌 그 방에서 못 나왔을 거야.
 Jordan: (il respire) Tu crois ?
 (숨을 고르며) 그렇게 생각해?
 Camille: (en tant qu'Inès) Je crois que refuser de faire quelque chose de sale, ce n'est pas un crime. (un silence) Même ici.
@@ -192,7 +192,7 @@ Hélène: Laisse-les deviner. (un silence) Un nom, ça se publie quand on peut l
 Aubry: (sans lever les yeux) Et surtout pas aujourd'hui. Aujourd'hui, chaque ligne que nous écrivons sur Argos est une ligne qu'on lira au vingt-sixième étage. Avec une loupe.
 (눈도 들지 않고) 특히 오늘은 안 돼. 오늘 우리가 아르고스에 대해 쓰는 한 줄 한 줄은 26층에서 읽힐 거야. 돋보기를 대고.
 Mira: (elle lève la tête de son ordinateur) Ingérence étrangère. (un silence) C'est la première fois qu'un procureur écrit le mot que je crie depuis trois ans.
-(컴퓨터에서 고개를 든다) 외국의 개입. (침묵) 내가 삼 년째 외치는 단어를 검사가 쓴 건 처음이에요.
+(컴퓨터에서 고개를 든다) 외국의 개입. (침묵) 제가 삼 년째 외치는 단어를 검사가 쓴 건 처음이에요.
 Karim: (il regarde son téléphone) Le site de l'association de Kharzan est hors ligne depuis ce matin. Et leur page Facebook aussi. (un silence) Quelqu'un a peur.
 (휴대폰을 보며) 하르잔 협회 사이트가 오늘 아침부터 접속이 안 돼. 페이스북 페이지도. (침묵) 누군가 겁을 먹었어.
 Mira: (doucement) Quand ils ont peur, ils deviennent plus dangereux. Pas moins.
@@ -257,7 +257,7 @@ Camille: (un silence) Neige grise. (un silence) Peut-être un peu mouillée.
 (침묵) 회색 눈. (침묵) 어쩌면 좀 젖은.
 Hélène: Raconte.
 말해 봐.
-Camille: Harmel a fait un discours. « Il y a une fuite chez nous. » Il veut trouver avant qu'il ne soit trop tard. Dorval a reçu tout le monde, un par un. (un silence) Il pense que c'est Jordan. Ou il fait semblant de le penser.
+Camille: Harmel a fait un discours. « Il y a une fuite chez nous. » Il veut la trouver avant qu'il ne soit trop tard. Dorval a reçu tout le monde, un par un. (un silence) Il pense que c'est Jordan. Ou il fait semblant de le penser.
 아르멜이 연설을 했어요. «우리 안에 누수가 있다.» 너무 늦기 전에 찾고 싶대요. 도르발이 한 명씩 다 불렀어요. (침묵) 조르당이라고 생각해요. 아니면 그렇게 생각하는 척하거나.
 Julien: Et toi ?
 그럼 너는?
@@ -265,7 +265,7 @@ Camille: (un temps) J'ai ouvert le message de vingt-trois heures cinq avant minu
 (잠시 뒤) 자정 전에 열한 시 오 분 메시지를 열었어요. 네 명이었어요. 나머지 셋은 경영진이고. (침묵) 그걸 물었을 때 일 초 머뭇거렸어요. 딱 일 초. 그걸 봤어요.
 Aubry: (lentement) Une seconde, c'est humain. (un silence) Mais Dorval n'est pas payé pour être humain.
 (천천히) 일 초는 인간적인 거야. (침묵) 하지만 도르발은 인간적이라고 돈 받는 사람이 아니지.
-Camille: Et Harmel m'a demandé d'aider Dorval. À chercher. (un petit rire, sans joie) Il m'a demandé de chercher moi-même.
+Camille: Et Harmel m'a demandé d'aider Dorval. À chercher. (un petit rire, sans joie) Il m'a demandé de me chercher moi-même.
 그리고 아르멜이 도르발을 도와 달래요. 찾는 걸. (기쁨 없는 작은 웃음) 저더러 저를 찾아 달라는 거죠.
 Karim: (à voix basse) Ça, c'est soit une marque de confiance… soit un piège.
 (낮은 목소리로) 그건 신뢰의 표시거나… 아니면 함정이야.
@@ -289,7 +289,7 @@ Karim: J'ai mal au dos depuis l'âge de vingt ans. Un peu plus, un peu moins…
 스무 살 때부터 허리 아팠어. 조금 더 아프든 덜 아프든…
 Léa: (après avoir raccroché ; elle regarde Aubry) Elle va s'en sortir ?
 (전화를 끊고 나서 오브리를 본다) 카미유 괜찮을까요?
-Aubry: (il met son manteau) Elle a tout fait correctement. Rien pris, rien copié, rien enregistré. (un silence) Ça ne la protège pas de leur colère. Mais ça la protège de la loi. Et un jour, c'est la loi qui parlera la dernière.
+Aubry: (il met son manteau) Elle a tout fait correctement. Rien pris, rien copié, rien enregistré. (un silence) Ça ne la protège pas de leur colère. Mais ça la protège de la loi. Et un jour, c'est la loi qui aura le dernier mot.
 (외투를 입으며) 카미유는 모든 걸 올바르게 했어. 아무것도 가져가지 않고, 복사하지 않고, 녹음하지 않았어. (침묵) 그게 그 사람들 분노에서 지켜 주진 않아. 하지만 법에선 지켜 주지. 그리고 언젠가 마지막에 말하는 건 법이야.
 Julien: (il est resté près de la fenêtre ; à Léa, sans se retourner) Tu sais ce qu'elle m'a dit, le premier soir, à Belleville ? Qu'elle avait toujours voulu un métier où on ne ment pas.
 (창가에 남아 있다. 돌아보지 않고 레아에게) 첫날 밤 벨빌에서 카미유가 나한테 뭐라고 했는지 알아? 거짓말하지 않는 직업을 늘 원했대.
@@ -310,7 +310,7 @@ la commission rogatoire | 라 꼬미시옹 로가뚜아르 | 수사 위임장 (C
 les scellés (m. pl.) | 레 셀레 | 봉인 (C1)
 embarquer | 앙바르께 | (구어) 실어 가다 (B2)
 se dénoncer | 스 데농세 | 자수하다 (C1)
-les dégâts (m. pl.) | 레 데갸 | 피해, 손해 (B2)
+les dégâts (m. pl.) | 레 데가 | 피해, 손해 (B2)
 à titre volontaire | 아 띠트르 볼롱떼르 | 자발적으로 (C1)
 l'entretien (m.) | 랑트르띠앵 | 면담 (B1)
 mot pour mot | 모 뿌르 모 | 한 마디도 빠짐없이 (B2)
@@ -328,7 +328,7 @@ se teindre | 스 땡드르 | 염색하다 (B2)
 **허사 ne (ne explétif) (C1):** 부정 의미 없이 격식체에서 avant que, de peur que, craindre que 뒤에 붙는 ne. avant qu'il ne soit trop tard (너무 늦기 전에).
 **avant que + 접속법 (B2):** Avant que cette personne ne fasse d'autres dégâts. / Avant que nos clients ne perdent confiance.
 **Je crains que quelqu'un ne parle (C1):** craindre que + (ne) + 접속법. "누군가 말할까 두렵다". ne는 부정이 아님. 부정은 Je crains qu'il ne vienne pas.
-**à titre volontaire (C1):** "자발적으로". 격식 표현이지만 하르멜은 위협의 포장지로 씀. à titre personnel / à titre gracieux.
+**à titre volontaire (C1):** "자발적으로". 격식 표현이지만 아르멜은 위협의 포장지로 씀. à titre personnel / à titre gracieux.
 **격식 연설의 기술 (C1):** 짧은 문장 / 침묵 / 반복 (Les murs ne parlent pas. Les gens, si.) / 대구 (À un collègue qui pose trop de questions. Ou qui n'en pose jamais.)
 **si (반박의 긍정) (B1):** 부정에 대한 긍정 대답. Les murs ne parlent pas. Les gens, si.
 **전미래 + 관계절 (C1):** ceux qui auront refusé (거절했을 사람들). 미래 시점에서 완료된 행위.

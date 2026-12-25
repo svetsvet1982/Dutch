@@ -40,7 +40,7 @@ Karim: (doucement) Si tu as besoin de dire quelque chose, Mira, maintenant ou pl
 Mira: (un long silence) Merci, Karim. (un silence) Vous êtes gentils. Tous. C'est ça qui est difficile.
 (긴 침묵) 고마워요, 카림. (침묵) 다들 친절해요. 모두. 그게 어려운 거예요.
 Koffi: (dix heures moins dix ; devant la préfecture, sur l'île de la Cité) Bonjour, Mira. Tout est en ordre. Aujourd'hui, on dépose. Rien d'autre. On ne répond à aucune question sans moi.
-(열 시 십 분 전. 시테섬 도청 앞) 안녕하세요, 미라. 다 준비됐어요. 오늘은 제출만 해요. 다른 건 없어요. 나 없이는 어떤 질문에도 대답하지 마요.
+(열 시 십 분 전. 시테섬 도청 앞) 안녕하세요, 미라. 다 준비됐어요. 오늘은 제출만 해요. 다른 건 없어요. 제가 없을 땐 어떤 질문에도 대답하지 마세요.
 Mira: (elle hoche la tête) D'accord.
 (고개를 끄덕인다) 알겠어요.
 Léa: (dans la salle d'attente ; ticket numéro 47) Quarante-sept. Ils en sont à trente-deux.
@@ -141,7 +141,7 @@ Léa: (elle monte le volume au maximum et lève le téléphone)
 (볼륨을 최대로 올리고 휴대폰을 들어 올린다)
 Mira: (une voix de femme âgée remplit le hall, dans une langue aux sons durs ; Mira se fige ; elle relève la tête) Maman ?
 (거친 소리의 언어로, 나이 든 여자의 목소리가 홀을 가득 채운다. 미라가 굳는다. 고개를 든다) 엄마?
-Daria: (à l'écran, elle traduit pour Léa, les larmes aux yeux) Elle dit : « Ma fille, ils m'ont menti ce matin. Daniyar m'a fait passer un mot par un gardien. Il dit : ne reviens jamais. Jamais. Il préfère sept ans de prison que te voir dans la cellule d'à côté. »
+Daria: (à l'écran, elle traduit pour Léa, les larmes aux yeux) Elle dit : « Ma fille, ils m'ont menti ce matin. Daniyar m'a fait passer un mot par un gardien. Il dit : ne reviens jamais. Jamais. Il préfère sept ans de prison plutôt que de te voir dans la cellule d'à côté. »
 (화면 속에서 눈물이 고인 채 레아에게 통역한다) «내 딸아, 그 사람들이 오늘 아침 나한테 거짓말을 했단다. 다니야르가 간수를 통해 쪽지를 보냈어. 절대 돌아오지 말래. 절대. 네가 옆 감방에 있는 걸 보느니 칠 년 감옥이 낫대.»
 Mira: (elle met les mains sur sa bouche)
 (두 손으로 입을 가린다)
@@ -164,17 +164,17 @@ Mira: (elle regarde Beg droit dans les yeux) Non.
 Policier: (il rend la carte à Beg) Alors, monsieur le conseiller, vous êtes libre de prendre votre avion. Madame reste avec nous.
 (카드를 베그에게 돌려준다) 그렇다면, 참사관님, 비행기를 타시는 건 자유입니다. 부인은 저희와 함께 남습니다.
 Beg: (un silence ; il range sa carte ; il sourit à peine) Le Quai d'Orsay entendra parler de cet incident.
-(침묵. 카드를 넣는다. 거의 웃지 않는다) 프랑스 외무부가 이 사건에 대해 듣게 될 겁니다.
+(침묵. 카드를 넣는다. 희미하게 웃는다) 프랑스 외무부가 이 사건에 대해 듣게 될 겁니다.
 Koffi: (froidement) J'y compte bien, monsieur.
 (차갑게) 저도 그러길 바랍니다.
 Timur: (il recule d'un pas, le passeport encore à la main) Je… Je ne suis que le traducteur. On m'a demandé d'accompagner Mira. Pour l'aider.
-(여권을 손에 쥔 채 한 걸음 물러선다) 저는… 저는 통역사일 뿐이에요. 미라를 동행해 달라는 부탁을 받았어요. 도와주려고요.
+(여권을 손에 쥔 채 한 걸음 물러선다) 저는… 저는 통역사일 뿐이에요. 미라와 동행해 달라는 부탁을 받았어요. 도와주려고요.
 Policier: (il tend la main) Le passeport de madame, monsieur. (Timur le lui donne) Et vos papiers à vous.
 (손을 내민다) 부인 여권 주십시오. (티무르가 건넨다) 그리고 선생님 신분증도요.
 Mira: (elle regarde Timur longtemps ; sa voix est basse) Tu as traduit mon dossier. Tu connaissais l'adresse de la chambre chez Mme Bonnefoy. Tu savais pour l'école de langues. Et pour aujourd'hui, la préfecture, dix heures. (un silence) Personne d'autre ne savait tout ça.
-(티무르를 오래 바라본다. 목소리가 낮다) 넌 내 서류를 번역했지. 보네푸아 부인 댁 방 주소도 알았고. 어학원도 알았고. 오늘 도청 열 시 약속도. (침묵) 그걸 다 아는 사람은 아무도 없었어.
+(티무르를 오래 바라본다. 목소리가 낮다) 넌 내 서류를 번역했지. 보네푸아 부인 댁 방 주소도 알았고. 어학원도 알았고. 오늘 도청 열 시 약속도. (침묵) 너 말고 그걸 다 아는 사람은 아무도 없었어.
 Timur: (il ne la regarde pas) Ils ont ma sœur, là-bas, Mira. (un silence) Tout le monde a quelqu'un, là-bas.
-(그녀를 보지 않는다) 거기 우리 누나가 있어, 미라. (침묵) 다들 거기 누군가가 있잖아.
+(그녀를 보지 않는다) 그 사람들이 거기서 우리 누나를 붙잡고 있어, 미라. (침묵) 다들 거기 누군가가 있잖아.
 Mira: (elle ferme les yeux ; puis, aux policiers) C'était lui, l'informateur. (un silence) Depuis le début.
 (눈을 감는다. 그러고는 경찰관들에게) 그 사람이 정보원이었어요. (침묵) 처음부터.
 Policier: (à Timur) Monsieur, vous allez nous suivre. Pour une audition. (un silence) Vous n'êtes pas diplomate, vous.
@@ -291,7 +291,6 @@ Camille: (vingt-deux heures ; à la rédaction presque vide ; une enveloppe sans
 (밤 열 시. 거의 빈 편집국. 우표 없는 봉투가 문 밑으로 들어와 있다. 그녀가 연다) 레아. 쥘리앵. 와 봐.
 Léa: (elle lit la carte, écrite à la main) « J'ai lu vos articles. Depuis un an, je vous donne des noms par morceaux. Ce que vous avez vu n'est qu'une moitié. L'autre moitié s'appelle Orsenne. Je ne vole rien : ces documents, je les signe tous les jours. — Ariane. »
 (손글씨로 쓴 카드를 읽는다) «당신들 기사를 읽었습니다. 일 년 동안 나는 당신들에게 이름을 조각조각 건넸습니다. 당신들이 본 건 절반일 뿐입니다. 나머지 절반의 이름은 오르센입니다. 나는 아무것도 훔치지 않습니다. 그 서류들에 나는 매일 서명하니까요. — 아리안.»
-
 Julien: (il prend la carte) Ariane. (un silence) Depuis un an, elle n'a jamais écrit à la main. Toujours des messages chiffrés. Des enveloppes tapées à la machine.
 (카드를 받아 든다) 아리안. (침묵) 일 년 동안 손글씨로 쓴 적이 한 번도 없었어. 늘 암호화된 메시지였지. 타자로 친 봉투들이거나.
 Camille: (elle retourne la carte) Il y a autre chose, au dos. « Dimanche 26. Étretat. La plage, à marée basse. Venez à deux. Sans téléphone. »
@@ -318,7 +317,7 @@ l'informateur (m.) | 랭포르마뙤르 | 정보원 (B2)
 le droit de réponse | 르 드루아 드 레퐁스 | 반론권 (C1)
 le bon à tirer | 르 봉 아 띠레 | 인쇄 승인 (C1)
 les épreuves (f. pl.) | 레 제프뢰브 | 교정쇄 (C1)
-la mise en examen | 라 미즈 앙 넥자맹 | 예심 기소 (C1)
+la mise en examen | 라 미즈 앙 네그자맹 | 예심 기소 (C1)
 la traite des êtres humains | 라 트레뜨 데 제트르 쥐맹 | 인신매매 (C1)
 le récépissé | 르 레세삐세 | 접수증 (C1)
 persona non grata | 뻬르소나 논 그라따 | 기피 인물 (C1)
@@ -333,7 +332,7 @@ expulser | 엑스쀨세 | 추방하다 (B2)
 **Je demande l'asile (B2):** 망명 신청의 핵심 문장. demander l'asile / la demande d'asile / le demandeur d'asile.
 **Encore faut-il que… (C1):** "그래도 ~해야만 한다". 도치 + 접속법. Encore faut-il qu'elle le dise.
 **Il faut seulement que + 접속법 (B2):** Il faut seulement que la loi soit à l'aéroport avant elle.
-**préférer + inf. + que (de) + inf. (B2):** Il préfère sept ans de prison que (de) te voir dans la cellule d'à côté.
+**préférer A plutôt que (de) + inf. (B2):** Il préfère sept ans de prison plutôt que de te voir dans la cellule d'à côté. (préférer + inf. + que (de) + inf.도 가능)
 **avant que + 접속법 / avant de + inf. (B2):** Il a préféré partir avant qu'on lui demande de partir.
 **pour + 부정법 과거 (B2):** 이유. Il est en prison pour avoir partagé un article.
 **ne… que (B1):** Je ne suis que le traducteur. / Il ne reste que quatre trous.
