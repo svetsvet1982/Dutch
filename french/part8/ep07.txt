@@ -35,8 +35,8 @@ Marie: Des biscuits corses. Au vin blanc. (un silence) Julien les mangeait en ca
 코르시카 과자. 화이트 와인 넣은 거. (침묵) 쥘리앵이 어릴 때 몰래 먹었지. 침대 밑에서. 손전등이랑. 책 한 권이랑.
 Camille: (elle rit) Comme Karim. Avec les panisses.
 (웃는다) 카림이랑 똑같네요. 파니스로.
-Marie: (dans le métro, ligne 11 ; elle tient le sac de cuir sur ses genoux et regarde les gens) Personne ne parle. (un silence) À Bastia, dans le bus, tout le monde se dit bonjour.
-(지하철 11호선 안. 가죽 가방을 무릎에 올려놓고 사람들을 본다) 아무도 말을 안 하네. (침묵) 바스티아에선 버스에서 다들 인사하는데.
+Marie: (dans le métro, ligne 1 ; elle tient le sac de cuir sur ses genoux et regarde les gens) Personne ne parle. (un silence) À Bastia, dans le bus, tout le monde se dit bonjour.
+(지하철 1호선 안. 가죽 가방을 무릎에 올려놓고 사람들을 본다) 아무도 말을 안 하네. (침묵) 바스티아에선 버스에서 다들 인사하는데.
 Julien: À Paris, on ne dit pas bonjour dans le métro, maman. (un silence) On regarde son téléphone.
 파리에선 지하철에서 인사 안 해, 엄마. (침묵) 다들 휴대폰 봐.
 Marie: (elle se tourne vers la dame à côté d'elle) Bonjour, madame. (un silence) Belle journée, non ?
@@ -189,8 +189,8 @@ Gilles: (tout le monde le regarde ; il soupire) Bon. (un silence) Moi, j'ai comm
 (모두 그를 본다. 한숨 쉰다) 그래. (침묵) 난 여자 때문에 시작했어. 그 사람이 기자 학교에 다녔거든. (침묵) 그 사람은 일 년 만에 그만뒀어. 난 남았고.
 Hélène: (en riant) Tu ne m'avais jamais raconté ça.
 (웃으며) 그 얘긴 처음 듣네.
-Gilles: (il boit une gorgée) Tu ne m'avais jamais demandé. (un silence) Trente ans dans le bureau d'à côté, et la stagiaire pose la question en une soirée.
-(한 모금 마신다) 물어본 적이 없잖아. (침묵) 삼십 년을 바로 옆방에 있었는데, 인턴이 하룻저녁에 묻네.
+Gilles: (il boit une gorgée) Tu ne m'avais jamais demandé. (un silence) Vingt ans dans le bureau d'à côté, et la stagiaire pose la question en une soirée.
+(한 모금 마신다) 물어본 적이 없잖아. (침묵) 이십 년을 바로 옆방에 있었는데, 인턴이 하룻저녁에 묻네.
 Nicolas: (il lève la main, timide) Je ne suis pas journaliste. Je suis prof de français. (un silence) Mais j'apprends à mes élèves à lire un article. À chercher qui parle. Et pourquoi.
 (수줍게 손을 든다) 전 기자가 아니에요. 프랑스어 교사예요. (침묵) 하지만 학생들한테 기사 읽는 법을 가르쳐요. 누가 말하는지 찾는 법. 그리고 왜 말하는지.
 Momo: (il lui tape sur l'épaule) Alors tu es de la famille.
@@ -261,10 +261,10 @@ Momo: (vingt-trois heures ; un bruit sourd au loin ; le ciel s'illumine au-dessu
 (밤 열한 시. 멀리서 둔탁한 소리. 에펠탑 위 하늘이 환해진다. 빨강, 파랑, 하양 별들) 시작한다!
 Léa: (elle se lève, émerveillée) Oh… (un silence) C'est la première fois que je vois le feu d'artifice de Paris. (un silence) À Lyon, on avait celui de Fourvière. C'était plus petit.
 (감탄하며 일어선다) 와… (침묵) 파리 불꽃놀이는 처음 봐요. (침묵) 리옹에선 푸르비에르 불꽃놀이가 있었는데. 더 작았어요.
-Nicolas: (il arrive en haut de l'escalier, essoufflé, un bouquet de fleurs à la main) Pardon ! Le métro était plein ! (un silence) Tout Paris va voir le feu d'artifice.
-(꽃다발을 들고 숨을 헐떡이며 계단 위로 올라온다) 미안! 지하철이 꽉 찼어! (침묵) 파리 사람 다 불꽃놀이 보러 가나 봐.
-Léa: (elle court vers lui) Tu es venu !
-(그에게 뛰어간다) 왔구나!
+Nicolas: (il remonte l'escalier, essoufflé, un bouquet de fleurs à la main) Pardon ! Le métro était plein ! (un silence) Tout Paris va voir le feu d'artifice.
+(꽃다발을 들고 숨을 헐떡이며 계단을 다시 올라온다) 미안! 지하철이 꽉 찼어! (침묵) 파리 사람 다 불꽃놀이 보러 가나 봐.
+Léa: (elle court vers lui) Tu es revenu !
+(그에게 뛰어간다) 돌아왔구나!
 Nicolas: (il lui donne les fleurs) Je t'avais dit : tous les soirs. (un silence) Même le quatorze juillet. Même sur un toit.
 (그녀에게 꽃을 건넨다) 말했잖아. 매일 밤. (침묵) 칠월 십사일에도. 옥상에서도.
 Daria: (elle regarde le ciel, les yeux brillants) Dans mon pays, les feux d'artifice, c'est pour l'anniversaire du président. (un silence) On est obligés d'applaudir.
