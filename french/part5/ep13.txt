@@ -9,7 +9,7 @@ Karim: (il se réveille d'un coup) Quelle heure il est ?
 (갑자기 깨며) 몇 시야?
 Léa: Six heures quarante. (elle pose deux cafés sur la table) Les bureaux de vote ouvrent à huit heures.
 여섯 시 사십 분. (탁자에 커피 두 잔을 놓으며) 투표소는 여덟 시에 열어요.
-Karim: (il se frotte les yeux) Je voulais être là quand ça arrive. Brac a dit : « Le dimanche matin, au moment où les rédactions sont le plus fragiles. » (il regarde la rédaction vide) Fragiles. Il avait raison. Il n'y a personne.
+Karim: (il se frotte les yeux) Je voulais être là quand ça arriverait. Brac a dit : « Le dimanche matin, au moment où les rédactions sont le plus fragiles. » (il regarde la rédaction vide) Fragiles. Il avait raison. Il n'y a personne.
 (눈을 비비며) 그게 터질 때 여기 있고 싶었어. 브락이 그랬잖아. «일요일 아침, 편집국들이 가장 취약한 순간에.» (텅 빈 편집국을 둘러보며) 취약하다. 맞는 말이었네. 아무도 없어.
 Léa: Il y a nous. (un silence) Et Hélène arrive à sept heures. Gilles aussi. Clara est en route.
 우리가 있잖아요. (침묵) 그리고 엘렌이 일곱 시에 와요. 질도요. 클라라는 오는 중이고요.
@@ -124,7 +124,7 @@ Léa: (elle se lève) Je vais là-bas. Rue de Tanger. Je veux être là quand el
 Hélène: Vas-y. Mais tu ne lui poses aucune question politique. Aujourd'hui, c'est interdit. Tu regardes. Tu notes l'heure. C'est tout.
 가. 하지만 정치적인 질문은 하나도 하지 마. 오늘은 금지야. 지켜보고. 시간을 적어. 그게 다야.
 Mme Bonnefoy: (au téléphone, le standard l'a passée à Gilles ; une voix forte) Allô ? C'est Simone Bonnefoy. Dites-moi tout de suite si cette pauvre femme est vraiment malade. Je dois aller voter dans une heure, et je ne vote pas pour une candidate qui s'est retirée !
-(전화로, 대표 전화가 질에게 넘겼다. 힘찬 목소리) 여보세요? 시몬 보네푸아예요. 그 불쌍한 여자가 정말 아픈 건지 당장 말해 줘요. 한 시간 뒤에 투표하러 가야 하는데, 사퇴한 후보한텐 투표 안 해요!
+(전화로, 교환대에서 질에게 연결해 줬다. 힘찬 목소리) 여보세요? 시몬 보네푸아예요. 그 불쌍한 여자가 정말 아픈 건지 당장 말해 줘요. 한 시간 뒤에 투표하러 가야 하는데, 사퇴한 후보한텐 투표 안 해요!
 Gilles: Madame Bonnefoy, c'est un faux. Nous allons le prouver dans l'heure.
 보네푸아 부인, 가짜예요. 한 시간 안에 증명할 거예요.
 Mme Bonnefoy: (un silence) Un faux. (un petit rire sec) Évidemment. À mon âge, on reconnaît une copie. (un silence) Je vote dans le 8e. Je ne votais pas pour elle. Mais maintenant, je vais dire à toutes mes amies du bridge qu'on leur a menti ce matin.
@@ -145,7 +145,7 @@ Un vieil homme: (à côté de Léa, une canne, une casquette) Moi, j'allais rest
 (레아 옆, 지팡이에 모자를 쓴 노인) 나는 집에 있으려고 했어요. 손녀가 오늘 아침 비디오를 보여 줬거든. 나디아가 «집에 계세요»라고 하는. (침묵) 그런데 이웃이 문을 두드렸어요. «나디아가 와요. 투표하러 와요. 와서 봐요» 하더라고.
 Léa: Et vous êtes venu.
 그래서 오셨네요.
-Un vieil homme: Je suis venu. Avec ma canne. Trois cents mètres. (il sourit) Ça fait vingt ans que je n'avais pas raté un vote. Je n'allais pas commencer à cause d'un téléphone.
+Un vieil homme: Je suis venu. Avec ma canne. Trois cents mètres. (il sourit) Ça fait vingt ans que je n'ai pas raté un vote. Je n'allais pas commencer à cause d'un téléphone.
 왔지요. 지팡이 짚고. 300미터. (웃으며) 20년 동안 투표를 빼먹은 적이 없어요. 휴대폰 하나 때문에 시작할 순 없지.
 Léa: (doucement) Vous avez bien fait.
 (조용히) 잘하셨어요.
@@ -198,11 +198,11 @@ Karim: Et j'envoie l'analyse aux plateformes. (il tape) Cette fois, j'ai les con
 Hélène: (un long silence) Quand ils auront retiré la vidéo, il sera peut-être trop tard pour certains. (un silence) Mais pas pour tous.
 (긴 침묵) 그들이 비디오를 내릴 때쯤이면 어떤 사람들한텐 너무 늦었을지도 몰라. (침묵) 하지만 모두에게 그런 건 아니야.
 Karim: (onze heures, il regarde un communiqué) La préfecture vient de publier la participation à midi… non, à onze heures. Dans le 19e, elle est de… quinze pour cent. (un silence) Il y a six ans, à la même heure, c'était dix-neuf.
-(열한 시, 보도자료를 보며) 도청이 방금 투표율을 발표했어요… 열한 시 기준. 19구는… 15퍼센트. (침묵) 6년 전 같은 시각엔 19퍼센트였어요.
+(열한 시, 보도자료를 보며) 도청이 방금 정오… 아니, 열한 시 기준 투표율을 발표했어요. 19구는… 15퍼센트. (침묵) 6년 전 같은 시각엔 19퍼센트였어요.
 Gilles: Quatre points de moins. (il serre les poings) Ça marche. Leur vidéo marche.
 4포인트 낮네. (주먹을 꽉 쥐며) 먹히고 있어. 그들 비디오가 먹히고 있어.
-Hélène: (calmement) Elle a marché ce matin. Maintenant, il y a la vidéo de la rue de Tanger. Et la nôtre. (un silence) Regarde la participation de dix-sept heures. On verra qui court le plus vite.
-(차분하게) 오늘 아침엔 먹혔지. 이젠 탕제 거리 비디오가 있어. 그리고 우리 기사도. (침묵) 다섯 시 투표율을 봐. 누가 더 빨리 달리는지 보자.
+Hélène: (calmement) Elle a marché ce matin. Maintenant, il y a la vidéo de la rue de Tanger. Et la nôtre. (un silence) Attends la participation de dix-sept heures. On verra qui court le plus vite.
+(차분하게) 오늘 아침엔 먹혔지. 이젠 탕제 거리 비디오가 있어. 그리고 우리 기사도. (침묵) 다섯 시 투표율을 기다려 봐. 누가 더 빨리 달리는지 보자.
 Clara: (elle enlève son casque, elle s'étire) Deux faux en deux semaines. Le même atelier, je pense. Les mêmes erreurs sur la respiration. (un silence) Ils vont apprendre. La prochaine fois, ils feront respirer leurs machines.
 (헤드폰을 벗고 기지개를 켜며) 2주 만에 가짜 두 개. 같은 작업실인 것 같아요. 숨소리에서 같은 실수. (침묵) 배우겠죠. 다음엔 기계한테 숨도 쉬게 할 거예요.
 Karim: Et nous aussi, on va apprendre.
@@ -227,7 +227,7 @@ Hélène: (elle se fige) « Après. » (un silence) C'est le mot de Davron.
 (얼어붙으며) «그 후에.» (침묵) 다브론의 말이야.
 Karim: (dix-sept heures, il lit à voix haute) Participation à dix-sept heures dans le 19e : quarante-six pour cent. (un silence) Il y a six ans : quarante-cinq.
 (오후 다섯 시, 소리 내어 읽으며) 다섯 시 기준 19구 투표율: 46퍼센트. (침묵) 6년 전: 45퍼센트.
-Léa: (elle met les deux mains sur sa tête) Ils ont rattrapé ! Les gens sont sortis !
+Léa: (elle met les deux mains sur sa tête) Ils ont rattrapé le retard ! Les gens sont sortis !
 (두 손을 머리에 얹으며) 따라잡았어요! 사람들이 나왔어요!
 Hélène: (un petit sourire, le premier de la journée) Josette et son parapluie.
 (작은 미소, 그날 처음으로) 조제트와 그 우산.
@@ -274,7 +274,7 @@ Julien: (il entre par la porte de derrière, sans cravate, essoufflé) Vous avez
 Hélène: (doucement) Pas depuis midi.
 (조용히) 정오 이후로 없어.
 Julien: (il regarde l'horloge ; il regarde le téléphone) Vingt-deux heures. Il reste deux heures. (un silence) Quand elle aura appelé, je respirerai.
-(시계를 보고, 전화기를 본다) 밤 열 시. 두 시간 남았어. (침묵) 카미유가 전화하고 나면 숨을 쉴 수 있을 것 같아요.
+(시계를 보고, 전화기를 본다) 밤 열 시. 두 시간 남았어요. (침묵) 카미유가 전화하고 나면 숨을 쉴 수 있을 것 같아요.
 Léa: (vingt-deux heures pile ; le téléphone ne sonne pas) …
 (정각 밤 열 시. 전화가 울리지 않는다) …
 Léa: (vingt-deux heures deux ; toujours rien ; elle regarde Hélène) …
