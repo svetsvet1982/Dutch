@@ -55,7 +55,7 @@ Karim: Exactement ce qu'Isabelle Faure a dit. Et ce n'est pas tout. Regarde les 
 이자벨 포르가 한 말 그대로야. 그리고 그게 다가 아니야. 진 회사들 가격을 봐.
 Julien: Les offres de couverture.
 들러리 입찰이군.
-Karim: Quand Valmont gagne, Bâtir Ensemble et Delorme proposent toujours un prix entre quinze et vingt-cinq pour cent plus cher. Quand c'est Bâtir Ensemble qui gagne, les deux autres sont plus chers de quinze à vingt-cinq pour cent. Toujours la même fourchette.
+Karim: Quand Valmont gagne, Bâtir Ensemble et Delorme proposent toujours un prix entre quinze et vingt-cinq pour cent plus élevé. Quand c'est Bâtir Ensemble qui gagne, les deux autres sont plus chers de quinze à vingt-cinq pour cent. Toujours la même fourchette.
 발몽이 이길 때 바티르 앙상블이랑 들로름은 항상 15~25퍼센트 더 비싼 가격을 내. 바티르 앙상블이 이길 땐 다른 두 곳이 15~25퍼센트 더 비싸고. 늘 같은 범위야.
 Léa: La même fourchette… Comme une règle ?
 같은 범위라… 규칙처럼?
@@ -108,7 +108,7 @@ Karim: Delorme. C'est la plus petite des trois. Entreprise familiale. Le fondate
 Julien: On garde ça en tête. Pour plus tard.
 그건 기억해 두자. 나중을 위해서.
 Hélène: Et Pujol, dans tout ça ? Un cartel entre entreprises, c'est grave. Mais c'est une affaire de concurrence. Où est le rôle de la mairie ?
-그럼 이 모든 데서 퓌졸은? 업체 간 카르텔은 심각하지. 하지만 그건 공정거래 사안이야. 시청의 역할은 어디 있어?
+그럼 이 모든 일에서 퓌졸은? 업체 간 카르텔은 심각하지. 하지만 그건 공정거래 사안이야. 시청의 역할은 어디 있어?
 Julien: L'estimation confidentielle. Pour que la rotation marche, il faut que le gagnant prévu connaisse le prix maximum de la Ville. Sinon, il risque de proposer trop cher et de perdre. Ou trop bas et de gagner moins.
 기밀 추정가. 순번제가 굴러가려면 정해진 낙찰자가 시의 최고 가격을 알아야 해. 아니면 너무 비싸게 써서 지거나, 너무 싸게 써서 덜 벌 위험이 있으니까.
 Léa: Et c'est là que le cabinet de Pujol intervient. Il donne le prix.
@@ -116,7 +116,7 @@ Léa: Et c'est là que le cabinet de Pujol intervient. Il donne le prix.
 Hélène: En échange de quoi ?
 무엇의 대가로?
 Julien: C'est la question. Et c'est peut-être là que Vinalux intervient.
-그게 질문이야. 그리고 어쩌면 거기서 비날룩스가 등장하는 거고.
+바로 그게 문제야. 그리고 어쩌면 거기서 비날룩스가 등장하는 거고.
 Aubry: Prudence. Pour l'instant, vous avez une rotation statistique et une estimation transmise. Pas encore de preuve de contrepartie. Sans contrepartie, ce n'est pas de la corruption. C'est du favoritisme.
 신중하세요. 지금 여러분에겐 통계상의 순번제와 유출된 추정가가 있을 뿐입니다. 대가에 대한 증거는 아직 없지요. 대가가 없으면 뇌물죄가 아닙니다. 특혜 제공죄지요.
 Léa: Une contrepartie ?
@@ -192,7 +192,7 @@ Léa: Je sais. Mais je ne pouvais pas laisser Tiago seul.
 Julien: (il sourit) Je ne t'ai pas dit que tu avais tort.
 (웃으며) 네가 틀렸다고는 안 했어.
 Karim: (il lève la tête de son écran) Julien ! J'ai trouvé quelque chose. Un ancien employé de Bâtir Ensemble. Un métreur. Il a travaillé trente ans dans l'entreprise. Il est à la retraite depuis l'année dernière.
-(화면에서 고개를 들며) 쥘리앵! 뭔가 찾았어. 바티르 앙상블 전 직원. 견적 담당자야. 그 회사에서 30년을 일했어. 작년부터 은퇴했고.
+(화면에서 고개를 들며) 쥘리앵! 뭔가 찾았어. 바티르 앙상블 전 직원. 견적 담당자야. 그 회사에서 30년을 일했어. 작년에 은퇴했고.
 Léa: Un métreur ? C'est quoi ?
 견적 담당자? 그게 뭐야?
 Karim: La personne qui calcule les quantités et les prix pour les offres. Celui qui prépare les chiffres. Si quelqu'un sait comment les prix étaient décidés, c'est lui.
@@ -219,7 +219,7 @@ Julien: Mon père m'a emmené ici, une fois. J'avais douze ans. C'était mon pre
 우리 아버지가 한 번 여기 데려온 적이 있어. 열두 살 때. 내 첫 파리 여행이었지. 아버지가 그랬어. «저 지붕들 보이니? 지붕 하나하나 밑에 누군가 숨기고 싶어 하는 이야기가 있단다.»
 Léa: C'est beau. Et un peu triste.
 멋있다. 그리고 조금 슬프고.
-Julien: Il était comme ça. Il voyait des histoires partout. C'est pour ça qu'il était un bon journaliste.
+Julien: Il était comme ça. Il voyait des histoires partout. C'est pour ça que c'était un bon journaliste.
 아버지는 그런 사람이었어. 어디서나 이야기를 봤지. 그래서 좋은 기자였던 거고.
 Léa: Tu lui ressembles.
 너 아버지 닮았네.
@@ -234,7 +234,7 @@ Mercier: (l'après-midi, il ouvre la porte d'un petit appartement plein de livre
 Julien: Merci de nous recevoir, monsieur Mercier.
 만나 주셔서 감사합니다, 메르시에 씨.
 Mercier: J'ai effacé mon message sur le forum. Mais j'ai su que quelqu'un l'avait lu. (il s'assoit lourdement) Vous voulez un café ? Je n'ai que du café. Ma femme est morte l'an dernier. Depuis, je n'achète plus de thé.
-포럼 글은 지웠지. 그래도 누군가 읽었다는 건 알았소. (무겁게 앉으며) 커피 줄까? 커피밖에 없는데. 아내가 작년에 세상을 떠났소. 그 뒤로 차는 안 사게 되더군.
+포럼 글은 지웠지. 그래도 누군가 읽었다는 건 알았소. (무겁게 앉으며) 커피 하겠소? 커피밖에 없는데. 아내가 작년에 세상을 떠났소. 그 뒤로 차는 안 사게 되더군.
 Léa: Un café, avec plaisir. Je suis désolée pour votre femme.
 커피 좋아요. 사모님 일은 안타깝습니다.
 Mercier: Merci, mademoiselle. C'est elle qui me disait toujours : « Un jour, tu diras la vérité. » Elle n'a pas eu le temps de l'entendre.

@@ -55,7 +55,7 @@ Yasmine: Le travail, ça va. Mais l'ambiance est bizarre. Personne ne parle aux 
 일은 괜찮아. 그런데 분위기가 이상해. 아무도 포도 따는 사람들한테 말을 안 걸어. 반장은 맨날 소리 지르고. 샤토에도 못 가게 해.
 Camille: Il m'a dit ça aussi. C'est normal, dans les autres châteaux ?
 나한테도 그러더라. 다른 샤토에서도 그래?
-Yasmine: L'année dernière, j'étais dans un château à Pomerol. Le propriétaire mangeait avec nous le dernier jour. Il nous a fait visiter la cave. Ici, rien.
+Yasmine: L'année dernière, j'étais dans un château à Pomerol. Le propriétaire a mangé avec nous le dernier jour. Il nous a fait visiter la cave. Ici, rien.
 작년엔 포므롤에 있는 샤토에 있었어. 마지막 날엔 주인이 우리랑 같이 밥도 먹었어. 저장고 구경도 시켜 줬고. 여긴 아무것도 없어.
 Ludovic: (il crie dehors) Allez, on y va ! Tout le monde dans le camion !
 (밖에서 소리치며) 자, 갑시다! 다들 트럭에 타요!
@@ -214,7 +214,7 @@ Andrei: Camions arrivent. Gros camions. Nous, dans le chai neuf. Bouteilles, bea
 Yasmine: Des étiquettes ? Mais ce n'est pas le travail des machines, ça ?
 라벨? 그건 기계가 하는 일 아니야?
 Andrei: Machine, oui. Mais beaucoup, beaucoup bouteilles. Machine pas assez rapide. Alors nous aussi. Toute la nuit.
-기계, 맞아. 그런데 병이 너무, 너무 많아. 기계로는 빠르지 않아. 그래서 우리도. 밤새.
+기계, 맞아. 그런데 병이 너무, 너무 많아. 기계만으로는 빨리 못 해. 그래서 우리도. 밤새.
 Camille: Et c'est bien payé ?
 돈은 많이 줘?
 Andrei: Oui. Double. Mais le chef dit : « Vous ne dites rien. À personne. » Alors… (il met un doigt sur sa bouche) chut.
@@ -224,7 +224,7 @@ Grégory: (doucement) Ne t'inquiète pas, Andrei. On ne dira rien.
 Andrei: Merci. Je ne veux pas problème. Je veux seulement travailler. Pour ma fille.
 고마워. 나 문제 싫어. 그냥 일하고 싶어. 우리 딸을 위해서.
 Camille: (elle pose sa main sur son bras) Je comprends, Andrei. Personne ne te fera de problème.
-(그의 팔에 손을 얹으며) 이해해, 안드레이. 아무도 너한테 문제 안 일으킬 거야.
+(그의 팔에 손을 얹으며) 이해해, 안드레이. 아무도 너를 곤란하게 하지 않을 거야.
 Grégory: (à Camille, quand Andrei est parti) Tu vois ? Je te l'avais dit. Ici, le vin, ce n'est pas le raisin qui le fait. C'est la nuit.
 (안드레이가 간 뒤 카미유에게) 봤지? 내가 말했잖아. 여기선 와인을 만드는 게 포도가 아니야. 밤이지.
 Camille: (le soir, à vingt-deux heures, au bout d'un champ, au téléphone) Allô, Julien ? C'est moi. Vingt-deux heures pile.
@@ -284,7 +284,7 @@ Camille: Demain, vingt-deux heures. Bonne nuit.
 Yasmine: (le mardi matin, dans les vignes) Sarah ! Regarde, là-bas ! Une grosse voiture noire, devant le château.
 (화요일 아침, 포도밭에서) 사라! 저기 봐! 샤토 앞에 큰 검은 차.
 Grégory: C'est le comte. Il vient voir ses vendangeurs une fois par saison. Comme un roi qui visite ses paysans.
-백작이야. 철마다 한 번씩 포도 수확꾼들을 보러 와. 농부들을 둘러보는 왕처럼.
+백작이야. 수확철마다 한 번씩 포도 수확꾼들을 보러 와. 농부들을 둘러보는 왕처럼.
 Camille: Le comte de Belcastel ? Il vient ici, dans les vignes ?
 벨카스텔 백작이요? 여기 포도밭에 와요?
 Ludovic: (il crie) Tout le monde en ligne ! Monsieur le comte veut vous saluer !
@@ -327,7 +327,7 @@ repérer → repéré | 르뻬레 → 르뻬레 | 눈여겨보다, 찾아내다 
 **Je suis la nouvelle / le nouveau (A2):** "제가 새로 온 사람이에요". nouveau/nouvelle 앞에 정관사를 붙이면 명사처럼 "신입"이 됩니다. Tu es la nouvelle ?(네가 신입이야?)
 **On commence à quelle heure ? (A2):** 구어에서 on은 nous(우리) 대신 자주 쓰입니다. On commence à sept heures, on finit à seize heures. 동사는 3인칭 단수형입니다.
 **Tu peux m'expliquer ? (A2):** pouvoir + 동사원형으로 부탁합니다. 대명사 me는 동사원형 앞에 옵니다. Tu peux m'expliquer ? / Tu peux me montrer ?(보여 줄래?) 더 정중하게: Vous pourriez m'expliquer ?
-**명령형 (A2):** tu 명령형은 -er 동사에서 s가 빠집니다: Tu prends → Prends ! / Tu coupes → Coupe ! / Fais attention ! / Viens ! 부정 명령: Ne laisse pas de raisin. / Ne te perds pas !
+**명령형 (A2):** tu 명령형은 -er 동사에서 s가 빠집니다: Tu coupes → Coupe ! (-er 동사가 아니면 s 유지: Tu prends → Prends !) / Fais attention ! / Viens ! 부정 명령: Ne laisse pas de raisin. / Ne te perds pas !
 **C'est interdit / Il est interdit de (A2~B1):** "금지예요". Ici, c'est interdit. · Les photos sont interdites. · Il est interdit d'entrer.(들어가는 것은 금지입니다) 표지판에서는 Interdit au public(관계자 외 출입 금지)도 자주 봅니다.
 **se tromper de + 무관사 명사 (B1):** "~을 잘못 고르다". Je me suis trompée de chemin.(길을 잘못 들었다) · se tromper de numéro(전화를 잘못 걸다) · se tromper de jour(날짜를 착각하다)
 **미래 표현: 단순미래 (B1):** Demain, ce sera pire.(내일은 더 심할 거야) · Tu ne sentiras plus rien. · On aura fini dans dix jours.(열흘 뒤엔 다 끝나 있을 거야 = 전미래)
