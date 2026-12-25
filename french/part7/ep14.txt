@@ -21,9 +21,9 @@ Gilles: (il s'assoit lourdement) Ils ont su qu'on publiait. Ils ont su la semain
 (털썩 앉는다) 우리가 보도한다는 걸 알았어. 주를 알았고. 날짜도 거의 알았어. (침묵) 누가 말한 거지?
 Julien: (il ne répond pas ; il regarde Karim ; Karim regarde Léa)
 (대답하지 않는다. 카림을 본다. 카림은 레아를 본다)
-Léa: (doucement) Celui qui voulait publier mercredi. (un silence) Celui qui a souri trop.
+Léa: (doucement) Celui qui voulait publier mercredi. (un silence) Celui qui a trop souri.
 (조용히) 수요일에 내고 싶어 했던 사람. (침묵) 너무 많이 웃었던 사람.
-Hélène: (après un long silence) On n'accuse personne sans preuve. (un silence) Mais on ne change rien. L'embargo reste à lundi, six heures. On ne publie pas plus tôt pour répondre. C'est exactement ce qu'ils veulent.
+Hélène: (après un long silence) On n'accuse personne sans preuve. (un silence) Mais on ne change rien. L'embargo reste fixé à lundi, six heures. On ne publie pas plus tôt pour répondre. C'est exactement ce qu'ils veulent.
 (긴 침묵 끝에) 증거 없이 아무도 고발하지 않아. (침묵) 하지만 아무것도 바꾸지 않아. 엠바고는 월요일 여섯 시 그대로야. 대응하려고 더 일찍 내지 않아. 그게 바로 그 사람들이 원하는 거니까.
 Karim: Ils veulent qu'on panique.
 우리가 당황하길 원하는 거죠.
@@ -39,8 +39,8 @@ Marie: Je l'ai exclu du consortium ce soir. (un silence) Pas parce que j'ai une 
 오늘 밤 컨소시엄에서 제명했어요. (침묵) 증거가 있어서가 아니라. 더는 믿지 않아서. 컨소시엄에선 그거면 충분해요.
 Jonas: (sa voix, plus loin) Et j'ai appelé Il Corriere Lombardo. (un silence) Ils disent que Luca Ferri est « un pigiste occasionnel ». Ils ne lui ont jamais demandé d'enquêter sur Orsenne.
 (조금 멀리서 들리는 목소리) 그리고 「일 코리에레 롬바르도」에 전화했어요. (침묵) 루카 페리는 «가끔 쓰는 프리랜서»래요. 오르센 취재를 맡긴 적은 한 번도 없대요.
-Léa: (à voix basse) Un pigiste occasionnel. (un silence) Avec des détails vrais sur toutes les filiales.
-(낮은 목소리로) 가끔 쓰는 프리랜서라. (침묵) 모든 자회사에 대해 진짜 세부 사항을 아는.
+Léa: (à voix basse) Un pigiste occasionnel. (un silence) Avec des détails exacts sur toutes les filiales.
+(낮은 목소리로) 가끔 쓰는 프리랜서라. (침묵) 모든 자회사에 대해 정확한 세부 사항을 아는.
 Aubry: (il enlève son manteau, lentement) Alors on fait ce qu'on fait toujours. (un silence) On relit. Chaque phrase. Chaque chiffre. Toute la nuit s'il le faut. (un silence) Lundi, à six heures, ils ne trouveront rien. Pas une virgule.
 (천천히 외투를 벗는다) 그럼 늘 하던 걸 하자. (침묵) 다시 읽는 거야. 문장 하나하나. 숫자 하나하나. 필요하면 밤새도록. (침묵) 월요일 여섯 시에 그 사람들은 아무것도 못 찾을 거야. 쉼표 하나도.
 Camille: (samedi, minuit ; elle s'assoit à côté de Julien, son ordinateur fermé) J'ai essayé de me souvenir. Toute la soirée. (un silence) L'homme de Milan, à la tour. Il entrait toujours dans le bureau de Harmel sans frapper. Personne d'autre ne faisait ça.
@@ -54,7 +54,7 @@ Julien: (un long silence) Tu es sûre ?
 Camille: (elle ferme les yeux) Non. (un silence) Je l'ai entendu une fois. À travers une porte. Un mardi. (un silence) Une fois, ce n'est pas une preuve. C'est un souvenir.
 (눈을 감는다) 아니. (침묵) 한 번 들었어. 문 너머로. 어느 화요일에. (침묵) 한 번은 증거가 아니야. 기억이지.
 Aubry: (il a entendu ; il s'approche) Écris-le, Camille. Avec la date approximative, le lieu, le mot exact. (un silence) On ne le publiera pas. Mais un jour, si quelqu'un d'autre l'entend aussi, ton souvenir deviendra une preuve.
-(듣고 다가온다) 적어 둬, 카미유. 대략적인 날짜, 장소, 정확한 단어. (침묵) 보도하진 않을 거야. 하지만 언젠가 다른 누군가도 그걸 들었다면, 네 기억이 증거가 될 거야.
+(듣고 다가온다) 적어 둬, 카미유. 대략적인 날짜, 장소, 정확한 단어. (침묵) 보도하진 않을 거야. 하지만 언젠가 다른 누군가도 그걸 듣게 되면, 네 기억이 증거가 될 거야.
 Léa: (dimanche, deux heures du matin ; elle appelle Hugo, à Dijon, en chuchotant) Hugo ? Vous avez vu ?
 (일요일 새벽 두 시. 디종의 위고에게 속삭이며 전화한다) 위고 씨? 보셨어요?
 Hugo: (au téléphone, la voix très calme) J'ai vu. (un silence) « Un salarié en conflit avec sa direction. » (un petit rire) Je ne suis pas en conflit. Je suis en archives.
@@ -94,7 +94,7 @@ Aubry: C'est plus juste. (un silence) Et c'est imbattable devant un juge.
 Camille: (elle lève la tête de son écran) Nouméa est relu. André a dit oui à toutes ses phrases. Noémie aussi. Waheo a sa réponse en entier. Orsenne Métaux aussi. La province aussi. (un silence) Personne n'a été oublié.
 (화면에서 고개를 든다) 누메아 기사 검토 끝났어요. 앙드레 어르신이 자기 문장 전부 승낙하셨어요. 노에미도요. 와에오는 답변 전체가 실렸고. 오르센 메토도. 도청도. (침묵) 빠진 사람 없어요.
 Karim: (il montre une carte sur son écran) La carte européenne est prête. Avec Jonas. Sept réacteurs en France. Deux en Belgique. Un réacteur de recherche en Allemagne. (un silence) Uniquement des registres publics. Pas une seule source humaine.
-(화면에 지도를 띄운다) 유럽 지도 준비됐어요. 요나스랑 같이. 프랑스 원자로 일곱 기. 벨기에 두 기. 독일 연구용 원자로 한 기. (침묵) 공개 기록만으로. 인간 출처는 하나도 없이.
+(화면에 지도를 띄운다) 유럽 지도 준비됐어요. 요나스랑 같이. 프랑스 원자로 일곱 기. 벨기에 두 기. 독일 연구용 원자로 한 기. (침묵) 공개 기록만으로. 사람 취재원은 하나도 없이.
 Mira: (elle s'approche avec son ordinateur) Et Kharzan. (un silence) Les drones belges de Marie, les contrats de la Fondation, les tableaux, Davron. J'ai vérifié chaque nom de mon pays. Trois fois.
 (노트북을 들고 다가온다) 그리고 하르잔. (침묵) 마리의 벨기에 드론, 재단 계약, 그림들, 다브론. 우리나라 이름은 하나하나 다 확인했어요. 세 번씩.
 Hélène: (elle regarde son équipe, un par un) Six articles. Quatre journaux. Quatre pays. (un silence) Une seule chaîne. Du port à la mine, de la mine à la forge, de la forge aux réacteurs.
@@ -131,7 +131,7 @@ Julien: J'avais peur que tu meures. (un silence) Je ne te l'ai jamais dit.
 네가 죽을까 봐 겁났어. (침묵) 한 번도 말 안 했지만.
 Camille: (elle lui prend la main) Tu me le dis maintenant.
 (그의 손을 잡는다) 지금 말하잖아.
-Julien: (un long silence) Dans cinq heures, on publie. Et après, Orsenne va nous attaquer. Peut-être le journal va fermer. (un silence) Je n'ai pas peur pour le journal. J'ai peur pour toi. Pour Léa. Pour Hugo.
+Julien: (un long silence) Dans cinq heures, on publie. Et après, Orsenne va nous attaquer. Peut-être que le journal va fermer. (un silence) Je n'ai pas peur pour le journal. J'ai peur pour toi. Pour Léa. Pour Hugo.
 (긴 침묵) 다섯 시간 뒤면 보도해. 그다음엔 오르센이 우릴 공격하겠지. 어쩌면 신문사가 문을 닫을지도. (침묵) 신문사가 걱정되는 게 아니야. 네가 걱정돼. 레아도. 위고 씨도.
 Camille: (elle pose la tête sur son épaule) Moi, j'ai peur pour toi. (un silence) Luca t'a dit « fais attention à ta source ». Mais c'est toi qu'il regardait.
 (그의 어깨에 머리를 기댄다) 난 네가 걱정돼. (침묵) 루카가 «출처 조심해»라고 했지. 근데 그 사람이 보고 있던 건 너였어.
@@ -148,7 +148,7 @@ Hélène: (six heures pile ; elle appuie sur une touche) Publié.
 Léa: (elle lit le titre à voix haute, la voix tremblante) « La chaîne du métal : du port de Marseille aux réacteurs français, l'enquête sur Orsenne. » (un silence) Six articles. Nos noms en bas.
 (떨리는 목소리로 제목을 소리 내어 읽는다) «금속의 사슬: 마르세유 항에서 프랑스 원자로까지, 오르센 탐사.» (침묵) 기사 여섯 개. 밑에 우리 이름들.
 Karim: (il rafraîchit son écran) La Gazette de Bruxelles : en ligne. La Rheinische Rundschau : en ligne. (un silence) Quatre journaux. Pardon. Trois. À la même minute.
-(화면을 새로 고친다) 「가제트 드 브뤼셀」: 올라갔어. 「라이니셰 룬트샤우」: 올라갔어. (침묵) 신문사 네 곳. 아니. 세 곳. 같은 분에.
+(화면을 새로 고친다) 「가제트 드 브뤼셀」: 올라갔어. 「라이니셰 룬트샤우」: 올라갔어. (침묵) 신문사 네 곳. 아니. 세 곳. 같은 시각에.
 Momo: (il pose les croissants) Alors ? On mange ?
 (크루아상을 내려놓는다) 그래서? 먹을까?
 Hélène: (elle sourit pour la première fois depuis samedi) On mange, Momo. (un silence) Maintenant, on attend.
@@ -181,7 +181,7 @@ Hélène: (neuf heures et demie ; elle raccroche son téléphone pour la cinqui�
 (아침 아홉 시 반. 다섯 번째로 전화를 끊는다) 텔레비전. 방송국 세 곳. 인터뷰를 원해. 오늘 밤.
 Gilles: Tu y vas ?
 갈 거야?
-Hélène: Une seule. (un silence) Et je ne dirai rien qui n'est pas dans l'article. Pas un mot de plus. Pas de « je pense que ». Pas de « il est possible que ».
+Hélène: Une seule. (un silence) Et je ne dirai rien qui ne soit pas dans l'article. Pas un mot de plus. Pas de « je pense que ». Pas de « il est possible que ».
 한 곳만. (침묵) 그리고 기사에 없는 말은 아무것도 안 할 거야. 한 마디도 더하지 않고. «제 생각엔»도 없고. «~일 가능성이 있다»도 없고.
 Aubry: (approbateur) La télévision veut de l'émotion. (un silence) Donne-lui des faits. L'émotion viendra toute seule.
 (인정하며) 텔레비전은 감정을 원하지. (침묵) 사실을 줘. 감정은 저절로 따라올 거야.
@@ -334,7 +334,7 @@ le chiffre d'affaires | 르 시프르 다페르 | 매출액 (B2)
 **기사용 조건법 (B2):** Un groupe de journalistes s'apprêterait à publier… (확인되지 않은 정보)
 **s'apprêter à + 부정법 (B2):** ~할 참이다.
 **dont (B2):** des pièces dont la documentation a été modifiée.
-**avant / après + 명사 (A2):** trois heures après l'article / depuis l'ouverture de la Bourse.
+**après / depuis + 명사 (A2):** trois heures après l'article / depuis l'ouverture de la Bourse.
 **pour que + 접속법 (B1):** Il faut trente ans pour qu'un gouvernement réagisse.
 **ne… plus (A2):** Luca ne répond plus. / Milan n'existe plus.
 **même si + 직설법 (B1):** même s'ils ne connaîtront jamais son nom.

@@ -17,7 +17,7 @@ Léa: (touchée) Merci.
 (감동해서) 고맙습니다.
 Aubry: Ne me remercie pas. (un silence) Gilles a payé mon billet en deuxième classe. C'est ma pénitence.
 고마워하지 마. (침묵) 질이 내 표를 이등석으로 끊었어. 그게 내 속죄야.
-Hélène: (au téléphone, sur le quai, avant le départ) Une règle. (un silence) S'il a peur, vous arrêtez. S'il pleure, vous arrêtez. S'il dit « je ne sais pas », vous écrivez « il ne sait pas ». Pas « il cache ».
+Hélène: (au téléphone, sur le quai, avant le départ) Une règle. (un silence) S'il a peur, vous arrêtez. S'il pleure, vous arrêtez. S'il dit « je ne sais pas », vous écrivez « il ne sait pas ». Pas « il cache quelque chose ».
 (출발 전 승강장에서 전화로) 규칙 하나. (침묵) 겁내면 멈춰. 울면 멈춰. «모르겠다»고 하면 «모른다»고 써. «숨긴다»가 아니라.
 Léa: Compris.
 알겠어요.
@@ -42,11 +42,11 @@ Aubry: (il plie son journal) La vérité. Qu'il existe une loi qui protège les 
 Karim: Quelles conditions ?
 어떤 조건이요?
 Aubry: Il doit agir de bonne foi. Sans contrepartie financière. Sur des faits graves : un crime, un délit, une menace pour l'intérêt général. (un silence) Et il doit utiliser des informations auxquelles il a eu accès normalement. Pas voler. Pas pirater.
-선의로 행동해야 해. 금전적 대가 없이. 중대한 사실에 대해서: 범죄, 경범죄, 공익에 대한 위협. (침묵) 그리고 정상적으로 접근한 정보를 써야 해. 훔치지 말고. 해킹하지 말고.
+선의로 행동해야 해. 금전적 대가 없이. 중대한 사실에 대해서: 중죄, 경죄, 공익에 대한 위협. (침묵) 그리고 정상적으로 접근한 정보를 써야 해. 훔치지 말고. 해킹하지 말고.
 Léa: Et pour parler à la presse ?
 언론에 말하려면요?
 Aubry: En principe, il passe d'abord par une alerte interne, ou par l'autorité compétente. (un silence) Il nous a dit qu'il avait fait une alerte interne. Je veux savoir s'il a aussi écrit à l'autorité de sûreté. Et ce qu'on lui a répondu.
-원칙적으로는 먼저 내부 경보나 관할 당국을 거쳐야 해. (침묵) 내부 경보는 했다고 했지. 안전 당국에도 편지를 썼는지 알고 싶어. 그리고 어떤 답을 받았는지도.
+원칙적으로는 먼저 내부 신고나 관할 당국을 거쳐야 해. (침묵) 내부 신고는 했다고 했지. 안전 당국에도 편지를 썼는지 알고 싶어. 그리고 어떤 답을 받았는지도.
 Karim: Comme Ariane. (un silence) Le parquet, puis le silence, puis nous.
 아리안처럼요. (침묵) 검찰, 그다음 침묵, 그다음 우리.
 Aubry: Comme Ariane. (un silence) La loi n'aime pas les raccourcis. Mais elle n'aime pas non plus les autorités qui dorment.
@@ -79,7 +79,7 @@ Léa: (à voix basse, à Karim) Aux archives d'abord.
 (카림에게 낮은 목소리로) 먼저 기록 보관소로.
 Karim: (à voix basse) Comme on met un camion de nuit. (un silence) Ou un docker dans une autre équipe.
 (낮은 목소리로) 트럭을 야간으로 돌리듯이. (침묵) 아니면 하역 노동자를 다른 팀으로 옮기듯이.
-Aubry: (il regarde sa montre, pour la première fois) Onze heures moins cinq. (un silence) Ne regardez pas la porte. Il viendra ou il ne viendra pas. Le regarder ne change rien.
+Aubry: (il regarde sa montre, pour la première fois) Onze heures moins cinq. (un silence) Ne regardez pas la porte. Il viendra ou il ne viendra pas. La regarder ne change rien.
 (처음으로 시계를 본다) 열한 시 오 분 전. (침묵) 문 쳐다보지 마. 오든 안 오든. 쳐다본다고 달라지는 건 없어.
 Léa: (onze heures ; la porte s'ouvre ; un homme d'une quarantaine d'années entre, mince, des lunettes, un pull vert malgré la chaleur ; il regarde autour de lui, puis vers leur table)
 (열한 시. 문이 열린다. 사십 대의 마른 남자가 들어온다. 안경을 썼고, 더운데도 초록 스웨터를 입었다. 주위를 둘러보다가 그들 테이블 쪽을 본다)
@@ -108,7 +108,7 @@ Hugo: (il ferme les yeux une seconde) Lemoine. (un silence) Hugo Lemoine. Ingén
 Aubry: Non. (un silence) Maintenant, je sais votre nom. Ce n'est pas tout. Et ce nom ne sortira de cette table que si vous le décidez.
 아니요. (침묵) 이제 이름을 알 뿐이에요. 그게 다는 아니죠. 그리고 그 이름은 당신이 결정할 때만 이 테이블을 떠날 겁니다.
 Aubry: (il pose ses mains sur la table) Première question. Avez-vous fait une alerte interne ?
-(두 손을 탁자 위에 놓는다) 첫 번째 질문. 내부 경보를 하셨습니까?
+(두 손을 탁자 위에 놓는다) 첫 번째 질문. 내부 신고를 하셨습니까?
 Hugo: Oui. Il y a deux ans. Par écrit. Au directeur qualité. (un silence) Réponse : « écart documentaire sans conséquence sur la sûreté ». Et trois mois plus tard, on m'a changé de bureau. Je ne contrôle plus les pièces. Je contrôle les archives.
 네. 이 년 전에. 서면으로. 품질 책임자한테. (침묵) 답변: «안전에 영향 없는 서류상 편차». 그리고 석 달 뒤에 사무실이 바뀌었어요. 이제 부품 검사는 안 해요. 기록 보관소를 검사하죠.
 Aubry: Deuxième question. Avez-vous écrit à l'autorité de sûreté ?
@@ -179,7 +179,7 @@ Léa: (elle note mot pour mot) « Le problème, c'est que personne ne le sait. P
 (한 마디도 빠짐없이 적는다) «문제는 아무도 모른다는 것. 서류가 거짓말을 하니까.»
 Aubry: (il hoche la tête) C'est exactement ce qu'il faut écrire. Ni plus. Ni moins. (un silence) Pas « catastrophe imminente ». Pas « tout va bien ». « On ne sait pas, parce que les papiers ont été modifiés. »
 (고개를 끄덕인다) 바로 그걸 써야 해. 더도 말고. 덜도 말고. (침묵) «재앙 임박»도 아니고. «아무 문제 없다»도 아니고. «서류가 수정되었기 때문에 알 수 없다.»
-Hugo: (il pose enfin les mains sur la table ; elles tremblent) Vous savez ce qui me réveille la nuit ? (un silence) Pas les réacteurs. Les gens qui vivent à côté. Des familles comme la mienne. Qui ne savent pas qu'ils dépendent d'un chiffre barré au stylo.
+Hugo: (il pose enfin les mains sur la table ; elles tremblent) Vous savez ce qui me réveille la nuit ? (un silence) Pas les réacteurs. Les gens qui vivent à côté. Des familles comme la mienne. Qui ne savent pas qu'elles dépendent d'un chiffre barré au stylo.
 (마침내 탁자 위에 손을 올린다. 손이 떨린다) 뭐 때문에 밤에 깨는지 아세요? (침묵) 원자로가 아니에요. 그 옆에 사는 사람들이요. 우리 집 같은 가족들. 펜으로 줄 그은 숫자 하나에 자기들 삶이 달려 있다는 걸 모르는 사람들.
 Léa: Et vous ? Vous avez peur ?
 그럼 당신은요? 무서우세요?
@@ -197,8 +197,8 @@ Karim: (à voix basse) Parce que nous avons lu le rapport. (un silence) « Ident
 (낮은 목소리로) 그 보고서를 읽었거든요. (침묵) «식별. 기록. 억제.» 당신이 그 사람들이 억제하려던 엔지니어였어요.
 Hugo: (il reste immobile ; un long silence) Contenir. (un silence) Comme une fuite.
 (꼼짝하지 않는다. 긴 침묵) 억제라. (침묵) 누수처럼.
-Aubry: (doucement) Ce rapport, monsieur Lemoine, ne vous rend pas plus fragile. Il vous rend plus protégé. (un silence) Un lanceur d'alerte qui a été surveillé à cause de son alerte, la loi le protège deux fois.
-(부드럽게) 그 보고서는, 르무안 씨, 당신을 더 약하게 만들지 않아요. 더 보호받게 만들죠. (침묵) 경보 때문에 감시당한 내부고발자는 법이 두 번 보호해요.
+Aubry: (doucement) Ce rapport, monsieur Lemoine, ne vous rend pas plus fragile. Il vous rend mieux protégé. (un silence) Un lanceur d'alerte qui a été surveillé à cause de son alerte, la loi le protège deux fois.
+(부드럽게) 그 보고서는, 르무안 씨, 당신을 더 약하게 만들지 않아요. 더 보호받게 만들죠. (침묵) 신고 때문에 감시당한 내부고발자는 법이 두 번 보호해요.
 Hugo: (il ouvre enfin la chemise cartonnée ; trois feuilles photocopiées) Je vous ai apporté trois dossiers. Pas plus. (un silence) Les numéros des pièces sont cachés. Les noms de mes collègues aussi. On voit seulement le chiffre d'origine, la rature, et le nouveau chiffre.
 (마침내 판지 서류철을 연다. 복사한 종이 세 장) 서류 세 개를 가져왔어요. 그 이상은 아니에요. (침묵) 부품 번호는 가렸어요. 동료들 이름도요. 원래 숫자, 줄 그은 자국, 새 숫자만 보여요.
 Aubry: (il regarde sans toucher) Vous avez caché les noms de vos collègues. Pourquoi ?
@@ -222,7 +222,7 @@ Karim: (après un silence, très doucement) Le docker, c'était mon frère.
 Hugo: (il le regarde longtemps) Et vous n'avez pas écrit son nom. (un silence) Alors je suis au bon endroit.
 (그를 오래 바라본다) 그런데 이름을 안 썼군요. (침묵) 그럼 제가 제대로 찾아왔네요.
 Léa: (elle regarde les trois feuilles) Hugo, on ne publiera rien tout de suite. (un silence) D'abord, on fera vérifier ces documents par un expert indépendant. Ensuite, on posera nos questions à la forge, à Orsenne Métaux, à l'autorité de sûreté. Par écrit.
-(종이 세 장을 본다) 위고 씨, 바로 아무것도 보도하지 않을 거예요. (침묵) 먼저 독립 전문가에게 서류 검증을 맡길 거예요. 그다음 단조 공장, 오르센 메토, 안전 당국에 서면으로 질문할 거고요.
+(종이 세 장을 본다) 위고 씨, 당장은 아무것도 보도하지 않을 거예요. (침묵) 먼저 독립 전문가에게 서류 검증을 맡길 거예요. 그다음 단조 공장, 오르센 메토, 안전 당국에 서면으로 질문할 거고요.
 Hugo: Et mon nom ?
 그럼 제 이름은요?
 Léa: Votre nom n'apparaîtra nulle part. (un silence) Sauf si un jour vous nous dites : « Écrivez-le. »
@@ -286,7 +286,7 @@ Karim: Il est venu. En pull vert. (un silence) Deux cents dossiers barrés sur v
 Hélène: (un très long silence) Trois dossiers en main ?
 (아주 긴 침묵) 손에 든 서류는 세 개?
 Karim: Trois. Numéros cachés. Noms cachés. Il a fait son alerte interne il y a deux ans. Écrit à l'autorité de sûreté en février. Aubry dit qu'il est protégé.
-세 개요. 번호 가리고. 이름 가리고. 이 년 전에 내부 경보를 했고. 이월에 안전 당국에 편지를 썼고요. 오브리 변호사님은 보호받는다고 하세요.
+세 개요. 번호 가리고. 이름 가리고. 이 년 전에 내부 신고를 했고. 이월에 안전 당국에 편지를 썼고요. 오브리 변호사님은 보호받는다고 하세요.
 Hélène: (un silence) Alors voici ce qu'on va faire. Un expert en métallurgie. Indépendant. Qui n'a jamais travaillé pour Orsenne. (un silence) Puis l'autorité de sûreté. Une interview. Officielle. (un silence) Et personne ne parle de « catastrophe ». Jamais.
 (침묵) 그럼 이렇게 하자. 야금 전문가. 독립적인. 오르센에서 일해 본 적 없는. (침묵) 그다음 안전 당국. 인터뷰. 공식적으로. (침묵) 그리고 아무도 «재앙»이라는 말 쓰지 마. 절대.
 Léa: (dans le train du retour, dix-neuf heures ; elle regarde le soleil sur les vignes de Bourgogne) Karim. Tu as vu ses mains ?

@@ -28,7 +28,7 @@ Aubry: (il regarde la photo du bateau ; son visage se ferme) « Le vent tourne v
 Léa: Et Toinou ? Il est sur la photo. On voit son ciré jaune.
 그럼 토이누 할아버지는요? 사진에 나와요. 노란 우비가 보여요.
 Aubry: (il réfléchit) Toinou est une source. Une source qui ne vous a rien donné d'autre que sa place sur un bateau et ce qu'il voit chaque nuit. (un silence) Nous ne citerons jamais son nom. Et s'il veut porter plainte lui-même, je l'accompagnerai. Gratuitement.
-(생각한다) 토이누는 출처야. 배 위 자리 하나와 매일 밤 보는 것 말고는 아무것도 주지 않은 출처지. (침묵) 그분 이름은 절대 쓰지 않아. 그리고 본인이 고소하고 싶으면 내가 동행하지. 무료로.
+(생각한다) 토이누는 취재원이야. 배 위 자리 하나와 매일 밤 보는 것 말고는 아무것도 주지 않은 취재원이지. (침묵) 그분 이름은 절대 쓰지 않아. 그리고 본인이 고소하고 싶으면 내가 동행하지. 무료로.
 Karim: (un petit sourire) Gratuitement. Gilles va adorer.
 (작게 웃으며) 무료로라. 질이 좋아하겠네요.
 Aubry: Gilles adore tout ce qui est gratuit. Sauf les procès. (un silence ; il regarde sa montre) À quatorze heures, nous avons rendez-vous avec la juge Achard. Au palais de justice.
@@ -48,7 +48,7 @@ Aubry: Alors ce sera sa décision. Avec son avocat. Pas le tien. Pas le mien. (u
 Léa: (doucement) Et aujourd'hui, c'est mercredi.
 (조용히) 그리고 오늘이 수요일이에요.
 Karim: (il regarde la mer) Il voit Sandro ce soir. (un silence) Il va lui dire qu'il réfléchit.
-(바다를 본다) 오늘 밤 산드로를 만나. (침묵) 생각 중이라고 할 거예요.
+(바다를 본다) 오늘 밤 산드로를 만나요. (침묵) 생각 중이라고 할 거예요.
 Aubry: (il hoche la tête) Bien. (un silence) Le temps est un allié. Mais un allié qui change de camp sans prévenir.
 (고개를 끄덕인다) 좋아. (침묵) 시간은 아군이지. 하지만 예고 없이 편을 바꾸는 아군이야.
 Toinou: (onze heures ; il passe devant la terrasse avec un seau de poissons ; il s'arrête devant Aubry) C'est vous, l'avocat de Paris ? (un silence) Vous avez une tête d'avocat.
@@ -64,7 +64,7 @@ Toinou: (il secoue la tête) Je n'ai pas besoin d'avocat, monsieur. J'ai un bate
 Karim: (ému) Toinou…
 (감동해서) 토이누 할아버지…
 Toinou: (il pose deux daurades sur la table, enveloppées dans du papier journal) Pour ta mère. (un silence ; à Léa) Et ça, c'est pour la petite Lyonnaise. Elle a tenu la caméra sans trembler. Mon petit-fils, lui, tremble devant une seiche.
-(신문지에 싼 도미 두 마리를 탁자에 놓는다) 네 엄마 갖다 드려. (침묵. 레아에게) 그리고 이건 리옹 아가씨 몫이야. 카메라를 떨지도 않고 들었지. 내 손자 놈은 갑오징어 앞에서도 떠는데.
+(신문지에 싼 도미 두 마리를 탁자에 놓는다) 네 엄마 갖다 드려. (침묵. 레아에게) 그리고 이건 리옹 아가씨 몫이야. 손도 안 떨고 카메라를 들고 있었지. 내 손자 놈은 갑오징어 앞에서도 떠는데.
 Léa: (elle rit) Merci, Toinou. (un silence) Je ne sais pas cuisiner la daurade.
 (웃는다) 고마워요, 토이누 할아버지. (침묵) 저 도미 요리할 줄 몰라요.
 Toinou: La mère de Karim, si. (il reprend son seau) Elle la cuisinait déjà quand vous n'étiez pas née.
@@ -87,10 +87,10 @@ Achard: (elle les regarde un par un, sans sourire) Asseyez-vous. (un silence) Je
 (웃지 않고 한 명씩 바라본다) 앉으세요. (침묵) 미리 말해 두죠. 나는 진행 중인 사건에 대해 기자들과 얘기하지 않아요. 절대로. 피에르 앞이라도.
 Léa: Nous ne sommes pas venus vous poser des questions, madame la juge.
 질문하러 온 게 아닙니다, 판사님.
-Achard: (elle hausse un sourcil) Ah non ? (un silence) C'est la première fois qu'un journaliste entre dans ce bureau sans question.
+Achard: (elle hausse un sourcil) Ah non ? (un silence) C'est la première fois qu'un journaliste entre dans ce bureau sans poser de questions.
 (한쪽 눈썹을 올린다) 아니라고요? (침묵) 기자가 질문 없이 이 방에 들어온 건 처음이네요.
 Aubry: Ils sont venus pour une plainte. (il pose un document sur le bureau) Menaces, par message, cette nuit. Une photo prise à leur insu. (un silence) Et pour te dire qu'ils ont vu quelque chose. Qu'ils vont le publier. Et qu'ils veulent que tu l'apprennes par eux, et non par le journal.
-고소 때문에 왔어. (서류를 책상 위에 놓는다) 오늘 밤 문자로 온 협박. 모르는 사이에 찍힌 사진. (침묵) 그리고 이들이 뭔가를 봤고, 그걸 보도할 거고, 신문이 아니라 이들을 통해 네가 먼저 알았으면 한다는 걸 말하러.
+고소 때문에 왔어. (서류를 책상 위에 놓는다) 오늘 새벽 문자로 온 협박. 모르는 사이에 찍힌 사진. (침묵) 그리고 이들이 뭔가를 봤고, 그걸 보도할 거고, 신문이 아니라 이들을 통해 네가 먼저 알았으면 한다는 걸 말하러.
 Achard: (elle regarde la photo du bateau ; puis elle regarde Karim) Vous êtes le fils de Mourad Benali.
 (배 사진을 보다가 카림을 본다) 무라드 벤알리의 아들이군요.
 Karim: (surpris) Vous connaissiez mon père ?
@@ -102,7 +102,7 @@ Karim: (un long silence) Il ne nous l'a jamais raconté.
 Achard: Les hommes comme lui ne racontent pas ce qu'ils ont fait de bien. (un silence) Ils racontent les beignets et les tempêtes.
 그런 분들은 자기가 한 좋은 일을 얘기하지 않아요. (침묵) 튀김 과자랑 폭풍 얘기를 하죠.
 Achard: (elle se tourne vers Léa) Vous êtes de Paris. Vous travaillez sur une société de La Défense, je crois. (un silence) Tout le monde a lu vos articles. Même ici.
-(레아 쪽으로 돌아선다) 파리에서 왔죠. 라데팡스의 어떤 회사를 취재한다고 들었는데. (침묵) 다들 당신들 기사를 읽었어요. 여기서도.
+(레아 쪽으로 돌아선다) 파리에서 왔죠. 라데팡스의 어떤 회사를 취재한다고 들었는데. (침묵) 다들 당신 기사를 읽었어요. 여기서도.
 Léa: Nous ne pouvons pas parler de ce dossier non plus, madame la juge.
 저희도 그 사건에 대해선 말씀드릴 수 없습니다, 판사님.
 Achard: (un vrai sourire, cette fois) Touché. (un silence) Je dis seulement ceci : les gens qui écrivent des « audits de sécurité » à La Défense ne se salissent jamais les mains sur les quais. Ils envoient des rapports. Les mains sales, ce sont toujours celles des gens d'ici.
@@ -118,11 +118,11 @@ Achard: (après un temps) Votre père avait raison. (un silence) Et mon travail,
 Aubry: (il fait un signe à Léa) Léa.
 (레아에게 신호한다) 레아.
 Léa: (elle sort la tablette) Madame la juge, cette nuit, depuis un bateau de pêche dans la rade, nous avons filmé la porte numéro quatre du terminal à conteneurs. À deux heures deux, le scanner s'est éteint. Un camion transportant un conteneur bleu est sorti sans contrôle. Un douanier lui a fait signe de passer.
-(태블릿을 꺼낸다) 판사님, 오늘 밤 정박지의 고깃배에서 컨테이너 터미널 4번 출입구를 촬영했습니다. 두 시 이 분에 검색기가 꺼졌습니다. 파란 컨테이너를 실은 트럭이 검사 없이 나갔습니다. 세관원 한 명이 지나가라고 손짓했습니다.
+(태블릿을 꺼낸다) 판사님, 간밤에 정박지의 고깃배에서 컨테이너 터미널 4번 출입구를 촬영했습니다. 두 시 이 분에 검색기가 꺼졌습니다. 파란 컨테이너를 실은 트럭이 검사 없이 나갔습니다. 세관원 한 명이 지나가라고 손짓했습니다.
 Achard: (elle ne touche pas la tablette) Vous savez qui est ce douanier ?
 (태블릿에 손대지 않는다) 그 세관원이 누군지 압니까?
-Léa: Oui. (un silence) Et nous l'avons vu, quelques heures plus tôt, dans un bar public, recevoir une enveloppe d'un homme qui travaille pour une société de manutention du port.
-네. (침묵) 그리고 몇 시간 전 공공장소인 바에서, 항만 하역 회사에서 일하는 남자에게 봉투를 받는 걸 봤습니다.
+Léa: Oui. (un silence) Et nous l'avons vu, quelques heures plus tôt, dans un bar, en public, recevoir une enveloppe d'un homme qui travaille pour une société de manutention du port.
+네. (침묵) 그리고 몇 시간 전 사람들이 다 보는 바에서, 항만 하역 회사에서 일하는 남자에게 봉투를 받는 걸 봤습니다.
 Achard: (elle pose ses lunettes sur la table) Et vous voulez quoi, exactement ? Que je regarde votre vidéo ? Que je la saisisse ?
 (안경을 탁자에 내려놓는다) 그래서 정확히 원하는 게 뭐죠? 내가 영상을 보는 것? 압수하는 것?
 Aubry: (calmement) Ils ne te la donneront pas, Florence. Pas avant publication. Tu le sais. (un silence) Le secret des sources est protégé par la loi. Et ce qui permettrait d'identifier une source aussi.
@@ -194,7 +194,7 @@ Léa: (en se levant) Merci, madame la juge.
 Achard: (à la porte, elle retient Karim une seconde) Monsieur Benali. (un silence) Votre père, au procès, avait les mains qui tremblaient. Mais sa voix, non. (un silence) Les mains, ce n'est pas grave.
 (문 앞에서 카림을 잠깐 붙잡는다) 벤알리 씨. (침묵) 당신 아버지는 재판에서 손을 떨었어요. 하지만 목소리는 떨지 않았죠. (침묵) 손은 괜찮아요.
 Karim: (il regarde ses propres mains, puis la juge) Merci, madame. (un silence) Je ne savais pas que j'avais besoin de l'entendre.
-(자기 손을 내려다보고, 판사를 본다) 감사합니다, 판사님. (침묵) 그 말을 들어야 했는지 몰랐어요.
+(자기 손을 내려다보고, 판사를 본다) 감사합니다, 판사님. (침묵) 제가 그 말이 필요했는지 몰랐어요.
 Léa: (seize heures ; en sortant du commissariat, la plainte à la main) Récépissé de dépôt de plainte. (un silence) Le policier a dit : « Encore le port. » Comme à Paris. « Encore eux. »
 (오후 네 시. 경찰서를 나서며 고소장을 손에 들고) 고소 접수증. (침묵) 경찰관이 그러더라. «또 항구군.» 파리에서처럼. «또 그 사람들이군.»
 Karim: (il marche vite, en silence)
@@ -227,14 +227,14 @@ Léa: (dix-huit heures ; au téléphone, dans la voiture, avec Paris) Hélène, 
 (저녁 여섯 시. 차 안에서 파리와 통화한다) 엘렌, 두 번째 출처요. 어쩌면 생길지도 몰라요.
 Hélène: (au téléphone) Qui ?
 (전화로) 누구?
-Léa: Fred. Un ancien docker. Il a quitté Marseille en février, après que sa voiture a brûlé. Il vit à Lyon. (un silence) Je ne l'ai pas trouvé par Karim. Je l'ai trouvé par le registre des plaintes publiées dans la presse locale. « Véhicule incendié, quartier de l'Estaque, propriétaire employé portuaire. »
-프레드요. 전직 하역 노동자. 이월에 차가 불탄 뒤 마르세유를 떠났어요. 리옹에 살아요. (침묵) 카림을 통해 찾은 게 아니에요. 지역 신문에 실린 사건 기록으로 찾았어요. «레스타크 지구 차량 방화, 소유주는 항만 직원.»
+Léa: Fred. Un ancien docker. Il a quitté Marseille en février, après que sa voiture a brûlé. Il vit à Lyon. (un silence) Je ne l'ai pas trouvé par Karim. Je l'ai trouvé dans les faits divers de la presse locale. « Véhicule incendié, quartier de l'Estaque, propriétaire employé portuaire. »
+프레드요. 전직 하역 노동자. 이월에 차가 불탄 뒤 마르세유를 떠났어요. 리옹에 살아요. (침묵) 카림을 통해 찾은 게 아니에요. 지역 신문 사건 기사에서 찾았어요. «레스타크 지구 차량 방화, 소유주는 항만 직원.»
 Hélène: (un silence) Lyon. (un silence) C'est ta ville.
 (침묵) 리옹이라. (침묵) 네 도시네.
 Léa: Ma grand-mère habite à dix minutes de son entrepôt. (un silence) Je peux y aller demain. Et rentrer vendredi.
 우리 할머니가 그 사람 창고에서 십 분 거리에 사세요. (침묵) 내일 갈 수 있어요. 그리고 금요일에 돌아오고요.
 Hélène: Vas-y. (un silence) Et Léa… Karim ne doit pas savoir que tu vas voir Fred avant que tu l'aies vu. Pour lui. Pas contre lui.
-가. (침묵) 그리고 레아… 네가 프레드를 만나기 전엔 카림이 몰라야 해. 카림을 위해서. 카림한테 반해서가 아니라.
+가. (침묵) 그리고 레아… 네가 프레드를 만나기 전엔 카림이 몰라야 해. 카림을 위해서. 카림에게 맞서려는 게 아니라.
 Léa: (elle regarde Karim, qui attend devant la voiture, les yeux sur la mer) Je comprends.
 (차 앞에서 바다를 바라보며 기다리는 카림을 본다) 이해해요.
 Hélène: (plus doucement) Et lui, comment il va ?
@@ -262,7 +262,7 @@ Malika: (elle s'assoit en face de lui) Karim. (un silence) Quand ton père est r
 Karim: (il lève les yeux, stupéfait) Tu savais ? Pour le procès ?
 (깜짝 놀라 고개를 든다) 알고 계셨어요? 재판 일?
 Malika: Je suis sa femme. (un silence) Après, pendant deux ans, personne au port ne lui parlait. Il mangeait seul. Il rentrait plus tôt. (un silence) Mais il marchait droit. Comme un homme qui n'a rien à cacher.
-그 사람 아내였으니까. (침묵) 그 뒤로 이 년 동안 항구에선 아무도 그 사람한테 말을 안 걸었어. 혼자 밥 먹고. 일찍 들어오고. (침묵) 그래도 똑바로 걸었어. 숨길 게 없는 사람처럼.
+그 사람 아내니까. (침묵) 그 뒤로 이 년 동안 항구에선 아무도 그 사람한테 말을 안 걸었어. 혼자 밥 먹고. 일찍 들어오고. (침묵) 그래도 똑바로 걸었어. 숨길 게 없는 사람처럼.
 Karim: (doucement) Pourquoi tu ne nous l'as jamais dit ?
 (조용히) 왜 한 번도 저희한테 말 안 하셨어요?
 Malika: Parce qu'il me l'avait demandé. (un silence) Il disait : « Les enfants n'ont pas besoin de savoir que leur père a eu raison. Ils ont besoin de savoir qu'il rentre le soir. »
@@ -286,7 +286,7 @@ Yanis: (sa voix se brise) Une photo de maman. Au marché de Noailles. Ce matin. 
 Karim: (il ferme les yeux ; un long silence)
 (눈을 감는다. 긴 침묵)
 Yanis: (il prend sa tête dans ses mains) Il a dit : « Elle a l'air en forme, ta mère. Ce serait dommage. » (un silence) Juste ça. « Ce serait dommage. »
-(두 손으로 머리를 감싼다) 그러더라. «너희 엄마 건강해 보이네. 안됐잖아.» (침묵) 그 말뿐이었어. «안됐잖아.»
+(두 손으로 머리를 감싼다) 그러더라. «너희 엄마 건강해 보이네. 그러면 안타깝겠지.» (침묵) 그 말뿐이었어. «안타깝겠지.»
 Yanis: (il relève la tête, les yeux rouges) Lina m'a appelé trois fois ce soir. Je n'ai pas répondu. (un silence) Qu'est-ce que je lui dis ? « Pardon, chérie, des gens menacent ma mère parce que je n'ai pas encore vendu mon badge » ?
 (빨개진 눈으로 고개를 든다) 리나가 오늘 밤 세 번 전화했어. 안 받았어. (침묵) 뭐라고 해? «미안, 자기야, 내가 아직 출입증을 안 팔아서 사람들이 우리 엄마를 협박해» 이래?
 Karim: (doucement) Tu lui dis la vérité. Pas tout. Mais la vérité. (un silence) Les gens qui nous aiment supportent mieux la vérité que le silence.
@@ -328,13 +328,13 @@ stupéfait(e) | 스뛰뻬페 | 깜짝 놀란 (B2)
 **le statut de repenti (C1):** 사법 협조자 지위. 범죄에 가담했으나 범죄를 막거나 공범을 밝히는 데 협조한 사람에게 감형·면제와 보호를 주는 제도.
 **Je ne suis pas un indicateur (C1):** indicateur = 경찰에 정보를 넘기는 사람(속어 indic, balance). 기자의 독립성을 지키는 핵심 문장.
 **Bien que + 접속법 (B2):** 양보. Bien que je comprenne votre position, je dois vous dire une chose.
-**même si + 직설법 (B1):** 양보(직설법!). Même devant Pierre. / même si c'est lent.
+**même / même si + 직설법 (B1):** même + 명사구 = '~라도'. Même devant Pierre. / même si + 직설법(접속법 아님!): Même si c'est lent, ça protège.
 **quoi que ce soit (C1):** "무엇이든". Je ne vous demande pas de retarder quoi que ce soit.
 **법률 프랑스어 (C1):** déposer plainte / le dépôt de plainte / un dossier en cours / la procédure / saisir une pièce / une peine réduite ou supprimée.
 **il ne serait pas absurde que + 접속법 (C1):** 완곡한 권유. Il ne serait pas absurde que Pierre m'appelle la veille au soir.
 **après que + 직설법 (B2):** après que sa voiture a brûlé. (원칙상 직설법, 구어에선 접속법도 흔함)
 **tant que + 부정 (B2):** Tant qu'il ne décide pas d'y entrer lui-même.
-**ne… jamais… à personne (B1):** On ne revient pas dans son quartier. / Il ne nous l'a jamais raconté.
+**ne… rien… à personne / ne… jamais (B1):** 부정어 결합. Un journaliste qui travaille pour la police ne sert à rien à personne. / Il ne nous l'a jamais raconté.
 **faire signe (B1):** 신호하다. Vous parlerez quand je vous ferai signe. / Il lui a fait signe de passer.
 **comme on dit… (B2):** Vous avez dit « je le connais » comme on dit « je l'aime ».
 **Ce serait dommage (B1):** "안됐을 거야". 조건법의 위협적 완곡 화법.

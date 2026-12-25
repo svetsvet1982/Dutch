@@ -8,7 +8,7 @@ Noémie: (vendredi, vingt heures ; au téléphone ; Julien et Camille l'écouten
 Camille: (inquiète) Et après ?
 (걱정스럽게) 그리고요?
 Noémie: Après, il a dit : « Tu es une bonne conductrice, Noémie. Ce serait dommage. » (un silence) Ils disent tous « ce serait dommage ». Ils apprennent ça à la même école ?
-그다음엔 그러더라고요. «넌 좋은 운전사야, 노에미. 안됐잖아.» (침묵) 다들 «안됐잖아»라고 하네요. 같은 학교에서 배우나 봐요?
+그다음엔 그러더라고요. «넌 좋은 운전사야, 노에미. 그러면 안타깝겠지.» (침묵) 다들 «안타깝겠지»라고 하네요. 같은 학교에서 배우나 봐요?
 Julien: (il échange un regard avec Camille) À Marseille aussi, on a entendu cette phrase.
 (카미유와 눈빛을 주고받는다) 마르세유에서도 그 말을 들었어요.
 Noémie: (un petit rire) Alors c'est la même école. (un silence) Lundi, ils me mettent de nuit. Officiellement, pour « réorganiser les équipes ». (un silence) Je ne vous ai rien donné qui vienne de la mine. Le papier est au clan. Ils ne peuvent rien me reprocher.
@@ -24,7 +24,7 @@ Noémie: Toujours. (un silence) Même quand il se tait.
 Réceptionniste: (samedi, sept heures ; elle sert le café sur la terrasse de l'hôtel) Vous partez tôt. (un silence) Où allez-vous, aujourd'hui ?
 (토요일 아침 일곱 시. 호텔 테라스에서 커피를 따라 준다) 일찍 나가시네요. (침묵) 오늘 어디 가세요?
 Camille: Au haut-commissariat. Puis à Païta. Puis sur la route de La Tontouta.
-고등판무관실요. 그다음 파이타. 그다음 톤투타 도로.
+고등판무관실이요. 그다음 파이타. 그다음 톤투타 도로.
 Réceptionniste: (elle fronce les sourcils) Sur la route ? Au barrage ? (un silence) Faites attention. Mon frère disait toujours : les barrages, ça commence avec des drapeaux et ça finit avec des pierres.
 (눈살을 찌푸린다) 도로요? 바리케이드요? (침묵) 조심하세요. 우리 오빠가 늘 그랬어요. 바리케이드는 깃발로 시작해서 돌로 끝난다고.
 Julien: Nous y sommes passés mardi. Ils ont été polis.
@@ -48,7 +48,7 @@ Gendarme: (dans le salon d'attente, un jeune gendarme en uniforme regarde le bad
 Camille: (surprise) Quimper ! Je suis de Douarnenez.
 (놀라서) 캥페르! 전 두아르느네 출신이에요.
 Gendarme: (il sourit pour la première fois) Une voisine. (un silence ; plus bas) Ça fait huit mois que je suis ici. Avant, je ne savais même pas placer la Nouvelle-Calédonie sur une carte.
-(처음으로 웃는다) 이웃이네요. (침묵. 더 낮게) 여기 온 지 팔 개월 됐어요. 그 전엔 뉴칼레도니아가 지도 어디 있는지도 몰랐어요.
+(처음으로 웃는다) 이웃이네요. (침묵. 더 낮게) 여기 온 지 팔 개월 됐어요. 그 전엔 뉴칼레도니아가 지도에서 어디 있는지도 몰랐어요.
 Julien: Et maintenant ?
 지금은요?
 Gendarme: (il réfléchit) Maintenant, je sais qu'on m'a envoyé maintenir l'ordre dans un endroit dont je ne connais pas l'histoire. (un silence) Le soir, je lis. Des livres sur 1988. Sur les accords. (un silence) Ne mettez pas mon nom, hein.
@@ -59,20 +59,20 @@ Lacombe: (un homme de soixante ans, costume clair, cheveux gris impeccables, ent
 (밝은색 정장에 회색 머리를 단정히 빗은 육십 대 남자가 들어와 악수한다) 베르트랑 라콩브입니다. 앉으시죠. (침묵) 르 파르라. 마르세유 기사 읽었습니다. 에너지가 넘치시더군요.
 Camille: Merci, monsieur le secrétaire général. (un silence) Deux ans après les émeutes, quelle est la situation sécuritaire aujourd'hui ?
 감사합니다, 사무총장님. (침묵) 소요 이 년 뒤인 지금, 치안 상황은 어떻습니까?
-Lacombe: (il croise les mains) La situation s'est considérablement améliorée. Le maintien de l'ordre est assuré sur l'ensemble du territoire. Les forces de l'ordre ont été renforcées, et les axes routiers principaux sont désormais libres de circulation. (un silence) Il subsiste, ponctuellement, quelques barrages filtrants, qui font l'objet d'un suivi attentif.
+Lacombe: (il croise les mains) La situation s'est considérablement améliorée. Le maintien de l'ordre est assuré sur l'ensemble du territoire. Les forces de l'ordre ont été renforcées, et les principaux axes routiers sont désormais dégagés. (un silence) Il subsiste, ponctuellement, quelques barrages filtrants, qui font l'objet d'un suivi attentif.
 (손을 깍지 낀다) 상황은 상당히 개선되었습니다. 영토 전역에서 질서 유지가 보장되고 있습니다. 치안 병력이 증강되었고, 주요 도로는 이제 자유롭게 통행할 수 있습니다. (침묵) 간헐적으로 일부 검문식 바리케이드가 남아 있으나, 이는 면밀한 관찰 대상입니다.
 Julien: (il note) « Font l'objet d'un suivi attentif. » (un silence) Mardi, nous avons passé un barrage sur la route de La Tontouta. Les jeunes nous ont dit qu'ils étaient là parce que personne ne les écoutait.
 (적는다) «면밀한 관찰 대상이다.» (침묵) 화요일에 톤투타 도로에서 바리케이드를 지났습니다. 젊은이들이 아무도 자기들 말을 듣지 않아서 거기 있다고 하더군요.
 Lacombe: (un sourire diplomatique) Je comprends ce sentiment. Il est réel, et il convient de le prendre au sérieux. (un silence) C'est précisément pour cela que l'État a engagé un cycle de discussions avec l'ensemble des forces politiques du territoire. Nous appelons au dialogue. Le dialogue est la seule voie.
 (외교적인 미소) 그 감정은 이해합니다. 실재하는 감정이고, 진지하게 받아들일 필요가 있지요. (침묵) 바로 그래서 국가가 영토 내 모든 정치 세력과 일련의 논의를 시작한 겁니다. 우리는 대화를 촉구합니다. 대화만이 유일한 길입니다.
-Camille: Le processus de décolonisation, prévu par les accords de Nouméa, est-il toujours en cours ?
+Camille: Le processus de décolonisation, prévu par l'accord de Nouméa, est-il toujours en cours ?
 누메아 협정에 명시된 탈식민 과정은 여전히 진행 중입니까?
 Lacombe: (il pèse ses mots) Le processus de décolonisation est inscrit dans la Constitution. L'État en est le garant. (un silence) Les modalités de sa poursuite font l'objet de discussions. Il ne m'appartient pas d'en préjuger l'issue.
 (말을 신중히 고른다) 탈식민 과정은 헌법에 명시되어 있습니다. 국가가 그 보증인입니다. (침묵) 그 지속 방식은 논의 중입니다. 결과를 예단하는 건 제 소관이 아닙니다.
 Julien: (il hoche la tête ; puis il change de ton, plus précis) Monsieur le secrétaire général, une dernière question. Au nord, une convention minière signée en 2019 accorde zéro virgule cinq pour cent de redevance aux clans, et un prix fixé pour quinze ans à une filiale d'un groupe français. (un silence) Le clan concerné affirme n'avoir jamais été consulté. L'État était-il informé ?
 (고개를 끄덕인다. 그러고는 어조를 바꿔 더 구체적으로) 사무총장님, 마지막 질문입니다. 북부에서 2019년에 체결된 광업 협약이 씨족에 0.5퍼센트의 사용료를, 프랑스 그룹 자회사에 십오 년 고정 가격을 부여했습니다. (침묵) 해당 씨족은 한 번도 협의받은 적이 없다고 합니다. 국가는 알고 있었습니까?
 Attachée: (elle se penche vers Lacombe) Monsieur, nous avions dit…
-(라콩브 쪽으로 몸을 숙인다) 총장님, 저희가 말씀드리기로…
+(라콩브 쪽으로 몸을 숙인다) 총장님, 미리 말씀드린 대로…
 Lacombe: (il lève la main ; il regarde Julien longtemps) Je vais vous répondre, monsieur Marchetti. (un silence) Le droit minier relève, en Nouvelle-Calédonie, de la compétence des provinces. Pas de l'État. (un silence) C'est la réponse juridique. Elle est exacte.
 (손을 든다. 쥘리앵을 오래 바라본다) 답해 드리죠, 마르케티 씨. (침묵) 뉴칼레도니아에서 광업법은 국가가 아니라 도(道)의 권한에 속합니다. (침묵) 그게 법적인 대답입니다. 정확한 대답이지요.
 Camille: Et la réponse… non juridique ?
@@ -82,7 +82,7 @@ Lacombe: (un long silence ; il regarde par la fenêtre, vers la baie) Je suis ic
 Julien: (doucement) C'est une réponse non juridique ?
 (조용히) 그게 법적이지 않은 대답입니까?
 Lacombe: (il se lève ; il sourit à peine) C'est une observation personnelle. Qui ne doit pas être citée avec mon nom. (un silence) Si vous écrivez « un haut fonctionnaire de l'État reconnaît que la question est difficile et importante », je ne vous contredirai pas.
-(일어선다. 거의 웃지 않는다) 개인적인 관찰입니다. 제 이름으로 인용하시면 안 되는. (침묵) «국가 고위 공무원 한 명은 이 문제가 어렵고 중요하다는 걸 인정한다»라고 쓰신다면 반박하지 않겠습니다.
+(일어선다. 희미하게 웃는다) 개인적인 관찰입니다. 제 이름으로 인용하시면 안 되는. (침묵) «국가 고위 공무원 한 명은 이 문제가 어렵고 중요하다는 걸 인정한다»라고 쓰신다면 반박하지 않겠습니다.
 Camille: (en se levant) Merci, monsieur.
 (일어서며) 감사합니다.
 Lacombe: (à la porte) Une dernière chose. (un silence) Ici, les mots pèsent plus lourd qu'à Paris. Un mot de trop, et une route se ferme. Un mot juste, et elle s'ouvre. (un silence) Choisissez bien les vôtres.
@@ -105,7 +105,7 @@ Eloi: Il va vous crier dessus pendant dix minutes. (un silence) Et après, il vo
 십 분 동안은 소리 지를 거예요. (침묵) 그다음엔 커피를 줄 거고요. 원래 그런 사람이에요.
 Julien: Vous l'aimez bien ?
 좋아하세요?
-Eloi: (il hésite) Je ne suis pas d'accord avec lui sur grand-chose. (un silence) Mais il paie ses chauffeurs à l'heure. Tous. Kanak ou pas. Et quand mon taxi est tombé en panne, l'année dernière, c'est son mécanicien qui l'a réparé. Gratuitement.
+Eloi: (il hésite) Je ne suis pas d'accord avec lui sur grand-chose. (un silence) Mais il paie ses chauffeurs à temps. Tous. Kanak ou pas. Et quand mon taxi est tombé en panne, l'année dernière, c'est son mécanicien qui l'a réparé. Gratuitement.
 (망설인다) 그 사람이랑 의견이 맞는 건 별로 없어요. (침묵) 그래도 기사들한테 월급을 제때 줘요. 다. 카낙이든 아니든. 그리고 작년에 내 택시가 고장 났을 때 그 집 정비사가 고쳐 줬어요. 공짜로.
 Camille: (elle note) Ici, personne n'est seulement une chose.
 (적는다) 여기선 아무도 한 가지로만 정의되지 않네.
@@ -122,7 +122,7 @@ Martin: Des jeunes. Des cagoules. La nuit. (un silence) La police n'a jamais tro
 Camille: (après un silence) Qui travaille pour vous, monsieur Martin ?
 (침묵 끝에) 마르탱 씨 회사에선 누가 일해요?
 Martin: (il hésite, puis il siffle ; un homme kanak d'une quarantaine d'années sort d'un hangar en s'essuyant les mains) Lui, par exemple. Simon. Mon chef d'atelier. Ça fait vingt-deux ans qu'il est avec moi.
-(망설이다가 휘파람을 분다. 사십 대 카낙 남자가 손을 닦으며 창고에서 나온다) 저 사람 같은 사람. 시몽. 우리 정비 반장. 나랑 이십이 년째 일해요.
+(망설이다가 휘파람을 분다. 사십 대 카낙 남자가 손을 닦으며 창고에서 나온다) 예를 들면 저 사람. 시몽. 우리 정비 반장. 나랑 이십이 년째 일해요.
 Simon: (il serre la main des journalistes) Bonjour.
 (기자들과 악수한다) 안녕하세요.
 Martin: (plus bas) La nuit où mes camions ont brûlé, c'est Simon qui est venu le premier. Avec son extincteur. (un silence) Le lendemain, des gens de sa tribu lui ont dit qu'il était un traître. Parce qu'il travaillait pour un Caldoche.
@@ -172,7 +172,7 @@ Wilfried: (aussitôt, il fait signe aux autres d'écarter les pneus) Passez, mad
 Automobiliste: (surprise, elle le regarde) Je… oui. Merci. (un silence) Merci, mon garçon.
 (놀라서 그를 본다) 난… 네. 고마워요. (침묵) 고마워요, 젊은이.
 Wilfried: (la voiture repart ; il revient vers Julien et Camille) Vous voyez ? (un silence) Ça aussi, vous pouvez l'écrire. On n'est pas là pour empêcher les gens de vivre. On est là pour qu'ils nous voient.
-(차가 떠난다. 쥘리앵과 카미유에게 돌아온다) 봤죠? (침묵) 그것도 써도 돼요. 우린 사람들이 못 살게 하려고 여기 있는 게 아니에요. 우리를 봐 달라고 있는 거지.
+(차가 떠난다. 쥘리앵과 카미유에게 돌아온다) 봤죠? (침묵) 그것도 써도 돼요. 우린 사람들 생활을 막으려고 여기 있는 게 아니에요. 우리를 봐 달라고 있는 거지.
 Mère: (une femme d'une quarantaine d'années arrive avec une grande marmite et des gobelets) Wilfried ! Le riz est prêt. (elle voit les journalistes) Et eux, ils mangent aussi ?
 (사십 대 여성이 큰 냄비와 컵들을 들고 온다) 윌프리드! 밥 됐다. (기자들을 본다) 저 사람들도 먹니?
 Wilfried: (gêné) Maman… Ce sont les journalistes. Ceux de l'oncle Eloi.
@@ -200,7 +200,7 @@ Wilfried: (il rit, sans joie) On a écrit des lettres. Mon oncle André en a éc
 Julien: (surpris) André ? Le chef de clan, près de Koné ? (un silence) C'est votre oncle aussi ?
 (놀라서) 앙드레요? 코네 근처 씨족장? (침묵) 당신 삼촌이기도 해요?
 Wilfried: (il sourit) Ici, tout le monde est l'oncle de quelqu'un. (un silence) André est le frère de la mère de ma mère. Chez nous, ça fait de lui mon oncle.
-(웃는다) 여기선 다들 누군가의 삼촌이에요. (침묵) 앙드레는 우리 엄마의 엄마의 남동생이에요. 우리 쪽에선 그럼 삼촌이죠.
+(웃는다) 여기선 다들 누군가의 삼촌이에요. (침묵) 앙드레는 우리 외할머니의 남자 형제예요. 우리 쪽에선 그럼 삼촌이죠.
 Jeune femme: (elle regarde Julien sérieusement) Vous avez parlé avec un monsieur de l'État, ce matin ?
 (진지하게 쥘리앵을 본다) 오늘 아침에 국가 쪽 아저씨랑 얘기했어요?
 Julien: Oui.
