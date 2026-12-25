@@ -3,13 +3,13 @@
 핵심 표현: Je n'aurais jamais dû · En échange de… · Asseyez-vous · Qu'est-ce que vous auriez fait à ma place ?
 
 ## 대화
-Momo: (sept heures cinquante, il pose un plateau de cafés devant la porte de la salle de réunion) Sept cafés. (il regarde Léa) Vous avez tous des têtes d'enterrement, encore.
-(일곱 시 오십 분, 회의실 문 앞에 커피 쟁반을 내려놓으며) 커피 일곱 잔. (레아를 보며) 다들 또 장례식 얼굴이네.
+Momo: (sept heures cinquante, il pose un plateau de cafés devant la porte de la salle de réunion) Sept cafés. (il regarde Léa) Vous avez encore tous des têtes d'enterrement.
+(일곱 시 오십 분, 회의실 문 앞에 커피 쟁반을 내려놓으며) 커피 일곱 잔. (레아를 보며) 다들 또 초상집 얼굴이네.
 Léa: (elle prend le plateau) Merci, Momo. Aujourd'hui, c'est normal.
 (쟁반을 받으며) 고마워요, 모모. 오늘은 그게 정상이에요.
 Momo: (il baisse la voix) Il y a un problème ? Avec le nouveau ? Il est venu hier soir à mon café, il était tard. Il n'a rien commandé. Il a juste regardé la rue.
 (목소리를 낮추며) 무슨 문제 있어? 그 신입이랑? 어젯밤에 내 카페에 왔었어, 늦게. 아무것도 안 시켰어. 그냥 거리만 봤어.
-Léa: (un silence) Je ne peux pas vous dire, Momo. Pas aujourd'hui.
+Léa: (un silence) Je ne peux pas vous le dire, Momo. Pas aujourd'hui.
 (침묵) 말씀 못 드려요, 모모. 오늘은요.
 Momo: (il hoche la tête) Je comprends. Je garde la porte. Personne n'entre.
 (고개를 끄덕이며) 알겠어. 내가 문 지킬게. 아무도 못 들어가.
@@ -19,7 +19,7 @@ Karim: Même pas un petit peu ?
 조금도 안 돼요?
 Hélène: Même pas un petit peu. Un homme qu'on insulte se défend. Un homme qu'on écoute finit par parler.
 조금도. 욕먹는 사람은 방어해. 귀 기울여 주는 사람은 결국 말을 해.
-Gilles: (il pose son téléphone au milieu de la table) Aubry est en ligne. Il écoute, il ne parle pas. Sauf si nous sortons de la loi.
+Gilles: (il pose son téléphone au milieu de la table) Aubry est en ligne. Il écoute, il ne parle pas. Sauf si nous sortons de la légalité.
 (탁자 가운데 휴대폰을 놓으며) 오브리가 연결돼 있어. 듣기만 하고 말은 안 해. 우리가 법을 벗어나지 않는 한.
 Aubry: (au haut-parleur) Bonjour à tous. Rappel : il a le droit de se lever et de partir quand il veut. Personne ne ferme la porte à clé. Personne ne prend son téléphone.
 (스피커로) 다들 안녕하세요. 다시 말씀드리지만, 그는 원할 때 언제든 일어나서 나갈 권리가 있어요. 아무도 문을 잠그지 마세요. 아무도 그의 휴대폰을 뺏지 마세요.
@@ -33,7 +33,7 @@ Léa: (elle serre sa tasse) J'ai mal au ventre. Mais je veux être là.
 (잔을 꼭 쥐며) 배가 아파요. 하지만 여기 있고 싶어요.
 Hélène: Tu as le droit d'être là. Plus que n'importe qui.
 넌 여기 있을 권리가 있어. 누구보다도.
-Thomas: (huit heures pile, il arrive, rasé de près, une chemise blanche ; il voit la salle de réunion, les stores fermés) Bonjour ! Réunion à huit heures, un vendredi ? C'est grave ?
+Thomas: (huit heures pile, il arrive, rasé de près, une chemise blanche ; il voit la salle de réunion, les stores baissés) Bonjour ! Réunion à huit heures, un vendredi ? C'est grave ?
 (정각 여덟 시, 깔끔하게 면도하고 흰 셔츠 차림으로 도착한다. 블라인드가 내려진 회의실을 본다) 안녕! 금요일 여덟 시에 회의? 심각한 거야?
 Hélène: (elle ouvre la porte) Entre, Thomas. Asseyez-vous, tout le monde.
 (문을 열며) 들어와, 토마. 다들 앉으세요.
@@ -45,7 +45,7 @@ Thomas: (il s'assoit, il pose son sac sur ses genoux) Je vous écoute.
 (앉아서 가방을 무릎 위에 놓으며) 듣고 있어요.
 Hélène: (elle pose une feuille sur la table) La dépêche AFP d'hier. Le communiqué des avocats de Serge Malaurie. Tu l'as lue.
 (탁자 위에 종이 한 장을 놓으며) 어제 AFP 속보. 세르주 말로리 변호인단 보도자료. 읽었지.
-Thomas: Oui. Comme tout le monde. Ils démentent un compte à Chypre. Classique.
+Thomas: Oui. Comme tout le monde. Ils démentent l'existence d'un compte à Chypre. Classique.
 네. 다들 읽었죠. 키프로스 계좌를 부인하더군요. 전형적이죠.
 Hélène: Ce compte n'existe pas, Thomas. Je l'ai inventé. Lundi soir. Et je ne l'ai raconté qu'à une seule personne. (un silence) À toi.
 그 계좌는 존재하지 않아, 토마. 내가 지어냈어. 월요일 저녁에. 그리고 단 한 사람한테만 얘기했어. (침묵) 너한테.
@@ -62,7 +62,7 @@ Thomas: (il se tourne vers Julien) Et toi, tu es sûr de toi ? Tu es entré dans
 Hélène: Julien ne savait pas. Personne ne savait. (un silence) Et ce n'est pas tout.
 쥘리앵은 몰랐어. 아무도 몰랐어. (침묵) 그리고 그게 다가 아니야.
 Karim: (il tourne son ordinateur vers Thomas ; sur l'écran, la photo de Léa : un homme aux cheveux blancs, une canne, sur les marches de Saint-Sulpice) Hier soir. Dix-neuf heures quarante. Saint-Sulpice.
-(노트북을 토마 쪽으로 돌린다. 화면에 레아의 사진: 생쉴피스 계단 위의 흰머리, 지팡이 남자) 어젯밤. 저녁 일곱 시 사십 분. 생쉴피스.
+(노트북을 토마 쪽으로 돌린다. 화면에 레아의 사진: 생쉴피스 계단 위의 흰머리에 지팡이를 짚은 남자) 어젯밤. 저녁 일곱 시 사십 분. 생쉴피스.
 Thomas: (il regarde la photo ; son visage devient blanc) …
 (사진을 본다. 얼굴이 하얗게 질린다) …
 Karim: Victor Harmel. Argos Conseil. Il s'est assis derrière toi, au quatrième rang. Il t'a donné une enveloppe.
@@ -73,7 +73,7 @@ Camille: Dans la rue. Seulement dans la rue. Et dans une église ouverte à tout
 거리에서. 거리에서만. 그리고 모두에게 열린 성당에서.
 Thomas: (il regarde Léa) Et c'est toi qui as pris la photo. Sur les marches. (un silence) Il m'a dit : « Il y avait une jeune femme, sur les marches. Elle avait froid. » Je n'ai pas compris.
 (레아를 보며) 그리고 사진 찍은 게 너구나. 계단에서. (침묵) 그 사람이 말했어. «계단에 젊은 여자가 있었어요. 추워 보이더군요.» 난 이해 못 했지.
-Léa: (elle soutient son regard) Il m'a dit bonne soirée.
+Léa: (elle soutient son regard) Il m'a souhaité bonne soirée.
 (그의 시선을 피하지 않고) 저한테 좋은 저녁 되라고 했어요.
 Thomas: (il ferme les yeux) Mon Dieu.
 (눈을 감으며) 맙소사.
@@ -82,7 +82,7 @@ Hélène: (doucement) Thomas. On ne va pas te frapper. On ne va pas appeler la p
 Thomas: (un très long silence ; il ouvre son sac, il sort l'enveloppe, il la pose sur la table) Cinq mille euros.
 (아주 긴 침묵. 가방을 열어 봉투를 꺼내 탁자 위에 놓는다) 5천 유로.
 Gilles: (il ne touche pas l'enveloppe) Pour quoi ?
-(봉투를 건드리지 않고) 뭐에 대한 거야?
+(봉투를 건드리지 않고) 무슨 대가야?
 Thomas: (sa voix casse) Pour Chypre. Pour les missiles. Pour les questions de Pradel. Pour tout.
 (목소리가 갈라지며) 키프로스. 미사일. 프라델 질문. 전부에 대해.
 Léa: (très bas) Les missiles. Sur les marches.
@@ -90,7 +90,7 @@ Léa: (très bas) Les missiles. Sur les marches.
 Thomas: (il ne peut pas la regarder) Je t'ai entendue. Avec Nicolas. Je n'étais pas au téléphone avec ma mère. Je t'avais suivie depuis le restaurant. (un silence) Je n'aurais jamais dû.
 (그녀를 쳐다보지 못한다) 네 말을 들었어. 니콜라랑. 엄마랑 통화 중이었던 게 아니야. 식당에서부터 따라갔어. (침묵) 절대 그러지 말았어야 했는데.
 Léa: Et après, vous m'avez laissée porter le chapeau. Pendant trois jours.
-그리고 그다음엔 저한테 누명을 씌우셨죠. 사흘 동안.
+그리고 그다음엔 제가 누명을 쓰게 내버려 두셨죠. 사흘 동안.
 Thomas: (il se cache le visage dans les mains) Harmel m'a dit : « Si on soupçonne la petite, on ne vous soupçonnera pas. » Je l'ai laissé faire. Je n'aurais jamais dû le laisser faire.
 (두 손에 얼굴을 묻으며) 아르멜이 그랬어. «그 아가씨를 의심하면 당신은 의심받지 않을 거요.» 그렇게 하게 놔뒀어. 절대 놔두지 말았어야 했는데.
 Camille: (froidement) Tu lui as offert du champagne. Une couronne. Un livre d'Albert Londres.
@@ -99,8 +99,8 @@ Thomas: (il relève la tête) Parce que j'avais honte ! Chaque cadeau, c'était�
 (고개를 들며) 부끄러워서였어! 선물 하나하나가… (멈춘다) 뭐였는지 모르겠어. 사과 아닌 사과였겠지.
 Hélène: Depuis quand, Thomas ?
 언제부터야, 토마?
-Thomas: (un silence ; il regarde la table) Depuis avant. Avant d'arriver ici.
-(침묵. 탁자를 바라보며) 그 전부터. 여기 오기 전부터.
+Thomas: (un silence ; il regarde la table) Depuis bien avant. Avant même d'arriver ici.
+(침묵. 탁자를 바라보며) 훨씬 전부터. 여기 오기도 전부터.
 Gilles: (lentement) Tu veux dire que… ta candidature…
 (천천히) 그 말은… 네 지원이…
 Thomas: Argos m'a demandé de postuler au Phare. Quand vous avez publié l'affaire Orsenne en décembre. Ils voulaient quelqu'un à l'intérieur. (un silence) Je suis entré dans cette rédaction pour vous espionner.
@@ -139,7 +139,7 @@ Thomas: Un soir, un homme très poli m'a invité à déjeuner. Victor Harmel. Il
 어느 날 저녁, 아주 정중한 남자가 점심을 같이 하자고 했어요. 빅토르 아르멜. 제 빚의 정확한 액수를 알고 있었어요. 파운드 단위까지. (침묵) 클럽에서 제 빚을 사들였던 거예요.
 Gilles: Racheté ta dette…
 네 빚을 사들였다고…
-Thomas: Il m'a dit : « Vous ne me devez plus rien, au club. Vous me devez tout, à moi. » (un silence) Et il m'a proposé un marché. Effacer ma dette, petit à petit. En échange de… services.
+Thomas: Il m'a dit : « Vous ne devez plus rien au club. Vous me devez tout, à moi. » (un silence) Et il m'a proposé un marché. Effacer ma dette, petit à petit. En échange de… services.
 그가 말했어요. «이제 클럽엔 아무것도 빚진 게 없소. 전부 나한테 빚진 거요.» (침묵) 그리고 거래를 제안했어요. 빚을 조금씩 없애 주겠다고. 그 대가로… 봉사를.
 Hélène: En échange de quoi, exactement ?
 정확히 뭘 대가로?
@@ -172,7 +172,7 @@ Julien: (un silence ; il échange un regard avec Hélène) Elle nous les a donn�
 Thomas: (il hoche la tête, les yeux pleins de larmes) La vie d'un homme. Ça, je ne pouvais pas.
 (눈물이 가득한 채 고개를 끄덕이며) 한 사람의 목숨. 그건 못 하겠더라고.
 Camille: (un silence ; un peu moins froide) Et les cinq mille euros ? Hier ? « C'est la dernière fois. Vous avez promis. »
-(침묵. 조금 덜 차갑게) 그럼 5천 유로는? 어제? «이번이 마지막이야. 약속했잖아.»
+(침묵. 조금 덜 차갑게) 그럼 5천 유로는? 어제? «이번이 마지막이에요. 약속하셨잖아요.»
 Thomas: (il la regarde, stupéfait) Tu étais dans le café ?
 (어리둥절해서 그녀를 보며) 카페에 있었어?
 Camille: Au fond. Dans le miroir.
@@ -201,7 +201,7 @@ Aubry: (au haut-parleur) Tout entendu. (un silence) Légalement, rien ne vous in
 (스피커로) 다 들었어요. (침묵) 법적으로, 직원을 매수한 민간 회사에 그 직원이 가짜 정보를 보내도록 두는 걸 막는 건 없어요. 독자에게 거짓말하는 것도 아니고. 사법부에 거짓말하는 것도 아니죠.
 Hélène: Mais ?
 하지만요?
-Aubry: Mais trois conditions. Un : il le fait volontairement, et vous le notez par écrit. Deux : vous ne publiez jamais ce qu'il envoie. Trois : le jour où vous publierez sur Argos, vous direz à vos lecteurs comment vous l'avez appris.
+Aubry: Mais à trois conditions. Un : il le fait volontairement, et vous le notez par écrit. Deux : vous ne publiez jamais ce qu'il envoie. Trois : le jour où vous publierez sur Argos, vous direz à vos lecteurs comment vous l'avez appris.
 하지만 조건이 세 가지 있어요. 하나: 그가 자발적으로 하고, 그걸 서면으로 남길 것. 둘: 그가 보내는 내용은 절대 보도하지 말 것. 셋: 아르고스에 대해 보도하는 날, 어떻게 알게 됐는지 독자에게 밝힐 것.
 Gilles: (il regarde Thomas) Volontairement ?
 (토마를 바라보며) 자발적으로?
@@ -209,7 +209,7 @@ Thomas: (un silence, puis il hoche la tête) Volontairement.
 (침묵, 그리고 고개를 끄덕이며) 자발적으로.
 Julien: (il réfléchit) Un agent double. On lui fait croire que nous ne publierons rien avant février. Et on publie dès la libération.
 (생각하며) 이중간첩. 2월 전엔 아무것도 보도하지 않을 거라고 믿게 하고. 석방되자마자 보도하는 거죠.
-Camille: Ça leur évitera aussi de faire pression sur Lemaire pendant les dernières négociations. S'ils se croient tranquilles, ils ne bougeront pas.
+Camille: Ça les empêchera aussi de faire pression sur Lemaire pendant les dernières négociations. S'ils se croient tranquilles, ils ne bougeront pas.
 그러면 막바지 협상 동안 그들이 르메르 쪽에 압력을 넣는 것도 막을 수 있어. 안심하고 있으면 움직이지 않을 테니까.
 Gilles: (à Thomas) Et ta fille ?
 (토마에게) 그럼 네 딸은?
@@ -224,8 +224,8 @@ Thomas: (il sort son portefeuille, il pose une petite photo sur la table : une f
 Léa: (elle regarde la photo) Elle vous ressemble.
 (사진을 보며) 닮았네요.
 Thomas: (un sourire brisé) Elle a les yeux de sa mère. Heureusement. (un silence) Sa mère ne sait rien. Si je porte plainte, elle saura tout. Le poker. Les dettes. Tout.
-(부서진 미소로) 엄마 눈을 닮았어. 다행히. (침묵) 애 엄마는 아무것도 몰라. 고소하면 다 알게 될 거야. 포커. 빚. 전부.
-Gilles: Elle saura aussi que tu as protégé ta fille. C'est par ça que tu commences, Thomas.
+(일그러진 미소로) 엄마 눈을 닮았어. 다행히. (침묵) 애 엄마는 아무것도 몰라. 고소하면 다 알게 될 거야. 포커. 빚. 전부.
+Gilles: Elle saura aussi que tu as protégé ta fille. C'est par là que tu commences, Thomas.
 네가 딸을 지켰다는 것도 알게 되겠지. 거기서부터 시작하는 거야, 토마.
 Thomas: (il la regarde longtemps) Pourquoi vous feriez ça ? Pour moi ? Après ce que j'ai fait ?
 (오랫동안 그녀를 바라보며) 왜 그렇게까지 해요? 저를 위해? 제가 한 짓이 있는데?
@@ -233,7 +233,7 @@ Hélène: Pas pour toi. Pour une petite fille de neuf ans qui n'a rien demandé.
 너를 위해서가 아니야. 아무것도 바라지 않은 아홉 살 여자아이를 위해서지. (침묵) 그리고 네가 안 르메르한테 조심하라고 했으니까.
 Thomas: (il pleure, sans bruit) …
 (소리 없이 운다) …
-Léa: (un long silence ; elle pousse un café vers lui) Votre café. Il va être froid.
+Léa: (un long silence ; elle pousse un café vers lui) Votre café. Il va refroidir.
 (긴 침묵. 커피 한 잔을 그에게 밀어 주며) 커피요. 식겠어요.
 Thomas: (il regarde la tasse, puis Léa) Léa… pardon. Pour les marches. Pour les trois jours. Pour la couronne. Je n'aurais jamais dû te faire ça.
 (잔을 보고, 레아를 보며) 레아… 미안해. 계단. 그 사흘. 왕관. 너한테 절대 그러지 말았어야 했어.
@@ -295,7 +295,7 @@ Momo: (il regarde Thomas, au bout du couloir, le téléphone à l'oreille, le fr
 (복도 끝, 이마를 창문에 대고 전화하는 토마를 보며) 저 사람은 방금 태어난 사람 같네. 아니면 방금 죽었거나. 모르겠어.
 Léa: (doucement) Un peu des deux, je crois.
 (조용히) 조금씩 둘 다인 것 같아요.
-Karim: (plus tard, près de la machine à café, à Léa) Tu étais dure avec lui. « Je ne vous pardonne pas. »
+Karim: (plus tard, près de la machine à café, à Léa) Tu as été dure avec lui. « Je ne vous pardonne pas. »
 (나중에 커피 머신 옆에서 레아에게) 그 사람한테 단호하더라. «용서 안 해요.»
 Léa: (elle appuie sur le bouton) J'ai dit « pas aujourd'hui ». (un silence) Ce n'est pas la même chose que « jamais ».
 (버튼을 누르며) «오늘은»이라고 했어요. (침묵) «절대»랑은 다르잖아요.

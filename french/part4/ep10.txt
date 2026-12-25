@@ -22,7 +22,7 @@ Karim: (il arrive le premier, avec un paquet) Joyeux anniversaire, Léa ! Vingt-
 Léa: (elle rit) Tu as trente et un ans, Karim.
 (웃으며) 카림은 서른하나잖아요.
 Karim: Justement. Je sais de quoi je parle. (il lui donne le paquet) Ouvre-le.
-그러니까. 내가 뭘 아는 거지. (꾸러미를 건네며) 열어 봐.
+그러니까. 내가 잘 알지. (꾸러미를 건네며) 열어 봐.
 Léa: (elle ouvre) Un casque. Pour écouter de la musique.
 (열며) 헤드폰이네요. 음악 듣는 거.
 Karim: Pour ne plus entendre Julien dire « on vérifie » toutes les trois minutes.
@@ -31,7 +31,7 @@ Julien: (il entre derrière lui) J'ai entendu, Karim.
 (그 뒤로 들어오며) 다 들었어, 카림.
 Karim: (il lève les mains) C'était une blague !
 (두 손을 들며) 농담이었어요!
-Julien: (il donne une petite boîte à Léa) Pour toi. De la part de nous tous. Hélène, Camille, Karim et moi.
+Julien: (il donne une petite boîte à Léa) Pour toi. De notre part à tous. Hélène, Camille, Karim et moi.
 (레아에게 작은 상자를 건네며) 너 줄 거. 우리 모두가. 엘렌, 카미유, 카림, 그리고 나.
 Léa: (elle ouvre) Un stylo. Un vrai stylo-plume. (elle lit la gravure) « Léa Morel. Journaliste. »
 (열며) 펜이다. 진짜 만년필. (새겨진 글자를 읽으며) «레아 모렐. 기자.»
@@ -47,7 +47,7 @@ Léa: Encore ? Vous avez dit la même chose aux vœux.
 또요? 신년 하례회 때도 똑같은 말 하셨잖아요.
 Hélène: Et cette fois, je le pense vraiment.
 그리고 이번엔 진심이야.
-Fatou: (elle arrive avec Aïssatou, toutes les deux en riant) Bon anniversaire, Léa !
+Fatou: (elle arrive avec Aïssatou ; elles rient toutes les deux) Bon anniversaire, Léa !
 (아이사투와 함께 웃으며 도착하며) 생일 축하해, 레아!
 Léa: (elle court vers elles) Fatou ! Aïssatou ! Vous êtes venues !
 (그들에게 달려가며) 파투! 아이사투! 왔구나!
@@ -101,7 +101,7 @@ Fatou: (elle s'assoit à côté de Léa, essoufflée d'avoir dansé) Karim danse
 (춤추느라 숨이 찬 채 레아 옆에 앉으며) 카림 진짜 춤 못 춘다.
 Léa: (elle rit) Je t'avais prévenue. Et tes cours du soir ? Le bac ?
 (웃으며) 내가 말했잖아. 그리고 야간 수업은? 바칼로레아는?
-Fatou: Trois soirs par semaine. Les maths, c'est facile. Le français… (elle grimace) Les dissertations. Je déteste.
+Fatou: Trois soirs par semaine. Les maths, c'est facile. Le français… (elle grimace) Les dissertations. Je déteste ça.
 일주일에 세 번. 수학은 쉬워. 프랑스어는… (얼굴을 찡그리며) 논술. 정말 싫어.
 Léa: Nicolas est professeur de français. Il peut t'aider.
 니콜라가 프랑스어 선생님이야. 도와줄 수 있어.
@@ -153,8 +153,8 @@ Léa: (elle regarde ses mains) Ce n'est rien.
 (자기 손을 바라보며) 아무것도 아니야.
 Nicolas: Léa. Depuis deux semaines, tu ne dors plus. Tu regardes tout le monde comme un suspect. Tu m'as demandé si je m'étais levé la nuit. (doucement) Parle-moi.
 레아. 2주째 잠을 못 자잖아. 모든 사람을 용의자처럼 보고. 나한테 밤에 일어났냐고 묻기까지 했고. (조용히) 나한테 말해.
-Léa: (un long silence ; elle a bu un peu trop de champagne ; elle soupire) Lundi, Julien m'a dit un secret. Un contact au Kandara. Un mécanicien. Il dit que les hélicoptères d'Orsenne ont été livrés avec des missiles. Des missiles qui ne sont pas dans le contrat.
-(긴 침묵. 샴페인을 좀 많이 마셨다. 한숨을 쉬며) 월요일에 쥘리앵이 비밀을 하나 말해 줬어. 칸다라의 연락처. 정비사. 오르센 헬기들이 미사일을 달고 인도됐대. 계약서에 없는 미사일을.
+Léa: (un long silence ; elle a bu un peu trop de champagne ; elle soupire) Lundi, Julien m'a confié un secret. Un contact au Kandara. Un mécanicien. Il dit que les hélicoptères d'Orsenne ont été livrés avec des missiles. Des missiles qui ne sont pas dans le contrat.
+(긴 침묵. 샴페인을 좀 많이 마셨다. 한숨을 쉬며) 월요일에 쥘리앵이 비밀을 하나 말해 줬어. 칸다라에 있는 정보원. 정비사. 오르센 헬기들이 미사일을 달고 인도됐대. 계약서에 없는 미사일을.
 Nicolas: (il ouvre de grands yeux) Des missiles ?
 (눈을 크게 뜨며) 미사일?
 Léa: Non déclarés. Personne ne doit le savoir. Et le lendemain, Thomas te demande si je travaille sur les hélicoptères. Tu comprends pourquoi j'ai eu peur ?
@@ -188,9 +188,9 @@ Léa: (elle se fige) Thomas… Tu étais là depuis longtemps ?
 Thomas: Deux minutes. Je téléphonais à ma mère. (il sourit) Elle me demande toujours si je mange bien.
 2분. 엄마한테 전화하던 중이었어. (웃으며) 늘 잘 먹고 다니냐고 물으시거든.
 Léa: (très pâle) Comme toutes les mères.
-(아주 창백하게) 다른 엄마들처럼요.
+(아주 창백하게) 엄마들은 다 그렇죠.
 Thomas: Comme toutes les mères. (il ouvre la porte du bar) Allez, rentrez. Il reste du champagne.
-다른 엄마들처럼. (바 문을 열며) 자, 들어가. 샴페인 남았어.
+엄마들은 다 그렇지. (바 문을 열며) 자, 들어가. 샴페인 남았어.
 Nicolas: (à voix basse, à Léa, quand Thomas est rentré) Tu crois qu'il a entendu ?
 (토마가 들어가자 레아에게 작게) 들었을까?
 Léa: (elle regarde la porte cochère, l'ombre, les marches) Je ne sais pas. (un silence) Deux minutes, il a dit. Et nous, on est restés dix minutes.
@@ -200,7 +200,7 @@ Karim: (lundi, à onze heures, à la rédaction, il se lève d'un coup devant se
 Hélène: (elle sort de son bureau) Quoi ?
 (사무실에서 나오며) 뭐야?
 Karim: (à voix basse, il montre l'écran) Une alerte. Un des mots. Sur le compte d'un journaliste du Courrier de Paris. Il y a dix minutes. (il lit) « Selon nos informations, des missiles non déclarés auraient été livrés avec les hélicoptères vendus au Kandara. Le Phare travaillerait sur le sujet. Orsenne Défense dément formellement. »
-(작게 화면을 가리키며) 알림이에요. 단어 하나. 쿠리에 드 파리 기자의 계정에서. 10분 전에요. (읽으며) «저희가 입수한 정보에 따르면 칸다라에 판매된 헬기와 함께 신고되지 않은 미사일이 인도된 것으로 보인다. 르 파르가 이 주제를 취재하고 있는 것으로 보인다. 오르센 데팡스는 이를 공식 부인한다.»
+(작게 화면을 가리키며) 알림이에요. 그 단어 중 하나요. 쿠리에 드 파리 기자의 계정에서. 10분 전에요. (읽으며) «저희가 입수한 정보에 따르면 칸다라에 판매된 헬기와 함께 신고되지 않은 미사일이 인도된 것으로 보인다. 르 파르가 이 주제를 취재하고 있는 것으로 보인다. 오르센 데팡스는 이를 공식 부인한다.»
 Julien: (il se fige) Missiles.
 (얼어붙으며) 미사일.
 Hélène: (très bas) Information A.
@@ -210,7 +210,7 @@ Karim: (il ne regarde personne) Information A. Celle de Léa.
 Léa: (elle arrive avec son café, elle voit leurs visages) Qu'est-ce qui se passe ? Pourquoi vous me regardez comme ça ?
 (커피를 들고 오다가 그들의 얼굴을 본다) 무슨 일이에요? 왜 저를 그렇게 봐요?
 Julien: (calme, mais la voix serrée) Léa. Viens dans le bureau d'Hélène. Maintenant.
-(침착하지만 목이 멘 목소리로) 레아. 엘렌 사무실로 와. 지금.
+(침착하지만 굳은 목소리로) 레아. 엘렌 사무실로 와. 지금.
 Léa: (dans le bureau, porte fermée, devant l'écran) « Des missiles non déclarés… » (elle pâlit) Mais je n'ai rien dit à personne… (elle s'arrête) Sauf…
 (문을 닫은 사무실에서 화면 앞에 서서) «신고되지 않은 미사일…» (창백해지며) 그런데 전 아무한테도 말 안 했어요… (말을 멈추며) 빼고는…
 Hélène: Sauf ?
@@ -220,7 +220,7 @@ Léa: (les larmes aux yeux) Sauf à Nicolas. Samedi soir. Sur les marches. J'ava
 Julien: (un long silence) Tu l'as dit à Nicolas.
 (긴 침묵) 니콜라한테 말했구나.
 Léa: Seulement à Nicolas. Je te jure. À personne d'autre. (elle voit son regard) Julien… ce n'est pas ce que tu crois. Je ne travaille pas pour eux. Nicolas non plus. Il est professeur. Il n'a parlé à personne. Il me l'a juré.
-니콜라한테만요. 맹세해요. 다른 사람한텐 아무도요. (그의 눈빛을 보고) 쥘리앵… 그런 게 아니에요. 전 그들을 위해 일하지 않아요. 니콜라도요. 선생님이에요. 아무한테도 말 안 했어요. 저한테 맹세했어요.
+니콜라한테만요. 맹세해요. 다른 사람한텐 안 했어요. (그의 눈빛을 보고) 쥘리앵… 그런 게 아니에요. 전 그들을 위해 일하지 않아요. 니콜라도요. 선생님이에요. 아무한테도 말 안 했어요. 저한테 맹세했어요.
 Hélène: (doucement) Léa. Assieds-toi.
 (조용히) 레아. 앉아.
 Léa: (elle ne s'assoit pas) Il y avait quelqu'un. Sur les marches. Thomas. Il est sorti de l'ombre quand on remontait. Il a dit qu'il était là depuis deux minutes. On était là depuis dix.
@@ -229,7 +229,7 @@ Julien: (il la regarde longtemps) Thomas était là ?
 (한참 그녀를 바라보며) 토마가 거기 있었다고?
 Léa: Dans l'ombre d'une porte cochère. Au téléphone. Il a dit qu'il appelait sa mère.
 대문 그늘 속에. 통화 중이었어요. 엄마한테 전화하는 중이라고 했어요.
-Hélène: (un long silence ; elle regarde Julien) Information A est sortie. Mais elle est sortie après avoir été dite à voix haute, dans la rue, à côté de Thomas.
+Hélène: (un long silence ; elle regarde Julien) L'information A est sortie. Mais elle est sortie après avoir été dite à voix haute, dans la rue, à côté de Thomas.
 (긴 침묵. 쥘리앵을 바라보며) 정보 A가 나왔어. 그런데 거리에서, 토마 옆에서 큰 소리로 말해진 뒤에 나왔지.
 Julien: Ou elle est sortie par Nicolas.
 아니면 니콜라를 통해 나왔거나.
@@ -243,8 +243,8 @@ Julien: (un très long silence) Je ne peux pas te répondre.
 (아주 긴 침묵) 대답할 수 없어.
 Léa: (elle rit, un rire triste) Camille avait raison. Tu regardes ma bouche, pas mes yeux. (elle se lève) Je vais travailler. Comme d'habitude. Comme si de rien n'était. (à la porte) Et quand vous aurez trouvé la vraie taupe… vous me le direz ?
 (슬프게 웃으며) 카미유 말이 맞았네요. 제 눈이 아니라 입을 보시네요. (일어서며) 일하러 갈게요. 평소처럼. 아무 일 없는 척. (문간에서) 그리고 진짜 두더지를 찾으면… 말해 주실 거죠?
-Hélène: (doucement) Nous te le dirons. La première.
-(조용히) 말해 줄게. 제일 먼저.
+Hélène: (doucement) Nous te le dirons. Tu seras la première à le savoir.
+(조용히) 말해 줄게. 네가 제일 먼저 알게 될 거야.
 Léa: (elle sort, elle ferme la porte doucement)
 (나가서 조용히 문을 닫는다) …
 Julien: (il regarde la porte fermée) Elle a raison. On lui a tendu un piège. Et elle est tombée dedans. Par amour. Par fatigue. Par champagne.
@@ -288,7 +288,7 @@ Léa: Je sais.
 Nicolas: (surpris) Tu sais ?
 (놀라서) 안다고?
 Léa: Je sais que tu n'as rien dit. (un silence) Mais ce matin, pendant une seconde, dans le bureau d'Hélène, je me suis posé la question. Et je déteste ça. Je déteste qu'ils m'aient fait douter de toi.
-네가 아무 말도 안 했다는 거 알아. (침묵) 그런데 오늘 아침 엘렌 사무실에서 1초 동안 그런 생각을 했어. 그리고 그게 정말 싫어. 그들이 날 너를 의심하게 만든 게 정말 싫어.
+네가 아무 말도 안 했다는 거 알아. (침묵) 그런데 오늘 아침 엘렌 사무실에서 1초 동안 그런 생각을 했어. 그리고 그게 정말 싫어. 그들 때문에 내가 너를 의심하게 된 게 정말 싫어.
 Nicolas: (il la prend dans ses bras) Qui, « ils » ?
 (그녀를 품에 안으며) «그들»이 누군데?
 Léa: (contre son épaule) Je ne sais pas encore. Mais je vais le savoir.
@@ -330,10 +330,10 @@ tendre un piège | 땅드르 앵 삐에주 | 함정을 놓다 (B1)
 **간접화법: 의문 (B1):** "Pourquoi tu as peur ?" → Il m'a demandé pourquoi j'avais peur. / "Tu travailles sur les hélicoptères ?" → Thomas m'a demandé si tu travaillais sur les hélicoptères.
 **Je n'aurais jamais dû (B1):** 조건법 과거 "절대 ~하지 말았어야 했다". Je n'aurais jamais dû te le dire.(너한테 절대 말하지 말았어야 했어)
 **Tu n'aurais pas dû (B1):** 선물 받을 때의 정중한 표현 "이러지 않아도 되는데". 4부 6화 복습.
-**Pour rien au monde (B1):** "무슨 일이 있어도 (~하지 않다)". Pour rien au monde je n'aurais raté ça.(무슨 일이 있어도 이건 놓치지 않았을 것이다) 문두에 오면 주어 도치 가능.
+**Pour rien au monde (B1):** "무슨 일이 있어도 (~하지 않다)". Pour rien au monde je n'aurais raté ça.(무슨 일이 있어도 이건 놓치지 않았을 것이다) 부정의 ne와 함께 쓰며 문두에도 문미에도 올 수 있다.
 **Sinon (A2):** "그렇지 않으면". Je ne le dis pas. Sinon, il ne se réalise pas.(말 안 해. 말하면 안 이뤄져)
 **부정 표현 정리 (A2):** ne… pas / ne… plus(더 이상) / ne… jamais(결코) / ne… rien(아무것도) / ne… personne(아무도). Tu ne dors plus. Il ne fait jamais ses devoirs.
 **depuis (A2):** Tu étais là depuis longtemps ?(여기 오래 있었어?) / On était là depuis dix minutes.(10분째 있었다, 반과거)
 **Laisse-moi deviner (A2):** "맞혀 볼게". laisser + moi + 동사원형. Laisse-moi faire.(내가 할게)
-**Je parie que (B1):** "장담하건대". Tu danses mal, je parie.(춤 못 출 것 같은데)
+**Je parie que (B1):** "장담하건대". Je parie que tu danses mal. = Tu danses mal, je parie.(춤 못 출 것 같은데) 문장 끝에 덧붙일 때는 que 없이 je parie.
 **tomber dans un piège (B1):** "함정에 빠지다". Elle est tombée dedans.(그녀는 거기 빠졌다) dedans = 그 안에.

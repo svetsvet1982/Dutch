@@ -16,7 +16,7 @@ Karim: (à côté de Léa, un ordinateur portable ouvert, un écouteur dans l'or
 Léa: Sentinelle ? La société de sécurité du musée ?
 상티넬이요? 박물관 보안 회사?
 Karim: La même. Garnaud a disparu, mais la plaque est toujours sur la porte.
-그거. 가르노는 사라졌지만 명판은 아직 문에 붙어 있어.
+바로 거기. 가르노는 사라졌지만 명판은 아직 문에 붙어 있어.
 Camille: (au téléphone) Je sors du métro. Je raccroche. Je vous rappelle à midi. Ou avant, si ça se passe mal.
 (전화로) 지하철에서 나왔어. 끊을게. 정오에 다시 전화할게. 아니면 그 전에, 잘 안 되면.
 Léa: Bonne chance, Inès.
@@ -44,9 +44,9 @@ Karim: (il soupire) J'espère qu'elle a raison.
 L'agent d'accueil: (il regarde la carte longtemps ; il lit à voix basse) Roche… Garnier…
 (신분증을 오래 들여다보며 작게 읽는다) 로슈… 가르니에…
 Camille: (calmement) Garnier, c'est le nom de ma mère. Je l'utilise depuis toujours. Roche, c'était mon père. (un petit sourire triste) Une longue histoire.
-(차분하게) 가르니에는 어머니 성이에요. 늘 그걸 써요. 로슈는 아버지였고요. (작고 슬픈 미소로) 긴 얘기예요.
+(차분하게) 가르니에는 어머니 성이에요. 늘 그걸 써요. 로슈는 아버지 성이었고요. (작고 슬픈 미소로) 긴 얘기예요.
 L'agent d'accueil: (il hoche la tête, gêné) Pardon, madame. Ça ne me regarde pas.
-(민망해하며 고개를 끄덕이며) 죄송합니다. 제가 상관할 일이 아니네요.
+(민망한 듯 고개를 끄덕이며) 죄송합니다. 제가 상관할 일이 아니네요.
 Camille: (doucement) Je vous en prie.
 (부드럽게) 별말씀을요.
 L'agent d'accueil: (il lui rend la carte avec un badge) Vingt-sixième étage. L'ascenseur de droite. Vous laisserez votre téléphone dans le casier, en haut.
@@ -54,7 +54,7 @@ L'agent d'accueil: (il lui rend la carte avec un badge) Vingt-sixième étage. L
 Camille: (dans l'ascenseur, seule, elle regarde son reflet dans le miroir ; lunettes fines, cheveux châtains, tailleur gris) Je suis Inès. Je suis Inès. Maître Vogt. Maître Vogt.
 (혼자 엘리베이터 안에서 거울에 비친 자기 모습을 본다. 얇은 안경, 밤색 머리, 회색 정장) 나는 이네스. 나는 이네스. 포크트 변호사. 포크트 변호사.
 Mme Kessler: (au vingt-sixième étage, une femme d'une cinquantaine d'années, un tailleur noir, un sourire qui ne monte pas jusqu'aux yeux) Madame Garnier ? Sabine Kessler. Ressources humaines. Bienvenue chez Argos.
-(26층, 쉰 살 정도의 여자, 검은 정장, 눈까지 올라가지 않는 미소) 가르니에 씨? 사빈 케슬러입니다. 인사 담당이에요. 아르고스에 오신 걸 환영해요.
+(26층, 쉰 살 정도의 여자, 검은 정장, 눈은 웃지 않는 미소) 가르니에 씨? 사빈 케슬러입니다. 인사 담당이에요. 아르고스에 오신 걸 환영해요.
 Camille: Bonjour, madame. Merci de me recevoir.
 안녕하세요. 만나 주셔서 감사합니다.
 Mme Kessler: Votre téléphone, s'il vous plaît. Dans ce casier. (elle tend une petite clé) Nous sommes très attachés à la confidentialité. Vous comprendrez.
@@ -116,32 +116,32 @@ Mme Kessler: (pour la première fois, un vrai petit sourire) Élégant. C'est le
 Camille: Monsieur Harmel ?
 아르멜 씨요?
 Mme Kessler: Notre fondateur. Le poste est auprès de lui. (elle ferme le dossier) Vous seriez son assistante personnelle.
-저희 창립자예요. 그분 옆자리 일이에요. (서류철을 덮으며) 그분의 개인 비서가 되실 거예요.
+저희 창립자예요. 그분을 직접 보좌하는 자리예요. (서류철을 덮으며) 그분의 개인 비서가 되실 거예요.
 Karim: (au café, il regarde l'heure) Ça fait quarante minutes. C'est bon signe ou mauvais signe ?
 (카페에서 시계를 보며) 40분 됐어. 좋은 신호야, 나쁜 신호야?
 Léa: (elle tourne sa cuillère dans son café froid) Chez Patricia, mon entretien a duré cinq minutes.
 (식은 커피를 숟가락으로 저으며) 파트리시아네서 제 면접은 5분 걸렸어요.
 Karim: C'était un chantier, pas une agence d'espions.
-그건 공사장이었고, 스파이 회사가 아니었지.
+거긴 공사장이었잖아. 스파이 회사가 아니라.
 Mme Kessler: Quel est votre principal défaut ?
 가장 큰 단점이 뭐죠?
 Camille: Je suis quelqu'un de très perfectionniste. Je relis un courrier trois fois avant de l'envoyer. Parfois, c'est une qualité. Parfois, ça me fait perdre du temps.
-저는 완벽주의가 심한 사람이에요. 서신을 보내기 전에 세 번 읽어요. 때로는 장점이지만, 때로는 시간을 잡아먹죠.
+저는 완벽주의가 심한 사람이에요. 서신을 보내기 전에 세 번씩 다시 읽어요. 때로는 장점이지만, 때로는 시간을 잡아먹죠.
 Mme Kessler: (un petit sourire) La réponse classique.
 (작게 웃으며) 전형적인 답이네요.
 Camille: (elle sourit aussi) La réponse vraie, malheureusement. Demandez à Maître Vogt.
 (그녀도 웃으며) 안타깝게도 진짜 답이에요. 포크트 변호사님께 여쭤보세요.
 Mme Kessler: Nous le ferons. (un silence) Avez-vous des comptes sur les réseaux sociaux ?
-그럴 거예요. (침묵) SNS 계정 있으세요?
+그렇게 하죠. (침묵) SNS 계정 있으세요?
 Camille: Non, madame. Aucun.
 아니요. 하나도 없어요.
 Mme Kessler: (elle lève un sourcil) Aucun ? À trente-trois ans ?
 (눈썹을 치켜올리며) 하나도요? 서른셋에요?
 Camille: Chez Maître Vogt, c'était une règle. Nos clients n'aimaient pas voir les photos de vacances des assistantes. (un silence) J'ai gardé l'habitude.
 포크트 변호사 사무실의 규칙이었어요. 고객들이 비서들 휴가 사진 보는 걸 싫어했거든요. (침묵) 그 습관이 남았어요.
-Léa: (au café, à voix basse) Karim… la clé de Thomas. Le « ami » au Courrier de Paris. Tu as trouvé son nom ?
-(카페에서 작게) 카림… 토마 USB. 쿠리에 드 파리의 «친구». 이름 찾았어요?
-Karim: (il secoue la tête) Harmel ne dit jamais de nom. Il dit « notre ami », « notre amie », « le petit ». Comme s'il savait qu'un jour, quelqu'un lirait.
+Léa: (au café, à voix basse) Karim… la clé de Thomas. L'« ami » au Courrier de Paris. Tu as trouvé son nom ?
+(카페에서 작게) 카림… 토마의 USB. 쿠리에 드 파리의 «친구». 이름 찾았어요?
+Karim: (il secoue la tête) Harmel ne donne jamais de nom. Il dit « notre ami », « notre amie », « le petit ». Comme s'il savait qu'un jour, quelqu'un lirait.
 (고개를 저으며) 아르멜은 절대 이름을 안 써. «우리 친구», «우리 여자 친구», «꼬마». 언젠가 누가 읽을 걸 알았던 것처럼.
 Léa: « Le petit » ?
 «꼬마»요?
@@ -156,7 +156,7 @@ Mme Kessler: (elle pose une feuille devant Camille) Un petit exercice. Ce courri
 Camille: (elle lit : une lettre à un client, très ordinaire, sur une « réunion du conseil ») Bien sûr.
 (읽는다. 고객에게 보내는 아주 평범한 편지, «이사회 회의»에 관한) 물론이죠.
 Mme Kessler: (elle se lève) Je vous laisse. Je reviens dans dix minutes. (à la porte, sans se retourner) Oh, excusez-moi, j'ai oublié mes dossiers.
-(일어서며) 혼자 계세요. 10분 후에 올게요. (문 앞에서 돌아보지 않고) 아, 죄송해요, 서류를 두고 가네요.
+(일어서며) 자리 비켜 드릴게요. 10분 후에 돌아올게요. (문 앞에서 돌아보지 않고) 아, 죄송해요, 서류를 두고 가네요.
 Camille: (elle regarde la table : à côté de sa feuille, un dossier rouge, ouvert, avec le mot « CONFIDENTIEL » et une liste de noms) …
 (탁자를 본다. 그녀의 종이 옆에, «기밀»이라고 쓰인 펼쳐진 빨간 서류철과 이름 목록) …
 Camille: (en elle-même) Un dossier rouge, ouvert. Un miroir. Dix minutes. (elle ne tourne pas la tête vers le dossier ; elle prend son stylo) C'est un piège. Ne le regarde pas. Ne le regarde surtout pas.
@@ -235,7 +235,7 @@ Camille: (au téléphone, en marchant vite dans la galerie commerciale, toujours
 (전화로, 쇼핑몰 통로를 빠르게 걸으며, 여전히 이네스 목소리로) 나왔어. 카페 앞을 지나갈 때 쳐다보지 마. 지하철까지 갈게. 샤를드골에투알에서 만나. 와그람 대로 출구.
 Léa: Pourquoi si loin ?
 왜 그렇게 멀리요?
-Camille: Parce que quelqu'un me suit peut-être. (un silence) Je ne suis pas sûre. Mais je ne veux pas savoir en restant ici.
+Camille: Parce que quelqu'un me suit peut-être. (un silence) Je ne suis pas sûre. Mais je ne veux pas rester ici pour le savoir.
 누가 따라오고 있을지도 모르니까. (침묵) 확실하진 않아. 하지만 여기 남아서 확인하고 싶진 않아.
 Karim: (il ferme son ordinateur) On y va. Séparément. Toi d'abord, moi dans cinq minutes.
 (노트북을 덮으며) 가자. 따로. 너 먼저, 나는 5분 뒤에.
@@ -247,13 +247,13 @@ Léa: (très bas, à Karim) L'homme en anorak noir. Il était au comptoir de l'a
 (아주 작게, 카림에게) 검은 패딩 남자. 오늘 아침 1층 데스크에 있었어요. 유리창으로 봤어요.
 Karim: (il ne tourne pas la tête) Tu es sûre ?
 (고개를 돌리지 않고) 확실해?
-Léa: Il a une cicatrice sur le menton. Je suis sûre.
+Léa: Il a une cicatrice sur le menton. J'en suis sûre.
 턱에 흉터가 있어요. 확실해요.
 Karim: (il rouvre son ordinateur) Alors on ne bouge pas. On ne la suit pas. On ne se montre pas. (il tape un message sur le téléphone prépayé) « Anorak noir. Cicatrice. Derrière toi. »
 (다시 노트북을 열며) 그럼 움직이지 마. 따라가지 마. 모습 드러내지 마. (선불폰으로 메시지를 친다) «검은 패딩. 흉터. 네 뒤에.»
 Camille: (dans le métro, elle lit le message ; elle ne se retourne pas ; elle regarde le reflet dans la vitre du wagon : l'anorak noir, au fond) …
 (지하철 안에서 메시지를 읽는다. 뒤돌아보지 않는다. 객차 유리에 비친 모습을 본다. 맨 끝에 검은 패딩) …
-Camille: (elle descend à Étoile, comme prévu ; elle ne va pas avenue de Wagram ; elle entre dans une pharmacie, elle achète des pastilles pour la gorge, elle ressort, elle rentre chez « Inès », un petit studio loué à Batignolles) …
+Camille: (elle descend à Étoile, comme prévu ; elle ne va pas avenue de Wagram ; elle entre dans une pharmacie, elle achète des pastilles pour la gorge, elle ressort, elle rentre chez « Inès », un petit studio loué aux Batignolles) …
 (계획대로 에투알에서 내린다. 와그람 대로로는 가지 않는다. 약국에 들어가 목캔디를 사고 나와서 «이네스»의 집, 바티뇰에 빌린 작은 원룸으로 들어간다) …
 Camille: (au téléphone, quatorze heures, depuis le studio, à voix basse) Il m'a suivie jusqu'à ma porte. Puis il est reparti.
 (오후 두 시, 원룸에서 작게 전화하며) 집 앞까지 따라왔어. 그리고 돌아갔어.
@@ -277,7 +277,7 @@ Hélène: (vingt-deux heures, à la rédaction, à côté de Léa qui tient le t
 (밤 열 시, 편집국, 전화기를 든 레아 옆에서) 전화 왔어?
 Léa: (le téléphone sonne à vingt-deux heures pile) La voilà. (elle décroche) Allô ?
 (정각 열 시에 전화가 울린다) 왔어요. (받으며) 여보세요?
-Camille: (au téléphone, une seule parole) Neige.
+Camille: (au téléphone, un seul mot) Neige.
 (전화로, 단 한 마디) 눈.
 Léa: Neige. (elle raccroche, elle se tourne vers Hélène) Neige.
 눈. (끊고 엘렌을 돌아보며) 눈이래요.
