@@ -4,7 +4,7 @@
 
 ## 대화
 Momo: (mardi, sept heures et demie ; au café ; il pose le journal du jour sur le comptoir, ouvert à la page trois) Regardez. (un silence) Une photo de Julien. Avec mon croissant.
-(화요일 아침 일곱 시 반. 카페. 오늘 자 신문을 삼 면을 펼쳐 카운터에 놓는다) 봐. (침묵) 쥘리앵 사진. 내 크루아상이랑.
+(화요일 아침 일곱 시 반. 카페. 오늘 자 신문을 삼 면이 보이게 펼쳐 카운터에 놓는다) 봐. (침묵) 쥘리앵 사진. 내 크루아상이랑.
 Julien: (il regarde la photo, gêné) « Le croissant de la liberté ». (un silence) Ils ont mis ça en légende.
 (민망한 얼굴로 사진을 본다) «자유의 크루아상». (침묵) 그걸 사진 설명으로 달았네.
 Camille: (elle rit) Tu es célèbre. (un silence) Pour un croissant.
@@ -32,13 +32,13 @@ Aubry: (la troisième, jaune) Trois : la prudence et la mesure dans l'expression
 Julien: (doucement) C'est pour ça que vous rayiez nos mots au crayon bleu.
 (조용히) 그래서 파란 연필로 우리 단어에 줄을 그으셨던 거네요.
 Aubry: Pour aujourd'hui. Exactement. (un silence) Chaque mot que j'ai rayé, c'est un mot qu'Orsenne ne pourra pas utiliser contre vous.
-바로 오늘을 위해서. 정확히. (침묵) 내가 줄 그은 단어 하나하나가 오르센이 너희한테 쓸 수 없는 단어야.
+바로 오늘을 위해서. 정확히. (침묵) 내가 줄 그은 단어 하나하나가 오르센이 너희에게 불리하게 쓸 수 없는 단어야.
 Aubry: (la quatrième, rouge, très épaisse) Quatre : le sérieux de l'enquête. (un silence) Les sources. Les documents. Les droits de réponse. Les experts. (il tapote la chemise) Celle-là, c'est la plus lourde. Huit cents pages.
 (네 번째 빨간 서류철, 아주 두툼하다) 넷: 취재의 성실성. (침묵) 출처. 문서. 반론권. 전문가. (서류철을 두드린다) 이게 제일 무거워. 팔백 쪽.
 Léa: Huit cents pages ?
 팔백 쪽이요?
 Aubry: Chaque courriel envoyé à Orsenne. Chaque réponse. Chaque date. L'expert Lévêque. La directrice Delmas. Le registre du port de Nouméa. La vidéo de Marseille. (un silence) Tout ce que vous avez fait correctement depuis un an. Et vous avez tout fait correctement.
-오르센에 보낸 이메일 하나하나. 답변 하나하나. 날짜 하나하나. 레베크 전문가. 델마 국장. 누메아 항 장부. 마르세유 영상. (침묵) 일 년 동안 너희가 올바르게 한 모든 것. 그리고 너흰 다 올바르게 했어.
+오르센에 보낸 이메일 하나하나. 답변 하나하나. 날짜 하나하나. 전문가 레베크. 델마 국장. 누메아 항 장부. 마르세유 영상. (침묵) 일 년 동안 너희가 올바르게 한 모든 것. 그리고 너흰 다 올바르게 했어.
 Hélène: (elle regarde la chemise jaune) En 2013, j'ai perdu sur celle-là. (un silence) La prudence. Un seul mot. J'avais écrit qu'un promoteur était « un escroc ». (un silence) J'avais toutes les preuves. Mais j'avais écrit « escroc ». Pas « soupçonné d'escroquerie ».
 (노란 서류철을 본다) 2013년에 난 그 기준에서 졌어. (침묵) 신중함. 단어 하나. 어떤 부동산 개발업자를 «사기꾼»이라고 썼거든. (침묵) 증거는 다 있었어. 근데 «사기꾼»이라고 썼지. «사기 혐의를 받는»이 아니라.
 Léa: (doucement) Un seul mot.
@@ -56,13 +56,13 @@ Gilles: (il est assis dans un coin, pâle) Le procès, c'est en septembre. (un s
 Aubry: (il referme les chemises) Demain, c'est autre chose. (un silence) Demain, le juge ne décidera pas si nous avons raison. Il décidera si Orsenne a le droit de bloquer notre argent en attendant de savoir qui a raison.
 (서류철을 덮는다) 내일은 다른 문제야. (침묵) 내일 판사는 우리가 옳은지를 정하지 않아. 누가 옳은지 알 때까지 오르센이 우리 돈을 묶어 둘 권리가 있는지를 정하지.
 Hélène: Et Orsenne demande combien ?
-그럼 오르센은 얼마를 요구해요?
+그럼 오르센은 얼마를 요구하는데?
 Aubry: Tout. (un silence) Une saisie conservatoire sur la totalité de nos comptes. À hauteur de dix millions. (un silence) Or nous n'avons pas dix millions. Donc, en pratique, ils demandent que nous n'ayons plus rien.
 전부. (침묵) 우리 계좌 전체에 대한 보전 압류. 천만 유로 한도로. (침묵) 그런데 우린 천만 유로가 없지. 그러니까 사실상 우리한테 아무것도 남지 않게 해 달라는 거야.
 Gilles: (il sort une feuille) Sur le compte, ce matin : un million huit cent mille euros. (un silence) Grâce aux nouveaux abonnés. Il y a un mois, nous avions quatre cent mille.
 (종이 한 장을 꺼낸다) 오늘 아침 계좌에: 백팔십만 유로. (침묵) 신규 구독자들 덕분이지. 한 달 전엔 사십만이었어.
 Karim: (amer) Plus nos lecteurs nous donnent d'argent, plus Orsenne peut en bloquer.
-(씁쓸하게) 독자들이 돈을 많이 줄수록 오르센이 더 많이 묶을 수 있는 거네.
+(씁쓸하게) 독자들이 돈을 많이 줄수록 오르센이 더 많이 묶을 수 있는 거네요.
 Aubry: C'est le principe de la procédure-bâillon. (un silence) Le but n'est pas de gagner le procès. Le but est de vous épuiser avant. Financièrement. Moralement. (un silence) Un journal qui ne peut plus payer ses journalistes ne peut plus enquêter. Et un journal qui n'enquête plus n'a plus besoin d'être poursuivi.
 그게 입막음 소송의 원리야. (침묵) 목적은 재판에서 이기는 게 아니야. 그 전에 지치게 만드는 거지. 재정적으로. 정신적으로. (침묵) 기자들에게 월급을 줄 수 없는 신문사는 더 이상 취재를 못 해. 그리고 취재를 안 하는 신문사는 더 이상 고소할 필요도 없지.
 Léa: (à voix basse) « Décourager durablement. »
@@ -79,10 +79,10 @@ Aubry: (il le regarde par-dessus ses lunettes ; un silence) J'ai soixante-deux a
 (안경 너머로 그를 본다. 침묵) 난 예순두 살이야, 카림. 문법이 지쳤어. (침묵) 들은 건 잊어.
 Julien: (surpris) La note ? Mais elle vient des documents d'Ariane. On ne peut pas la montrer.
 (놀라서) 그 메모요? 그건 아리안 서류에서 나온 거잖아요. 보여 줄 수 없어요.
-Aubry: Nous ne la montrerons pas. (un silence) Mais nous l'avons publiée. Le vingt-deux juin. Un paragraphe entier. Avec la phrase « décourager durablement leurs lecteurs, leurs annonceurs et leur banque ». (un silence) Elle est dans le domaine public, maintenant. Orsenne ne l'a jamais démentie.
-보여 주진 않을 거야. (침묵) 하지만 우리가 보도했잖아. 유월 이십이일에. 한 문단 전체를. «그들의 독자, 광고주, 은행을 오랫동안 단념시키겠다»는 문장까지. (침묵) 이제 공공 영역에 있는 거야. 오르센은 한 번도 그걸 부인한 적이 없고.
+Aubry: Nous ne la montrerons pas. (un silence) Mais nous l'avons publiée. Le vingt-deux juin. Un paragraphe entier. Avec la phrase « décourager durablement leurs lecteurs, leurs annonceurs et leur banque ». (un silence) Elle est publique, maintenant. Orsenne ne l'a jamais démentie.
+보여 주진 않을 거야. (침묵) 하지만 우리가 보도했잖아. 유월 이십이일에. 한 문단 전체를. «그들의 독자, 광고주, 은행을 오랫동안 단념시키겠다»는 문장까지. (침묵) 이제 공개된 거야. 오르센은 한 번도 그걸 부인한 적이 없고.
 Hélène: (lentement) Donc le juge pourra lire, dans notre article, que l'objectif d'Orsenne est de nous faire taire.
-(천천히) 그러니까 판사는 우리 기사에서 오르센의 목적이 우리 입을 막는 거라는 걸 읽을 수 있겠네요.
+(천천히) 그러니까 판사는 우리 기사에서 오르센의 목적이 우리 입을 막는 거라는 걸 읽을 수 있겠네.
 Aubry: Et il verra Orsenne lui demander exactement ce que la note annonçait. (un silence) Un juge n'aime pas qu'on l'utilise comme un outil.
 그리고 오르센이 그 메모가 예고한 걸 그대로 자기한테 요구하는 걸 보게 되겠지. (침묵) 판사는 자기가 도구로 이용당하는 걸 좋아하지 않아.
 Gilles: (mardi, midi ; seul avec Hélène sur le trottoir devant le cabinet d'Aubry) Tu te souviens du sous-sol ? (un silence) Rue Saint-Maur. 2014. Une table de cuisine, deux ordinateurs, une imprimante qui faisait un bruit de tracteur.
@@ -163,8 +163,8 @@ Léa: (un silence) « Pas encore. »
 (침묵) «아직은.»
 Aubry: (un petit rire triste) C'est l'humour d'un vieil avocat, Léa. (un silence) Fais attention à toi. Et à elle.
 (슬프게 작게 웃는다) 늙은 변호사의 유머야, 레아. (침묵) 몸조심해. 그리고 그 사람도.
-Camille: (mercredi, neuf heures ; devant le grand tribunal de verre des Batignolles ; elle lève les yeux vers la tour) Les Batignolles. (un silence) Mon studio d'Inès est à deux rues d'ici. (un silence) Je n'y suis jamais retournée.
-(수요일 아침 아홉 시. 바티뇰의 커다란 유리 법원 앞. 건물을 올려다본다) 바티뇰. (침묵) 이네스 시절 내 원룸이 여기서 두 블록이야. (침묵) 한 번도 다시 안 갔어.
+Camille: (mercredi, neuf heures ; devant le grand tribunal de verre des Batignolles ; elle lève les yeux vers la tour) Les Batignolles. (un silence) Le studio d'Inès est à deux rues d'ici. (un silence) Je n'y suis jamais retournée.
+(수요일 아침 아홉 시. 바티뇰의 커다란 유리 법원 앞. 건물을 올려다본다) 바티뇰. (침묵) 이네스의 원룸이 여기서 두 블록이야. (침묵) 한 번도 다시 안 갔어.
 Julien: (il lui prend la main) Tu veux y passer, après ?
 (그녀의 손을 잡는다) 끝나고 들러 볼래?
 Camille: (elle secoue la tête) Non. (un silence) Inès habite là-bas. Moi, j'habite à Belleville. Avec un vélo moche dans le couloir.
@@ -181,7 +181,7 @@ Dumont-Laval: (un homme de cinquante ans, robe impeccable, voix douce) Madame la
 (흠잡을 데 없는 법복에 부드러운 목소리의 쉰 살 남자) 재판장님. (침묵) 제 의뢰인은 사만 명을 고용한 유럽 산업 그룹으로, 유월 이십이일 전례 없이 폭력적인 언론 캠페인의 피해자가 되었습니다.
 Dumont-Laval: En une matinée, l'action a perdu dix-huit pour cent. Deux réacteurs ont été arrêtés. Des contrats sont menacés. Des emplois aussi. (un silence) Le préjudice est considérable. Et il est dû à des allégations non vérifiées.
 한나절 만에 주가가 십팔 퍼센트 떨어졌습니다. 원자로 두 기가 멈췄습니다. 계약들이 위협받고 있습니다. 일자리도요. (침묵) 손해가 막대합니다. 그리고 그건 검증되지 않은 주장 때문입니다.
-Dumont-Laval: (un silence) Or la société éditrice du Phare est une petite structure. Fragile. Si mon client obtient gain de cause en septembre, rien ne garantit qu'il pourra récupérer les sommes dues. (un silence) C'est pourquoi nous demandons une saisie conservatoire. À titre de simple précaution.
+Dumont-Laval: (un silence) Or la société éditrice du Phare est une petite structure. Fragile. Si mon client obtient gain de cause en septembre, rien ne garantit qu'il puisse récupérer les sommes dues. (un silence) C'est pourquoi nous demandons une saisie conservatoire. À titre de simple précaution.
 (침묵) 그런데 르 파르 발행 회사는 작은 조직입니다. 취약하죠. 제 의뢰인이 구월에 승소하더라도 배상금을 회수할 수 있다는 보장이 없습니다. (침묵) 그래서 보전 압류를 신청하는 것입니다. 단순한 예방 차원에서.
 Gilles: (dans la salle, à voix très basse, à Hélène) « À titre de simple précaution. » (un silence) Comme les réacteurs.
 (법정 안에서 아주 낮은 목소리로 엘렌에게) «단순한 예방 차원에서.» (침묵) 원자로처럼.
@@ -205,8 +205,8 @@ Aubry: (il prend un exemplaire du journal sur la table) Volontaire, parce que no
 (탁자 위 신문 한 부를 집는다) 의도적이라는 건, 우리가 유월 이십이일에 사월 십이일 자 오르센 재단 내부 메모를 보도했기 때문입니다. 오르센이 한 번도 부인하지 않은 메모죠. (침묵. 읽는다) «가을에 그들의 독자, 광고주, 은행을 오랫동안 단념시킬 만한 금액의 명예훼손 소송을 제기할 것을 제안하네.»
 Dumont-Laval: (il se lève) Madame la présidente, ce document n'a aucune valeur. Il provient de sources illégales…
 (일어선다) 재판장님, 이 문서는 아무 가치가 없습니다. 불법적인 출처에서…
-Juge: (sèchement) Asseyez-vous, maître. (un silence) Votre client a-t-il démenti l'authenticité de cette note, depuis le vingt-deux juin ?
-(딱딱하게) 앉으세요, 변호사님. (침묵) 귀하의 의뢰인은 유월 이십이일 이후 이 메모의 진위를 부인한 적이 있습니까?
+Juge: (sèchement) Asseyez-vous, maître. (un silence) Votre client a-t-il contesté l'authenticité de cette note, depuis le vingt-deux juin ?
+(딱딱하게) 앉으세요, 변호사님. (침묵) 귀하의 의뢰인은 유월 이십이일 이후 이 메모의 진위에 이의를 제기한 적이 있습니까?
 Dumont-Laval: (un silence) Mon client n'a pas à commenter des documents dont l'origine…
 (침묵) 제 의뢰인은 출처가… 불분명한 문서에 대해 논평할 의무가…
 Juge: Oui ou non, maître ?
@@ -243,7 +243,7 @@ Hélène: (elle ferme les yeux) Sur un million huit.
 (눈을 감는다) 백팔십만 중에서.
 Gilles: (il fait le calcul à voix haute) Un million huit moins un million cinq… trois cent mille euros. (un silence) Les comptes sont gelés. Pas tous. Mais presque.
 (소리 내어 계산한다) 백팔십만 빼기 백오십만… 삼십만 유로. (침묵) 계좌가 동결됐어. 전부는 아니야. 하지만 거의.
-Aubry: (il lit la suite par-dessus l'épaule de Gilles) « …considérant que la mesure sollicitée à hauteur de dix millions d'euros apparaît manifestement disproportionnée au regard de la situation financière de la défenderesse… » (un silence) Elle a refusé les dix millions. Elle a coupé la poire.
+Aubry: (il lit la suite par-dessus l'épaule de Gilles) « …considérant que la mesure sollicitée à hauteur de dix millions d'euros apparaît manifestement disproportionnée au regard de la situation financière de la défenderesse… » (un silence) Elle a refusé les dix millions. Elle a coupé la poire en deux.
 (질의 어깨 너머로 뒷부분을 읽는다) «…천만 유로 한도의 신청 조치는 피신청인의 재정 상황에 비추어 명백히 불비례한 것으로 보이므로…» (침묵) 천만은 기각했어. 절충한 거지.
 Gilles: (il s'assoit sur un banc) Couper la poire… (un silence) Il nous reste trois cent mille euros. Cent quatre-vingt mille par mois. (un silence) On tiendra combien de temps ?
 (벤치에 앉는다) 절충이라… (침묵) 우리한테 삼십만 유로가 남았어. 한 달에 십팔만. (침묵) 얼마나 버틸 수 있을까?
@@ -268,11 +268,11 @@ Daria: (elle hoche la tête) Fatou m'aide. On peut en faire cinquante par semain
 Gilles: (il lui serre la main, très fort) Mademoiselle Daria. (un silence) Vous êtes engagée. Directrice de la maroquinerie du Phare.
 (그녀의 손을 아주 세게 잡는다) 다리아 양. (침묵) 채용됐습니다. 르 파르 가죽 소품 부장으로.
 Daria: (elle rit, puis devient sérieuse) Pas de salaire. (un silence) Vous m'avez donné un nom. Je vous donne des sacs.
-(웃다가 진지해진다) 월급은 필요 없어요. (침묵) 당신들이 나한테 이름을 줬잖아요. 난 가방을 드릴게요.
+(웃다가 진지해진다) 월급은 필요 없어요. (침묵) 여러분이 저한테 이름을 줬잖아요. 저는 가방을 드릴게요.
 Fatou: (elle prend la main de Daria) Cinquante par semaine. (un silence) Et cent si Momo nous apporte du café.
 (다리아의 손을 잡는다) 일주일에 쉰 개. (침묵) 모모가 커피를 가져다주면 백 개.
 Julien: (mercredi, vingt heures ; à la rédaction ; tout le monde est là, même Momo, même Mira et Daria) Six semaines. (un silence) Le Phare a survécu au sous-sol. À trois ministres. À un évêque. (un silence) Il peut survivre à six semaines.
-(수요일 밤 여덟 시. 편집국. 모두 있다. 모모도, 미라와 다리아도) 육 주. (침묵) 르 파르는 지하실도 살아남았어. 장관 셋도. 주교 하나도. (침묵) 육 주쯤은 살아남을 수 있어.
+(수요일 밤 여덟 시. 편집국. 모두 있다. 모모도, 미라와 다리아도) 육 주. (침묵) 르 파르는 지하실 시절도 버텨 냈어요. 장관 셋도. 주교 하나도. (침묵) 육 주쯤은 버틸 수 있어요.
 Gilles: (il secoue la tête) Avec quoi ? (un silence) Les salaires de juillet, oui. Ceux d'août, à moitié. Septembre… rien.
 (고개를 젓는다) 뭐로? (침묵) 칠월 월급은 돼. 팔월은 반. 구월은… 아무것도.
 Mira: (doucement) Chez moi, quand un journal était menacé, il disparaissait. On ne demandait l'avis de personne. (un silence) Ici, vous avez des lecteurs. Quatorze mille nouveaux en un mois. (un silence) Demandez-leur.
@@ -335,7 +335,7 @@ faire appel | 페르 아뻴 | 항소하다 (B2)
 **quoi qu'il arrive (B2):** 무슨 일이 있어도. Quoi qu'il arrive demain, tu seras payée.
 **단순미래 (B1):** Nous ferons appel. / L'appel prendra trois mois. / Je ne pourrai pas les payer. / Je le garderai.
 **ne… plus (A2):** Un journal qui n'enquête plus n'a plus besoin d'être poursuivi.
-**rien ne garantit que + 접속법 (C1):** rien ne garantit qu'il pourra (구어에선 직설법도) récupérer les sommes.
+**rien ne garantit que + 접속법 (C1):** rien ne garantit qu'il puisse (구어에선 직설법 미래도) récupérer les sommes.
 **au regard de (C1):** ~에 비추어. au regard de la situation financière.
 **법정 화법 (C1):** Vous avez la parole. / L'audience est levée. / La décision sera rendue. / Oui ou non, maître ?
 **moins… moins… (B1):** Moins on sait, moins on peut nous obliger à dire.

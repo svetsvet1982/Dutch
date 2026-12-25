@@ -58,7 +58,7 @@ Julien: (il regarde les façades) C'est la plus belle place du monde, paraît-il
 Marie: (neuf heures ; dans une salle de réunion au quatrième étage d'un immeuble moderne près de la gare Centrale ; une femme de quarante-cinq ans, cheveux gris très courts, lunettes rouges) Bonjour. Bienvenue à Bruxelles. (un silence) Café ? Il est mauvais. Mais il est fort.
 (오전 아홉 시. 브뤼셀 중앙역 근처 현대식 건물 오 층 회의실. 아주 짧은 회색 머리에 빨간 안경을 쓴 마흔다섯 살 여성) 안녕하세요. 브뤼셀에 오신 걸 환영해요. (침묵) 커피요? 맛없어요. 그래도 진해요.
 Karim: (il l'embrasse sur la joue) Marie ! (un silence) Tu ne souris toujours pas avant midi ?
-(그녀의 볼에 인사한다) 마리! (침묵) 아직도 정오 전엔 안 웃어?
+(그녀의 볼에 입을 맞춘다) 마리! (침묵) 아직도 정오 전엔 안 웃어?
 Marie: (sans sourire) Il est neuf heures, Karim. (un silence) Tu connais la règle.
 (웃지 않고) 아홉 시야, 카림. (침묵) 규칙 알잖아.
 Jonas: (un grand homme blond, une pile de documents classés par couleur devant lui) Guten Morgen. Bonjour. (un silence) Je parle français lentement. Mais je lis le français très vite. Surtout les contrats.
@@ -86,7 +86,7 @@ Marie: (sans sourire) Comme dans la vie, Luca. (un silence) Il y a trois ans, un
 Léa: (elle met son téléphone dans la boîte, comme à la tour Argos) Comme à la tour.
 (아르고스 빌딩에서처럼 휴대폰을 상자에 넣는다) 빌딩에서처럼.
 Luca: (il hésite une seconde, puis pose son téléphone ; il garde la main dessus un instant de trop)
-(일 초 망설이다가 휴대폰을 내려놓는다. 한순간 너무 오래 손을 그 위에 둔다)
+(일 초 망설이다가 휴대폰을 내려놓는다. 필요 이상으로 한순간 더 손을 그 위에 올려 둔다)
 Jonas: (il le remarque ; il ne dit rien ; il ouvre son dossier)
 (그걸 알아챈다. 아무 말 없이 서류철을 연다)
 Marie: (elle se lève devant un tableau blanc) Alors. Pourquoi nous sommes là. (un silence) Orsenne est un groupe européen. Usines en France, en Belgique, en Italie, en Allemagne. Chacun de nous a vu une partie de l'éléphant. Aujourd'hui, on met les morceaux ensemble.
@@ -116,7 +116,7 @@ Léa: (elle lève la tête, stupéfaite) Kharzan ?
 Marie: Vous connaissez ?
 아세요?
 Julien: (lentement) Nous avons travaillé sur Kharzan pendant trois mois. (un silence) Leur ambassade à Paris. Leurs espions. Une journaliste qu'ils ont essayé de faire monter de force dans un avion.
-(천천히) 석 달 동안 하르잔을 취재했어요. (침묵) 파리 대사관. 그 나라 스파이들. 강제로 비행기에 태우려던 기자 한 명.
+(천천히) 석 달 동안 하르잔을 취재했어요. (침묵) 파리 대사관. 그 나라 스파이들. 그들이 강제로 비행기에 태우려 했던 기자 한 명.
 Marie: (pour la première fois, elle s'assoit) Alors les drones et les espions viennent peut-être de la même poche. (un silence) Le gendre du président. Le fonds souverain.
 (처음으로 앉는다) 그럼 드론이랑 스파이가 같은 주머니에서 나왔을 수도 있겠네요. (침묵) 대통령 사위. 국부 펀드.
 Karim: (à voix basse) Davron.
@@ -128,7 +128,7 @@ Jonas: (il ouvre un dossier bleu) Cologne. (un silence) Une filiale allemande d'
 Léa: (elle retient son souffle) Des pièces forgées en France. (un silence) De quelle forge ?
 (숨을 죽인다) 프랑스에서 단조한 부품이라. (침묵) 어느 단조 공장이요?
 Jonas: (il tourne la page vers eux) Saint-Vallier.
-(그들 쪽으로 쪽을 돌린다) 생발리에.
+(페이지를 그들 쪽으로 돌린다) 생발리에.
 Julien: (un long silence) L'autorité allemande a renvoyé les pièces en 2022. (un silence) Et l'autorité française a reçu un signalement en février de cette année. Sur la même forge.
 (긴 침묵) 독일 당국이 2022년에 부품을 돌려보냈다. (침묵) 그리고 프랑스 당국은 올해 이월에 같은 단조 공장에 대한 신고를 받았고요.
 Jonas: (il hoche la tête) Les deux autorités se parlent-elles ? (un silence) C'est la question que mon avocat aimerait voir dans le titre.
@@ -195,8 +195,8 @@ Julien: D'accord.
 동의해요.
 Luca: (un petit silence) D'accord. (un silence) Le vingt-deux. Parfait.
 (짧은 침묵) 동의해요. (침묵) 이십이일. 완벽해요.
-Marie: (elle écrit en grand au tableau : 22/06 — 06:00 — EMBARGO) Une dernière chose. (un silence) Si l'un de nous rompt l'embargo, il est exclu du consortium. Pour toujours. Et tout le monde saura pourquoi.
-(보드에 크게 쓴다: 22/06 — 06:00 — 엠바고) 마지막으로 하나. (침묵) 우리 중 누구라도 엠바고를 깨면 컨소시엄에서 제명이에요. 영원히. 그리고 모두가 그 이유를 알게 될 거예요.
+Marie: (elle écrit en grand au tableau : 22/06 — 06:00 — EMBARGO) Une dernière chose. (un silence) Si l'un de nous rompt l'embargo, il sera exclu du consortium. Pour toujours. Et tout le monde saura pourquoi.
+(보드에 크게 쓴다: 22/06 — 06:00 — 엠바고) 마지막으로 하나. (침묵) 우리 중 누구라도 엠바고를 깨면 컨소시엄에서 제명될 거예요. 영원히. 그리고 모두가 그 이유를 알게 될 거예요.
 Luca: (en riant) Personne ne va rompre l'embargo, Marie ! On est entre amis !
 (웃으며) 아무도 엠바고 안 깨요, 마리! 우리 친구들끼리잖아요!
 Marie: (pour la première fois de la journée, elle sourit ; il est midi deux) Les journalistes ne sont jamais entre amis, Luca. (un silence) Ils sont entre gens qui ont intérêt à se faire confiance. Ce n'est pas la même chose.
@@ -231,7 +231,7 @@ Jonas: Sans aucune source humaine. Seulement des registres publics. (un silence)
 인간 출처는 하나도 없이. 공개 기록만으로. (침묵) 아무도 누가 우리한테 말했는지 말할 수 없을 거예요. 아무도 우리한테 말하지 않았으니까.
 Karim: (il lui serre la main au-dessus des moules) Je crois que je vais aimer travailler avec toi.
 (홍합 접시 위로 그와 악수한다) 너랑 일하는 게 좋을 것 같다.
-Jonas: (sérieux) Moi aussi. (un silence) Mais ne me tutoie pas avant la fin du projet. C'est une habitude allemande.
+Jonas: (sérieux) Moi aussi. (un silence) Mais ne me tutoyez pas avant la fin du projet. C'est une habitude allemande.
 (진지하게) 저도요. (침묵) 하지만 프로젝트 끝나기 전엔 말 놓지 마세요. 독일식 습관이에요.
 Jonas: (quinze heures ; sur le trottoir, pendant que Luca téléphone un peu plus loin ; à voix basse, à Julien) Je n'ai jamais lu un article de Luca Ferri. (un silence) J'ai cherché hier soir. Il Corriere Lombardo existe. Son nom apparaît. Mais tous ses articles sont courts. Des brèves. Rien sur Orsenne.
 (오후 세 시. 인도 위. 루카가 조금 떨어진 곳에서 통화하는 동안 쥘리앵에게 낮은 목소리로) 루카 페리 기사를 한 번도 읽은 적이 없어요. (침묵) 어젯밤에 찾아봤어요. 「일 코리에레 롬바르도」는 실재해요. 그 사람 이름도 나오고요. 근데 기사가 다 짧아요. 단신들. 오르센에 대해선 아무것도 없어요.
@@ -244,7 +244,7 @@ Marie: (elle les rejoint) Vous parlez de Luca. (un silence) Moi aussi, j'ai un d
 Julien: (un long silence) Alors on fait quoi ?
 (긴 침묵) 그럼 어떻게 하죠?
 Marie: Rien. (un silence) On n'accuse pas un confrère sans preuve. Ce serait faire exactement ce qu'on reproche aux autres. (un silence) Mais on ne lui donne rien. Pas un nom. Pas un lieu. Pas une date de rendez-vous.
-아무것도. (침묵) 증거 없이 동료를 고발하진 않아요. 그건 우리가 남들한테 비난하는 짓을 똑같이 하는 거예요. (침묵) 하지만 아무것도 주지 않아요. 이름도. 장소도. 약속 날짜도.
+아무것도. (침묵) 증거 없이 동료를 고발하진 않아요. 그건 우리가 남들을 비난하는 바로 그 짓을 똑같이 하는 거예요. (침묵) 하지만 아무것도 주지 않아요. 이름도. 장소도. 약속 날짜도.
 Jonas: Seulement la date de l'embargo. (un silence) Celle-là, il la connaît déjà.
 엠바고 날짜만요. (침묵) 그건 이미 알고 있으니까.
 Luca: (il revient, rangeant son téléphone, toujours souriant) Pardon ! Ma rédaction ! (un silence) Alors, on se revoit le vingt-deux ? Je vous appellerai avant. Pour coordonner.
@@ -254,7 +254,7 @@ Julien: (il lui serre la main) À bientôt, Luca.
 Luca: (il le prend dans ses bras) À bientôt, Julien ! (un silence ; à l'oreille) Fais attention à ta source. Les forges, c'est un milieu dangereux. (il recule, souriant) Ciao !
 (그를 끌어안는다) 또 봐요, 쥘리앵! (침묵. 귀에 대고) 출처 조심해요. 단조 공장은 위험한 동네예요. (웃으며 물러선다) 차오!
 Karim: (seize heures ; sur la Grand-Place, une gaufre à la main, couverte de sucre glace) Enfin. (un silence) Après le travail. Hélène ne peut rien dire.
-(오후 네 시. 그랑플라스. 슈거파우더를 뒤덮은 와플을 들고) 드디어. (침묵) 일 끝나고. 엘렌도 아무 말 못 해.
+(오후 네 시. 그랑플라스. 슈거파우더로 뒤덮인 와플을 들고) 드디어. (침묵) 일 끝나고. 엘렌도 아무 말 못 해.
 Léa: (elle lui vole un morceau) Gilles a dit pas à la gare. On n'est pas à la gare.
 (한 조각 뺏어 먹는다) 질은 역에서 금지라고 했잖아. 여긴 역이 아니고.
 Julien: (il regarde la place, pensif) Marie a raison. (un silence) Les journalistes ne sont jamais entre amis. Mais parfois, il y a une gaufre au milieu.
@@ -264,9 +264,9 @@ Karim: (la bouche pleine de sucre) C'est la phrase la plus belle de la journée.
 Karim: (dix-neuf heures ; dans le train du retour ; ils sont tous les trois silencieux) « Fais attention à ta source. » (un silence) C'était un conseil ou une menace ?
 (저녁 일곱 시. 돌아오는 기차 안. 셋 다 말이 없다) «출처 조심해요.» (침묵) 그게 조언이었을까, 협박이었을까?
 Julien: (il regarde par la fenêtre) Avec Harmel, c'était souvent les deux en même temps.
-(창밖을 본다) 아르멜의 경우엔 대개 둘 다 동시에였지.
-Léa: (elle relit son carnet) Il savait que l'article sur Nouméa n'était pas sorti, mais il l'a félicité. Il a deviné « l'ingénieur ». Il savait pour la Bourgogne. Il a proposé un serveur. Et il voulait publier mercredi, avant que nos réponses soient prêtes. (un silence) Cinq choses.
-(수첩을 다시 읽는다) 누메아 기사가 안 나온 걸 알면서 칭찬했어. «엔지니어»를 짐작했고. 부르고뉴도 알았고. 서버를 제안했고. 그리고 우리 답변이 준비되기 전인 수요일에 내고 싶어 했어. (침묵) 다섯 가지.
+(창밖을 본다) 아르멜은 둘 다인 경우가 많았지.
+Léa: (elle relit son carnet) Il t'a félicité pour l'article sur Nouméa, qui n'est pas encore sorti. Il a deviné « l'ingénieur ». Il savait pour la Bourgogne. Il a proposé un serveur. Et il voulait publier mercredi, avant que nos réponses soient prêtes. (un silence) Cinq choses.
+(수첩을 다시 읽는다) 아직 나오지도 않은 누메아 기사를 칭찬했어. «엔지니어»를 짐작했고. 부르고뉴도 알았고. 서버를 제안했고. 그리고 우리 답변이 준비되기 전인 수요일에 내고 싶어 했어. (침묵) 다섯 가지.
 Karim: Cinq coïncidences. (un silence) Harmel disait : « Je ne crois pas aux coïncidences. »
 다섯 개의 우연. (침묵) 아르멜이 그랬잖아. «난 우연을 믿지 않는다.»
 Julien: (il sort son téléphone et écrit à Hélène) « Consortium d'accord. Embargo lundi vingt-deux, six heures. (un silence) Un des partenaires pose trop de questions. On ne lui a rien donné. On en parle demain. En face. » (un silence) Envoyé.
@@ -278,14 +278,14 @@ Julien: (il se fige) Aujourd'hui ? (un silence) Luca était avec nous toute la j
 Karim: (très bas) Alors ils sont deux. (un silence) Ou alors Luca n'est pas celui qu'on croit… et quelqu'un d'autre non plus.
 (아주 낮게) 그럼 둘이야. (침묵) 아니면 루카가 우리가 생각하는 그 사람이 아니거나… 다른 누군가도 마찬가지거나.
 Léa: (elle répond à Hugo, vite) « Ne parlez à personne. Ne restez pas seul aux archives. On vous appelle demain matin. » (un silence ; puis elle lève les yeux vers les deux autres) Une semaine. (un silence) Il faut qu'il tienne une semaine.
-(위고에게 빠르게 답장한다) «아무하고도 얘기하지 마세요. 기록 보관소에 혼자 있지 마세요. 내일 아침에 전화할게요.» (침묵. 그러고는 두 사람을 올려다본다) 일주일. (침묵) 일주일만 버티면 돼.
+(위고에게 빠르게 답장한다) «아무하고도 얘기하지 마세요. 기록 보관소에 혼자 있지 마세요. 내일 아침에 전화할게요.» (침묵. 그러고는 두 사람을 올려다본다) 일주일. (침묵) 그 사람이 일주일은 버텨야 해.
 Julien: (vingt heures quarante-cinq ; à la gare du Nord ; Camille l'attend au bout du quai, deux cafés à la main) Camille ?
 (밤 여덟 시 사십오 분. 파리 북역. 카미유가 커피 두 잔을 들고 승강장 끝에서 기다리고 있다) 카미유?
 Camille: (elle lui tend un café) Deux cafés. (un silence) Hélène m'a montré ton message. Elle a appelé Aubry. Et Aubry a appelé Hugo.
 (그에게 커피 한 잔을 건넨다) 커피 두 잔. (침묵) 엘렌이 네 문자를 보여 줬어. 오브리한테 전화했고. 오브리가 위고한테 전화했어.
 Léa: (inquiète) Et alors ?
 (걱정스럽게) 그래서요?
-Camille: Hugo dort chez sa sœur, à Dijon, avec Aurélie et les enfants. Jusqu'au vingt-deux. (un silence) Il a pris un congé maladie. Son médecin a dit : « épuisement ». (un petit sourire) Ce n'est même pas un mensonge.
+Camille: Hugo dort chez sa sœur, à Dijon, avec Aurélie et les enfants. Jusqu'au vingt-deux. (un silence) Il s'est mis en arrêt maladie. Son médecin a dit : « épuisement ». (un petit sourire) Ce n'est même pas un mensonge.
 위고 씨는 오렐리랑 애들이랑 디종에 있는 누나 집에서 자. 이십이일까지. (침묵) 병가를 냈어. 의사가 «탈진»이라고 했대. (작게 웃으며) 거짓말도 아니지.
 Karim: (il souffle) Une semaine loin de la forge.
 (숨을 내쉰다) 단조 공장에서 떨어져서 일주일.
