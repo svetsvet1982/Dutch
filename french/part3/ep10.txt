@@ -39,12 +39,12 @@ Aïssatou: Ici ? Quinze, vingt euros. En gros. Dans les boutiques du centre, ils
 여기? 15유로, 20유로. 도매가로. 시내 가게에선 50유로고.
 Léa: Et les sacs de Fatou ?
 그럼 파투네 가방은?
-Aïssatou: (elle s'arrête) Ce ne sont pas ces sacs-là. Les sacs de Fatou ne sont jamais dans les vitrines d'Aubervilliers. Elle te dira.
+Aïssatou: (elle s'arrête) Ce ne sont pas ces sacs-là. Les sacs de Fatou ne sont jamais dans les vitrines d'Aubervilliers. Elle te le dira.
 (멈춰 서며) 그런 가방이 아니야. 파투네 가방은 절대 오베르빌리에 쇼윈도에 안 나와. 걔가 말해 줄 거야.
 Léa: (elle regarde la rue, les camions de livraison, les cartons) Je suis née à Lyon, j'habite à Paris depuis deux ans, et je ne suis jamais venue ici.
 (거리, 배송 트럭, 상자들을 둘러보며) 리옹에서 태어나서 파리에 산 지 2년인데 여기 한 번도 안 와 봤어.
 Aïssatou: Comme la plupart des Parisiens. Aubervilliers, c'est à dix minutes de métro de Paris. Et à des kilomètres dans leur tête.
-대부분의 파리 사람들처럼. 오베르빌리에는 파리에서 지하철로 10분이야. 그런데 그 사람들 머릿속에선 수 킬로미터 떨어져 있지.
+파리 사람들 대부분이 그래. 오베르빌리에는 파리에서 지하철로 10분이야. 그런데 그 사람들 머릿속에선 수 킬로미터 떨어져 있지.
 Serveur: (dans le café) Bonjour, mesdames ! Qu'est-ce que je vous sers ?
 (카페에서) 안녕하세요, 손님! 뭘 드릴까요?
 Léa: Un café crème, s'il vous plaît.
@@ -82,7 +82,7 @@ Fatou: Je couds. Des sacs. Des sacs à main en cuir.
 Léa: Tu travailles le jour ?
 낮에 일해?
 Fatou: Non. Je travaille la nuit. De vingt heures à cinq heures du matin. Cinq nuits par semaine. Parfois six.
-아니. 밤에 일해. 저녁 여덟 시부터 새벽 다섯 시까지. 일주일에 다섯 밤. 가끔은 여섯.
+아니. 밤에 일해. 저녁 여덟 시부터 새벽 다섯 시까지. 일주일에 닷새. 가끔은 엿새.
 Léa: Pourquoi la nuit ?
 왜 밤에?
 Fatou: (elle hausse les épaules) Parce que la nuit, personne ne contrôle. Pas d'inspecteurs. Pas de police. Le magasin devant est fermé. Les voisins dorment.
@@ -127,7 +127,7 @@ Léa: (elle regarde les mains de Fatou, elle ne dit rien pendant un moment)
 (파투의 손을 바라보며 한동안 아무 말도 하지 않는다) …
 Aïssatou: (doucement) Montre-lui les photos, Fatou.
 (조용히) 사진 보여 줘, 파투.
-Fatou: (elle hésite, puis elle sort son téléphone) Je les ai prises en cachette. Si le patron voit, je suis morte.
+Fatou: (elle hésite, puis elle sort son téléphone) Je les ai prises en cachette. Si le patron les voit, je suis morte.
 (망설이다가 휴대폰을 꺼낸다) 몰래 찍은 거야. 사장이 보면 난 끝장이야.
 Léa: (elle regarde) C'est l'atelier ?
 (들여다보며) 이게 작업장이야?
@@ -151,7 +151,7 @@ Fatou: (elle ne répond pas, elle boit son chocolat)
 (대답하지 않고 핫초코를 마신다) …
 Léa: (elle fait défiler les photos, elle s'arrête) Fatou… Ce sac. Il y a un logo.
 (사진을 넘기다 멈추며) 파투… 이 가방. 로고가 있어.
-Fatou: C'est pour ça que je voulais parler. (elle zoome) Tu vois ? Deux lettres entrelacées. Un M et un D.
+Fatou: C'est pour ça que je voulais te parler. (elle zoome) Tu vois ? Deux lettres entrelacées. Un M et un D.
 그래서 얘기하고 싶었던 거야. (확대하며) 보여? 겹쳐진 글자 두 개. M이랑 D.
 Léa: (elle ouvre de grands yeux) Maison Delaunay ?
 (눈을 크게 뜨며) 메종 들로네?
@@ -194,7 +194,7 @@ Fatou: On l'a soignée nous-mêmes. Avec du scotch et un tissu. Le lendemain, el
 Léa: (elle pose sa main sur celle de Fatou) Merci de me l'avoir dit.
 (파투의 손 위에 손을 얹으며) 말해 줘서 고마워.
 Fatou: Je ne veux pas que Rokia perde son travail. Je ne veux pas que les autres soient expulsées. Tu comprends ? Si tu écris un article et que la police vient, ce sont elles qui paient. Pas le patron. Pas la marque.
-로키아 언니가 일자리를 잃는 건 싫어. 다른 언니들이 추방되는 것도 싫고. 알겠어? 네가 기사를 쓰고 경찰이 오면 대가를 치르는 건 그 언니들이야. 사장이 아니라. 브랜드도 아니라.
+로키아 언니가 일자리를 잃는 건 싫어. 다른 언니들이 추방되는 것도 싫고. 알겠어? 네가 기사를 쓰고 경찰이 오면 대가를 치르는 건 그 언니들이야. 사장이 아니라. 브랜드도 아니고.
 Léa: Je comprends. (elle réfléchit) Si on fait quelque chose, ce sera pour que la marque soit responsable. Pas pour que les ouvrières soient punies.
 이해해. (생각하며) 우리가 뭔가를 한다면, 그건 브랜드가 책임지게 하려는 거야. 노동자들이 처벌받게 하려는 게 아니라.
 Fatou: Comment ?
@@ -234,11 +234,11 @@ Aïssatou: Trois ans. (elle soupire) Moi, j'ai pu finir mes études parce que Fa
 Léa: (elle prend la main d'Aïssatou) Je ne savais pas.
 (아이사투의 손을 잡으며) 몰랐어.
 Aïssatou: Personne ne savait. À la fac, je ne disais rien. J'avais honte. (elle essuie ses yeux) Léa, promets-moi une chose. Si tu fais quelque chose, ne la mets pas en danger.
-아무도 몰랐어. 학교에선 아무 말도 안 했거든. 부끄러웠어. (눈물을 닦으며) 레아, 하나만 약속해 줘. 뭔가 한다면 걔를 위험하게 하지 마.
+아무도 몰랐어. 학교에선 아무 말도 안 했거든. 부끄러웠어. (눈물을 닦으며) 레아, 하나만 약속해 줘. 뭔가 한다면 걔를 위험에 빠뜨리지 마.
 Léa: Je te le promets.
 약속할게.
 Aïssatou: Et toi non plus. Ne te mets pas en danger.
-그리고 너도. 너도 위험하게 하지 마.
+그리고 너도. 너 자신도 위험에 빠뜨리지 마.
 Léa: (elle sourit) Ça, je ne peux pas te le promettre.
 (웃으며) 그건 약속 못 하겠다.
 Aïssatou: (elle rit à travers ses larmes) Je savais que tu dirais ça.
@@ -247,7 +247,7 @@ Léa: (dimanche, à seize heures, sur les Champs-Élysées, elle pousse la porte
 (일요일 오후 네 시, 샹젤리제에서 크고 조용한 매장의 문을 밀고 들어가며) 안녕하세요…
 Vendeuse: (impeccable, souriante) Bonjour, madame. Bienvenue chez Maison Delaunay. Je peux vous aider ?
 (흠잡을 데 없는 차림으로 웃으며) 안녕하세요, 손님. 메종 들로네에 오신 걸 환영합니다. 도와드릴까요?
-Léa: Je regarde le sac Céleste. Le petit modèle.
+Léa: Je voudrais voir le sac Céleste. Le petit modèle.
 셀레스트 가방 좀 보려고요. 작은 모델이요.
 Vendeuse: (elle sort un sac d'une vitrine avec des gants blancs) Un choix magnifique. Cuir de veau pleine fleur. Entièrement cousu à la main par nos artisans.
 (흰 장갑을 끼고 진열장에서 가방을 꺼내며) 훌륭한 선택이세요. 최고급 송아지 가죽이에요. 저희 장인들이 전부 손으로 바느질했습니다.
@@ -290,7 +290,7 @@ Léa: Quinze femmes y entrent tous les soirs. Fatou y entre tous les soirs. Moi,
 Camille: (doucement) Elle n'a pas tort, Julien.
 (조용히) 틀린 말은 아니야, 쥘리앵.
 Julien: Elle n'a pas tort. C'est ça qui me fait peur.
-틀린 말이 아니지. 그게 날 무섭게 해.
+틀린 말이 아니지. 그래서 무서운 거야.
 Hélène: (elle se tourne vers l'écran où Aubry apparaît en visioconférence) Bernard ?
 (오브리가 화상으로 나타난 화면 쪽으로 돌아서며) 베르나르?
 Aubry: (à l'écran) Les conditions sont réunies sur le papier. L'intérêt public est évident : travail dissimulé, conditions indignes, peut-être traite. Aucun autre moyen d'obtenir l'information : les ouvrières ne parleront pas. Mais une porte fermée à clé, c'est un danger physique. Je veux un plan de sortie avant tout le reste.
@@ -299,10 +299,10 @@ Léa: (elle sort son carnet) J'ai déjà commencé à le faire.
 (수첩을 꺼내며) 벌써 만들기 시작했어요.
 Hélène: (elle regarde Léa, puis Julien, puis Camille) Une semaine. Pas une nuit de plus. Camille dans une voiture devant l'atelier, toutes les nuits. Karim à côté du téléphone. Et toi, Julien…
 (레아를, 그다음 쥘리앵을, 그다음 카미유를 보며) 일주일. 하룻밤도 더는 안 돼. 카미유는 매일 밤 작업장 앞 차 안에. 카림은 전화 옆에. 그리고 쥘리앵, 너는…
-Julien: (il soupire) Moi, je ne dors pas pendant une semaine.
+Julien: (il soupire) Moi, je ne vais pas dormir de la semaine.
 (한숨 쉬며) 저는 일주일 동안 못 자겠네요.
 Hélène: Exactement.
-정확해.
+바로 그거야.
 
 ## 주요 단어
 les petites mains (f.) | 레 쁘띠뜨 맹 | (패션계의) 재봉사들, 숨은 일꾼들 (B2)

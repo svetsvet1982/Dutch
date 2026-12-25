@@ -24,11 +24,11 @@ Hélène: (à onze heures, à la rédaction) Donc Marcel a reconnu Garnaud. Seul
 Camille: Sans hésiter. Et il a dit « droit comme un piquet ». Ancien gendarme, ça se voit.
 망설임 없이요. 그리고 «말뚝처럼 꼿꼿하다»고 했어요. 전직 헌병이라는 게 티가 나죠.
 Julien: Maintenant, on sait qui a préparé le vol. Il nous manque deux choses : où sont les bijoux, et qui les a achetés.
-이제 누가 도난을 준비했는지는 알아. 두 가지가 빠졌어. 보석이 어디 있는지, 그리고 누가 샀는지.
+이제 누가 절도를 준비했는지는 알아. 두 가지가 빠졌어. 보석이 어디 있는지, 그리고 누가 샀는지.
 Karim: Ravel dit que c'est une commande. Mais même une commande passe par des intermédiaires. Les voleurs ne livrent pas eux-mêmes à un collectionneur.
-라벨 경정은 주문이라고 했잖아요. 그런데 주문이라도 중간 단계를 거쳐요. 도둑들이 직접 수집가한테 배달하진 않거든요.
+라벨 경정은 주문이라고 했잖아요. 그런데 주문이라도 중개인을 거쳐요. 도둑들이 직접 수집가한테 배달하진 않거든요.
 Léa: Des intermédiaires… Des receleurs ?
-중간 단계… 장물아비요?
+중개인… 장물아비요?
 Karim: Exactement. Et j'ai peut-être une piste. J'ai appelé un vieux copain de Marseille hier soir. Fredo. Il a fait de la prison il y a vingt ans. Maintenant, il tient un bar honnête. Enfin… presque honnête.
 정확해. 그리고 단서가 하나 있을지도 몰라. 어젯밤 마르세유 옛 친구한테 전화했어. 프레도. 20년 전에 감옥살이를 했지. 지금은 정직한 바를 운영해. 뭐… 거의 정직한.
 Camille: Et qu'est-ce qu'il dit, ton presque honnête ?
@@ -63,7 +63,7 @@ Camille: Mon deuxième prénom, comme d'habitude. Sarah. Et je ne donne jamais d
 늘 그렇듯 제 두 번째 이름. 사라. 그리고 성은 절대 안 밝혀요. 그 바닥에선 아무도 안 물어요.
 Aubry: Bien. Et quelqu'un près de vous.
 좋아요. 그리고 누군가 근처에 있어야 해요.
-Julien: Moi. Je joue le chauffeur. Je reste à la voiture. Et Léa est dans un café du marché, avec la radio.
+Julien: Moi. Je joue le chauffeur. Je reste dans la voiture. Et Léa est dans un café du marché, avec la radio.
 저요. 운전기사 역할을 할게요. 차에 있을게요. 그리고 레아는 시장 안 카페에서 무전기를 들고 있고요.
 Léa: (surprise) Moi ? Sur le terrain ?
 (놀라서) 제가요? 현장에요?
@@ -77,12 +77,12 @@ Camille: Un ensemble de bijoux assortis. Collier, boucles d'oreilles, bracelet, 
 서로 어울리는 보석 한 벌. 목걸이, 귀걸이, 팔찌, 가끔 왕관까지. 함께 착용하도록 만든 거.
 Léa: Bien. Et une « taille brillant » ?
 좋아. 그럼 «브릴리언트 컷»은?
-Camille: Une façon de couper le diamant. Cinquante-sept ou cinquante-huit facettes. Pour qu'il brille au maximum.
-다이아몬드를 자르는 방식. 면이 쉰일곱 개나 쉰여덟 개. 최대한 반짝이게 하려고.
+Camille: Une façon de tailler le diamant. Cinquante-sept ou cinquante-huit facettes. Pour qu'il brille au maximum.
+다이아몬드를 깎는 방식. 면이 쉰일곱 개나 쉰여덟 개. 최대한 반짝이게 하려고.
 Léa: Tu connais déjà tout.
 벌써 다 아네.
-Camille: J'ai lu toute la nuit. (elle sourit) Et si Dédé me pose une question que je ne connais pas, je dirai : « Mon patron a un expert pour ça. Moi, je repère. »
-밤새 읽었어. (웃으며) 그리고 데데가 내가 모르는 걸 물으면 이렇게 말할 거야. «그런 건 사장님 전문가가 있어요. 저는 물건을 찾는 역할이고요.»
+Camille: J'ai lu toute la nuit. (elle sourit) Et si Dédé me pose une question dont je ne connais pas la réponse, je dirai : « Mon patron a un expert pour ça. Moi, je repère. »
+밤새 읽었어. (웃으며) 그리고 데데가 내가 모르는 걸 물으면 이렇게 말할 거야. «그런 건 사장님께 전문가가 따로 있어요. 저는 물건을 찾는 역할이고요.»
 Léa: Et ce manteau ? Il est magnifique.
 그리고 이 코트는? 정말 멋지다.
 Camille: C'est celui de ma sœur. Elle est avocate d'affaires. Elle me l'a prêté à une condition : pas une tache.
@@ -145,7 +145,7 @@ Dédé: (il plie son journal, lentement) Spécial comment ?
 (천천히 신문을 접으며) 얼마나 특별한 거요?
 Camille: Historique. Royal, si possible. Des pièces avec une histoire.
 역사적인 거요. 가능하면 왕실 거요. 사연이 있는 물건이요.
-Dédé: (il rit doucement) Royal ! Ma petite dame, ici, c'est Saint-Ouen. Pas Versailles. Le plus royal que j'ai, c'est une tasse avec le portrait de Napoléon. Fabriquée à Limoges en 1970.
+Dédé: (il rit doucement) Royal ! Ma petite dame, ici, c'est Saint-Ouen. Pas Versailles. Le plus royal que j'aie, c'est une tasse avec le portrait de Napoléon. Fabriquée à Limoges en 1970.
 (조용히 웃으며) 왕실이라! 아가씨, 여긴 생투앙이요. 베르사유가 아니고. 내가 가진 것 중에 제일 왕실 같은 건 나폴레옹 초상화가 그려진 찻잔이요. 1970년 리모주산.
 Camille: (elle sourit) On m'a dit que vous étiez l'homme qui pouvait trouver ce que les autres ne trouvent pas.
 (웃으며) 다른 사람들이 못 찾는 걸 찾아 줄 수 있는 분이라고 들었어요.
@@ -182,7 +182,7 @@ Camille: (elle s'assoit sur une vieille chaise) Merci.
 Dédé: Je vais être franc avec vous. Je sais pourquoi vous êtes là. Tout Paris cherche les bijoux du Musée Valois. Les flics, les journalistes, les assureurs. Et les collectionneurs comme votre patron.
 솔직하게 말하리다. 왜 왔는지 알아. 온 파리가 발루아 박물관 보석을 찾고 있지. 짭새들, 기자들, 보험사들. 그리고 아가씨네 사장 같은 수집가들도.
 Camille: Je n'ai rien dit sur le Musée Valois.
-발루아 박물관 얘긴 한 마디도 안 했는데요.
+발루아 박물관 얘긴 한마디도 안 했는데요.
 Dédé: Vous avez dit « royal ». Cette semaine, à Paris, « royal » veut dire Musée Valois. (il allume enfin sa cigarette) Et je vais vous dire une chose gratuitement : votre patron arrive trop tard.
 «왕실»이라고 했잖소. 이번 주 파리에서 «왕실»은 발루아 박물관이라는 뜻이지. (드디어 담배에 불을 붙이며) 그리고 공짜로 하나 알려 주지. 아가씨네 사장은 너무 늦었소.
 Camille: Trop tard ?
@@ -210,8 +210,8 @@ Camille: Et à Genève, à qui je m'adresse ?
 Dédé: (il la regarde longtemps) Pourquoi je vous aiderais ? Vous n'avez rien acheté. Même pas ma broche à cent euros.
 (한참 그녀를 바라보며) 내가 왜 도와야 하오? 아무것도 안 샀잖소. 100유로짜리 내 브로치도.
 Camille: Parce que mon patron se souvient de ceux qui l'aident. Et parce que vous n'aimez pas ceux qui ont fait ce vol. Ça s'entend dans votre voix.
-우리 사장님은 자기를 도와준 사람을 기억하니까요. 그리고 그 도둑질을 한 사람들을 싫어하시잖아요. 목소리에서 들려요.
-Dédé: (un long silence, il écrase sa cigarette) Vous avez raison. Je ne les aime pas. Dans mon temps, on volait des riches qui avaient trop. On ne volait pas le pays. Ces bijoux, c'était à nous. Aux Français. Ma mère m'emmenait les voir quand j'étais petit.
+우리 사장님은 자기를 도와준 사람을 기억하니까요. 그리고 그 도둑질을 한 사람들을 싫어하시잖아요. 목소리에서 느껴져요.
+Dédé: (un long silence, il écrase sa cigarette) Vous avez raison. Je ne les aime pas. De mon temps, on volait des riches qui avaient trop. On ne volait pas le pays. Ces bijoux, c'était à nous. Aux Français. Ma mère m'emmenait les voir quand j'étais petit.
 (긴 침묵 후 담배를 비벼 끄며) 맞소. 난 그놈들이 싫어. 내 시절엔 너무 많이 가진 부자들 걸 훔쳤지. 나라 걸 훔치진 않았소. 그 보석들은 우리 거였어. 프랑스 사람들 거. 어릴 때 우리 어머니가 그걸 보러 데려가곤 했지.
 Camille: (doucement) Moi aussi, ma grand-mère m'emmenait.
 (조용히) 저도요. 할머니가 데려가곤 하셨어요.
@@ -330,9 +330,9 @@ la tache | 라 따슈 | 얼룩 (A2)
 **Pas ici. (A2):** "여기선 안 돼". 동사 없는 부정. 비슷한 말: Pas maintenant.(지금은 안 돼) / Pas comme ça.(그렇게는 안 돼)
 **Si j'étais vous, je + 조건법 (B1):** 조언의 정형 구문. Si j'étais vous, je ne chercherais pas les bijoux à Paris. si + 반과거, 주절 조건법 현재.
 **si + 반과거 → 조건법 (B1):** Si je le savais, je ne serais pas à Saint-Ouen. Je serais au Brésil.(내가 알았다면 생투앙에 있지 않을 것이다) 현재 사실의 반대.
-**si + 대과거 → 조건법 과거 (B2):** une erreur qui t'aurait coûté cher(비싼 대가를 치렀을 실수) = si c'était quelqu'un de plus dangereux.
+**si + 대과거 → 조건법 과거 (B2):** une erreur qui t'aurait coûté cher(비싼 대가를 치렀을 실수) = si ç'avait été quelqu'un de plus dangereux.
 **Pourquoi je vous aiderais ? (B1):** 조건법으로 "내가 왜 도와야 하겠소?" 반문의 뉘앙스.
-**목적보어 대명사 le (B1):** Je lui dirai.(그에게 말할게요) · Je le connais.(그를 안다) · Vous me l'avez dit ?(나한테 그걸 말했어요?) 순서: me/te/nous/vous → le/la/les → lui/leur.
+**목적보어 대명사 le / lui (B1):** Je lui dirai.(그에게 말할게요) · Je le connais.(그를 안다) · Vous me l'avez dit ?(나한테 그걸 말했어요?) 순서: me/te/nous/vous → le/la/les → lui/leur.
 **en (B1):** On entend toujours des choses → On en entend toujours. 수량: Il y en a quelques centaines. · Je n'en ai jamais fait.
 **de la part de (B1):** "~가 보내서, ~ 대신". Vous dites que vous venez de la part de Dédé.(데데가 보냈다고 하세요) 전화: C'est de la part de qui ?(누구시라고 전할까요?)
 **se tirer d'affaire / s'en sortir (B1):** "잘 빠져나오다". Elle va s'en sortir.(잘 빠져나갈 거야)

@@ -21,7 +21,7 @@ Camille: Personne. Et surtout, une œuvre peut changer de propriétaire dix fois
 아무도. 그리고 무엇보다, 작품 하나가 상자에서 한 번도 안 나오고 주인이 열 번 바뀔 수 있어. 서류에 서명만 하면 돼. 데데 말이 맞았어.
 Julien: Un coffre-fort géant. Comme disait Ariane.
 거대한 금고네. 아리안이 말한 것처럼.
-Camille: Les Suisses ont serré les règles ces dernières années. Inventaires, contrôles, déclarations. Mais un inventaire, ça dit ce qu'il y a dans une caisse selon celui qui la déclare. Personne n'ouvre toutes les caisses.
+Camille: Les Suisses ont durci les règles ces dernières années. Inventaires, contrôles, déclarations. Mais un inventaire, ça dit ce qu'il y a dans une caisse selon celui qui la déclare. Personne n'ouvre toutes les caisses.
 스위스가 최근 몇 년 사이 규정을 강화하긴 했어. 재고 목록, 점검, 신고. 그런데 재고 목록이란 건 신고하는 사람 말대로 상자에 뭐가 들었는지 적는 거잖아. 모든 상자를 열어 보는 사람은 없어.
 Camille: (vers Mâcon, elle regarde le paysage) Julien… Le cordon de badge. « …ENNE ». Tu y penses ?
 (마콩 근처에서 창밖 풍경을 바라보며) 쥘리앵… 그 사원증 줄. «…엔». 생각하고 있어?
@@ -65,11 +65,11 @@ Julien: Elle va aussi te dire « septante » et « nonante ». Prépare-toi.
 나딘은 «셉탕트»랑 «노낭트»라고도 할 거야. 각오해.
 Nadine: Bien sûr ! Soixante-dix, quatre-vingt-dix… c'est compliqué pour rien. Septante, nonante, c'est logique. (elle montre la sortie) Ma voiture est là. Les Ports Francs sont à dix minutes, à la Praille.
 물론이죠! 수아상트디스, 카트르뱅디스… 쓸데없이 복잡하잖아요. 셉탕트, 노낭트가 논리적이죠. (출구를 가리키며) 제 차가 저기 있어요. 자유항은 라프라유에 있어요. 10분 거리예요.
-Nadine: (dans la voiture) J'ai fait des recherches sur Werner Brandt, comme tu m'as demandé. Soixante ans. Suisse alémanique, de Zurich, mais à Genève depuis trente ans. Il gère la logistique de l'entrepôt 9 pour plusieurs clients. Réputation : sérieux, silencieux.
-(차 안에서) 부탁한 대로 베르너 브란트를 조사했어. 예순 살. 취리히 출신의 독일어권 스위스인인데 제네바에서 30년째 살고 있어. 9번 창고의 물류를 여러 고객을 위해 관리해. 평판은 성실하고 조용하다는 거고.
+Nadine: (dans la voiture) J'ai fait des recherches sur Werner Brandt, comme tu me l'as demandé. Soixante ans. Suisse alémanique, de Zurich, mais à Genève depuis trente ans. Il gère la logistique de l'entrepôt 9 pour plusieurs clients. Réputation : sérieux, silencieux.
+(차 안에서) 부탁한 대로 베르너 브란트를 조사했어. 예순 살. 취리히 출신의 독일어권 스위스인인데 제네바에서 30년째 살고 있어. 9번 창고에서 여러 고객의 물류를 관리해. 평판은 성실하고 조용하다는 거고.
 Julien: Silencieux comment ?
 얼마나 조용한데?
-Nadine: Silencieux comme une banque suisse dans les années quatre-vingt. (elle rit) Il n'a jamais donné une interview. Jamais été cité dans un article. Rien.
+Nadine: Silencieux comme une banque suisse dans les années quatre-vingt. (elle rit) Il n'a jamais donné d'interview. Jamais été cité dans un article. Rien.
 80년대 스위스 은행만큼 조용하지. (웃으며) 인터뷰를 한 번도 한 적 없어. 기사에 인용된 적도 없고. 아무것도.
 Camille: Et ses clients ?
 그럼 고객들은요?
@@ -80,7 +80,7 @@ Julien: (il se tourne vers Camille) Orsenne. À l'entrepôt 9. Celui de Dédé.
 Camille: Dédé ne savait peut-être pas ce qu'il nous donnait.
 데데는 자기가 뭘 줬는지 몰랐을지도 몰라.
 Nadine: Ou il le savait très bien. (elle se gare devant un grand bâtiment gris, sans fenêtres) Voilà. Les Ports Francs de Genève. Bienvenue dans l'endroit le plus riche et le plus moche de Suisse.
-아니면 아주 잘 알았거나. (창문 없는 커다란 회색 건물 앞에 차를 대며) 다 왔어요. 제네바 자유항. 스위스에서 가장 부유하고 가장 못생긴 곳에 오신 걸 환영해요.
+아니면 아주 잘 알았거나요. (창문 없는 커다란 회색 건물 앞에 차를 대며) 다 왔어요. 제네바 자유항. 스위스에서 가장 부유하고 가장 못생긴 곳에 오신 걸 환영해요.
 Camille: (elle regarde le bâtiment) On dirait une prison.
 (건물을 바라보며) 감옥 같네요.
 Nadine: Une prison pour tableaux. Avec des Picasso dedans. (sérieuse) Moi, je ne peux pas entrer avec vous. Ils me connaissent. J'ai écrit trop d'articles sur eux. Je vous attends au café en face. Si vous ne sortez pas dans une heure, j'appelle la police.
@@ -96,9 +96,9 @@ Camille: (manteau noir sobre, chaussures italiennes neuves) Bonjour. Je souhaite
 Agent de sécurité: Vos pièces d'identité, s'il vous plaît. Les deux.
 신분증 부탁드립니다. 두 분 다요.
 Julien: (à voix basse) On les donne ?
-(작은 목소리로) 줘?
+(작은 목소리로) 줄까?
 Camille: (à voix basse) Nos vraies. Aubry a été clair. Pas de faux papiers. Jamais.
-(작은 목소리로) 진짜로. 오브리가 분명히 말했잖아. 가짜 서류는 안 돼. 절대.
+(작은 목소리로) 진짜 걸로. 오브리가 분명히 말했잖아. 가짜 서류는 안 돼. 절대.
 Agent de sécurité: (il regarde les cartes, il tape sur son ordinateur, il décroche un téléphone) Monsieur Brandt ? Deux personnes de Paris. De la part de monsieur Dumoulin. (un silence) Bien. (il raccroche) Septante-deux secondes d'attente, s'il vous plaît. Il descend.
 (신분증을 보고 컴퓨터에 입력한 뒤 전화를 든다) 브란트 씨? 파리에서 두 분 오셨습니다. 뒤물랭 씨가 보내셨다고요. (침묵) 알겠습니다. (전화를 끊으며) 72초만 기다려 주십시오. 내려오십니다.
 Julien: (à voix basse) Septante-deux secondes. Pas soixante-dix. Pas soixante-quinze. Septante-deux.
@@ -143,7 +143,7 @@ Brandt: Les habitudes de la maison sont simples. Le client déclare le contenu. 
 이곳의 관행은 단순합니다. 고객이 내용물을 신고합니다. 우리는 보관합니다. 온도, 습도, 보안을 보장합니다. 아무것도 건드리지 않습니다.
 Camille: Et vous ne vérifiez pas le contenu ?
 그럼 내용물은 확인 안 하세요?
-Brandt: La douane vérifie ce qu'elle juge utile de vérifier. Nous, nous sommes des logisticiens. Pas des policiers. Pas des experts d'art. (un silence) Ici, personne ne pose de questions. C'est précisément pour cela que nos clients viennent.
+Brandt: La douane vérifie ce qu'elle juge utile de vérifier. Nous, nous sommes des logisticiens. Pas des policiers. Pas des experts en art. (un silence) Ici, personne ne pose de questions. C'est précisément pour cela que nos clients viennent.
 세관은 확인할 필요가 있다고 판단하는 걸 확인합니다. 우리는 물류업자입니다. 경찰이 아니에요. 미술 전문가도 아니고요. (침묵) 여기선 아무도 질문하지 않습니다. 바로 그것 때문에 고객들이 오는 거죠.
 Julien: Même quand les caisses arrivent de Paris, une semaine après le vol du Musée Valois ?
 상자들이 발루아 박물관 도난 일주일 뒤에 파리에서 도착해도요?
@@ -168,9 +168,9 @@ Brandt: (il va vers une petite machine à café, il se sert un café, lentement)
 Camille: Et les bijoux d'un musée ? Vous les jugeriez ?
 그럼 박물관 보석은요? 그건 판단하시겠어요?
 Brandt: (il se retourne) Je n'ai rien vu. Je n'ai rien entendu. Et je ne vous dirai rien. Est-ce clair ?
-(돌아서며) 나는 아무것도 보지 못했습니다. 아무것도 듣지 못했고요. 그리고 아무것도 말하지 않을 겁니다. 분명합니까?
+(돌아서며) 나는 아무것도 보지 못했습니다. 아무것도 듣지 못했고요. 그리고 아무것도 말하지 않을 겁니다. 아시겠습니까?
 Camille: Très clair.
-아주 분명해요.
+잘 알겠어요.
 Brandt: (il boit une gorgée) En revanche, je peux vous parler du fonctionnement général des ports francs. Comme à n'importe quel visiteur. Pour votre culture.
 (한 모금 마시며) 대신 자유항의 일반적인 운영 방식에 대해서는 말씀드릴 수 있습니다. 여느 방문객에게 하듯이. 교양 삼아.
 Julien: (il comprend) Nous vous écoutons.
@@ -192,7 +192,7 @@ Brandt: Je parle en général, madame. Toujours en général. (il regarde sa mon
 Julien: À Paris ? Pourquoi revenir à Paris ?
 파리로요? 왜 파리로 돌아가죠?
 Brandt: Parce qu'à Paris, il y a des salles de vente prestigieuses. Où un objet acheté aux enchères devient… respectable. (il se lève) Notre entretien est terminé. Je vous raccompagne.
-파리엔 명성 있는 경매장들이 있으니까요. 경매에서 팔린 물건은… 존경할 만한 물건이 되죠. (일어서며) 대화는 끝났습니다. 배웅해 드리죠.
+파리엔 명성 있는 경매장들이 있으니까요. 경매에서 팔린 물건은… 떳떳한 물건이 되죠. (일어서며) 대화는 끝났습니다. 배웅해 드리죠.
 Camille: (dans le couloir) Monsieur Brandt. Pourquoi vous nous avez parlé ?
 (복도에서) 브란트 씨. 왜 저희한테 말씀해 주셨어요?
 Brandt: (il marche sans la regarder) Je ne vous ai rien dit. J'ai fait un cours sur les ports francs. (un silence) Mais si vous voulez une raison… J'ai une fille. Elle est conservatrice dans un musée, à Bâle. Elle m'a appelé samedi dernier. Elle pleurait. Pour des bijoux qu'elle n'a jamais vus.
@@ -235,10 +235,10 @@ Julien: Ça prend des semaines.
 몇 주는 걸리잖아.
 Nadine: Normalement. Sauf quand il s'agit des bijoux de la couronne de France et que toute l'Europe regarde. (elle sourit) Dans ce cas, même la Suisse peut être rapide.
 보통은요. 프랑스 왕실 보석 문제고 온 유럽이 지켜보고 있는 경우만 빼고요. (웃으며) 그런 경우엔 스위스도 빠를 수 있죠.
-Julien: (il sort son téléphone) J'appelle Hélène. Puis Ravel. Ce document doit être chez la BRB avant ce soir. Les caisses peuvent partir à tout moment. Vers Hong Kong. Ou vers Drouot.
+Julien: (il sort son téléphone) J'appelle Hélène. Puis Ravel. Ce document doit être à la BRB avant ce soir. Les caisses peuvent partir à tout moment. Vers Hong Kong. Ou vers Drouot.
 (휴대폰을 꺼내며) 엘렌한테 전화할게. 그다음 라벨. 이 서류는 오늘 저녁 전에 강력범죄수사대에 가 있어야 해. 상자들은 언제든 떠날 수 있어. 홍콩으로. 아니면 드루오로.
 Hélène: (au téléphone, haut-parleur, sur la table du café) Lis-moi le document. Mot pour mot.
-(카페 탁자 위 스피커폰으로) 서류 읽어 줘. 한 마디도 빼지 말고.
+(카페 탁자 위 스피커폰으로) 서류 읽어 줘. 한마디도 빼지 말고.
 Julien: (il lit) … « Donneur d'ordre : Sentinelle Sûreté SAS. Destinataire : Orsenne Art Holding SA. Cellule septante-sept. »
 (읽으며) … «의뢰인: 상티넬 쉬르테 SAS. 수취인: 오르센 아트 홀딩 SA. 77번 칸.»
 Hélène: (un long silence) On ne publie pas ça. Pas maintenant. Si on publie, les caisses disparaissent dans l'heure.
@@ -277,9 +277,9 @@ Camille: (son téléphone vibre) Léa. (elle met le haut-parleur) Léa ?
 (전화가 진동하자) 레아야. (스피커를 켜며) 레아?
 Léa: (au téléphone, excitée) Camille ! Karim et moi, on a trouvé les comptes de Sentinelle Sûreté. Leur dernier bilan déposé. Leur principal client, c'est la Fondation Orsenne. Un million deux cent mille euros l'an dernier. « Prestations de conseil en sûreté. »
 (전화로, 흥분해서) 카미유! 카림이랑 상티넬 쉬르테 회계를 찾았어. 마지막으로 제출된 재무제표. 주요 고객이 오르센 재단이야. 작년에 120만 유로. «보안 컨설팅 용역.»
-Camille: Un million deux cent mille. Pour conseiller un musée d'ouvrir à sept heures et demie.
+Camille: Un million deux cent mille. Pour conseiller à un musée d'ouvrir à sept heures et demie.
 120만이라. 박물관에 일곱 시 반에 문을 열라고 조언한 대가로.
-Léa: Et ce n'est pas tout. Sentinelle a été payée aussi par Vinalux. Il y a trois ans. Deux cent mille euros.
+Léa: Et ce n'est pas tout. Sentinelle a aussi été payée par Vinalux. Il y a trois ans. Deux cent mille euros.
 그게 다가 아니야. 상티넬은 비날룩스한테서도 돈을 받았어. 3년 전에. 20만 유로.
 Julien: (il se fige) Vinalux. Le vin, les brasseries, Canal-Nord… et maintenant le musée.
 (얼어붙으며) 비날룩스. 와인, 브라스리, 카날노르… 그리고 이제 박물관.
@@ -330,7 +330,7 @@ la conservatrice | 라 꽁세르바뜨리스 | (박물관) 학예사 (B2)
 **ne… personne (목적어) (B1):** Je ne connais personne.(아무도 모른다) / Je n'ai vu personne.(아무도 보지 못했다) passé composé에서 personne는 과거분사 뒤에 옵니다(rien과 다름: Je n'ai rien vu).
 **Je n'ai rien vu, rien entendu (B1):** rien은 조동사와 과거분사 사이. ne… rien을 반복해 강조. Je ne vous dirai rien.
 **스위스 프랑스어 1: 숫자 (B1):** septante(70), huitante(80, 보 주 등 일부 지역), nonante(90). septante-deux(72), septante-sept(77). 벨기에도 septante, nonante를 씁니다.
-**스위스 프랑스어 2: 식사 (B1):** le déjeuner(아침), le dîner(점심), le souper(저녁). 프랑스 퀘벡의 일부 지역도 같은 체계. 프랑스: petit-déjeuner / déjeuner / dîner.
+**스위스 프랑스어 2: 식사 (B1):** le déjeuner(아침), le dîner(점심), le souper(저녁). 벨기에와 퀘벡에서도 같은 체계. 프랑스: petit-déjeuner / déjeuner / dîner.
 **스위스 프랑스어 3: 어휘 (B2):** le natel(휴대폰), la votation(국민투표), service !(천만에요), à tout bientôt(곧 봐요).
 **Il suffit de + 동사원형 (B1):** "~하기만 하면 된다". Il suffit de signer un papier.(서류에 서명만 하면 된다)
 **Que puis-je faire pour vous ? (B2):** pouvoir의 1인칭 도치는 puis-je. "무엇을 도와드릴까요?" 격식체. 구어: Je peux vous aider ?

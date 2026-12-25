@@ -137,8 +137,8 @@ Julien: (il chuchote) Ils l'ont dit parce qu'ils savaient qu'on allait le dire.
 (속삭이며) 우리가 말할 걸 알았으니까 말한 거지.
 Journaliste télé: Et les vrais bijoux ? Où sont-ils ?
 그럼 진짜 보석은요? 어디 있습니까?
-Procureur: Deux pièces authentiques ont été retrouvées : la broche et les boucles d'oreilles. Pour les six autres, le reste aurait été écoulé à l'étranger, il y a plusieurs mois, peut-être plusieurs années. Les recherches se poursuivent dans plusieurs pays.
-진품은 두 점이 회수됐습니다. 브로치와 귀걸이입니다. 나머지 여섯 점은 수개월, 어쩌면 수년 전에 해외에서 처분된 것으로 보입니다. 여러 나라에서 수색이 계속되고 있습니다.
+Procureur: Deux pièces authentiques ont été retrouvées : la broche et les boucles d'oreilles. Les six autres sont toujours introuvables. Le reste aurait été écoulé à l'étranger, il y a plusieurs mois, peut-être plusieurs années. Les recherches se poursuivent dans plusieurs pays.
+진품은 두 점이 회수됐습니다. 브로치와 귀걸이입니다. 나머지 여섯 점은 아직 행방을 알 수 없습니다. 수개월, 어쩌면 수년 전에 해외에서 처분된 것으로 보입니다. 여러 나라에서 수색이 계속되고 있습니다.
 Ministre: (elle prend le micro, très calme) Je veux dire aux Français que l'État ne renoncera jamais. Ces bijoux appartiennent à la Nation. Nous les retrouverons. Où qu'ils soient.
 (아주 침착하게 마이크를 잡으며) 국민 여러분께 국가는 절대 포기하지 않을 것이라고 말씀드리고 싶습니다. 이 보석들은 국가의 것입니다. 어디에 있든 찾아낼 것입니다.
 Léa: (elle lève la main, avant que Julien puisse la retenir) Madame la ministre ! Léa Morel, Le Phare. La substitution a-t-elle eu lieu pendant la rénovation de la salle financée par la Fondation Orsenne ?
@@ -185,8 +185,8 @@ Ravel: Peut-être que Marius n'avait pas eu le temps de la copier. Peut-être au
 마리우스가 그걸 복제할 시간이 없었을지도 모르지. 다른 이유일 수도 있고. (침묵) 그리고 그들을 모집한 사람은… 별명밖에 몰라. «헌병».
 Julien: (il ferme les yeux) Philippe Garnaud. Ancien officier de gendarmerie.
 (눈을 감으며) 필리프 가르노. 전직 헌병 장교.
-Ravel: Je n'ai rien dit. Et vous ne publiez pas le surnom. Pas avant que nous l'ayons trouvé. Il a disparu depuis dimanche.
-난 아무 말도 안 했어. 그리고 별명은 보도하지 마. 우리가 그를 찾기 전까지는. 일요일부터 사라졌어.
+Ravel: Je n'ai rien dit. Et vous ne publiez pas le surnom. Pas avant que nous l'ayons trouvé. Il est introuvable depuis dimanche.
+난 아무 말도 안 했어. 그리고 별명은 보도하지 마. 우리가 그를 찾기 전까지는. 일요일부터 행방이 묘연해.
 Karim: (mardi soir, à la rédaction, devant l'écran) Les réseaux sociaux s'enflamment. « Le Phare » et « Fondation Orsenne » sont en tendance. Une vidéo de la question de Léa a été vue un million de fois.
 (화요일 저녁, 편집국 화면 앞에서) 소셜 미디어가 난리예요. «르 파르»랑 «오르센 재단»이 인기 검색어예요. 레아가 질문하는 영상이 조회수 백만이에요.
 Léa: (elle se cache le visage) Un million…
@@ -228,9 +228,9 @@ Aubry: Pas un mot. Ni sur Sentinelle, ni sur Drouot, ni sur Genève. Seulement D
 Hélène: Alors notre article répondra à ce qu'ils ne disent pas. (elle regarde l'horloge) Dernière relecture. Ensemble. Phrase par phrase.
 그럼 우리 기사가 그들이 말하지 않는 것에 답하겠지. (시계를 보며) 마지막 검토. 다 같이. 문장 하나하나.
 Julien: (il lit à voix haute le titre) « Musée Valois : la Fondation Orsenne au cœur du dispositif ».
-(제목을 소리 내어 읽으며) «발루아 박물관: 그 장치의 한가운데 있는 오르센 재단».
+(제목을 소리 내어 읽으며) «발루아 박물관: 작전의 중심에 선 오르센 재단».
 Aubry: « Au cœur du dispositif »… C'est une interprétation. (il réfléchit) Je propose : « Musée Valois : les liens de la Fondation Orsenne avec la société qui a recommandé l'ouverture à 7 h 30 ».
-«장치의 한가운데»… 그건 해석이에요. (생각하며) 이걸 제안하죠. «발루아 박물관: 7시 30분 개관을 권고한 회사와 오르센 재단의 관계».
+«작전의 중심»… 그건 해석이에요. (생각하며) 이걸 제안하죠. «발루아 박물관: 7시 30분 개관을 권고한 회사와 오르센 재단의 관계».
 Hélène: Trop long.
 너무 길어요.
 Léa: (elle réfléchit) « Musée Valois : ce que la Fondation Orsenne n'a pas dit ».
@@ -281,8 +281,8 @@ Aubry: (il retire ses lunettes) Chaque phrase est soutenue par un document ou un
 (안경을 벗으며) 모든 문장이 문서나 실명 증인으로 뒷받침돼요. 모든 가설은 조건법이고요. 오늘 밤엔 잘 자겠네요. 일주일 만에 처음으로.
 Karim: (à sept heures) Trois cent mille lecteurs en une heure. L'AFP reprend. Le Courrier de Paris reprend aussi. Avec notre nom. Sans commentaire méchant.
 (일곱 시) 한 시간 만에 독자 30만. AFP가 인용했어요. 쿠리에 드 파리도요. 우리 이름까지 넣어서. 비꼬는 말도 없이.
-Camille: Le Courrier de Paris, gentil avec nous ? Il neige en enfer.
-쿠리에 드 파리가 우리한테 친절하다고? 지옥에 눈이 오겠네.
+Camille: Le Courrier de Paris, gentil avec nous ? On aura tout vu.
+쿠리에 드 파리가 우리한테 친절하다고? 해가 서쪽에서 뜨겠네.
 Léa: (son téléphone vibre) Un message de madame Bonnefoy. « Je n'ai jamais lu un journal sur un écran. Mon petit-fils m'a montré. Bravo, ma petite. La fête est vraiment finie. »
 (전화가 진동한다) 보네푸아 할머니 메시지예요. «화면으로 신문을 읽은 건 처음이야. 손자가 보여 줬어. 잘했어, 아가씨. 잔치는 정말 끝났구먼.»
 Julien: (son téléphone vibre aussi, il lit) Lenoir. « Marius serait fier. Moi aussi. Venez poser pour un portrait à l'huile. Gratuit. »
@@ -302,7 +302,7 @@ Hélène: Qu'il fasse une erreur. Ils en font toujours une, un jour. (elle souri
 Léa: Aïssatou. Sa petite sœur, Fatou, travaille la nuit dans un atelier, à Aubervilliers. Elle coud des sacs de luxe. Elle a peur de parler.
 아이사투요. 걔 여동생 파투가 오베르빌리에의 작업장에서 밤일을 해요. 명품 가방을 꿰매요. 말하는 걸 무서워해요.
 Hélène: Alors va l'écouter. Le luxe, encore. Mais vu d'en bas, cette fois.
-그럼 가서 들어 봐. 또 명품이네. 하지만 이번엔 아래에서 바라본.
+그럼 가서 들어 봐. 또 명품이네. 하지만 이번엔 아래에서 바라본 명품이야.
 
 ## 주요 단어
 les cernes (m.) | 레 세른 | 다크서클 (B1)
