@@ -21,7 +21,7 @@ La voisine: Merci ! (elle sourit) Vous travaillez dans quoi ? Vous avez l'air tr
 고마워요! (웃으며) 무슨 일 하세요? 넥타이 매셔서 엄청 진지해 보여요.
 Julien: (une seconde d'hésitation) Je suis… consultant.
 (1초 망설이며) 저는… 컨설턴트예요.
-La voisine: Ah. (elle hausse les épaules) Moi, je dessine des livres pour enfants. C'est moins sérieux. Mais c'est plus drôle.
+La voisine: Ah. (elle hausse les épaules) Moi, j'illustre des livres pour enfants. C'est moins sérieux. Mais c'est plus drôle.
 아. (어깨를 으쓱하며) 저는 어린이 책 그림을 그려요. 덜 진지하죠. 하지만 더 재밌어요.
 Julien: (doucement) Plus drôle, sûrement. (un silence) Vous avez de la chance.
 (조용히) 분명 더 재밌겠네요. (침묵) 운이 좋으시네요.
@@ -57,7 +57,7 @@ Julien: Mon téléphone était éteint. Je travaillais.
 휴대폰이 꺼져 있었어. 일하고 있었어.
 Anna: Tu travailles toujours. Mais tu ne disparais jamais. (un silence) Les enfants ont fait un dessin pour toi. Léo a écrit « Tonton Julien » avec des fautes. Ils ont attendu jusqu'à vingt-deux heures.
 넌 항상 일하지. 하지만 사라지진 않잖아. (침묵) 애들이 너 주려고 그림을 그렸어. 레오가 «쥘리앵 삼촌»이라고 틀리게 썼어. 밤 열 시까지 기다렸어.
-Julien: (il se prend la tête dans la main) Je peux venir ? Maintenant ?
+Julien: (il se prend la tête dans les mains) Je peux venir ? Maintenant ?
 (손으로 머리를 감싸며) 지금 가도 돼?
 Anna: (un silence) Non. (un silence) Moi, je viens. J'ai quelque chose à te dire. Et je veux voir ta tête quand je te le dis.
 (침묵) 안 돼. (침묵) 내가 갈게. 할 말이 있어. 그리고 그 말 할 때 네 얼굴을 보고 싶어.
@@ -102,7 +102,7 @@ Julien: (il s'assoit sur le canapé) Ça fait trois semaines que je dis « Antoi
 Camille: (elle lève le sac) Sushis, makis, et des brochettes. J'ai pris un peu de tout. Je ne savais pas ce que tu aimais.
 (봉지를 들어 올리며) 초밥, 마키, 꼬치. 다 조금씩 샀어. 뭘 좋아하는지 몰라서.
 Julien: (un petit sourire fatigué) Trois ans qu'on travaille ensemble. Et tu ne sais pas ce que j'aime manger.
-(작고 지친 미소로) 같이 일한 지 3년인데. 내가 뭘 먹는지 모르는구나.
+(작고 지친 미소로) 같이 일한 지 3년인데. 내가 뭘 좋아하는지 모르는구나.
 Camille: On mange toujours des sandwichs, devant un écran. (un silence) C'est peut-être le moment d'apprendre.
 우린 맨날 화면 앞에서 샌드위치만 먹잖아. (침묵) 이제 알아 갈 때인가 봐.
 Camille: (elle pose les sushis sur la table ; elle s'assoit à côté de lui) Ça arrive. Je te l'avais dit. Après les vignes, je répondais « Sarah ».
@@ -224,7 +224,7 @@ Camille: (elle sourit) Avec plaisir.
 Julien: (à la porte, il prend sa sœur dans ses bras) Pardon, Anna.
 (문 앞에서 누나를 껴안으며) 미안해, 누나.
 Anna: (dans ses bras, à voix basse) Ça fait mal, tu sais. Quand on t'oublie. (un silence) N'oublie pas qui tu es. Moi, je ne l'oublie pas.
-(그의 품에서 작게) 아프다, 너. 누가 날 잊어버리면. (침묵) 네가 누군지 잊지 마. 나는 안 잊어.
+(그의 품에서 작게) 아파, 알아? 누가 날 잊어버리면. (침묵) 네가 누군지 잊지 마. 나는 안 잊어.
 Julien: (il ferme la porte ; il reste debout, le dessin dans la main) …
 (문을 닫는다. 그림을 손에 든 채 서 있다) …
 Camille: (elle s'approche) Ça va ?
@@ -250,7 +250,7 @@ Julien: (son vrai téléphone sonne ; un appel vidéo ; il décroche ; un petit 
 Léo: (en criant) Tonton Julien ! Maman a dit que tu avais oublié l'anniversaire !
 (소리치며) 쥘리앵 삼촌! 엄마가 삼촌이 생일 잊어버렸대!
 Julien: C'est vrai. J'ai oublié. Je suis un très mauvais tonton.
-맞아. 잊어버렸어. 삼촌이 아주 나빴다.
+맞아. 잊어버렸어. 삼촌은 정말 나쁜 삼촌이야.
 Léo: (sérieux) Tu étais où ? Tu attrapais des méchants ?
 (진지하게) 어디 있었어? 나쁜 사람 잡고 있었어?
 Julien: (un silence ; il regarde Camille, qui sourit) Un peu. J'essayais.
@@ -296,11 +296,11 @@ Camille: Neige.
 Léa: (un silence ; puis, surprise) Attendez… vous êtes au même endroit ? J'entends la même musique derrière vous deux.
 (침묵. 그러고는 놀라서) 잠깐만요… 둘이 같은 곳에 있어요? 두 사람 뒤에서 같은 음악이 들려요.
 Julien: (il regarde Camille ; elle sourit) On parlait de demain. Du travail.
-(카미유를 본다. 그녀가 웃는다) 내일 얘기 하고 있었어. 일 얘기.
+(카미유를 본다. 그녀가 웃는다) 내일 얘기하고 있었어. 일 얘기.
 Léa: (un petit rire) Du travail. À vingt-deux heures. (un silence) D'accord. Neige pour les deux. Je note.
 (작게 웃으며) 일 얘기. 밤 열 시에. (침묵) 알았어요. 둘 다 눈. 적을게요.
 Camille: (après avoir raccroché) Elle va le dire à tout le monde.
-(전화를 끊고 나서) 다들한테 말할 거야.
+(전화를 끊고 나서) 모두한테 말할 거야.
 Julien: (il sourit, enfin vraiment) Laisse-la. (un silence) Pour une fois que quelqu'un dit la vérité sur nous.
 (마침내 진짜로 웃으며) 놔둬. (침묵) 누가 우리에 대해 진실을 말하는 게 얼마 만이야.
 
@@ -333,7 +333,7 @@ exagérer | 에그자제레 | 과장하다 (B1)
 **감정 표현 (A2):** J'ai honte. / J'ai peur. / Je suis triste. / Je suis en colère. / Ça me fait plaisir.
 **venir de + inf. (A2):** 방금 ~했다. Elle vient de partir.
 **avoir envie que + 접속법 (B1):** J'ai eu envie qu'il m'aime bien.
-**vouloir que + 접속법 (B1):** Je veux que mon frère vienne dîner dimanche. / Je ne veux pas qu'il te reste six ans.
+**vouloir que + 접속법 (B1):** Je veux que mon frère vienne dîner dimanche. / Je ne veux pas qu'il te reste huit ans.
 **강세형 대명사 (A2):** Moi, je viens. / Toi, tu as quelque chose ? / Elle, elle fait la même chose.
 **faire comme (B1):** "~처럼 하다". Il fait comme son père.
 **Pour une fois que… (B2):** "모처럼 ~하는데". Pour une fois que quelqu'un dit la vérité sur nous.

@@ -9,7 +9,7 @@ Camille: (au téléphone, très vite) Neige. Écoute bien. L'agenda de Harmel. D
 (전화로, 아주 빠르게) 눈. 잘 들어. 아르멜 일정. 내일 토요일 일곱 시. 글자 하나: «N.» 그리고 그 아래: «출시».
 Léa: (elle écrit) Samedi, sept heures. N. Lancement.
 (적으며) 토요일 일곱 시. N. 출시.
-Camille: C'est tout ce que je sais. (un silence) Je vous laisse. Bonne nuit.
+Camille: C'est tout ce que je sais. (un silence) Je te laisse. Bonne nuit.
 내가 아는 건 그게 다야. (침묵) 끊을게. 잘 자.
 Léa: (elle raccroche, elle se tourne vers Hélène et Karim) Demain matin, sept heures.
 (전화를 끊고 엘렌과 카림을 돌아보며) 내일 아침 일곱 시래요.
@@ -61,7 +61,7 @@ Clara: (elle sourit, un peu tristement) Alors ne dites jamais « oui » à un nu
 (조금 슬프게 웃으며) 그럼 모르는 번호에 절대 «네»라고 하지 마세요. 그 «네»를 녹음해요. 그리고 언젠가 당신의 «네»가 한 번도 서명하지 않은 계약을 수락하죠.
 Karim: (il rit) Clara est très optimiste le matin.
 (웃으며) 클라라는 아침에 아주 낙관적이야.
-Clara: (elle branche le dernier câble) Je suis réaliste. Mais j'ai une bonne nouvelle. (un silence) Les machines sont très bonnes pour imiter une voix. Elles sont encore mauvaises pour imiter une vie. Le bruit autour. La respiration. Les hésitations. C'est là qu'on les attrape.
+Clara: (elle branche le dernier câble) Je suis réaliste. Mais j'ai une bonne nouvelle. (un silence) Les machines imitent très bien une voix. Elles imitent encore mal une vie. Le bruit autour. La respiration. Les hésitations. C'est là qu'on les attrape.
 (마지막 케이블을 꽂으며) 현실적인 거야. 하지만 좋은 소식이 있어요. (침묵) 기계는 목소리를 흉내 내는 데는 아주 능숙해요. 하지만 삶을 흉내 내는 데는 아직 서툴러요. 주변 소음. 숨소리. 망설임. 거기서 잡는 거예요.
 Léa: (son téléphone vibre ; elle lit) Paul Ndiaye. Il arrive aussi. Avec quelque chose. Il dit : « J'ai les enregistrements de Nadia. Tous. »
 (휴대폰이 진동한다. 읽는다) 폴 은디아예. 그 사람도 와요. 뭔가 가지고. «나디아 녹음 있어요. 전부»래요.
@@ -77,8 +77,8 @@ Léa: (elle se penche) Il y a un fichier audio ?
 (몸을 숙이며) 오디오 파일 있어요?
 Karim: Une minute vingt-deux. (il regarde un autre écran) Et il est déjà partagé par… trois cents comptes. Quatre cents. Six cents. (un silence) En deux minutes.
 1분 22초. (다른 화면을 보며) 그리고 벌써 공유한 계정이… 300개. 400개. 600개. (침묵) 2분 만에.
-Clara: (elle met son casque) Téléchargez-le. La meilleure qualité possible. Et ne l'écoutez pas sur les haut-parleurs. On écoute d'abord avec les oreilles propres.
-(헤드폰을 쓰며) 다운로드하세요. 최고 화질로. 그리고 스피커로 듣지 마세요. 먼저 깨끗한 귀로 들어야 해요.
+Clara: (elle met son casque) Téléchargez-le. La meilleure qualité possible. Et ne l'écoutez pas sur les haut-parleurs. On écoute d'abord avec une oreille fraîche.
+(헤드폰을 쓰며) 다운로드하세요. 최고 음질로. 그리고 스피커로 듣지 마세요. 먼저 맑은 귀로 들어야 해요.
 Karim: (il télécharge, il lui envoie le fichier) Voilà.
 (다운로드해서 그녀에게 파일을 보내며) 여기요.
 Clara: (elle ferme les yeux ; elle écoute ; personne ne bouge ; une minute vingt-deux) …
@@ -103,9 +103,9 @@ Clara: Pour moi, c'est un visage. (elle zoome) Regardez. Ici, elle respire. Ici,
 제게는 얼굴이에요. (확대하며) 보세요. 여기서 숨을 쉬어요. 여기서 말하고. 여기… (멈춘다) 여기 문제가 있네요.
 Karim: Quel problème ?
 무슨 문제요?
-Clara: Écoute bien. (elle isole deux secondes ; elle les fait jouer ; « Cinquante mille. En liquide, c'est mieux. ») Tu entends le bruit derrière ? La voiture ?
+Clara: Écoute bien. (elle isole deux secondes ; elle les passe ; « Cinquante mille. En liquide, c'est mieux. ») Tu entends le bruit derrière ? La voiture ?
 잘 들어 봐요. (2초를 잘라 낸다. 재생한다. «5만. 현금이 더 좋아요.») 뒤에 소리 들려요? 차 소리?
-Karim: Oui. Un moteur. Doucement.
+Karim: Oui. Un moteur. Très faible.
 네. 엔진. 작게.
 Clara: Maintenant, écoute bien entre « mille » et « En ». (elle ralentit le son) …
 이제 «mille»랑 «En» 사이를 잘 들어 봐요. (소리를 느리게 한다) …
@@ -144,7 +144,7 @@ Julien: Personne ne suit Antoine Ferrand un samedi matin. Antoine dort jusqu'à 
 Karim: Clara a trouvé une coupure. Elle cherche plus.
 클라라가 끊긴 데를 찾았어. 더 찾고 있어.
 Julien: (il s'assoit, il baisse la voix) Hier soir, Saint-Clair m'a fait appeler. Déjeuner mardi. Chez lui. (un silence) Bérénice a dit : « Le président voudrait vous parler d'un projet qui pourrait intéresser vos clients. »
-(앉아서 목소리를 낮추며) 어젯밤에 생클레르가 전화하게 했어. 화요일 점심. 그의 집에서. (침묵) 베레니스가 그러더라. «이사장님께서 고객분들이 관심 가질 만한 프로젝트 얘기를 하고 싶어 하세요.»
+(앉아서 목소리를 낮추며) 어젯밤에 생클레르가 사람을 시켜 전화했어. 화요일 점심. 그의 집에서. (침묵) 베레니스가 그러더라. «이사장님께서 고객분들이 관심 가질 만한 프로젝트 얘기를 하고 싶어 하세요.»
 Léa: Un projet ?
 프로젝트요?
 Julien: Je ne sais pas. (il regarde le spectrogramme) Mais je pense que je suis en train de le regarder.
@@ -187,7 +187,7 @@ Hélène: (au haut-parleur, depuis la rédaction) Combien de temps pour écrire 
 (스피커로, 편집국에서) 쓰는 데 얼마나 걸려?
 Karim: Une heure. Avec les images.
 한 시간이요. 이미지 포함해서.
-Hélène: Tu en as quarante-cinq minutes. Les chaînes de télé ont prévu des débats à onze heures. Je veux que notre article soit en ligne avant qu'ils commencent. (un silence) Léa, tu écris avec Karim. Clara, vous acceptez d'être citée sous votre nom ?
+Hélène: Tu as quarante-cinq minutes. Les chaînes de télé ont prévu des débats à onze heures. Je veux que notre article soit en ligne avant qu'ils commencent. (un silence) Léa, tu écris avec Karim. Clara, vous acceptez d'être citée sous votre nom ?
 45분 줄게. TV 채널들이 열한 시에 토론을 잡아 놨어. 그게 시작하기 전에 우리 기사가 올라가 있었으면 해. (침묵) 레아, 카림이랑 같이 써. 클라라 씨, 실명으로 인용돼도 괜찮으세요?
 Clara: (un silence) Je témoigne devant des juges depuis quinze ans sous mon nom. (elle remet son casque) Je ne vais pas me cacher devant une machine.
 (침묵) 15년 동안 판사들 앞에서 실명으로 증언했어요. (헤드폰을 다시 쓰며) 기계 앞에서 숨진 않을 거예요.
@@ -222,7 +222,7 @@ Saïdi: (au haut-parleur, la voix tremblante) Paul, passe-moi la petite. Léa.
 Léa: (elle prend le téléphone) Madame Saïdi ?
 (전화를 받으며) 사이디 씨?
 Saïdi: Nadia. (un silence) Vous m'aviez dit : « Si cet enregistrement sort, nous pourrons peut-être prouver qu'il est faux. » Peut-être. (un silence) Merci d'avoir transformé le « peut-être ».
-나디아예요. (침묵) «그 녹음이 나오면 가짜라는 걸 증명할 수 있을지도 몰라요»라고 했잖아요. «지도». (침묵) 그 «지도»를 바꿔 줘서 고마워요.
+나디아예요. (침묵) «그 녹음이 나오면 어쩌면 가짜라는 걸 증명할 수 있을 거예요»라고 했잖아요. «어쩌면». (침묵) 그 «어쩌면»을 바꿔 줘서 고마워요.
 Léa: (les larmes aux yeux) Ce n'est pas moi. C'est Paul. Et son dictaphone.
 (눈물이 고인 채) 제가 아니에요. 폴이에요. 그리고 그 녹음기요.
 Saïdi: (elle rit à travers ses larmes) Il va être insupportable pendant des semaines.

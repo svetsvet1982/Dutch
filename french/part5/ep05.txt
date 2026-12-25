@@ -55,7 +55,7 @@ Jordan: (il rit, mais il roule déjà vers son bureau) Ah, ça… T'inquiète. T
 (웃지만 벌써 자기 자리로 의자를 굴려 간다) 아, 그건… 걱정 마. 너도 질문 안 하고, 나도 질문 안 하고. 2과.
 Camille: (en elle-même) Deuxième personne en une heure qui me dit de ne pas poser de questions.
 (속으로) 한 시간 만에 질문하지 말라고 한 두 번째 사람.
-Harmel: (neuf heures pile, il arrive, son manteau gris sur le bras, sa canne) Bonjour, Inès.
+Harmel: (neuf heures pile, il arrive, son manteau gris sur le bras, sa canne à la main) Bonjour, Inès.
 (정각 아홉 시, 회색 외투를 팔에 걸고 지팡이를 들고 도착한다) 안녕하세요, 이네스.
 Camille: (elle se lève) Bonjour, monsieur Harmel.
 (일어서며) 안녕하세요, 아르멜 씨.
@@ -126,7 +126,7 @@ Jordan: Ici, c'est pas ennuyeux. Tu vas voir. (il baisse la voix) Surtout en ce 
 Camille: (elle boit son eau, lentement) Écho ?
 (천천히 물을 마시며) 에코?
 Jordan: (l'analyste roux lui donne un coup de pied sous la table ; Jordan rit) Rien. Un projet. Un gros client. (il change de sujet) Tu fais quoi, ce week-end ?
-(빨간 머리 분석가가 탁자 밑으로 발로 찬다. 조르당이 웃는다) 아무것도 아니야. 프로젝트. 큰 고객. (화제를 바꾸며) 이번 주말에 뭐 해?
+(빨간 머리 분석가가 탁자 밑으로 조르당을 발로 찬다. 조르당이 웃는다) 아무것도 아니야. 프로젝트. 큰 고객. (화제를 바꾸며) 이번 주말에 뭐 해?
 Camille: (elle sourit, comme si elle n'avait rien remarqué) Je rends visite à ma mère.
 (아무것도 눈치채지 못한 것처럼 웃으며) 어머니 뵈러 가.
 Camille: (quatorze heures, elle a besoin de photocopier le planning de la semaine ; elle se lève, elle regarde autour d'elle) Excusez-moi… Où est la photocopieuse ?
@@ -141,7 +141,7 @@ Camille: (elle met ses feuilles dans la photocopieuse ; elle appuie sur le bouto
 (복사기에 종이를 넣고 초록 버튼을 누른다. 아무 일도 일어나지 않는다) 음… 안 되네.
 Un homme: (derrière elle, une voix grave) Il faut d'abord mettre votre badge.
 (그녀 뒤에서 낮은 목소리) 먼저 출입증을 대야 합니다.
-Camille: (elle se retourne : un homme de quarante-cinq ans, large, un costume sombre, une cicatrice sur le menton) Ah. Merci.
+Camille: (elle se retourne : un homme de quarante-cinq ans, costaud, un costume sombre, une cicatrice sur le menton) Ah. Merci.
 (뒤돌아본다. 마흔다섯 살쯤, 덩치가 크고 짙은 정장에 턱에 흉터가 있는 남자) 아. 감사합니다.
 L'homme: (il ne sourit pas) Toutes les photocopies sont enregistrées. Avec votre nom, l'heure, et le nombre de pages. (un silence) Pour la sécurité.
 (웃지 않는다) 모든 복사는 기록됩니다. 이름, 시간, 장수까지. (침묵) 보안을 위해서요.
@@ -157,7 +157,7 @@ Camille: (un très court silence ; puis un sourire gêné) Ah ! C'était vous ? 
 (아주 짧은 침묵. 그리고 민망한 미소) 아! 그게 당신이었어요? 어떤 남자가 날 따라온다고 생각했어요. 너무 무서워서 약국에 들어갔잖아요. (조용히 웃으며) 모든 지원자를 그렇게 확인하세요?
 Dorval: (il la regarde longtemps) Toutes celles qu'on embauche.
 (그녀를 오래 바라보며) 채용하는 사람은 전부요.
-Camille: (elle prend ses photocopies) Alors je suis contente d'avoir passé le test. (elle sourit) Même si j'ai eu peur.
+Camille: (elle prend ses photocopies) Alors je suis contente d'avoir réussi le test. (elle sourit) Même si j'ai eu peur.
 (복사물을 집으며) 그럼 테스트를 통과해서 다행이네요. (웃으며) 무서웠지만요.
 Dorval: (enfin, quelque chose qui ressemble à un sourire) Bienvenue chez Argos, Inès.
 (마침내 미소 비슷한 것을 지으며) 아르고스에 온 걸 환영합니다, 이네스.
@@ -235,10 +235,10 @@ Bérénice: Dites à monsieur Harmel que le président a beaucoup aimé monsieur
 아르멜 씨께 이사장님이 페랑 씨를 아주 마음에 들어 하셨다고 전해 주세요. (작게 웃으며) 그리고 점심 후에 빅토르가 어떻게 생각하는지 알고 싶어 하신다고요.
 Camille: (elle écrit, sa main ne tremble pas) Je transmets. Bonne journée, madame.
 (적는다. 손이 떨리지 않는다) 전달하겠습니다. 좋은 하루 보내세요.
-Jordan: (quinze heures, il roule jusqu'à elle avec deux cafés) Pause ! Viens, je t'apprends des nouveaux mots. Leçon trois.
+Jordan: (quinze heures, il roule jusqu'à elle avec deux cafés) Pause ! Viens, je t'apprends de nouveaux mots. Leçon trois.
 (오후 세 시, 커피 두 잔을 들고 의자를 굴려 오며) 휴식! 와, 새 단어 가르쳐 줄게. 3과.
 Camille: (elle rit) D'accord, professeur.
-(웃으며) 좋아요, 선생님.
+(웃으며) 좋아, 선생님.
 Jordan: « Kiffer. » J'aime bien. « Je kiffe ce café. » Et « grave ». Très. « Je kiffe grave ce café. »
 «키페.» 좋아한다는 뜻. «이 커피 키프해.» 그리고 «그라브». 엄청. «이 커피 완전 키프해.»
 Camille: (avec un accent très appliqué) Je kiffe grave ce café.
@@ -260,7 +260,7 @@ Léa: Rien d'autre ?
 Julien: Au café, il a dit une seule phrase : « Si un jour un de vos clients souhaite que les électeurs parisiens changent d'avis, pensez à nous. » (un silence) Et il a payé.
 커피 마실 때 딱 한 문장 했어. «언젠가 고객 중에 파리 유권자들의 생각을 바꾸고 싶어 하는 분이 있으면, 우릴 떠올려 주시오.» (침묵) 그리고 계산했어.
 Léa: (elle écrit) « Que les électeurs parisiens changent d'avis. »
-(적으며) «파리 유권자들의 생각을 바꾸고 싶어 하는.»
+(적으며) «파리 유권자들이 생각을 바꾸기를.»
 Julien: Il teste. Il veut voir si je vais revenir vers lui. (un silence) Dis à Camille que la table près de la fenêtre était parfaite.
 시험하는 거야. 내가 다시 찾아갈지 보려는 거지. (침묵) 카미유한테 창가 자리 완벽했다고 전해 줘.
 Jordan: (mercredi, dix-sept heures, il roule jusqu'au bureau de Camille, un sachet de chouquettes à la main) Inès ! Chouquettes ! C'est l'anniversaire de Chloé !
@@ -310,7 +310,7 @@ le badge | 르 바지 | 출입증 (A2)
 arroser | 아로제 | 물을 주다 (A2)
 la cantine | 라 깡띤 | 구내식당 (A2)
 le plateau | 르 쁠라또 | 쟁반 (A2)
-la photocopieuse | 라 포또꼬삐외즈 | 복사기 (A2)
+la photocopieuse | 라 뽀또꼬삐외즈 | 복사기 (A2)
 le classeur | 르 끌라쇠르 | 서류철, 바인더 (A2)
 l'étagère (f.) | 레따제르 | 선반 (A2)
 le stagiaire | 르 스따지에르 | 인턴 (A2)
