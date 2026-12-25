@@ -24,7 +24,7 @@ Karim: (mardi, onze heures, rue de Tolbiac ; il pousse la porte d'un petit resta
 La serveuse: (une jeune femme avec un tablier rouge) Il est un peu tôt pour le déjeuner. Mais asseyez-vous. Un thé ?
 (빨간 앞치마를 두른 젊은 여자) 점심엔 조금 이른데요. 그래도 앉으세요. 차 드릴까요?
 Léa: (elle s'assoit, face à la vitre) Deux thés au jasmin. Et deux bo bun, plus tard.
-(유리창을 마주 보고 앉으며) 재스민차 두 잔요. 그리고 나중에 분보 두 개요.
+(유리창을 마주 보고 앉으며) 재스민차 두 잔이요. 그리고 나중에 분보 두 개요.
 Karim: (il sort un petit carnet, pas d'ordinateur) Aujourd'hui, pas d'écran. On regarde avec nos yeux. Comme dans les vieux films.
 (노트북 없이 작은 수첩을 꺼내며) 오늘은 화면 없이. 눈으로 보자. 옛날 영화처럼.
 Léa: (elle lit la plaque dorée de l'autre côté de la rue) « Association culturelle de Kharzan — Maison des amis de Kharzan — Cours de langue, danse, cuisine. Bienvenue à tous. »
@@ -53,8 +53,8 @@ Karim: C'est toujours joli, sur le papier. (il tourne une page) Président : un 
 종이 위에선 늘 예쁘지. (페이지를 넘기며) 회장: 바흐티요르 나자로프라는 사람. 신고된 직업: «상인». (침묵) 찾아봤어. 이브리에 카펫 가게가 있어. 절대 문을 안 여는.
 Léa: Jamais ?
 절대요?
-Karim: J'ai regardé les photos des gens sur les cartes en ligne. Les avis. Il y en a trois en cinq ans. Le dernier dit : « Fermé à chaque fois que je passe. Magasin fantôme. » (un silence) Un magasin fantôme, c'est souvent une façade.
-온라인 지도에서 사람들 사진이랑 후기를 봤어. 5년 동안 세 개. 마지막 후기: «지나갈 때마다 닫혀 있음. 유령 가게.» (침묵) 유령 가게는 대개 위장이지.
+Karim: J'ai regardé les cartes en ligne. Les photos. Les avis. Il y a trois avis en cinq ans. Le dernier dit : « Fermé à chaque fois que je passe. Magasin fantôme. » (un silence) Un magasin fantôme, c'est souvent une façade.
+온라인 지도를 봤어. 사진. 후기. 5년 동안 후기가 세 개야. 마지막 후기: «지나갈 때마다 닫혀 있음. 유령 가게.» (침묵) 유령 가게는 대개 위장이지.
 Léa: Une façade pour quoi ?
 뭘 위한 위장이요?
 Karim: Pour justifier de l'argent. Pour avoir une adresse. Pour avoir l'air d'un commerçant normal. (il note) C'est ce que je veux savoir.
@@ -96,18 +96,18 @@ Léa: Comment tu sais qu'il vient trois fois par semaine ?
 Karim: (il montre son téléphone : le site de l'association, une page « Actualités » avec des photos) Ils publient les photos de leurs événements. Fêtes, cours, conférences. Je les ai toutes regardées. (un silence) Rustam Beg est sur soixante pour cent des photos. Toujours au deuxième rang. Toujours en costume sombre. Jamais en train de danser.
 (휴대폰을 보여 준다. 협회 사이트, 사진이 있는 «소식» 페이지) 행사 사진을 올리거든. 축제, 수업, 강연. 전부 봤어. (침묵) 루스탐 베그가 사진의 60퍼센트에 있어. 항상 두 번째 줄. 항상 짙은 정장. 춤추는 모습은 한 번도 없어.
 Léa: (elle regarde une photo : une salle décorée de tapis, des danseuses en robe brodée, et au fond, un homme de cinquante ans, chauve, une barbe grise courte, qui regarde l'objectif) Il regarde l'appareil photo. Pas les danseuses.
-(사진 한 장을 본다. 카펫으로 장식된 홀, 수놓은 드레스를 입은 무용수들, 그리고 안쪽에 카메라를 바라보는 쉰 살쯤의 대머리에 짧은 회색 수염 남자) 카메라를 보고 있네요. 무용수가 아니라.
+(사진 한 장을 본다. 카펫으로 장식된 홀, 수놓은 드레스를 입은 무용수들, 그리고 안쪽에 카메라를 바라보는 쉰 살쯤 된 대머리에 짧은 회색 수염을 기른 남자) 카메라를 보고 있네요. 무용수가 아니라.
 Karim: Il regarde qui prend la photo. (un silence) Et qui est sur la photo.
 누가 사진을 찍는지 보는 거야. (침묵) 그리고 누가 사진에 찍히는지.
 Léa: (onze heures quarante ; de l'autre côté de la rue, la porte de l'association s'ouvre ; une vieille femme sort, un sac de courses à la main) Quelqu'un sort.
 (열한 시 사십 분. 길 건너 협회 문이 열린다. 장바구니를 든 할머니가 나온다) 누가 나와요.
 Karim: (il ne bouge pas) Une dame. Un cours de cuisine, peut-être.
 (움직이지 않고) 할머니. 요리 수업일지도.
-Léa: (elle se lève) Je vais acheter du pain. La boulangerie est à côté d'elle.
-(일어서며) 빵 사러 갈게요. 빵집이 그분 옆이에요.
+Léa: (elle se lève) Je vais acheter du pain. Elle va à la boulangerie d'à côté.
+(일어서며) 빵 사러 갈게요. 저분이 옆 빵집으로 가요.
 Karim: Léa…
 레아…
-Léa: (elle met son manteau) Je suis une jeune femme qui achète du pain. Rien de plus. (un petit sourire) Camille m'a appris.
+Léa: (elle met son manteau) Je suis une jeune femme qui achète du pain. Rien de plus. (un petit sourire) Camille me l'a appris.
 (외투를 입으며) 빵 사는 젊은 여자일 뿐이에요. 그 이상은 아니고. (작게 웃으며) 카미유가 가르쳐 줬어요.
 Léa: (dans la boulangerie, la vieille femme est devant elle ; elle demande une baguette avec un fort accent) …
 (빵집 안, 할머니가 그녀 앞에 있다. 강한 억양으로 바게트를 달라고 한다) …
@@ -191,7 +191,7 @@ Léa: (treize heures ; les petites filles en tutu sortent de l'association avec 
 (오후 한 시. 튀튀 입은 여자아이들이 엄마와 함께 협회에서 나온다. 그중 하나가 식당 쪽으로 손을 흔든다) 우리한테 손 흔들어요.
 Karim: (il lui fait un petit signe en retour, en souriant) Elle ne sait rien. Elle danse. (un silence) C'est pour elle qu'on fait ça, aussi.
 (웃으며 작게 손을 흔들어 답한다) 아무것도 몰라. 춤을 출 뿐이지. (침묵) 저런 애들을 위해서도 우리가 이걸 하는 거야.
-Léa: Pour qu'elle puisse danser sans que quelqu'un écoute ses parents.
+Léa: Pour qu'elle puisse danser sans que personne écoute ses parents.
 누가 부모님 얘기를 엿듣지 않는 데서 춤출 수 있게.
 Karim: Pour qu'un jour, l'association soit vraiment une association. (un silence) Juste des tutus et du plov.
 언젠가 협회가 진짜 협회가 되도록. (침묵) 그냥 튀튀랑 플로프만 있는.
@@ -253,7 +253,7 @@ Karim: Rien, pour l'instant. On la garde. (un silence) Un jour, peut-être, elle
 지금은 아무것도요. 보관해 둘 거예요. (침묵) 언젠가 기사에 실릴지도 모르죠. 베그 이름이랑. 그리고 그가 진짜로 하는 일의 목록이랑.
 Mira: (elle hoche la tête) Et ma mère ? Elle sera en danger, si vous écrivez ?
 (고개를 끄덕이며) 그럼 우리 엄마는요? 기사를 쓰면 위험해져요?
-Léa: (un silence) On ne publiera rien sans vous demander. Rien. (un silence) C'est votre famille. C'est votre décision.
+Léa: (un silence) On ne publiera rien sans vous le demander. Rien. (un silence) C'est votre famille. C'est votre décision.
 (침묵) 물어보지 않고는 아무것도 보도 안 해요. 아무것도요. (침묵) 당신 가족이에요. 당신이 결정하는 거예요.
 Mira: (elle regarde la fenêtre ; on voit les toits du 20e, gris, sous la pluie) Chez nous, on dit : « Quand tu as peur, même ton ombre a l'air d'un ennemi. » (un silence) Je ne veux pas que mon ombre devienne mon ennemi.
 (창밖을 본다. 비 내리는 20구의 회색 지붕들) 우리 나라에선 «두려우면 자기 그림자도 적처럼 보인다»고 해요. (침묵) 내 그림자가 적이 되는 건 싫어요.
@@ -334,7 +334,7 @@ le Navrouz | 르 나브루즈 | 나브루즈(춘분 새해 축제) (B2)
 **n'importe qui / n'importe où (B1):** Ils peuvent se garer n'importe où.(아무 데나 주차할 수 있다)
 **avoir l'air + 형용사/de + 명사 (B1):** avoir l'air d'un commerçant normal / Même ton ombre a l'air d'un ennemi.
 **en train de + inf. (B1):** Jamais en train de danser.(춤추는 중인 모습은 한 번도 없다)
-**faire + inf. (B1):** Il fait la cuisine.(요리한다) faire la cuisine = 요리하다(관용).
+**faire la cuisine (A2):** 요리하다(관용). Je fais la cuisine pour la fête du printemps. / Si vous allez à l'association, faites la cuisine.
 **ne… jamais (A2):** Ne parlez jamais de politique. / Il ne sourit jamais.
 **전치사 + 장소 (A2):** en face de(맞은편에), à côté de(옆에), devant(앞에), au deuxième rang(두 번째 줄에).
 **depuis + 기간 (A2):** Je suis à Paris depuis vingt-deux ans.
