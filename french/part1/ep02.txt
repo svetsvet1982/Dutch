@@ -55,11 +55,11 @@ Karim: On cherche les détails qu'un faussaire ne connaît pas. Par exemple, le 
 위조범이 모를 만한 세부 사항을 찾는 거야. 예를 들면 참조 번호. 봐. «OT-2025-0713-B».
 Julien: OT pour Œnotest, 2025 pour l'année… et le reste ?
 OT는 외노테스트, 2025는 연도… 나머지는?
-Karim: Dans tous les rapports publics, le chiffre après l'année correspond à la date de l'analyse, et la lettre au technicien. Ici, 0713 : le treize juillet. Un mois après la vente.
+Karim: Dans tous les rapports publics, les chiffres après l'année correspondent à la date de l'analyse, et la lettre au technicien. Ici, 0713 : le treize juillet. Un mois après la vente.
 공개된 보고서들에서는 연도 다음 숫자가 분석 날짜고, 마지막 알파벳은 분석 담당자야. 여기선 0713, 7월 13일. 경매 한 달 뒤지.
 Léa: C'est logique ! L'acheteur a d'abord acheté, ensuite il a fait analyser le vin.
 말이 되네! 산 사람이 먼저 사고, 그다음에 와인을 분석시킨 거야.
-Karim: Exactement. Et la lettre B correspond à une technicienne qui signe d'autres rapports publics la même semaine. Un faussaire aurait dû étudier tout ça en détail.
+Karim: Exactement. Et la lettre B correspond à une technicienne qui a signé d'autres rapports publics la même semaine. Un faussaire aurait dû étudier tout ça en détail.
 맞아. 그리고 B는 같은 주에 다른 공개 보고서에도 서명한 분석 담당자야. 위조범이라면 이걸 전부 꼼꼼히 연구했어야 했을 거야.
 Julien: C'est possible, mais peu probable. Bon. C'était la bonne nouvelle. Et la mauvaise ?
 가능은 하지만 가능성은 낮지. 좋아. 그게 좋은 소식이었고. 나쁜 소식은?
@@ -82,10 +82,10 @@ Julien: C'est une plus grande histoire, et un plus grand risque. Un château com
 Karim: Et il y a encore une chose. D'où ça vient ? Je veux dire : qui a donné ce certificat à Ariane ?
 그리고 하나 더 있어. 이게 어디서 나왔을까? 그러니까, 누가 이 감정서를 아리안한테 줬냐는 거지.
 Léa: Peut-être que c'est l'acheteur lui-même ? Il est furieux, il veut se venger ?
-산 사람 본인일 수도 있지 않을까? 화가 나서 복수하고 싶은 거야.
+산 사람 본인일 수도 있지 않을까? 화가 나서 복수하고 싶은 걸까?
 Julien: Possible. Il faut trouver cet acheteur. Karim, une idée ?
 그럴 수도. 그 구매자를 찾아야 해. 카림, 생각 있어?
-Karim: J'ai déjà une piste. Les grands collectionneurs de vin parlent beaucoup sur un forum privé. En juillet, quelqu'un a écrit : « Lot 47, Hong Kong : je me suis fait avoir. Méfiez-vous. »
+Karim: J'ai déjà une piste. Les grands collectionneurs de vin discutent beaucoup sur un forum privé. En juillet, quelqu'un a écrit : « Lot 47, Hong Kong : je me suis fait avoir. Méfiez-vous. »
 이미 실마리가 있어. 큰손 와인 수집가들은 비공개 포럼에서 말이 많거든. 7월에 누가 이렇게 썼어. «홍콩 로트 47번, 당했습니다. 조심하세요.»
 Léa: Il a signé avec son nom ?
 자기 이름으로 썼어?
@@ -98,7 +98,7 @@ Karim: J'ai mieux : une adresse e-mail. Je lui ai écrit hier soir, en disant se
 Léa: Et il a répondu ?
 답장 왔어?
 Karim: Il y a une heure. Il est d'accord pour un appel vidéo. À dix heures, heure de Paris. Seize heures chez lui.
-한 시간 전에. 화상통화 하겠대. 파리 시간으로 열 시. 거기는 오후 네 시.
+한 시간 전에. 화상 통화 하겠대. 파리 시간으로 열 시. 거기는 오후 네 시.
 Julien: Parfait. Léa, tu prends des notes. Moi, je pose les questions. Karim, tu enregistres, s'il est d'accord.
 완벽해. 레아, 넌 필기해. 질문은 내가 할게. 카림, 상대가 동의하면 녹음해.
 Léa: Pourquoi « s'il est d'accord » ? On n'a pas le droit d'enregistrer sans demander ?
@@ -109,7 +109,7 @@ Chan: (à l'écran) Bonjour, messieurs, madame. Edmond Chan. Je vous prie d'excu
 (화면 속에서) 안녕하십니까, 여러분. 에드몽 찬입니다. 화질이 좋지 않은 점 양해 바랍니다. 지금 주룽에 있는 제 사무실이라서요.
 Julien: Bonjour, monsieur Chan. Merci d'avoir accepté. Je suis Julien Marchetti, du Phare. Avec moi, Léa Morel et Karim Benali. Vous acceptez qu'on enregistre la conversation ?
 안녕하세요, 찬 선생님. 응해 주셔서 감사합니다. 〈Le Phare〉의 쥘리앵 마르케티입니다. 레아 모렐, 카림 벤알리와 함께 있습니다. 대화를 녹음해도 괜찮으시겠습니까?
-Chan: Je l'accepte, à une condition : que mon nom ne soit pas publié sans mon accord écrit. Dans mon milieu, la réputation est tout.
+Chan: J'accepte, à une condition : que mon nom ne soit pas publié sans mon accord écrit. Dans mon milieu, la réputation est tout.
 받아들이겠습니다. 단, 조건이 하나 있습니다. 제 서면 동의 없이 제 이름이 실리지 않을 것. 제가 있는 세계에선 평판이 전부라서요.
 Julien: C'est entendu. Vous avez notre parole.
 알겠습니다. 약속드리겠습니다.
@@ -157,16 +157,16 @@ Chan: Mon avocat me le conseille. Mais un procès en France, contre un comte, po
 제 변호사는 그러라고 권합니다. 하지만 프랑스에서, 백작을 상대로, 여섯 병 때문에 소송이라니… 다들 저를 괴짜로 볼 겁니다. 다른 피해자들이 나타난다면 모를까요.
 Léa: D'autres victimes ? Vous pensez qu'il y en a d'autres ?
 다른 피해자요? 다른 피해자가 있다고 생각하세요?
-Chan: Mademoiselle, un faussaire ne fabrique pas six bouteilles. Il en fabrique des milliers. Je ne suis sans doute que la seule victime qui s'en soit aperçue.
-아가씨, 위조범은 여섯 병만 만들지 않습니다. 수천 병을 만들지요. 저는 아마 그걸 알아챈 유일한 피해자일 뿐일 겁니다.
+Chan: Mademoiselle, un faussaire ne fabrique pas six bouteilles. Il en fabrique des milliers. Je suis sans doute la seule victime qui s'en soit aperçue.
+아가씨, 위조범은 여섯 병만 만들지 않습니다. 수천 병을 만들지요. 저는 아마 그걸 알아챈 유일한 피해자일 겁니다.
 Julien: Merci, monsieur Chan. Nous vous tiendrons au courant. Et nous ne publierons rien sur vous sans votre accord.
 감사합니다, 찬 선생님. 계속 소식 전하겠습니다. 그리고 동의 없이 선생님에 대해서는 아무것도 싣지 않겠습니다.
 Chan: Je vous fais confiance. Au revoir, et… bonne chasse.
 믿겠습니다. 안녕히 계십시오, 그리고… 사냥에 행운을 빕니다.
 Léa: (après l'appel) Waouh. Il parle un français magnifique.
 (통화가 끝난 뒤) 와. 프랑스어를 정말 멋지게 하시네.
-Karim: Mieux que moi, en tout cas. « Je ne suis sans doute que la seule victime qui s'en soit aperçue »… Je ne parle jamais comme ça.
-어쨌든 나보다 잘해. «저는 아마 그걸 알아챈 유일한 피해자일 뿐일 겁니다»라니… 난 절대 그렇게 말 안 해.
+Karim: Mieux que moi, en tout cas. « Je suis sans doute la seule victime qui s'en soit aperçue »… Je ne parle jamais comme ça.
+어쨌든 나보다 잘해. «저는 아마 그걸 알아챈 유일한 피해자일 겁니다»라니… 난 절대 그렇게 말 안 해.
 Julien: Bon. Faisons le point. Léa, tes colonnes.
 좋아. 정리해 보자. 레아, 네 칸.
 Léa: « Ce que l'on sait » : le certificat est authentique, l'acheteur le confirme. Le catalogue dit que le vin vient directement du château. Le château n'a jamais répondu.
@@ -186,7 +186,7 @@ Léa: Bonjour, Maître ! Vous êtes là le mardi aussi ?
 Aubry: Hélène m'a appelé hier soir. Elle m'a dit, je cite : « Julien a trouvé un os, et il ne va pas le lâcher. »
 엘렌이 어젯밤에 전화했지요. 그대로 옮기자면 이렇게 말하더군요. «쥘리앵이 뼈다귀를 물었으니, 놓지 않을 거예요.»
 Julien: Elle me compare à un chien, maintenant ?
-이제 날 개에 비유하는 거야?
+이제 절 개에 비유하는 건가요?
 Aubry: À un chien de chasse, ce qui est un compliment. Bien. Où en êtes-vous ?
 사냥개에 비유하는 거니 칭찬이지요. 자. 어디까지 왔습니까?
 Julien: Le certificat est authentique. L'acheteur le confirme, il a été berné. Et le catalogue indique que les bouteilles venaient directement du château.
@@ -200,7 +200,7 @@ Aubry: Premièrement, la source anonyme. Vous ignorez qui est Ariane et quelles 
 Julien: Un concurrent, par exemple.
 예를 들면 경쟁자.
 Aubry: Un concurrent, un ancien employé licencié, un héritier déçu… Bordeaux n'en manque pas. Peu importe d'ailleurs, si les faits sont vrais. Mais il faut le garder à l'esprit.
-경쟁자, 해고된 전 직원, 실망한 상속인… 보르도엔 그런 사람이 넘쳐나지요. 사실이 진실이라면 그건 아무래도 상관없습니다. 하지만 염두에는 둬야 합니다.
+경쟁자, 해고된 전 직원, 실망한 상속인… 보르도엔 그런 사람이 넘쳐나지요. 내용이 사실이라면 그건 아무래도 상관없습니다. 하지만 염두에는 둬야 합니다.
 Léa: Et le deuxième point ?
 두 번째는요?
 Aubry: Le second point, c'est votre témoin. Monsieur Chan a été lésé, il est donc partie prenante. Son témoignage est précieux, mais il ne suffit pas. Il vous faudra des preuves matérielles venant de Bordeaux même.
@@ -214,11 +214,11 @@ Aubry: Et surtout, la version du château. Avant toute publication, vous devrez 
 Léa: Même s'ils mentent ?
 거짓말을 하더라도요?
 Aubry: Surtout s'ils mentent. Un mensonge publié avec votre question devient, très souvent, la meilleure preuve de votre bonne foi.
-거짓말을 할수록 더더욱요. 여러분의 질문과 함께 실린 거짓말은, 아주 자주, 여러분의 선의를 보여 주는 가장 좋은 증거가 됩니다.
+거짓말을 한다면 더더욱요. 여러분의 질문과 함께 실린 거짓말은, 아주 자주, 여러분의 선의를 보여 주는 가장 좋은 증거가 됩니다.
 Hélène: (à la porte) Alors ? Mon chien de chasse a trouvé quelque chose ?
 (문간에서) 그래서? 내 사냥개가 뭘 좀 찾았어?
-Julien: Tu vois, Bernard ? Elle recommence.
-봐요, 베르나르. 또 시작이야.
+Julien: Vous voyez, Bernard ? Elle recommence.
+보세요, 베르나르. 또 시작이에요.
 Karim: On a un certificat authentique, un acheteur furieux et un château qui ne répond pas.
 진짜 감정서 하나, 화난 구매자 한 명, 그리고 대답 없는 샤토가 있어.
 Hélène: Hum. Ça devient sérieux. Qu'est-ce que tu proposes, Julien ?
@@ -277,7 +277,7 @@ Léa: Mais tu n'as pas peur ? S'ils découvrent qui tu es ?
 그런데 무섭지 않아? 네가 누군지 들키면?
 Camille: Un peu. La peur, c'est utile. Elle t'oblige à faire attention.
 조금. 두려움은 쓸모가 있어. 조심하게 만들거든.
-Léa: Julien, et toi, comment tu as commencé le journalisme ?
+Léa: Julien, et toi, comment tu as commencé dans le journalisme ?
 쥘리앵, 너는 어떻게 기자 일을 시작했어?
 Julien: (après un silence) Mon père était journaliste. En Corse. Dans un petit journal local.
 (잠시 침묵한 뒤) 우리 아버지가 기자였어. 코르시카에서. 작은 지역 신문.
@@ -293,7 +293,7 @@ Karim: (à voix basse, à Léa) Il n'en parle jamais. Tu as de la chance qu'il t
 (레아에게 작은 목소리로) 저 얘기 절대 안 해. 대답해 준 것만 해도 운 좋은 거야.
 Serveur: Et voilà ! Deux bourguignons, une salade, un jambon-beurre. Bon appétit !
 여기 있습니다! 부르기뇽 둘, 샐러드 하나, 잠봉뵈르 하나. 맛있게 드세요!
-Karim: (regardant son téléphone) Euh… Julien ? Monsieur Chan vient de me renvoyer un e-mail.
+Karim: (regardant son téléphone) Euh… Julien ? Monsieur Chan vient de me réécrire.
 (휴대폰을 보며) 어… 쥘리앵? 찬 씨가 방금 다시 메일을 보냈어.
 Julien: Déjà ? Qu'est-ce qu'il dit ?
 벌써? 뭐래?
@@ -327,12 +327,12 @@ le caviste | 르 까비스뜨 | 와인 가게 주인 (B1)
 **Ça ne colle pas (B2, 구어):** "앞뒤가 안 맞아, 말이 안 돼". coller는 원래 "붙다"라는 뜻으로, 이야기가 서로 잘 붙지 않는다는 이미지입니다. 반대는 Ça colle.(맞아떨어진다) 비슷한 말: Ça ne tient pas debout.(말도 안 된다)
 **D'où ça vient ? (A2):** "이게 어디서 왔어?" venir de(~에서 오다)의 의문문. d'où = de + où. 기자가 정보를 받으면 가장 먼저 묻는 질문입니다. (D'où venez-vous ? 어디서 오셨어요?)
 **J'ai été berné (C1):** "나는 속았다". être + 과거분사 = 수동태. berner는 문어적이고 품위 있는 말로, 구어에서는 Je me suis fait avoir.(당했다)라고 합니다. 포럼 글과 찬 씨의 말을 비교해 보세요.
-**se faire + 동사원형 (B2):** "(남에게) ~당하다, ~시키다". Je me suis fait avoir.(당했다) · faire analyser le vin(와인을 분석시키다) · Il a fait analyser deux bouteilles.(두 병을 분석시켰다)
+**(se) faire + 동사원형 (B2):** "(남에게) ~당하다, ~시키다". Je me suis fait avoir.(당했다) · faire analyser le vin(와인을 분석시키다) · Il a fait analyser deux bouteilles.(두 병을 분석시켰다)
 **Rien ne prouve que + 접속법 (B2):** 의심·부정이 들어간 표현 뒤에는 접속법을 씁니다. Rien ne prouve que le château soit coupable. 비교: Il est prouvé que le château est coupable.(입증되었다 → 직설법) 비슷한 말: Je doute que… / Il n'est pas certain que…
 **soit… soit… (B1):** "~이거나 ~이거나". Soit le certificat est faux, soit c'est le château qui a vendu du faux vin. (둘 중 하나)
 **강조 구문 c'est… qui (B2):** 강조하고 싶은 말을 c'est와 qui 사이에 넣습니다. C'est le château lui-même qui a vendu du faux vin.(가짜 와인을 판 건 바로 샤토 자신이다) · C'est cela qui me blesse le plus.(가장 아픈 건 그것이다)
 **조건법 과거: "~했을 것이다" (B2):** 일어나지 않은 과거를 가정합니다. Un faussaire aurait fait la même chose.(위조범이었어도 똑같이 했을 것이다) · Il aurait dû étudier tout ça.(그걸 다 연구했어야 했을 것이다)
-**ne… que + 접속법 과거 (C1):** Je ne suis sans doute que la seule victime qui s'en soit aperçue. 최상급·유일함(la seule) 뒤의 관계절에는 접속법을 쓰는 경우가 많습니다. s'apercevoir de = 알아차리다, en = 그것(사기)을.
+**la seule + 접속법 과거 (C1):** Je suis sans doute la seule victime qui s'en soit aperçue. 최상급·유일함(la seule) 뒤의 관계절에는 접속법을 쓰는 경우가 많습니다. s'apercevoir de = 알아차리다, en = 그것(사기)을.
 **à moins que + (ne) + 접속법 (C1):** "~하지 않는 한, ~라면 모를까". À moins que d'autres victimes ne se manifestent.(다른 피해자들이 나타난다면 모를까) 이 ne는 부정이 아니라 문어적 장식(허사 ne)입니다.
 **의문대명사 lequel / laquelle / lesquels (B1):** "어느 것?" 앞에 나온 명사의 성·수에 맞춥니다. une ligne → Laquelle ? / deux points → Lesquels ?
 **공손한 요청: Puis-je… ? / Je vous prie de… (C1):** Puis-je vous demander… ?(여쭤봐도 될까요?)는 pouvoir의 도치 의문문 Je peux → Puis-je. Je vous prie d'excuser…(~을 양해해 주시기 바랍니다)는 편지·공식 화법에서 자주 씁니다.

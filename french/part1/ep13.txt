@@ -4,9 +4,9 @@
 
 ## 대화
 Serveur: (au Zinc, sept heures et demie) Julien ! Tu es tombé du lit ?
-(르 쟁, 일곱 시 반) 쥘리앵! 침대에서 떨어졌어?
+(르 쟁, 일곱 시 반) 쥘리앵! 웬일로 이렇게 일찍 일어났어?
 Julien: Je ne suis pas vraiment allé au lit, Momo. Un double, s'il te plaît.
-사실 침대에 들어가지도 않았어, 모모. 더블 하나 부탁해.
+사실 잠자리에 제대로 들지도 않았어, 모모. 더블 하나 부탁해.
 Serveur: Tu as une tête de quelqu'un qui va au tribunal.
 법정에 가는 사람 얼굴을 하고 있네.
 Julien: Presque. Aujourd'hui, on décide si on publie une enquête. Et si on publie, on va peut-être au tribunal.
@@ -44,13 +44,13 @@ Léa: Et les tatouages ? Andrei a un tatouage sur le bras, je l'ai vu sur la vid
 Karim: (il regarde) Tu as raison ! Je ne l'avais pas vu. Un tatouage, c'est aussi reconnaissable qu'un visage. Bien vu, Léa.
 (살펴보며) 네 말이 맞아! 못 봤네. 문신은 얼굴만큼 알아보기 쉽지. 잘 봤어, 레아.
 Léa: Je regarde tout. Comme un policier, dirait Moussa.
-난 다 보거든. 무사 말로는 경찰처럼.
+난 다 보거든. 무사라면 경찰 같다고 하겠지.
 Karim: (il rit) Ne le dis surtout pas à Moussa.
 (웃으며) 그 말은 절대 무사한테 하지 마.
 Hélène: (à neuf heures, dans la salle de réunion) Tout le monde est là ? Bien. Bernard, tu as lu le projet d'article ?
 (아홉 시, 회의실에서) 다 왔어? 좋아. 베르나르, 기사 초안 읽었어요?
 Aubry: Trois fois. Avec un crayon rouge et une tasse de thé. Je vais être franc : c'est un travail remarquable. Et c'est aussi le texte le plus risqué que Le Phare ait jamais envisagé de publier.
-세 번 읽었습니다. 빨간 연필이랑 차 한 잔과 함께. 솔직히 말하지요. 훌륭한 작업입니다. 그리고 〈Le Phare〉가 지금까지 내려고 했던 글 중 가장 위험한 글이기도 하고요.
+세 번 읽었습니다. 빨간 연필과 차 한 잔을 곁에 두고요. 솔직히 말하지요. 훌륭한 작업입니다. 그리고 〈Le Phare〉가 지금까지 내려고 했던 글 중 가장 위험한 글이기도 하고요.
 Hélène: Commençons par le risque. Les deux mises en demeure.
 위험부터 얘기해요. 최고장 두 통.
 Aubry: Elles sont classiques. Elles visent à vous intimider. Mais elles annoncent clairement ce qui suivra : deux plaintes en diffamation si vous publiez. Il faut donc examiner le texte à la lumière du droit de la diffamation.
@@ -100,13 +100,13 @@ Camille: On a vu le comte au château. On a vu Maréchal deux fois.
 Aubry: Oralement. Il faut maintenant leur envoyer des questions écrites, précises, avec un délai raisonnable pour répondre. Quarante-huit heures, par exemple. Et publier leurs réponses. Ou leur silence.
 구두로 만났지요. 이제는 구체적인 서면 질문을 보내고, 답할 수 있는 합리적인 기한을 줘야 합니다. 예컨대 48시간. 그리고 그들의 답을 실어야 합니다. 아니면 침묵이라도요.
 Hélène: Bien. Maintenant, passons au texte lui-même. Bernard, tes remarques.
-좋아요. 이제 글 자체로 넘어가죠. 베르나르, 지적할 것들.
+좋아요. 이제 글 자체로 넘어가죠. 베르나르, 지적할 점 말해 줘요.
 Aubry: (il ouvre le dossier couvert de rouge) Page deux. « Le Château Belcastel vend du vin espagnol sous l'étiquette de grand cru. » C'est trop affirmatif.
 (빨간 표시로 가득한 서류철을 열며) 2쪽. «샤토 벨카스텔은 스페인 와인을 그랑크뤼 라벨을 붙여 판다.» 너무 단정적입니다.
 Julien: On a la vidéo de la cuve « Ribera », et celle des étiquettes.
 «리베라» 발효통 영상이랑 라벨 영상이 있잖아요.
 Aubry: Vous avez la vidéo d'une cuve et d'une étiquette collée sur une bouteille. Vous n'avez pas encore la preuve que le contenu de cette bouteille est du vin espagnol. Une analyse de laboratoire le prouverait. Vous en avez une ?
-발효통 하나와 병에 붙는 라벨 하나의 영상이 있지요. 그 병의 내용물이 스페인 와인이라는 증거는 아직 없습니다. 연구소 분석이라면 증명이 되겠지요. 그런 게 있습니까?
+발효통 하나와 병에 붙은 라벨 하나의 영상이 있지요. 그 병의 내용물이 스페인 와인이라는 증거는 아직 없습니다. 연구소 분석이라면 증명이 되겠지요. 그런 게 있습니까?
 Léa: La bouteille achetée chez Maréchal ! Lot 47. On l'a envoyée à Œnotest vendredi dernier !
 마레샬 가게에서 산 병이요! 로트 47. 지난 금요일에 외노테스트로 보냈어요!
 Aubry: Excellent. Quand arrive le résultat ?
@@ -177,7 +177,7 @@ Karim: On publie.
 보도하자.
 Léa: (elle hésite) Je suis stagiaire. Je ne sais pas si j'ai le droit de voter.
 (망설이며) 저는 인턴인데요. 투표할 자격이 있는지 모르겠어요.
-Hélène: Tu as travaillé sur cette enquête depuis le premier jour. Tu as le droit.
+Hélène: Tu travailles sur cette enquête depuis le premier jour. Tu as le droit.
 첫날부터 이 취재에 참여했잖아. 자격 있어.
 Léa: Alors… on publie. Pour Moussa. Pour Andrei. Pour Nathalie. Et pour monsieur Chan.
 그럼… 보도해요. 무사를 위해. 안드레이를 위해. 나탈리를 위해. 그리고 찬 씨를 위해.
@@ -198,7 +198,7 @@ Karim: Lundi six heures. Je préviens notre hébergeur. Si l'article fait beauco
 Camille: Et je préviens Andrei, Moussa et Nathalie. Ils doivent savoir avant tout le monde.
 그리고 나는 안드레이, 무사, 나탈리한테 알릴게. 누구보다 먼저 알아야 하니까.
 Hélène: Bien. (elle regarde Julien) Une dernière chose. Ce soir, tout le monde rentre à dix-huit heures. Vous allez avoir besoin de toutes vos forces.
-좋아. (쥘리앵을 보며) 마지막으로 하나. 오늘 밤엔 다들 여섯 시에 집에 가. 모든 힘이 필요할 거야.
+좋아. (쥘리앵을 보며) 마지막으로 하나. 오늘은 다들 저녁 여섯 시에 퇴근해. 모든 힘이 필요할 거야.
 Léa: (l'après-midi, à son bureau) Julien, j'ai commencé la lettre au comte. Tu peux relire ?
 (오후, 자기 책상에서) 쥘리앵, 백작한테 보낼 편지를 쓰기 시작했어. 다시 읽어 줄래?
 Julien: Lis-la à voix haute.
@@ -250,7 +250,7 @@ Andrei: (après un moment) D'accord. Pour ma fille, je veux travail honnête. Me
 Léa: (au téléphone, un peu plus tard) Nathalie ? C'est Léa. On publie lundi. Vous voulez toujours rester anonyme ?
 (조금 뒤, 전화로) 나탈리? 레아예요. 월요일에 보도해요. 여전히 익명으로 남고 싶으세요?
 Nathalie: (au téléphone) Après le cambriolage… oui. Pour l'instant. Mais dites-leur, dans l'article, que la directrice licenciée « pour vol » n'avait rien volé.
-(전화로) 절도 사건 뒤로는… 네. 지금은요. 그런데 기사에 꼭 써 주세요. «절도»로 해고된 지점장은 아무것도 훔치지 않았다고.
+(전화로) 도둑이 든 뒤로는… 네. 지금은요. 그런데 기사에 꼭 써 주세요. «절도»로 해고된 지점장은 아무것도 훔치지 않았다고.
 Léa: C'est écrit. Avec vos documents comme preuve.
 그렇게 썼어요. 지라르 씨 문서를 증거로요.
 Nathalie: Merci. Et Moussa ? Il sait ?
@@ -271,7 +271,7 @@ Julien: (sur le toit, l'après-midi, avec Léa) Tu sais, tout à l'heure… Hél
 (오후, 옥상에서 레아와 함께) 있잖아, 아까… 엘렌 말이 맞았어.
 Léa: Tu étais en colère.
 너 화났었잖아.
-Julien: Je suis en colère parce que j'ai peur qu'ils s'en sortent. C'est différent. (il regarde Paris) Mon père avait une enquête, à la fin de sa vie. Sur des marchés publics en Corse. Il n'a jamais pu la publier. Il manquait des preuves. Et puis il est mort.
+Julien: Je suis en colère parce que j'ai peur qu'ils s'en sortent. C'est différent. (il regarde Paris) Mon père travaillait sur une enquête, à la fin de sa vie. Sur des marchés publics en Corse. Il n'a jamais pu la publier. Il manquait des preuves. Et puis il est mort.
 그 사람들이 빠져나갈까 봐 무서워서 화가 난 거야. 그건 달라. (파리를 바라보며) 우리 아버지는 생애 마지막에 취재하던 게 있었어. 코르시카의 공공 계약에 관한 거. 끝내 보도하지 못했지. 증거가 부족했거든. 그러다 돌아가셨어.
 Léa: (doucement) C'est pour ça que tu ne veux pas lâcher Vinalux.
 (부드럽게) 그래서 비날룩스를 놓고 싶지 않은 거구나.

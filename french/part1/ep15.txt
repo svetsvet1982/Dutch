@@ -54,12 +54,12 @@ Léa: « Moien » ?
 Sophie: C'est « bonjour » en luxembourgeois. Ici, on parle trois langues : le luxembourgeois, le français et l'allemand. Plus l'anglais au travail. Et le portugais au café.
 룩셈부르크어로 «안녕»이야. 여기선 세 언어를 써. 룩셈부르크어, 프랑스어, 독일어. 직장에선 영어도 쓰고. 카페에선 포르투갈어도.
 Léa: Cinq langues ! Moi, j'en parle une et demie.
-다섯 개 언어! 난 한 개 반 하는데.
+다섯 개 언어요! 전 한 개 반 하는데요.
 Sophie: (elle rit) Le français, c'est déjà beaucoup. Venez. La rue Philippe II est à dix minutes. Vous allez voir quelque chose de très luxembourgeois.
 (웃으며) 프랑스어면 이미 충분해. 가자. 필리프 2세 거리는 10분 거리야. 아주 룩셈부르크다운 걸 보게 될 거야.
 Léa: (en marchant) C'est beau ici ! Les vieilles maisons, les remparts, la vallée en bas…
 (걸으며) 여기 예쁘다! 오래된 집들, 성벽, 아래쪽 골짜기까지…
-Sophie: C'est la ville haute. La vieille ville. Elle est classée au patrimoine mondial de l'UNESCO. On l'appelait autrefois « la Gibraltar du Nord ».
+Sophie: C'est la ville haute. La vieille ville. Elle est classée au patrimoine mondial de l'UNESCO. On l'appelait autrefois « le Gibraltar du Nord ».
 여기가 윗동네야. 구시가지. 유네스코 세계유산이고. 옛날엔 «북쪽의 지브롤터»라고 불렀어.
 Léa: Pourquoi ?
 왜요?
@@ -79,7 +79,7 @@ Sophie: Ici, on vit avec l'ironie. C'est notre deuxième langue officielle. Apr�
 여기선 아이러니와 함께 살아. 그게 우리의 두 번째 공용어야. 룩셈부르크어 다음, 프랑스어 앞.
 Léa: Et les gens d'ici, ils sont d'accord avec tout ça ? Les sociétés-écrans, les boîtes aux lettres ?
 그럼 여기 사람들은 이걸 다 찬성해요? 페이퍼컴퍼니나 우편함 회사 같은 거요?
-Sophie: Beaucoup vivent grâce à la finance. Les avocats, les comptables, les banquiers. Alors on n'en parle pas trop. Mais certains, comme moi, pensent qu'un petit pays n'est pas obligé de devenir le coffre-fort du monde.
+Sophie: Beaucoup vivent de la finance. Les avocats, les comptables, les banquiers. Alors on n'en parle pas trop. Mais certains, comme moi, pensent qu'un petit pays n'est pas obligé de devenir le coffre-fort du monde.
 많은 사람들이 금융 덕분에 먹고살아. 변호사, 회계사, 은행원. 그래서 별로 얘기를 안 해. 그런데 나 같은 사람들은 작은 나라가 꼭 세계의 금고가 될 필요는 없다고 생각하지.
 Sophie: (devant un bel immeuble) Voilà. Numéro trente-deux.
 (멋진 건물 앞에서) 여기야. 32번지.
@@ -175,7 +175,7 @@ Julien: Les boîtes aux lettres sont visibles depuis la voie publique, Maître.
 우편함은 공공 도로에서 보입니다, 변호사님.
 Weber: (il ouvre la porte) Comme beaucoup de choses, monsieur Marchetti. Ce qui ne veut pas dire qu'il faille les regarder. Bon retour à Paris.
 (문을 열며) 많은 것들이 그렇지요, 마르케티 씨. 그렇다고 그걸 봐야 한다는 뜻은 아닙니다. 파리까지 조심히 돌아가십시오.
-Sophie: (au café, plus tard) Alors ? Il a parlé beaucoup et il n'a rien dit ?
+Sophie: (au café, plus tard) Alors ? Il a beaucoup parlé et il n'a rien dit ?
 (나중에, 카페에서) 그래서? 말은 많이 하고 아무 말도 안 했지?
 Léa: Presque. Il a perdu son sourire une seconde. Quand j'ai parlé de Canal-Nord.
 거의요. 1초 동안 미소가 사라졌어요. 제가 카날노르 얘기를 했을 때요.
@@ -185,10 +185,10 @@ Karim: (son téléphone vibre) Attendez… Un e-mail du registre des bénéficia
 (휴대폰이 울린다) 잠깐… 실소유자 등록부에서 이메일이 왔어. 내 신청이 받아들여졌대!
 Léa: Alors on connaît le propriétaire de Vinalux ?
 그럼 비날룩스 주인을 알게 된 거야?
-Karim: (il lit, puis son visage tombe) « Bénéficiaire effectif : Fiducie Alpina AG, Zoug, Suisse. »
+Karim: (il lit, puis son visage se ferme) « Bénéficiaire effectif : Fiducie Alpina AG, Zoug, Suisse. »
 (읽다가 표정이 굳으며) «실소유자: 피뒤시 알피나 AG, 스위스 추크.»
 Léa: Une fiducie ? C'est une personne ?
-피뒤시? 그게 사람이야?
+피뒤시요? 그게 사람이에요?
 Sophie: Non. C'est une société de gestion, en Suisse. Une sorte de coffre-fort juridique. Elle détient Vinalux pour le compte de quelqu'un d'autre. Mais qui ? Ça, c'est un secret suisse.
 아니. 스위스의 관리 회사야. 일종의 법적 금고지. 다른 누군가를 대신해서 비날룩스를 갖고 있는 거야. 그런데 그게 누구냐? 그건 스위스의 비밀이지.
 Julien: Normalement, le bénéficiaire effectif doit être une personne physique. Un être humain.
@@ -200,7 +200,7 @@ Karim: Donc Vinalux appartient à une société suisse, qui appartient à… que
 Sophie: Comme des poupées russes. Tu ouvres une poupée, il y en a une autre dedans. Et une autre. Et une autre. Au centre, il y a une toute petite poupée. C'est elle que vous cherchez.
 러시아 인형처럼. 인형 하나를 열면 안에 또 하나가 있어. 그리고 또 하나. 또 하나. 한가운데엔 아주 작은 인형이 있지. 너희가 찾는 게 바로 그거야.
 Léa: Et comment on l'atteint, la petite poupée ?
-그럼 그 작은 인형엔 어떻게 닿아?
+그럼 그 작은 인형엔 어떻게 닿아요?
 Sophie: Rarement par les registres. Presque toujours grâce à quelqu'un de l'intérieur. Quelqu'un qui en a assez.
 등록부로는 거의 안 돼. 거의 언제나 내부의 누군가 덕분이지. 질려 버린 누군가.
 Julien: (doucement) Quelqu'un comme Ariane.
@@ -241,7 +241,7 @@ Léa: Et Valmont Construction écrit à Vinalux au sujet de Canal-Nord. Alors…
 그리고 발몽 건설은 카날노르 건으로 비날룩스에 편지를 보냈어. 그럼… 카날노르가 다음 취재야?
 Julien: (il regarde par la fenêtre) Ce n'est pas une question bête. C'est la question.
 (창밖을 보며) 그건 바보 같은 질문이 아니야. 바로 핵심 질문이지.
-Karim: (il regarde son ordinateur) Je viens de chercher. Canal-Nord : trois cent quarante millions d'euros de travaux publics. Attribués l'année dernière. Le gagnant principal : Valmont Construction.
+Karim: (il regarde son ordinateur) Je viens de chercher. Canal-Nord : trois cent quarante millions d'euros de travaux publics. Attribués l'année dernière. Le principal attributaire : Valmont Construction.
 (노트북을 보며) 방금 찾아봤어. 카날노르: 공공 공사비 3억 4천만 유로. 작년에 낙찰됐어. 주 낙찰자는 발몽 건설.
 Léa: Trois cent quarante millions…
 3억 4천만…
@@ -317,7 +317,7 @@ divulguer → divulgué | 디뷜게 → 디뷜게 | 누설하다, 공개하다 (
 déontologique | 데옹똘로지끄 | 직업윤리의 (C1)
 les comptes déposés | 레 꽁뜨 데뽀제 | 제출된 재무제표 (C1)
 le régime fiscal | 르 레짐 피스깔 | 조세 제도 (C1)
-souverain(e) | 쑤브랭(벤) | 주권의, 자주적인 (C1)
+souverain(e) | 쑤브랭(렌) | 주권의, 자주적인 (C1)
 le don | 르 동 | 기부, 기부금 (B1)
 déductible des impôts | 데뒥띠블 데젱뽀 | 세금 공제가 되는 (C1)
 la toile | 라 뚜알 | 거미줄; 그물망 (B2)
@@ -335,7 +335,7 @@ les travaux publics | 레 트라보 쀠블리끄 | 공공 공사 (B2)
 **savoir gré à quelqu'un de (C1):** "~에게 ~에 대해 고마워하다". Je vous saurais gré de ne pas photographier.(사진을 찍지 않아 주시면 고맙겠습니다) 아주 격식 있는 부탁(사실상 경고)입니다.
 **Il faille (C1):** falloir의 접속법. Ce qui ne veut pas dire qu'il faille les regarder.(그렇다고 그걸 봐야 한다는 뜻은 아니다) 부정의 의미가 담긴 주절 뒤에서 접속법을 씁니다.
 **contrairement à ce que (B2):** "~와는 달리". Contrairement à ce que pensent vos confrères.(동료들이 생각하는 것과는 달리)
-**le seul / la seule… + 관계절 (B2):** Ce qui est la seule question pertinente.(그것이 유일하게 의미 있는 질문이다) · Seulement les fils que quelqu'un oublie de cacher.(누가 깜빡하고 안 숨긴 실들뿐)
+**ce qui (앞 문장 전체를 받는 관계대명사) (B2):** 앞 문장 전체를 선행사로 받아 덧붙입니다. Ce qui, dans mon métier, est la seule question pertinente.(그게 제 직업에서 유일하게 의미 있는 질문이지요) · Il a accepté. Ce qui m'a étonné.(그가 승낙했다. 그게 놀라웠다)
 **à but culturel / à but non lucratif (B2):** "문화 목적의 / 비영리의". une fondation à but culturel(문화 재단) · une association à but non lucratif(비영리 단체)
 **Moien ! (A2, 룩셈부르크어):** 룩셈부르크의 인사말 "안녕". 룩셈부르크는 룩셈부르크어·프랑스어·독일어가 공용어입니다. 벨기에·스위스·퀘벡처럼 프랑스어권마다 고유한 표현이 있습니다.
 
