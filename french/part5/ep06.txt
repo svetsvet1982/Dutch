@@ -29,7 +29,7 @@ Camille: (elle prend son carnet, son stylo) Je suis prête.
 (수첩과 펜을 챙기며) 준비됐습니다.
 Harmel: Laissez votre téléphone dans le tiroir. À l'annexe, aucun téléphone personnel.
 휴대폰은 서랍에 두세요. 별관에선 개인 휴대폰 금지예요.
-Camille: (elle met son téléphone d'Inès dans le tiroir) Bien sûr.
+Camille: (elle met le téléphone d'Inès dans le tiroir) Bien sûr.
 (이네스의 휴대폰을 서랍에 넣으며) 물론이죠.
 Camille: (dans la voiture noire avec chauffeur, à côté de Harmel ; il lit des journaux ; elle regarde par la fenêtre ; ils traversent le périphérique, puis le canal de l'Ourcq) …
 (기사 딸린 검은 차 안, 아르멜 옆자리. 그는 신문을 읽는다. 그녀는 창밖을 본다. 순환도로를 지나 우르크 운하를 건넌다) …
@@ -86,11 +86,11 @@ Kevin: Voilà. (il hausse les épaules) Ça a été écrit par une machine en di
 Brac: Des contenus générés par l'IA. Quatre cents articles par jour. Cent cinquante-deux sites. Avec quatre-vingts personnes, on ferait la même chose en un an. Avec la machine, on le fait en une matinée.
 AI가 생성한 콘텐츠죠. 하루 기사 400개. 사이트 152개. 사람 여든 명이면 1년 걸릴 일을 기계로는 오전 한나절에 하죠.
 Camille: (elle écrit, sa main est parfaitement stable) « 400 articles par jour. IA. »
-(적는다. 손이 완벽하게 안정적이다) «하루 기사 400개. AI.»
+(적는다. 손이 조금도 떨리지 않는다) «하루 기사 400개. AI.»
 Harmel: (calmement) Montrez-lui la partie intéressante, Stéphane.
 (차분하게) 재미있는 부분을 보여 줘요, 스테판.
 Brac: (il touche la carte ; certains arrondissements deviennent rouges, d'autres bleus) La partie intéressante, c'est que chaque site ne parle pas à tout le monde. Dans le 16e, on parle d'impôts et de cambriolages. Dans le 19e, on parle d'insécurité et de loyers. Dans le 11e, on parle de pistes cyclables et de pollution.
-(지도를 건드린다. 어떤 구는 빨갛게, 어떤 구는 파랗게 변한다) 재미있는 건, 각 사이트가 모두에게 말하지 않는다는 거예요. 16구에선 세금이랑 빈집털이 얘기를 해요. 19구에선 치안이랑 월세 얘기. 11구에선 자전거 도로랑 오염 얘기.
+(지도를 건드린다. 어떤 구는 빨갛게, 어떤 구는 파랗게 변한다) 재미있는 건, 사이트마다 말을 거는 대상이 다르다는 거예요. 16구에선 세금이랑 빈집털이 얘기를 해요. 19구에선 치안이랑 월세 얘기. 11구에선 자전거 도로랑 오염 얘기.
 Camille: Chacun reçoit ce qui l'inquiète le plus.
 각자 제일 걱정하는 걸 받는 거네요.
 Brac: (il la regarde, impressionné) Exactement. Votre assistante comprend vite, Victor. (il continue) Et on ne cherche pas à convaincre. Ça, c'est le vieux métier. On cherche à polariser le débat. À faire peur. À mettre les gens en colère les uns contre les autres. Les gens en colère ne réfléchissent pas. Ils réagissent.
@@ -170,7 +170,7 @@ Harmel: (un long silence ; il regarde Camille) Inès, allez nous chercher trois 
 Camille: (elle se lève immédiatement, elle laisse son carnet ouvert sur la table) Bien sûr, monsieur. Noir, sans sucre ?
 (즉시 일어나 수첩을 펼친 채 탁자에 두고) 물론이죠. 블랙, 설탕 없이요?
 Harmel: Pour moi. Stéphane prend un sucre. Marc, rien.
-내 건. 스테판은 설탕 하나. 마크는 아무것도 없이.
+내 건 그렇게요. 스테판은 설탕 하나. 마크는 아무것도 안 넣고.
 Camille: (elle sort ; derrière la porte vitrée, elle voit Brac ouvrir un dossier sur son écran ; elle ne s'arrête pas ; elle marche vers la machine à café) …
 (나간다. 유리문 너머로 브락이 화면에서 파일을 여는 게 보인다. 멈추지 않는다. 자판기 쪽으로 걸어간다) …
 Camille: (devant la machine, Kevin attend aussi ; il a l'air fatigué) Ça va ? Tu as l'air crevé.
@@ -206,7 +206,7 @@ Harmel: (il sourit) Bonne réponse. Mais je vous le demande quand même. Vous ê
 Camille: (elle choisit ses mots, lentement) Je pense que c'est… très efficace. (un silence) Et que si les gens savaient, ils seraient très en colère.
 (천천히 단어를 고르며) 아주… 효율적이라고 생각해요. (침묵) 그리고 사람들이 알게 되면 아주 화를 낼 거라고요.
 Harmel: (il rit doucement) Mais les gens ne sauront pas. Ils ne veulent pas savoir. Ils veulent avoir raison. (un silence) Vous savez ce qu'est la vérité, Inès ? C'est ce que la majorité répète.
-(조용히 웃으며) 하지만 사람들은 모를 거예요. 알고 싶어 하지 않거든요. 자기가 옳기를 바랄 뿐이죠. (침묵) 진실이 뭔지 알아요, 이네스? 다수가 반복하는 것이에요.
+(조용히 웃으며) 하지만 사람들은 모를 거예요. 알고 싶어 하지 않거든요. 자기가 옳기를 바랄 뿐이죠. (침묵) 진실이 뭔지 알아요, 이네스? 다수가 되풀이하는 거예요.
 Camille: (elle regarde ses mains, posées sur son carnet) Chez Maître Vogt, on disait que la vérité, c'est ce qu'on peut prouver devant un juge.
 (수첩 위에 올려놓은 자기 손을 바라보며) 포크트 변호사 사무실에선 진실은 판사 앞에서 증명할 수 있는 거라고 했어요.
 Harmel: (il la regarde, longtemps) Les juges aussi lisent leur journal de quartier. (un silence) Vous me rappelez quelqu'un, Inès.
@@ -253,7 +253,7 @@ Karim: (il soupire) Quatre-vingt-sept sites. Quatre cents articles par jour. (un
 (한숨을 쉬며) 사이트 87개. 하루 기사 400개. (침묵) 커피가 엄청 필요하겠네요.
 Léa: (vingt-deux heures, le téléphone sonne) Allô ?
 (밤 열 시, 전화가 울린다) 여보세요?
-Camille: (au téléphone, depuis le studio de Batignolles, très fatiguée) Neige. (un silence) Mais une neige grise.
+Camille: (au téléphone, depuis le studio des Batignolles, très fatiguée) Neige. (un silence) Mais une neige grise.
 (전화로, 바티뇰 원룸에서, 아주 지친 목소리로) 눈. (침묵) 하지만 회색 눈.
 Léa: Tu peux parler ?
 얘기할 수 있어요?
@@ -280,7 +280,7 @@ Léa: (elle raccroche ; elle se tourne vers Hélène, qui attendait derrière el
 Hélène: (elle s'assoit lentement) Ce n'est pas un mot du code.
 (천천히 앉으며) 그건 암호에 없는 말인데.
 Léa: Non. (un silence) Mais je crois que je comprends ce qu'elle veut dire. Elle n'est pas en danger. Mais elle est fatiguée d'être Inès.
-네. (침묵) 하지만 무슨 뜻인지 알 것 같아요. 위험하진 않대요. 하지만 이네스로 사는 게 지친 거예요.
+네. (침묵) 하지만 무슨 뜻인지 알 것 같아요. 위험한 건 아니에요. 하지만 이네스로 사는 게 지친 거예요.
 Hélène: (elle regarde les notes de Léa : « 152 », « 8 000 », « 40 millions », « labo ») Quarante millions… (un silence) Et ce labo. Une voix de femme qui répète la même phrase.
 (레아의 메모를 바라본다. «152», «8,000», «4천만», «연구실») 4천만… (침묵) 그리고 그 연구실. 같은 문장을 되풀이하는 여자 목소리.
 Léa: « Je ne peux pas vous le dire au téléphone. » (elle frissonne) Ça ressemble à quelqu'un qui se fait piéger.
@@ -321,7 +321,7 @@ affirmer | 아피르메 | 단언하다 (B2)
 l'hébergeur (m.) | 레베르제르 | 호스팅 업체 (C1)
 les mentions légales (f. pl.) | 레 망시옹 레갈 | (웹사이트) 법적 고지 (C1)
 crevé(e) | 크르베 | (구어) 녹초가 된 (B1)
-malin(e) | 말랭 | 교묘한, 영리한 (B1)
+malin, maligne | 말랭, 말린뉴 | 교묘한, 영리한 (B1)
 
 ## 문법·표현 정리
 **polariser le débat (C1):** 논쟁을 양극화하다. On cherche à polariser le débat. / La campagne est très polarisée.
@@ -329,11 +329,11 @@ malin(e) | 말랭 | 교묘한, 영리한 (B1)
 **Ça a été écrit par une machine (B2):** 수동태 복합과거 = avoir été + p.p. Elle a été générée aussi.(그것도 생성되었다)
 **수동태 시제 (B2):** est écrit(현재) / a été écrit(복합과거) / était écrit(반과거) / sera écrit(미래).
 **Ils se font passer pour… (B2):** se faire passer pour + 명사 = ~인 척하다. Ils se font passer pour des habitants.
-**se faire + inf. (B2):** 주어가 영향을 받음. se faire une opinion(의견을 형성하다) / se faire prendre(붙잡히다).
+**se faire + inf. (B2):** 주어가 영향을 받음. se faire piéger(함정에 빠지다) / se faire prendre(붙잡히다).
 **on dirait + 명사 (B1):** "~같다". On dirait un vrai journal de quartier.
 **chercher à + inf. (B2):** ~하려고 애쓰다. On ne cherche pas à convaincre. On cherche à faire peur.
 **à leur tour (B2):** 이번엔 그들이. Les vrais habitants partagent à leur tour.
-**les uns contre les autres (B2):** 서로서로. mettre les gens en colère les uns contre les autres.
+**les uns contre les autres (B2):** 서로 맞서, 서로 대립하여. mettre les gens en colère les uns contre les autres.
 **ne… que (B1):** Ce ne sont que des mots.(그냥 말일 뿐이다)
 **condition 가정 (B2):** Avec quatre-vingts personnes, on ferait la même chose en un an. (avec + 명사 = si 조건)
 **의문 제목 (C1):** « Nadia Saïdi a-t-elle vraiment été infirmière ? » 명사 주어 + 도치. 단정하지 않고 의심을 심는 화법.
