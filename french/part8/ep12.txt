@@ -24,7 +24,7 @@ Julien: (il hoche la tête, sans pouvoir parler)
 Ange: (sur la cassette) « Est-ce que vous connaissez la société Sud-Bâtiment Insulaire ? Créée il y a deux mois. Et qui semble très bien placée pour le lot numéro deux. »
 (카세트에서) «쉬드바티망 앵쉴레르라는 회사를 아십니까? 두 달 전에 설립된. 그런데 2번 구역에 아주 유리한 위치에 있는 것 같은데요.»
 Saint-Clair: (sur la cassette ; une voix plus jeune, douce, très parisienne) « Monsieur… Marchetti, n'est-ce pas ? (un silence) Je ne connais pas cette société. Le ministère ne connaît que des dossiers. Pas des entreprises. »
-(카세트에서. 더 젊고 부드럽고 아주 파리다운 목소리) «선생님… 마르케티 씨, 맞죠? (침묵) 저는 그 회사를 모릅니다. 부처는 서류만 알지. 회사는 모릅니다.»
+(카세트에서. 더 젊고 부드럽고 아주 파리다운 목소리) «선생님… 마르케티 씨, 맞죠? (침묵) 저는 그 회사를 모릅니다. 부처는 서류만 압니다. 회사는 모릅니다.»
 Ange: (sur la cassette) « Vous en êtes sûr, monsieur Saint-Clair ? »
 (카세트에서) «확실합니까, 생클레르 씨?»
 Saint-Clair: (sur la cassette ; un petit rire) « Tout à fait sûr. (un silence) Vous écrivez beaucoup, monsieur Marchetti. On me l'a dit. (un silence) C'est une qualité. Tant qu'on écrit juste. »
@@ -52,7 +52,7 @@ Julien: (il hoche la tête) Je sais. Aubry dira la même chose. (un silence) Mai
 Camille: (elle prend sa main) « Pour ne pas avoir peur. » (un silence) Il avait peur, Julien. Et il a continué quand même.
 (그의 손을 잡는다) «겁먹지 않으려고.» (침묵) 아버님은 무서우셨던 거야, 쥘리앵. 그런데도 계속하셨어.
 Julien: (un long silence) Comme ma mère l'a dit à Gilles. « Il avait peur. Tout le temps. »
-(긴 침묵) 엄마가 질한테 한 말처럼. «그 사람 무서워했어요. 늘.»
+(긴 침묵) 엄마가 질한테 한 말처럼. «그 사람은 무서워했어요. 늘.»
 Aubry: (samedi, quinze heures ; à la rédaction ; il écoute la cassette pour la troisième fois, les yeux fermés, un crayon à la main) Une conférence de presse officielle du ministère. (un silence) Enregistrer un discours public, c'est le métier de journaliste. C'est parfaitement légal. Aujourd'hui comme en 1997.
 (토요일 오후 세 시. 편집국. 눈을 감고 연필을 든 채 카세트를 세 번째 듣는다) 부처의 공식 기자회견. (침묵) 공개 발언을 녹음하는 건 기자의 일이야. 완전히 합법이지. 1997년이나 지금이나.
 Karim: Il faut vérifier que la cassette n'a pas été modifiée. (un silence) Un expert en son. Pour dire que c'est bien une bande de 1997. Pas un montage.
@@ -84,7 +84,7 @@ Léa: (sans sortir du rôle) Je ne vois pas de quoi vous parlez. (un silence) Po
 Julien: (il se reprend) En 1997, vous étiez conseiller technique…
 (정신을 차린다) 1997년에 기술 보좌관이셨죠…
 Léa: (elle l'interrompt) Votre père était un homme têtu, n'est-ce pas ? (un silence ; elle redevient elle-même) Il va dire ça. Pour te faire sortir de tes questions. Pour que tu parles de ton père et plus de lui.
-(그의 말을 끊는다) 당신 아버지는 고집 센 분이었죠, 그렇죠? (침묵. 다시 자기 자신으로 돌아온다) 그 사람이 이렇게 말할 거예요. 당신을 질문에서 끌어내려고. 그 사람 얘기 말고 당신 아버지 얘기를 하게 만들려고.
+(그의 말을 끊는다) 당신 아버지는 고집 센 분이었죠, 그렇죠? (침묵. 다시 자기 자신으로 돌아온다) 그 사람이 이렇게 말할 거예요. 질문에서 끌어내려고. 그 사람 얘기 말고 아버지 얘기를 하게 만들려고.
 Julien: (un silence) Et je réponds quoi ?
 (침묵) 그럼 난 뭐라고 대답해?
 Léa: Rien. (un silence) Tu poses la question suivante. (un silence) Le commandant Vidal faisait ça. Il ne répondait jamais quand je l'attaquais. Il posait la question suivante.
@@ -96,11 +96,11 @@ Karim: (dimanche, dix-huit heures ; il raccroche son téléphone) L'expert du la
 Aubry: (il range ses notes) Alors demain, on a trois choses. (un silence) La lettre du préfet. La note « Il insiste ». Et la voix de Saint-Clair qui dit le contraire, une semaine plus tard, devant témoins.
 (메모를 정리한다) 그럼 내일 세 가지가 있는 거야. (침묵) 도지사 편지. «강력히 요구함» 메모. 그리고 일주일 뒤 증인들 앞에서 정반대를 말하는 생클레르 목소리.
 Hélène: (elle regarde Julien) Et demain, tu ne l'accuses de rien. (un silence) Tu lui poses des questions. Tu le laisses répondre. Tu écoutes.
-(쥘리앵을 본다) 그리고 내일, 넌 그 사람을 아무것도 비난하지 마. (침묵) 질문하고. 대답하게 놔두고. 들어.
+(쥘리앵을 본다) 그리고 내일, 넌 그 사람한테 아무 비난도 하지 마. (침묵) 질문하고. 대답하게 놔두고. 들어.
 Julien: Comme mon père.
 아빠처럼요.
 Hélène: (un silence) Comme ton père. (un silence) Et quoi qu'il dise sur la mort de ton père… tu ne réponds pas. Tu notes.
-(침묵) 아빠처럼. (침묵) 그리고 그 사람이 너희 아버지 죽음에 대해 무슨 말을 하든… 대꾸하지 마. 적어.
+(침묵) 너희 아버지처럼. (침묵) 그리고 그 사람이 너희 아버지 죽음에 대해 무슨 말을 하든… 대꾸하지 마. 적어.
 Marie: (lundi, midi ; au téléphone ; on entend la radio corse derrière elle) Tu as mangé ?
 (월요일 정오. 전화. 뒤에서 코르시카 라디오 소리가 들린다) 밥 먹었니?
 Julien: (il sourit) Oui, maman. Momo m'a fait une omelette. Avec de la menthe.
@@ -116,7 +116,7 @@ Julien: Oui. (un silence) Et ses questions.
 Marie: (sa voix se serre) Alors tu lui dis bonjour de ma part. (un silence) Non. (un silence) Tu ne lui dis rien. Tu poses tes questions. Et tu rentres manger.
 (목소리가 메인다) 그럼 그 사람한테 내 안부 전해. (침묵) 아니. (침묵) 아무 말도 하지 마. 질문하고. 그리고 밥 먹으러 와.
 Julien: (doucement) Promis, maman.
-(부드럽게) 약속해, 엄마.
+(부드럽게) 약속할게, 엄마.
 Julien: (lundi, seize heures moins cinq ; avenue Foch ; un grand immeuble en pierre blanche, une porte cochère noire ; Aubry à côté de lui, sa sacoche à la main ; Julien porte un sac avec le magnétophone et des copies) Prêt ?
 (월요일 오후 네 시 오 분 전. 포슈 대로. 흰 돌로 지은 큰 건물, 검은 대문. 옆에 가방을 든 오브리. 쥘리앵은 녹음기와 사본이 든 가방을 들고 있다) 준비됐어요?
 Aubry: (il regarde sa montre) Je suis toujours prêt. (un silence) Rappelez-vous. Les carnets originaux sont dans le coffre. Vous n'avez que des copies. (un silence) S'il vous propose quelque chose, vous ne l'acceptez pas.
@@ -134,7 +134,7 @@ Saint-Clair: (il se tourne vers un homme assis dans un coin, en costume gris, av
 Julien: (il pose le vieux magnétophone sur la table basse ; il sort son téléphone et le pose à côté) Monsieur Saint-Clair. (un silence) Cet entretien est enregistré. Vous êtes d'accord ?
 (낮은 탁자에 낡은 녹음기를 놓는다. 휴대폰을 꺼내 그 옆에 놓는다) 생클레르 씨. (침묵) 이 인터뷰는 녹음됩니다. 동의하십니까?
 Saint-Clair: (il regarde le magnétophone gris ; un très court silence ; son sourire ne bouge pas) Un objet de collection. (un silence) Bien sûr, enregistrez. Je n'ai rien à cacher. (un silence) Maître Lacombe enregistre aussi, d'ailleurs.
-(회색 녹음기를 본다. 아주 짧은 침묵. 미소는 그대로다) 수집품이네요. (침묵) 물론이죠, 녹음하세요. 숨길 게 없으니까. (침묵) 그건 그렇고, 라콩브 변호사도 녹음합니다.
+(회색 녹음기를 본다. 아주 짧은 침묵. 미소는 그대로다) 수집품이네요. (침묵) 물론이죠, 녹음하세요. 숨길 게 없으니까. (침묵) 참고로, 라콩브 변호사도 녹음합니다.
 Julien: (il appuie sur le bouton de son téléphone) Lundi vingt-sept juillet. Seize heures deux. Entretien avec M. Édouard Saint-Clair, président de la Fondation Orsenne. (un silence) Première question. En 1997, vous étiez conseiller technique au cabinet du ministre de l'Équipement ?
 (휴대폰 버튼을 누른다) 7월 27일 월요일. 16시 2분. 오르센 재단 이사장 에두아르 생클레르 씨 인터뷰. (침묵) 첫 번째 질문. 1997년에 건설부 장관 비서실 기술 보좌관이셨죠?
 Saint-Clair: (aimablement) C'est public. Oui. (un silence) J'étais jeune. J'avais beaucoup d'énergie et peu de cheveux blancs.
@@ -148,7 +148,7 @@ Julien: (il pose une copie sur la table) Une lettre du préfet de Haute-Corse, d
 Saint-Clair: (il prend la copie ; il la lit lentement ; il la repose) Un préfet zélé. (un silence) J'ai dû appeler pour demander que la procédure soit respectée. Il a mal compris. Les préfets comprennent souvent mal.
 (사본을 집는다. 천천히 읽는다. 다시 내려놓는다) 열성적인 도지사로군요. (침묵) 절차를 지켜 달라고 전화했겠죠. 그가 잘못 이해한 거고. 도지사들은 자주 잘못 이해하죠.
 Julien: (il pose une deuxième copie) Une note manuscrite, conservée aux archives de la préfecture, à Bastia. (un silence) « M. Saint-Clair a rappelé deux fois. Il insiste. »
-(두 번째 사본을 놓는다) 바스티아 도청 기록 보관소에 보존된 손 메모입니다. (침묵) «생클레르 씨가 두 번 다시 전화함. 강력히 요구함.»
+(두 번째 사본을 놓는다) 바스티아 도청 기록 보관소에 보존된 손 메모입니다. (침묵) «생클레르 씨가 다시 두 번 전화함. 강력히 요구함.»
 Saint-Clair: (un silence un peu plus long) J'insistais pour que la procédure soit respectée. (un silence) J'étais très attaché aux procédures. Je le suis toujours.
 (조금 더 긴 침묵) 절차를 지켜 달라고 강력히 요구한 거죠. (침묵) 난 절차를 아주 중요하게 여겼어요. 지금도 그렇고요.
 Julien: Vous connaissiez la société Sud-Bâtiment Insulaire ?
@@ -161,7 +161,7 @@ Saint-Clair: (aimablement) Orsenne a racheté beaucoup de sociétés. C'est ce q
 (상냥하게) 오르센은 많은 회사를 인수했어요. 대기업이 하는 일이죠. (침묵) 이건 나에 관한 기사입니까, 경제학 강의입니까?
 Julien: (il regarde Aubry ; Aubry écrit sans lever les yeux ; Julien pose la main sur le vieux magnétophone) Et mon père ? (un silence) Ange Marchetti. Vous le connaissiez ?
 (오브리를 본다. 오브리는 눈도 들지 않고 적는다. 쥘리앵이 낡은 녹음기에 손을 얹는다) 그럼 저희 아버지는요? (침묵) 앙주 마르케티. 아셨습니까?
-Saint-Clair: (un très léger silence ; il croise les jambes) Je ne crois pas avoir eu ce plaisir. (un silence) Je suis désolé pour votre perte. J'ai lu qu'il était mort jeune. Le cœur, je crois. Il y a longtemps.
+Saint-Clair: (un très léger silence ; il croise les jambes) Je ne crois pas avoir eu ce plaisir. (un silence) Toutes mes condoléances. J'ai lu qu'il était mort jeune. Le cœur, je crois. Il y a longtemps.
 (아주 약간의 침묵. 다리를 꼰다) 그런 기쁨을 누린 적은 없는 것 같군요. (침묵) 상심이 크셨겠어요. 젊어서 돌아가셨다고 읽었어요. 심장이었던 것 같은데. 오래전에.
 Julien: (un silence) Permettez-moi de vous rafraîchir la mémoire.
 (침묵) 기억을 되살려 드리겠습니다.
@@ -180,8 +180,8 @@ Lacombe: (il se penche vers Saint-Clair et lui parle à l'oreille)
 Saint-Clair: (il lève la main pour le faire taire ; il reprend son sourire, plus froid) Une conférence de presse. Il y a trente ans. Un jeune conseiller qui se trompe sur un nom de société. (un silence) Ce n'est pas un crime, monsieur Marchetti. Et si c'en était un, il serait prescrit depuis longtemps.
 (손을 들어 그를 조용히 시킨다. 다시 미소를 짓는다. 더 차갑게) 기자회견. 삼십 년 전. 회사 이름을 착각한 젊은 보좌관. (침묵) 그건 범죄가 아니에요, 마르케티 씨. 설령 범죄라 해도 공소시효가 지난 지 오래죠.
 Julien: Je ne vous accuse d'aucun crime. (un silence) Je vous demande pourquoi vous avez dit en public que vous ne connaissiez pas une société que vous aviez recommandée en privé une semaine plus tôt.
-어떤 범죄로도 비난하지 않습니다. (침묵) 일주일 전에 사적으로 추천한 회사를 왜 공개석상에서 모른다고 하셨는지 묻는 겁니다.
-Saint-Clair: (un long silence ; il regarde par la fenêtre, les arbres de l'avenue) Vous savez ce que c'est, la Corse, en 1997 ? (un silence) Des bombes la nuit. Des préfets qui ont peur. Des entreprises qu'on ne peut pas nommer. (un silence) Parfois, pour qu'un port se construise, il faut parler à des gens dont on ne dit pas le nom en public.
+어떤 범죄 혐의도 씌우려는 게 아닙니다. (침묵) 일주일 전에 사적으로 추천한 회사를 왜 공개석상에서 모른다고 하셨는지 묻는 겁니다.
+Saint-Clair: (un long silence ; il regarde par la fenêtre, les arbres de l'avenue) Vous savez ce que c'était, la Corse, en 1997 ? (un silence) Des bombes la nuit. Des préfets qui ont peur. Des entreprises qu'on ne peut pas nommer. (un silence) Parfois, pour qu'un port se construise, il faut parler à des gens dont on ne dit pas le nom en public.
 (긴 침묵. 창밖 대로의 나무들을 본다) 1997년 코르시카가 어땠는지 압니까? (침묵) 밤마다 폭탄. 겁먹은 도지사들. 이름을 말할 수 없는 회사들. (침묵) 때로는 항구 하나를 짓기 위해 공개석상에선 이름을 말하지 않는 사람들과 얘기해야 해요.
 Julien: C'est votre réponse ? Je peux la citer ?
 그게 답변이십니까? 인용해도 될까요?
@@ -222,7 +222,7 @@ Saint-Clair: (sans hésiter) Je ne connais aucun Luca Ferri. (un silence) Vous m
 Julien: (calmement) Il m'a dit, le seize juillet, à la gare Montparnasse : « Votre père aussi refusait les enveloppes. C'est ce qu'on m'a raconté. » (un silence) Qui a pu lui raconter ça, à votre avis ?
 (차분하게) 7월 16일 몽파르나스역에서 그 사람이 저한테 이렇게 말했습니다. «당신 아버지도 봉투를 거절했다더군요. 그렇게 들었어요.» (침묵) 누가 그 얘기를 해 줬을까요, 선생님 생각엔?
 Saint-Clair: (un silence) Je n'ai pas d'avis sur les conversations de gare. (un silence) Les gares sont pleines de gens qui racontent des histoires.
-(침묵) 역에서 나눈 대화에 대해선 의견이 없습니다. (침묵) 역엔 이야기를 지어내는 사람들로 가득하죠.
+(침묵) 역에서 나눈 대화에 대해선 의견이 없습니다. (침묵) 역은 이야기를 지어내는 사람들로 가득하죠.
 Lacombe: (il regarde sa montre) Messieurs, nous avions convenu de trente minutes.
 (시계를 본다) 여러분, 삼십 분으로 합의했었습니다.
 Saint-Clair: (il lève la main) Laissez, maître. (un silence) Le jeune homme m'amuse.
@@ -252,7 +252,7 @@ Aubry: (dix-sept heures ; sur le trottoir de l'avenue Foch ; il s'arrête, s'app
 Julien: (il tremble encore) « Des appartements étaient visités. »
 (아직 떨고 있다) «아파트들이 털린다더군요.»
 Aubry: Ce n'est pas une preuve. (un silence) Il peut avoir un ami dans la police. Un voisin bavard. Un journaliste du Courrier de Paris. (un silence) Mais c'est enregistré. Avec son accord. Et ça, un juge l'écoutera.
-그건 증거가 아니야. (침묵) 경찰에 친구가 있을 수도 있고. 수다스러운 이웃이 있을 수도 있고. 르 쿠리에 드 파리 기자일 수도 있고. (침묵) 하지만 녹음됐어. 본인 동의하에. 그리고 그건 판사가 들을 거야.
+그건 증거가 아니에요. (침묵) 경찰에 친구가 있을 수도 있고. 수다스러운 이웃이 있을 수도 있고. 르 쿠리에 드 파리 기자일 수도 있고. (침묵) 하지만 녹음됐어요. 본인 동의하에. 그리고 그건 판사가 들을 거예요.
 Julien: (il regarde le magnétophone dans ses mains) Mon père a posé la question en 1997. (un silence) Il a fallu vingt-neuf ans pour qu'il entende la réponse.
 (손에 든 녹음기를 본다) 아빠는 1997년에 질문했어요. (침묵) 그 대답을 듣는 데 이십구 년이 걸렸네요.
 Aubry: (il remet ses lunettes) Il ne l'a pas entendue. (un silence) Vous, si. (un silence) Allez. On a un article à écrire. Et un procureur à prévenir.
@@ -296,7 +296,7 @@ Aubry: La police les a récupérées vendredi. Avec une réquisition. (un silenc
 Camille: (vingt-trois heures ; aux Batignolles ; elle regarde Julien, qui tient le vieux magnétophone sur ses genoux) Tu ne veux pas le ranger ?
 (밤 열한 시. 바티뇰. 낡은 녹음기를 무릎에 올려놓은 쥘리앵을 본다) 안 치울 거야?
 Julien: (un silence) Je voudrais enregistrer quelque chose. (un silence) Pas sur sa cassette. Elle est chez l'expert, et c'est une preuve. Sur une cassette neuve. Momo en avait une vieille boîte, au fond du Zinc.
-(침묵) 뭘 좀 녹음하고 싶어. (침묵) 아빠 카세트 말고. 그건 전문가한테 있고, 증거니까. 새 카세트에. 모모가 르 쟁 안쪽에 오래된 상자를 갖고 있었어.
+(침묵) 뭘 좀 녹음하고 싶어. (침묵) 아빠 카세트 말고. 그건 전문가한테 있고, 증거니까. 새 카세트에. 모모가 르 쟁 안쪽에 오래된 카세트 한 상자를 갖고 있었어.
 Camille: Quoi ?
 뭘?
 Julien: (il appuie sur « enregistrement » ; il parle doucement) « Vingt-sept juillet. Vingt-trois heures. Note pour toi, papa. (un silence) J'ai posé ta question. Il a répondu. Mal. Mais il a répondu. (un silence) Le six août, ton article sort. Avec ton nom. »
@@ -328,10 +328,10 @@ le procureur | 르 프로뀌뢰르 | 검사 (B2)
 **Cet entretien est enregistré (B1):** 수동태 현재 = 현재 상태. 녹음 고지의 정해진 문구.
 **Je ne vois pas de quoi vous parlez (B2):** 간접의문문. de quoi = parler de + quoi. 모른 척하는 상투어.
 **Permettez-moi de vous rafraîchir la mémoire (C1):** 격식 명령법 + 비유. rafraîchir la mémoire = 기억을 되살리다.
-**Je n'ai rien à ajouter (B2):** avoir + 대명사 + à + 동사원형. Je n'ai rien à cacher. / J'ai un article à écrire.
+**Je n'ai rien à ajouter (B2):** avoir + (대)명사 + à + 동사원형. Je n'ai rien à cacher. / J'ai un article à écrire.
 **n'est-ce pas ? (B1):** 확인 의문. Marchetti, n'est-ce pas ? (그렇죠?)
 **대과거 (B2):** Il avait souri. / Il était allé voir Ange. / une société que vous aviez recommandée. (과거보다 더 이전)
-**j'ai dû + 과거분사 (B2):** 추측의 devoir. J'ai dû appeler… = 아마 전화했을 것이다.
+**j'ai dû + 동사원형 (B2):** 추측의 devoir. J'ai dû appeler… = 아마 전화했을 것이다.
 **pour que + 접속법 (B2):** pour que la procédure soit respectée / pour qu'un port se construise.
 **avant que + 접속법 (B2):** avant qu'il se présente complètement.
 **si c'en était un, il serait… (C1):** si + 반과거, 조건법 현재 = 현재 사실 반대 가정.

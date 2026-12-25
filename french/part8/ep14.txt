@@ -30,7 +30,7 @@ Mira: (elle lui prend le bras) Ici, ce sont les journalistes qui sont jugés. (u
 Daria: Et de perdre ?
 그리고 질 권리도요?
 Mira: (un silence) Et de perdre, oui. (un silence) Mais ils rentrent chez eux le soir. Quoi qu'il arrive.
-(침묵) 질 권리도, 응. (침묵) 하지만 무슨 일이 있어도 저녁엔 집에 돌아가요.
+(침묵) 질 권리도요, 네. (침묵) 하지만 무슨 일이 있어도 저녁엔 집에 돌아가요.
 Nicolas: (il arrive, une pile de copies sous le bras) J'ai pris ma journée. (un silence) J'ai dit au proviseur que j'emmenais un cours d'éducation civique au tribunal. (un silence) Il a dit oui.
 (채점할 답안지 더미를 끼고 도착한다) 하루 휴가 냈어. (침묵) 교장한테 시민 교육 수업을 법원으로 데려간다고 했지. (침묵) 그러라더라.
 Léa: (elle rit) Le cours d'éducation civique, c'est toi tout seul.
@@ -71,7 +71,7 @@ Julien: (il rit pour la première fois de la journée) Elle va mieux.
 (오늘 처음으로 웃는다) 엄마 나아졌네요.
 Présidente: (quatorze heures ; après la pause) Madame Vasseur, approchez. (un silence) Vous êtes directrice de la publication. Vous assumez la responsabilité de ces articles ?
 (오후 두 시. 휴정 후) 바쇠르 씨, 앞으로 나오세요. (침묵) 발행인이시죠. 이 기사들에 대한 책임을 지십니까?
-Hélène: (debout à la barre, droite, sa veste noire) Entièrement, madame la présidente. (un silence) Chaque ligne a été relue par moi. Et par notre avocat. Deux fois.
+Hélène: (debout à la barre, droite, dans sa veste noire) Entièrement, madame la présidente. (un silence) Chaque ligne a été relue par moi. Et par notre avocat. Deux fois.
 (증언대에 꼿꼿이 선다. 검은 재킷) 전적으로요, 재판장님. (침묵) 모든 줄을 제가 다시 읽었습니다. 그리고 우리 변호사도요. 두 번씩.
 Présidente: Maître Lacombe dit que M. Marchetti avait un intérêt personnel. Le saviez-vous ?
 라콩브 변호사는 마르케티 씨에게 개인적 이해관계가 있었다고 합니다. 알고 계셨습니까?
@@ -91,7 +91,7 @@ Julien: (calmement) Je ne révélerai pas mes sources. (un silence) La loi me pr
 (차분하게) 제 취재원은 밝히지 않겠습니다. (침묵) 법이 저를 보호합니다. 그리고 무엇보다 그분들을 보호하죠.
 Lacombe: (un sourire froid) Même si cette source est assise dans cette salle ? Prête à témoigner ?
 (차가운 미소) 그 취재원이 이 법정에 앉아 있어도요? 증언할 준비가 된 채로?
-Julien: (il ne regarde pas la salle) Si quelqu'un choisit de témoigner, c'est son choix. (un silence) Ce ne sera jamais le mien de dire son nom.
+Julien: (il ne regarde pas la salle) Si quelqu'un choisit de témoigner, c'est son choix. (un silence) Dire son nom, ce ne sera jamais le mien.
 (법정 쪽을 보지 않는다) 누군가 증언하기로 한다면, 그건 그분의 선택입니다. (침묵) 그 이름을 말하는 건 결코 제 선택이 아닐 겁니다.
 Lacombe: Et votre père, monsieur Marchetti ? (un silence) Vous ne cherchiez pas à le venger ?
 그럼 당신 아버지는요, 마르케티 씨? (침묵) 아버지 복수를 하려던 거 아닙니까?
@@ -113,7 +113,7 @@ Présidente: Et les voix ?
 그럼 목소리는요?
 Expert: J'ai comparé la voix du conseiller de 1997 avec l'enregistrement de l'entretien du vingt-sept juillet. (un silence) Trente ans de différence. Mais la même personne. Avec une très forte probabilité.
 1997년 보좌관 목소리를 7월 27일 인터뷰 녹음과 비교했습니다. (침묵) 삼십 년 차이. 하지만 같은 사람입니다. 매우 높은 확률로요.
-Lacombe: Et le fait que ce soit enregistré sans autorisation ?
+Lacombe: Et le fait qu'elle ait été enregistrée sans autorisation ?
 그럼 허가 없이 녹음됐다는 사실은요?
 Présidente: (sans attendre la réponse d'Aubry) Maître Lacombe. (un silence) Une conférence de presse est faite pour que les journalistes l'enregistrent. C'est même un peu le principe. (un silence) Témoin suivant.
 (오브리의 대답을 기다리지 않고) 라콩브 변호사. (침묵) 기자회견은 기자들이 녹음하라고 하는 거예요. 그게 원래 취지죠. (침묵) 다음 증인.
@@ -122,7 +122,7 @@ Présidente: (seize heures) Le tribunal appelle M. Thomas Guérin, témoin cité
 Thomas: (il entre par la porte du fond ; il a maigri ; il ne regarde personne ; il avance jusqu'à la barre, un petit disque dur noir à la main)
 (뒷문으로 들어온다. 살이 빠졌다. 아무도 보지 않는다. 작은 검은 외장 하드를 들고 증언대까지 걸어간다)
 Présidente: Levez la main droite. (un silence) Jurez-vous de dire toute la vérité, rien que la vérité ?
-오른손을 드세요. (침묵) 진실만을, 오직 진실만을 말할 것을 맹세합니까?
+오른손을 드세요. (침묵) 모든 진실을, 오직 진실만을 말할 것을 맹세합니까?
 Thomas: (il lève la main ; elle tremble un peu) Je le jure.
 (손을 든다. 조금 떨린다) 맹세합니다.
 Présidente: Votre relation avec les parties ?
@@ -174,7 +174,7 @@ Claire: (un silence) J'ai été directrice des contrats export chez Orsenne pend
 Lacombe: (assis) Une employée licenciée qui règle ses comptes.
 (앉은 채로) 해고된 직원의 앙갚음이죠.
 Claire: (elle se tourne vers lui, très calme) Je n'ai pas été licenciée, maître. (un silence) J'ai démissionné. Le quinze juillet. Après avoir témoigné devant les juges. (un silence) J'ai une fille de quatorze ans. Je voulais pouvoir lui expliquer mon travail sans mentir.
-(아주 차분하게 그를 향해 돌아선다) 해고되지 않았습니다, 변호사님. (침묵) 사직했습니다. 7월 15일에. 판사들 앞에서 증언한 뒤에. (침묵) 열네 살 딸이 있어요. 거짓말하지 않고 내 일을 설명할 수 있기를 바랐어요.
+(아주 차분하게 그를 향해 돌아선다) 해고되지 않았습니다, 변호사님. (침묵) 사직했습니다. 7월 15일에. 판사들 앞에서 증언한 뒤에. (침묵) 열네 살 딸이 있어요. 거짓말하지 않고 제 일을 설명할 수 있기를 바랐어요.
 Lacombe: (il se lève) Madame Fontaine. (un silence) Vous avez rencontré Mlle Morel, du Phare, le neuf juillet. Dans un parc. À sept heures du matin. (un silence) Vous êtes donc la « source » dont M. Marchetti refuse de dire le nom ?
 (일어선다) 퐁텐 씨. (침묵) 7월 9일에 르 파르의 모렐 양을 만나셨죠. 공원에서. 아침 일곱 시에. (침묵) 그러니까 당신이 마르케티 씨가 이름을 밝히길 거부하는 그 «취재원»이군요?
 Claire: (elle regarde Léa, au troisième rang ; un long silence) Oui. (un silence) C'est moi.
@@ -274,7 +274,7 @@ Karim: (il regarde son téléphone) Lacombe annonce qu'Orsenne fera appel. (un s
 Hélène: (un long silence ; elle regarde le ciel gris au-dessus de la tour de verre) Ce n'est pas notre affaire. (un silence) C'est celle des juges. (un silence) Nous, on a un journal à faire.
 (긴 침묵. 유리 타워 위 회색 하늘을 본다) 그건 우리 일이 아니야. (침묵) 판사들 일이지. (침묵) 우린 만들어야 할 신문이 있어.
 Momo: (dix-neuf heures ; au Zinc ; il enlève le panneau « Fermé pour cause de justice » et le retourne ; de l'autre côté, il a écrit : « Ouvert pour cause de vérité ») Voilà. (un silence) Tournée générale. Pour tout le monde. Même pour les avocats.
-(저녁 일곱 시. 르 쟁. «재판 관계로 휴업» 팻말을 떼서 뒤집는다. 반대쪽에 이렇게 써 놓았다: «진실 관계로 영업») 자. (침묵) 모두한테 한 잔씩. 다들. 변호사들까지.
+(저녁 일곱 시. 르 쟁. «재판 관계로 휴업» 팻말을 떼서 뒤집는다. 반대쪽에 이렇게 써 놓았다: «진실 관계로 영업») 자. (침묵) 내가 한 잔씩 돌린다. 모두한테. 변호사들까지.
 Lambrechts: (sur l'ordinateur de Karim, posé sur le comptoir ; en visioconférence ; il est dix-neuf heures ; elle sourit largement) Il est dix-neuf heures. (un silence) Je souris quand même. C'est exceptionnel. Notez-le.
 (카운터 위 카림의 노트북. 화상회의. 저녁 일곱 시. 활짝 웃는다) 저녁 일곱 시네요. (침묵) 그래도 웃을게요. 이례적인 일이에요. 적어 두세요.
 Jonas: (à côté d'elle) La Rheinische Rundschau publie demain un éditorial. (un silence) « Paris : la justice protège la presse contre les procédures-bâillons. » (un silence) Ma juriste a pleuré. C'est la première fois en quinze ans.
@@ -333,7 +333,7 @@ mis(e) en examen | 미 앙 에그자멩 | 피의자로 입건된 (C1)
 **si + 대과거, 조건법 과거 (C1):** Même s'il s'était trompé, il aurait rempli ces quatre conditions.
 **접속법 (B2):** J'ai demandé que chaque fait soit confirmé. / que M. Saint-Clair soit interrogé.
 **Pourquoi le tribunal croirait-il… ? (C1):** 명사 주어 + 동사 + 대명사 도치. 격식 의문문.
-**ne… jamais… que (B2):** 강조된 부정. Ce ne sera jamais le mien. (소유대명사)
+**ne… jamais + 소유대명사 (B2):** 강조된 부정. Dire son nom, ce ne sera jamais le mien. (le mien = mon choix)
 **avoir pour but de (C1):** Cette procédure avait pour but de faire taire un journal.
 **Si ce n'est pas…, je ne sais pas ce qui en est un (C1):** 수사적 강조.
 **명사화 (C1):** l'absence d'animosité / la mainlevée de la saisie / la relaxe de Mme Vasseur. 판결문 문체.
