@@ -39,8 +39,8 @@ Karim: Personne. C'est pour ça que c'est parfait.
 아무도. 그래서 완벽한 거지.
 Julien: Il faut aller en Corse.
 코르시카에 가야겠어.
-Hélène: (elle arrive) Non. Pas maintenant. Une villa, c'est intéressant. Mais ce n'est qu'un morceau. Ce qu'il nous faut, ce sont des preuves de l'argent. Des factures. Des virements. Les documents qui montrent comment l'argent de Canal-Nord arrive chez Vinalux.
-(들어오며) 안 돼. 지금은 아니야. 별장은 흥미롭지. 그래도 조각 하나일 뿐이야. 우리한테 필요한 건 돈에 대한 증거야. 송장. 송금 내역. 카날노르 돈이 어떻게 비날룩스로 들어가는지 보여 주는 문서들.
+Hélène: (elle arrive) Non. Pas maintenant. Une villa, c'est intéressant. Mais ce n'est qu'un morceau. Ce qu'il nous faut, ce sont des preuves du circuit de l'argent. Des factures. Des virements. Les documents qui montrent comment l'argent de Canal-Nord arrive chez Vinalux.
+(들어오며) 안 돼. 지금은 아니야. 별장은 흥미롭지. 그래도 조각 하나일 뿐이야. 우리한테 필요한 건 돈의 흐름을 보여 주는 증거야. 송장. 송금 내역. 카날노르 돈이 어떻게 비날룩스로 들어가는지 보여 주는 문서들.
 Karim: Les factures de BTP Horizon à Valmont. Si BTP Horizon facture des travaux qu'elle ne fait pas, la différence peut partir vers Vinalux.
 BTP 오리종이 발몽에 보낸 송장. BTP 오리종이 하지도 않은 공사에 대해 청구한다면 그 차액이 비날룩스로 갈 수 있어.
 Hélène: Exactement. Et ces factures, où sont-elles ?
@@ -66,13 +66,13 @@ Léa: (après un silence) Moi, je peux le faire.
 Julien: Quoi ?
 뭐?
 Léa: Je veux le faire. Je suis assistante. Enfin… je l'ai été. Pendant mes études, j'ai fait de l'intérim dans des bureaux. Pour payer mon loyer. Je sais classer des factures, répondre au téléphone, utiliser un tableur.
-내가 하고 싶어. 나 사무 보조원이었어. 그러니까… 해 봤어. 학교 다닐 때 사무실에서 파견 일을 했거든. 월세 내려고. 송장 정리하고, 전화 받고, 스프레드시트 쓸 줄 알아.
+내가 하고 싶어. 나 사무 보조원이야. 아니… 였었지. 학교 다닐 때 사무실에서 파견 일을 했거든. 월세 내려고. 송장 정리하고, 전화 받고, 스프레드시트 쓸 줄 알아.
 Hélène: Non.
 안 돼.
 Léa: Pourquoi ?
 왜요?
 Hélène: Parce que tu es stagiaire. Parce que tu es là depuis sept semaines. Parce que si quelque chose t'arrive, c'est moi qui en suis responsable. Devant toi, devant tes parents, devant la loi.
-넌 인턴이니까. 여기 온 지 7주밖에 안 됐으니까. 너한테 무슨 일이 생기면 책임은 나한테 있으니까. 너한테, 네 부모님한테, 법 앞에서.
+넌 인턴이니까. 여기 온 지 7주밖에 안 됐으니까. 너한테 무슨 일이 생기면 책임은 나한테 있으니까. 너 앞에서, 네 부모님 앞에서, 법 앞에서.
 Léa: Camille avait vingt-cinq ans pour sa première infiltration. Dans une maison de retraite.
 카미유는 첫 위장잠입 때 스물다섯 살이었잖아요. 요양원에서.
 Camille: (doucement) Elle a raison, Hélène.
@@ -148,7 +148,7 @@ Léa: Et le soir ?
 Camille: (un silence) Le soir, tu la sens. C'est pour ça que je t'appelle à vingt-deux heures.
 (침묵) 밤에는 느껴지지. 그래서 내가 밤 열 시에 너한테 전화하는 거야.
 Hélène: (le soir, sur le toit, au coucher du soleil) Bon. On est tous là. Bernard, tu veux commencer ?
-(저녁, 해 질 녘 옥상에서) 좋아. 다 모였네. 베르나르, 먼저 시작할래요?
+(저녁, 해 질 녘 옥상에서) 좋아. 다 모였네. 베르나르, 먼저 시작할래?
 Aubry: (il s'assoit sur une vieille chaise en plastique) Je commence par le droit, puisque c'est mon métier. Une infiltration est légale si trois conditions sont réunies. Un sujet d'intérêt public. Aucun autre moyen d'obtenir l'information. Et des méthodes proportionnées.
 (낡은 플라스틱 의자에 앉으며) 제 직업이 그러니 법부터 시작하지요. 위장 취재는 세 가지 조건이 갖춰지면 합법입니다. 공익적 주제. 다른 방법으로는 정보를 얻을 수 없을 것. 그리고 비례에 맞는 방법.
 Julien: C'est d'intérêt public. Trois cent quarante millions d'euros d'argent public, des habitants expulsés, des ouvriers non payés.
@@ -161,8 +161,8 @@ Aubry: Le deuxième point est raisonnablement rempli. Le troisième dépend de v
 두 번째도 합리적으로 충족되는군요. 세 번째는 여러분에게 달렸습니다. 문서 절도 금지. 위조 서류 금지. 범죄 유도 금지. 정상적인 업무 범위 안에서 보이는 걸 관찰하고 촬영하는 겁니다.
 Léa: Dans le cadre normal de son travail… Ça veut dire que si je classe une facture, je peux la photographier ?
 정상적인 업무 범위 안에서… 그러니까 송장을 정리하다가 그걸 찍어도 된다는 거예요?
-Aubry: Si cette facture passe entre vos mains parce que c'est votre travail, et si elle concerne directement le sujet d'intérêt public, oui. Vous ne fouillez pas les tiroirs fermés. Vous ne forcez pas d'ordinateur.
-그 송장이 업무상 당신 손을 거치고, 공익적 주제와 직접 관련이 있다면 그렇습니다. 잠긴 서랍을 뒤지지는 마세요. 컴퓨터를 강제로 열지도 말고요.
+Aubry: Si cette facture passe entre vos mains parce que c'est votre travail, et si elle concerne directement le sujet d'intérêt public, oui. Vous ne fouillez pas les tiroirs fermés. Vous ne forcez pas l'accès aux ordinateurs.
+그 송장이 업무상 당신 손을 거치고, 공익적 주제와 직접 관련이 있다면 그렇습니다. 잠긴 서랍을 뒤지지는 마세요. 컴퓨터에 무단으로 접속하지도 말고요.
 Hélène: Voilà pour le droit. Maintenant, la sécurité. (elle regarde Léa) Stéphane Roux connaît ton nom et ton visage. Il t'a menacée jeudi.
 법은 그렇고. 이제 안전 문제. (레아를 보며) 스테판 루는 네 이름이랑 얼굴을 알아. 목요일에 너를 협박했고.
 Léa: Roux travaille à la mairie. Pas au bureau du chantier. Les assistantes de chantier ne le voient jamais.
@@ -203,7 +203,7 @@ Hélène: (après un long silence) D'accord.
 (한참 침묵한 뒤) 알았어.
 Léa: D'accord ?
 알았다고요?
-Hélène: D'accord. À une condition. Plutôt cinq conditions.
+Hélène: D'accord. À une condition. Ou plutôt cinq conditions.
 알았어. 조건이 하나 있어. 아니, 다섯 개.
 Léa: Je vous écoute.
 말씀하세요.
@@ -327,7 +327,7 @@ avoir hâte | 아부아르 아뜨 | 몹시 기다리다, 기대되다 (B1)
 **Je veux le faire (A2):** "내가 하고 싶어". vouloir + 동사원형, 대명사 le는 동사원형 앞. Je peux le faire.(할 수 있어) · Je vais le faire.(할 거야)
 **Tu n'es pas prête (A2):** "넌 준비가 안 됐어". prêt(e) à + 동사원형 = ~할 준비가 된. 쥘리앵은 이 말을 거꾸로 써서 "준비된 사람은 아무도 없다"고 격려합니다. Personne n'est jamais prêt.
 **C'est d'intérêt public (B2):** "공익적이다". 위장 취재가 합법이 되기 위한 첫 번째 조건. un sujet d'intérêt général(공익적 주제)도 같은 뜻입니다.
-**À une condition (B1):** "조건이 하나 있어". 허락하면서 조건을 붙일 때. À condition de + 동사원형 / à condition que + 접속법. 엘렌은 "À une condition. Plutôt cinq conditions."라고 말을 고칩니다.
+**À une condition (B1):** "조건이 하나 있어". 허락하면서 조건을 붙일 때. À condition de + 동사원형 / à condition que + 접속법. 엘렌은 "À une condition. Ou plutôt cinq conditions."라고 말을 고칩니다.
 **être réuni(e)s (C1):** "갖춰지다, 모이다". si trois conditions sont réunies(세 가지 조건이 갖춰지면)
 **dans le cadre de (B2):** "~의 범위 안에서". dans le cadre normal de son travail(정상적인 업무 범위 안에서) · dans le cadre du projet Canal-Nord(카날노르 사업의 일환으로)
 **alors que (B2):** "~인데도, ~하는 반면". si je ne fais rien alors que je peux faire quelque chose(뭔가 할 수 있는데도 아무것도 하지 않는다면)
