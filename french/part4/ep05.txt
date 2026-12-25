@@ -28,7 +28,7 @@ Karim: Un témoin pour le Kandara. Un ancien d'Orsenne.
 Thomas: (il s'arrête) Un ancien d'Orsenne ? Qui ?
 (멈춰 서며) 오르센 출신? 누구?
 Hélène: (calme) On en parlera à la réunion. Tu déjeunes avec Malaurie aujourd'hui, non ?
-(침착하게) 회의 때 얘기하자. 오늘 말로리랑 점심 먹지 않아?
+(침착하게) 회의 때 얘기해요. 오늘 말로리랑 점심 먹지 않아요?
 Thomas: À midi et demi. (il regarde Karim, puis Hélène) Bien sûr. À la réunion.
 열두 시 반에. (카림을 보고, 엘렌을 보며) 그럼요. 회의 때.
 Léa: (à onze heures, devant son ordinateur, à côté de Julien) On écrit les questions où ?
@@ -71,7 +71,7 @@ Thomas: (à quinze heures, il revient, il s'assoit à la table de réunion, il o
 (오후 세 시, 돌아와서 회의 테이블에 앉아 수첩을 펼치며) 말로리와의 점심 보고. 약속한 대로.
 Hélène: On t'écoute.
 듣고 있어요.
-Thomas: Restaurant à Saint-Germain. Il a commandé du homard. Il a parlé pendant deux heures. Il dit que les négociations pour Lemaire « avancent bien ». Il dit qu'il « rend service aux deux côtés ». Et il dit une chose bizarre : les ravisseurs ne veulent pas d'argent. Ils veulent « des moyens de se défendre ».
+Thomas: Restaurant à Saint-Germain. Il a commandé du homard. Il a parlé pendant deux heures. Il dit que les négociations pour Lemaire « avancent bien ». Il dit qu'il « rend service aux deux camps ». Et il dit une chose bizarre : les ravisseurs ne veulent pas d'argent. Ils veulent « des moyens de se défendre ».
 생제르맹의 레스토랑. 바닷가재를 시켰어요. 두 시간 동안 말했고요. 르메르 협상이 «잘 진행되고 있다»고 해요. «양쪽 모두에게 도움을 주고 있다»고. 그리고 이상한 말을 했어요. 납치범들이 돈을 원하지 않는대요. «자기를 지킬 수단»을 원한대요.
 Camille: (elle ne bouge pas, mais elle regarde Julien)
 (움직이지 않지만 쥘리앵을 바라본다) …
@@ -148,7 +148,7 @@ Karim: (il lit) Léa l'a créé, mardi onze heures. Julien l'a modifié, onze he
 Camille: Sept heures du matin. Avant que quiconque arrive au journal.
 아침 일곱 시. 아무도 신문사에 오기 전에.
 Julien: (calme) Il a le droit. Il fait partie de l'équipe. Il prépare peut-être ses propres questions sur le Kandara.
-(침착하게) 그럴 권리가 있어. 팀의 일원이니까. 칸다라에 대한 자기 질문을 준비했을 수도 있고.
+(침착하게) 그럴 권리가 있어. 팀의 일원이니까. 칸다라에 대한 자기 질문을 준비하고 있을 수도 있고.
 Karim: (il regarde son écran) Il y a autre chose. (un silence) Léa aussi a ouvert le document. Une deuxième fois. Mardi soir. Vingt-trois heures quarante. Depuis… son ordinateur personnel. Chez elle.
 (화면을 보며) 다른 것도 있어요. (침묵) 레아도 문서를 열었어요. 두 번째로. 화요일 밤. 23시 40분. 개인… 컴퓨터로. 집에서.
 Léa: (elle se fige) Moi ? Oui… Je voulais relire les questions avant de dormir. Pour vérifier. Trois fois.
@@ -216,21 +216,21 @@ Léa: (elle rougit) Il dormait.
 Thomas: (il lève les mains) Je ne dis rien. Je dis juste que tout le monde a ouvert ce document. (il regarde l'équipe) Si on commence à se soupçonner entre nous, Orsenne a déjà gagné.
 (두 손을 들며) 난 아무 말도 안 해. 그냥 다들 그 문서를 열었다는 거지. (팀을 둘러보며) 우리끼리 서로 의심하기 시작하면 오르센이 이미 이긴 거야.
 Hélène: (un long silence) Thomas a raison sur un point. Si on se déchire, ils ont gagné. (elle se lève) Fin de la réunion.
-(긴 침묵) 토마 말에 맞는 점이 하나 있어. 우리가 서로 찢어지면 그들이 이긴 거야. (일어서며) 회의 끝.
+(긴 침묵) 한 가지는 토마 말이 맞아. 우리끼리 분열하면 그들이 이긴 거야. (일어서며) 회의 끝.
 Julien: (à quinze heures, devant un pavillon de Saint-Germain-en-Laye, il sonne à l'interphone) Monsieur Pradel ? C'est Julien Marchetti, du Phare. Deux minutes. S'il vous plaît.
 (오후 세 시, 생제르맹앙레의 단독 주택 앞에서 인터폰을 누르며) 프라델 씨? 르 파르의 쥘리앵 마르케티입니다. 2분만요. 부탁드려요.
 Pradel: (à l'interphone, fatigué) Je vous ai dit de ne plus m'appeler.
 (인터폰으로, 지친 목소리로) 더 이상 연락하지 말라고 했잖아요.
 Julien: Je ne viens pas pour l'interview. Je viens pour m'excuser. En personne.
 인터뷰 때문에 온 게 아니에요. 사과하러 왔어요. 직접.
-Pradel: (un long silence) Vous excuser ne me rendra pas ma tranquillité.
+Pradel: (un long silence) Vos excuses ne me rendront pas ma tranquillité.
 (긴 침묵) 사과한다고 내 평온이 돌아오진 않아요.
 Julien: Je sais. Mais je veux que vous sachiez une chose : la fuite ne vient pas de vous. Ni de votre téléphone. Elle vient de chez nous. Et je vais trouver d'où.
 알아요. 하지만 한 가지는 알아 주셨으면 해요. 유출은 선생님 쪽에서 나온 게 아니에요. 선생님 전화에서도 아니고요. 우리 쪽에서 나온 거예요. 그리고 어디서 나왔는지 찾아낼 거예요.
 Pradel: (un silence) Vous admettez que c'est chez vous ?
 (침묵) 당신들 쪽이라는 걸 인정하는 거예요?
-Julien: Je l'admets. (il pose sa main sur la grille) Quand vous l'aurez trouvée… la fuite… vous accepterez peut-être de nous parler à nouveau. Pas maintenant. Un jour.
-인정해요. (철문에 손을 얹으며) 그걸 찾아내면… 그 유출을요… 그땐 다시 얘기해 주실지도 모르죠. 지금이 아니라. 언젠가.
+Julien: Je l'admets. (il pose sa main sur la grille) Quand je l'aurai trouvée… la fuite… vous accepterez peut-être de nous parler à nouveau. Pas maintenant. Un jour.
+인정해요. (철문에 손을 얹으며) 제가 그걸 찾아내면… 그 유출을요… 그땐 다시 얘기해 주실지도 모르죠. 지금이 아니라. 언젠가.
 Pradel: (l'interphone grésille) Trouvez-la. Ensuite, on verra. (un clic)
 (인터폰이 지직거린다) 찾아내세요. 그다음에 봅시다. (딸깍)
 Julien: (dans le RER du retour, au téléphone avec Léa) Il avait accepté, Léa. Il avait accepté de tout raconter. Huit mois de silence. Et en une après-midi, on l'a perdu.
@@ -250,7 +250,7 @@ Julien: Et la version qui ressort chez Orsenne nous dit qui a parlé.
 Karim: Exactement. Les services secrets appellent ça un « piège à canari ». Chaque canari chante une chanson différente.
 정확해요. 정보기관에선 그걸 «카나리아 함정»이라고 불러요. 카나리아마다 다른 노래를 부르는 거죠.
 Julien: (il réfléchit) C'est brillant. Et c'est dangereux. Si on se trompe, on accuse quelqu'un d'innocent. Et on détruit l'équipe.
-(생각하며) 훌륭해. 그리고 위험하지. 틀리면 무고한 사람을 고발하게 돼. 그리고 팀이 무너지고.
+(생각하며) 훌륭해. 그리고 위험하지. 틀리면 무고한 사람을 범인으로 몰게 돼. 그리고 팀이 무너지고.
 Karim: On ne se trompera pas. Si on prépare bien.
 안 틀려요. 잘 준비하면.
 Julien: (il regarde Thomas, qui tape sur son ordinateur à l'autre bout de la rédaction, puis Léa, puis Camille) Pas encore, Karim. On en parle à Hélène. Seulement à Hélène. Et on attend le bon moment.
@@ -299,7 +299,7 @@ Nicolas: (il serre sa main) Je suis professeur de français dans un collège de 
 (그녀의 손을 꼭 쥐며) 난 몽트뢰유 중학교 프랑스어 선생님이야, 레아. 내가 아는 유일한 비밀은 다음 동사 변화 시험 날짜고. (웃으며) 그것도 학생들한테 말해 버렸어.
 Léa: (elle rit malgré elle, les larmes aux yeux) Tu es bête.
 (눈물을 글썽이며 저도 모르게 웃는다) 바보야.
-Nicolas: Je sais. Mange tes pâtes. Elles refroidissent. Et demain, trouve ta taupe. Je veux ma copine en entier.
+Nicolas: Je sais. Mange tes pâtes. Elles refroidissent. Et demain, trouve ta taupe. Je veux retrouver ma copine tout entière.
 알아. 파스타 먹어. 식는다. 그리고 내일 그 두더지 찾아. 내 여자친구를 온전히 되찾고 싶으니까.
 Léa: (elle prend sa fourchette, elle sourit enfin) D'accord. Demain, je trouve ma taupe.
 (포크를 들고 마침내 웃으며) 알았어. 내일 내 두더지를 찾을게.
@@ -328,7 +328,7 @@ le homard | 르 오마르 | 바닷가재 (B1)
 **Quelqu'un a parlé (A2):** passé composé. "누군가 말을 했다(=비밀을 누설했다)". parler 단독으로 "자백하다, 누설하다"의 뜻.
 **Il avait accepté (B1):** 대과거 = avoir/être 반과거 + 과거분사. 과거의 한 시점(취소)보다 앞선 일. Il avait accepté, puis il a annulé.(그는 수락했었는데, 그 뒤에 취소했다)
 **On n'avait parlé à personne (B1):** 대과거 부정. ne… à personne. "우린 아무에게도 말하지 않았었다".
-**plus-que-parfait의 쓰임 (B1):** Les questions avaient été écrites mardi.(질문은 화요일에 쓰여 있었다, 수동 대과거) / Vous m'aviez promis la confidentialité !(비밀 보장을 약속했었잖아요!) / parce qu'il avait refusé de signer(서명을 거부했었기 때문에)
+**plus-que-parfait의 쓰임 (B1):** Les questions avaient été écrites mardi.(질문은 화요일에 작성되었었다, 수동 대과거) / Vous m'aviez promis la confidentialité !(비밀 보장을 약속했었잖아요!) / parce qu'il avait refusé de signer(서명을 거부했었기 때문에)
 **Envoyez-les-moi (B1):** 긍정 명령 + 이중 대명사. 순서: 동사-직접목적-간접목적. Envoyez-les-moi.(그것들을 나한테 보내 주세요) Dis-le-moi.(나한테 말해)
 **C'est à vous de me le dire ! (B1):** c'est à qn de + 동사원형 = "~가 할 일이다". "그건 당신들이 말해 줘야죠!"
 **Je vous jure que (A2):** "맹세컨대". Je te jure.(진짜야)

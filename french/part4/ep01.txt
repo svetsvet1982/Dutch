@@ -10,11 +10,11 @@ Karim: (il lève la tête de son écran) Bonne année, Léa ! Tu as passé de bo
 Léa: À Lyon. Chez ma grand-mère. J'ai mangé pendant dix jours. Et toi ?
 리옹에서요. 할머니 집에서. 열흘 동안 먹기만 했어요. 카림은요?
 Karim: Ma mère et Yanis sont venus à Paris. On a tout visité. La tour Eiffel, Notre-Dame, le Parc des Princes. (il rit) Et ma mère a nettoyé mon appartement. Elle a trouvé trois pizzas sous mon lit.
-엄마랑 야니스가 파리에 왔어. 다 구경했지. 에펠탑, 노트르담, 파르크 데 프랭스. (웃으며) 그리고 엄마가 우리 집을 청소했어. 침대 밑에서 피자 세 판을 찾아내셨지.
+엄마랑 야니스가 파리에 왔어. 다 구경했지. 에펠탑, 노트르담, 파르크 데 프랭스. (웃으며) 그리고 엄마가 우리 집을 청소하셨어. 침대 밑에서 피자 세 판을 찾아내셨지.
 Léa: (elle rit) Trois pizzas !
 (웃으며) 피자 세 판이라니!
 Karim: Des boîtes vides. Enfin… presque vides.
-빈 상자들이야. 뭐… 거의 빈.
+빈 상자들이야. 뭐… 거의 비어 있었지.
 Camille: (elle arrive avec deux cafés) Bonne année ! Tu sais qui arrive aujourd'hui ?
 (커피 두 잔을 들고 오며) 새해 복 많이 받아! 오늘 누가 오는지 알지?
 Léa: Le nouveau collègue. Thomas Guérin.
@@ -22,7 +22,7 @@ Léa: Le nouveau collègue. Thomas Guérin.
 Camille: (elle regarde l'horloge) Neuf heures. Il est en avance ou en retard, à ton avis ?
 (시계를 보며) 아홉 시래. 네 생각엔 일찍 올 것 같아, 늦게 올 것 같아?
 Léa: En avance. Il a l'air très organisé.
-일찍이요. 아주 꼼꼼해 보였어요.
+일찍이요. 아주 꼼꼼해 보여요.
 Thomas: (la porte s'ouvre, il entre avec une grande boîte de pâtisserie) Bonjour ! Bonne année à tous !
 (문이 열리고 큰 제과점 상자를 들고 들어오며) 안녕하세요! 다들 새해 복 많이 받으세요!
 Karim: (il regarde l'horloge) Huit heures vingt. Quarante minutes d'avance.
@@ -35,7 +35,7 @@ Thomas: Merci, Hélène. (il pose la boîte sur la table) Des croissants, des pa
 고마워요, 엘렌. (상자를 탁자에 내려놓으며) 크루아상, 팽 오 쇼콜라, 그리고 슈케트. 첫날이라서요.
 Karim: (il ouvre la boîte) Des chouquettes ! Tu es déjà mon collègue préféré.
 (상자를 열며) 슈케트다! 넌 벌써 내 최애 동료야.
-Hélène: Je vous présente l'équipe. Tu connais déjà Julien et Léa. Voici Karim, notre spécialiste des données. Il trouve tout. Même ce qui n'existe pas.
+Hélène: Je te présente l'équipe. Tu connais déjà Julien et Léa. Voici Karim, notre spécialiste des données. Il trouve tout. Même ce qui n'existe pas.
 팀을 소개할게요. 쥘리앵이랑 레아는 이미 알죠. 이쪽은 카림, 데이터 전문가예요. 뭐든 찾아내요. 존재하지 않는 것까지.
 Thomas: (il serre la main de Karim) Enchanté, Karim. J'ai lu ton travail sur les tankers de Bordeaux. Impressionnant.
 (카림과 악수하며) 반가워, 카림. 보르도 유조차 건 작업 읽었어. 인상적이더라.
@@ -56,7 +56,7 @@ Léa: Ici, tout le monde connaît tout le monde. Même ce qu'on mange au petit-d
 Thomas: (il sourit à Léa) Alors je vais faire attention à ce que je mange.
 (레아에게 웃으며) 그럼 뭘 먹는지 조심해야겠네.
 Hélène: Ton bureau est là. À côté de Léa. Elle va t'expliquer comment on travaille. Les outils, les règles, le café.
-네 책상은 저기예요. 레아 옆. 레아가 우리 일하는 방식을 설명해 줄 거예요. 도구, 규칙, 커피.
+토마 책상은 저기예요. 레아 옆. 레아가 우리 일하는 방식을 설명해 줄 거예요. 도구, 규칙, 커피.
 Léa: (surprise) Moi ?
 (놀라서) 제가요?
 Hélène: Toi. Tu es ici depuis septembre. Tu connais tout.
@@ -68,13 +68,13 @@ Léa: (elle rit) Un stagiaire avec un prix Albert-Londres.
 Thomas: Le prix ne sert à rien ici. Je ne connais même pas le code du Wi-Fi.
 여기선 상이 아무 쓸모 없지. 와이파이 비밀번호도 모르는데.
 Léa: (elle écrit sur un papier) Voilà le code. Mais attention : depuis novembre, on a des règles de sécurité. Double authentification pour tout. Et rien d'important dans le calendrier partagé.
-(종이에 적으며) 여기 비밀번호요. 그런데 조심하세요. 11월부터 보안 규칙이 생겼어요. 모든 데 2단계 인증. 그리고 공유 캘린더엔 중요한 걸 아무것도 안 올려요.
+(종이에 적으며) 여기 비밀번호요. 그런데 조심하세요. 11월부터 보안 규칙이 생겼어요. 뭐든 2단계 인증이에요. 그리고 공유 캘린더엔 중요한 걸 아무것도 안 올려요.
 Thomas: Pourquoi ?
 왜?
 Léa: (elle hésite) Il y a eu… un problème. Quelqu'un est entré dans notre calendrier. Depuis l'extérieur.
 (망설이며) 문제가… 있었어요. 누가 우리 캘린더에 들어왔어요. 외부에서요.
 Thomas: (il fronce les sourcils) Qui ?
-(눈썹을 찌푸리며) 누가?
+(미간을 찌푸리며) 누가?
 Léa: On ne sait pas exactement. Une adresse à La Défense.
 정확히는 몰라요. 라데팡스의 주소요.
 Thomas: (un très court silence) La Défense. Il y a beaucoup de bureaux, à La Défense.
@@ -94,7 +94,7 @@ Thomas: (il hoche la tête) Hélène me l'a dit. C'est la règle partout. (il so
 Léa: Tu travailles depuis combien de temps comme journaliste ?
 기자 일은 얼마나 하셨어요?
 Thomas: Douze ans. J'ai commencé à vingt-quatre ans. Comme toi, je crois ?
-12년. 스물네 살에 시작했어. 너처럼, 아마?
+12년. 스물네 살에 시작했어. 너도 그렇지 않나?
 Léa: J'ai vingt-quatre ans. Bientôt vingt-cinq.
 스물넷이에요. 곧 스물다섯.
 Thomas: Ton anniversaire, c'est quand ?
@@ -184,7 +184,7 @@ Thomas: (il réfléchit) Je ne sais pas. Peut-être. Les groupes armés du nord 
 Léa: (elle regarde l'écran, les images de la route de Bamaro, une voiture blanche abandonnée) Sa femme rentrait de Paris. Elle est où, maintenant ?
 (화면 속 바마로의 도로와 버려진 흰 차를 바라보며) 아내가 파리에서 돌아오던 중이었다고요. 그분은 지금 어디 있어요?
 Thomas: Mon contact dit qu'elle n'a pas pris l'avion. Le ministère l'a appelée à l'aéroport de Roissy. Elle est restée à Paris.
-연락처 말로는 비행기를 안 탔대. 외교부가 루아시 공항에서 전화했대. 파리에 남았어.
+연락처 말로는 비행기를 안 탔대. 외교부가 루아시 공항에 있던 아내한테 전화했대. 파리에 남았어.
 Léa: Elle est seule ? À Paris ?
 혼자요? 파리에서요?
 Thomas: Ils ont un appartement à Vincennes. Elle doit être là-bas. Avec des gens du ministère.
@@ -270,9 +270,9 @@ Léa: Peut-être.
 Camille: (elle se lève) Ne dis rien à personne. Pas encore. Une impression, ce n'est pas un fait.
 (일어서며) 아무한테도 말하지 마. 아직은. 느낌은 사실이 아니야.
 Léa: Je sais. On vérifie.
-알아요. 확인부터 하자.
+알아요. 확인부터 해요.
 Thomas: (il revient du couloir, il s'assoit à côté de Léa, il sourit, fatigué) Quelle journée. (il regarde l'écran de Léa) Tu travailles sur quoi ?
-(복도에서 돌아와 레아 옆에 앉아 지친 얼굴로 웃는다) 엄청난 하루네. (레아의 화면을 보며) 뭐 작업해?
+(복도에서 돌아와 레아 옆에 앉아 지친 얼굴로 웃는다) 정신없는 하루네. (레아의 화면을 보며) 뭐 작업해?
 Léa: (elle ferme sa fenêtre, doucement) Le suivi de Delaunay. Rien d'intéressant.
 (조용히 창을 닫으며) 들로네 후속이요. 별거 없어요.
 Thomas: (il sourit) Tout est intéressant, au Phare. C'est pour ça que je suis là. (il prend une chouquette dans la boîte) Tu en veux une ?
@@ -294,7 +294,7 @@ Julien: Et on ne peut pas savoir lequel.
 Hélène: Pas encore. (elle allume la télévision) Le journal de vingt heures.
 아직은. (텔레비전을 켜며) 저녁 8시 뉴스.
 Présentateur: (à la télévision) Le ministère des Affaires étrangères a communiqué ce soir le nom du diplomate enlevé ce matin au Kandara. Il s'agit de Pierre-Yves Lemaire, quarante-sept ans, premier secrétaire à l'ambassade de France à Bamaro. Aucune revendication pour l'instant.
-(텔레비전에서) 외교부는 오늘 저녁 칸다라에서 오늘 아침 납치된 외교관의 이름을 공개했습니다. 바마로 주재 프랑스 대사관의 1등 서기관 피에르이브 르메르 씨, 47세입니다. 아직 범행을 주장하는 단체는 없습니다.
+(텔레비전에서) 외교부는 오늘 아침 칸다라에서 납치된 외교관의 이름을 오늘 저녁 공개했습니다. 바마로 주재 프랑스 대사관의 1등 서기관 피에르이브 르메르 씨, 47세입니다. 아직 범행을 주장하는 단체는 없습니다.
 Julien: (il regarde l'écran) Treize heures après Thomas.
 (화면을 바라보며) 토마보다 열세 시간 늦게.
 Hélène: (elle éteint la télévision) Treize heures après Thomas. (elle regarde par la fenêtre, la neige qui tombe sur Paris) Tu te souviens du message d'Ariane, à Noël ?
@@ -325,8 +325,8 @@ le ravisseur | 르 라비쇠르 | 납치범 (B2)
 
 ## 문법·표현 정리
 **Bienvenue ! (A2):** "환영합니다!" Bienvenue au Phare ! / Bienvenue à Paris !(도시 앞 à) / Bienvenue en France !(여성 국가 앞 en)
-**Il a été enlevé (B1):** 수동태 passé composé = avoir 과거(a été) + 과거분사. "그가 납치됐다". Un diplomate a été enlevé. Son chauffeur a été blessé.
-**Je te présente / Je vous présente (A2):** "~을 소개할게". Je vous présente l'équipe. Voici Karim. 답: Enchanté(e) !
+**Il a été enlevé (B1):** 수동태 passé composé = être의 복합과거(a été) + 과거분사. "그가 납치됐다". Un diplomate a été enlevé. Son chauffeur a été blessé.
+**Je te présente / Je vous présente (A2):** "~을 소개할게". Je te présente l'équipe. Voici Karim. 답: Enchanté(e) !
 **Tu travailles depuis combien de temps ? (A2):** depuis + 현재형 = "~부터 계속 ~하다". Je travaille ici depuis septembre. Tu es ici depuis septembre.
 **passé composé: avoir (A2):** J'ai commencé à vingt-quatre ans. On a tout visité. Elle a trouvé trois pizzas.
 **passé composé: être (A2):** Ma mère et Yanis sont venus à Paris. Elle est restée à Paris. 주어에 성·수 일치.

@@ -15,12 +15,12 @@ Camille: Quel mot ?
 무슨 쪽지?
 Léa: « Fais attention à qui tu donnes les réponses. »
 «그 답을 누구에게 주는지 조심해.»
-Camille: (elle boit son thé, lentement) Un homme qui offre ce conseil-là connaît bien le sujet.
+Camille: (elle boit son thé, lentement) Un homme qui donne ce conseil-là connaît bien le sujet.
 (천천히 차를 마시며) 그런 조언을 하는 사람은 그 주제를 잘 아는 사람이지.
 Léa: Tu crois que c'est lui ?
 그 사람이라고 생각해?
 Camille: Je crois que je ne sais pas. (elle regarde la photo d'une femme blonde sur une étagère) Tu sais, quand je doute de quelqu'un, j'appelle ma sœur. Juliette. Elle a un sixième sens pour les menteurs. C'est son métier, en quelque sorte.
-모르겠다고 생각해. (선반 위 금발 여자의 사진을 바라보며) 있잖아, 누굴 의심할 땐 언니한테 전화해. 쥘리에트. 거짓말쟁이를 알아보는 육감이 있거든. 어떻게 보면 그게 언니 직업이야.
+글쎄, 잘 모르겠어. (선반 위 금발 여자의 사진을 바라보며) 있잖아, 누굴 의심할 땐 언니한테 전화해. 쥘리에트. 거짓말쟁이를 알아보는 육감이 있거든. 어떻게 보면 그게 언니 직업이야.
 Léa: Elle est avocate, c'est ça ?
 변호사라고 했지?
 Camille: Avocate d'affaires. Dans un très grand cabinet. Elle défend des entreprises. Des grosses. (elle sourit) On se dispute souvent. Elle dit que je suis naïve. Je dis qu'elle est cynique.
@@ -41,14 +41,14 @@ Julien: (dimanche, à dix-neuf heures, il ouvre la porte de son studio, au cinqu
 (일요일 저녁 일곱 시, 엘리베이터 없는 6층 원룸 문을 열며) 들어와요. 서류 조심하고. 사방에 있으니까.
 Hélène: (essoufflée, elle regarde autour d'elle) Cinq étages. Tu ne pouvais pas habiter au rez-de-chaussée ?
 (숨을 헐떡이며 주위를 둘러본다) 6층이라니. 1층에 살 순 없었어?
-Julien: Au rez-de-chaussée, on entend tout de la rue. Ici, personne ne monte. Sauf les gens qui ont vraiment quelque chose à dire.
+Julien: Au rez-de-chaussée, on entend toute la rue. Ici, personne ne monte. Sauf les gens qui ont vraiment quelque chose à dire.
 1층에선 거리 소리가 다 들려요. 여긴 아무도 안 올라와요. 정말 할 말이 있는 사람만 빼고.
 Karim: (il entre derrière Hélène, un sac de courses à la main) J'ai apporté des pizzas. Et des bières. On ne fait pas de réunion secrète le ventre vide.
 (장바구니를 들고 엘렌 뒤로 들어오며) 피자 사 왔어요. 맥주도. 빈속으로 비밀 회의는 안 하죠.
 Julien: (il prend le sac) Merci, Karim. Pose ça sur la table. Enfin… pousse les journaux d'abord.
 (봉지를 받으며) 고마워, 카림. 탁자 위에 놔. 아니… 신문부터 치우고.
 Karim: (il regarde le studio : des piles de papiers, une machine à espresso, une petite fenêtre sur les toits de Belleville) C'est exactement comme je l'imaginais. En pire.
-(원룸을 둘러본다. 서류 더미, 에스프레소 머신, 벨빌 지붕들이 보이는 작은 창문) 딱 상상한 그대로네요. 더 심하게.
+(원룸을 둘러본다. 서류 더미, 에스프레소 머신, 벨빌 지붕들이 보이는 작은 창문) 딱 상상한 그대로네요. 더 심하긴 하지만.
 Hélène: (elle s'assoit sur l'unique fauteuil) Bon. Bernard ?
 (하나뿐인 안락의자에 앉으며) 자. 베르나르는?
 Julien: (il ouvre son ordinateur, l'écran montre Aubry en visioconférence) Il est là.
@@ -86,7 +86,7 @@ Karim: (à voix basse) Évidemment, Thomas.
 Hélène: Pas « évidemment ». On liste les faits. Seulement les faits.
 «당연히»가 아니야. 사실을 나열하자. 사실만.
 Julien: (il lit) Un : le jour de l'enlèvement, il a dit « un premier secrétaire » et il a deviné Lemaire avant que son contact lui réponde. Treize heures avant le ministère.
-(읽으며) 하나. 납치 당일 «1등 서기관»이라고 하고는 연락처가 답하기도 전에 르메르를 짐작했어. 외교부보다 열세 시간 먼저.
+(읽으며) 하나. 납치 당일 «1등 서기관»이라고 하고는 자기 정보원이 답하기도 전에 르메르를 짐작했어. 외교부보다 열세 시간 먼저.
 Karim: Il connaissait Lemaire. Il a fait le lien. Ce n'est pas une preuve.
 르메르를 알았잖아요. 연결해 본 거죠. 그건 증거가 아니에요.
 Julien: Ce n'est pas une preuve. Deux : il connaît Malaurie. « Depuis Dakar, on se tutoie. » Il a d'abord dit qu'il ne le reconnaissait pas.
@@ -121,7 +121,7 @@ Julien: (il tourne la page) Maintenant, Léa.
 (페이지를 넘기며) 이제 레아.
 Karim: Julien, non…
 쥘리앵, 안 돼요…
-Julien: (doucement) Si, Karim. Les mêmes règles pour tout le monde. Sinon, on n'est pas mieux qu'eux.
+Julien: (doucement) Si, Karim. Les mêmes règles pour tout le monde. Sinon, on ne vaut pas mieux qu'eux.
 (조용히) 해야 해, 카림. 모두에게 같은 규칙을. 안 그러면 우리도 그들보다 나을 게 없어.
 Hélène: Un : elle a ouvert le document mardi à vingt-trois heures quarante. Chez elle. Sur son ordinateur personnel.
 하나. 화요일 23시 40분에 문서를 열었어. 집에서. 개인 컴퓨터로.
@@ -138,15 +138,15 @@ Julien: Trois : son ordinateur personnel. Est-ce qu'il est protégé ? Est-ce qu
 Karim: (un silence) Je peux vérifier. Si elle est d'accord.
 (침묵) 확인할 수 있어요. 레아가 동의하면요.
 Hélène: Elle sera d'accord. Elle n'a rien à cacher. (un temps) Du moins, je l'espère.
-동의할 거야. 숨길 게 없으니까. (잠시 뒤) 적어도 난 그렇게 믿어.
+동의할 거야. 숨길 게 없으니까. (잠시 뒤) 적어도 난 그러길 바라.
 Julien: Et c'est Léa qui a remarqué la première que Thomas connaissait le nom de Lemaire trop vite. C'est elle qui a pris la photo de l'enveloppe. C'est elle qui a vu le cordon de badge. Si elle travaillait pour Orsenne…
-그리고 토마가 르메르 이름을 너무 빨리 안다는 걸 처음 알아챈 게 레아야. 봉투 사진을 찍은 것도 레아고. 사원증 줄을 본 것도 레아고. 만약 레아가 오르센을 위해 일한다면…
+그리고 토마가 르메르 이름을 너무 빨리 알고 있었다는 걸 처음 알아챈 게 레아야. 봉투 사진을 찍은 것도 레아고. 사원증 줄을 본 것도 레아고. 만약 레아가 오르센을 위해 일한다면…
 Aubry: (à l'écran) … elle serait la pire espionne de l'histoire. Ou la meilleure.
 (화면에서) … 역사상 최악의 스파이겠죠. 아니면 최고의 스파이거나.
 Hélène: (elle soupire) Ou la meilleure. Une espionne qui accuse les autres pour se protéger. C'est classique.
 (한숨 쉬며) 아니면 최고의. 자기를 지키려고 남을 고발하는 스파이. 고전적이지.
 Karim: (il secoue la tête) Je n'arrive pas à croire qu'on dise ça de Léa. Elle a sauvé seize femmes d'un incendie.
-(고개를 저으며) 레아한테 이런 말을 하다니 믿을 수가 없어요. 화재에서 여자 열여섯 명을 구했잖아요.
+(고개를 저으며) 레아를 두고 이런 말을 하다니 믿을 수가 없어요. 화재에서 여자 열여섯 명을 구했잖아요.
 Julien: Je sais. Moi non plus. (il tourne la page, plus lentement) Et Camille.
 알아. 나도 그래. (더 천천히 페이지를 넘기며) 그리고 카미유.
 Hélène: (un long silence) Camille. (elle regarde par la fenêtre) Quinze ans que je la connais.
@@ -165,8 +165,8 @@ Karim: (à voix basse) Et trois ?
 (작게) 그리고 셋은요?
 Julien: (il hésite longtemps) Karim, tu as trouvé quelque chose cet après-midi. Dis-le.
 (오래 망설이다가) 카림, 오늘 오후에 뭔가 찾았지. 말해 봐.
-Karim: (il baisse les yeux, il ouvre son téléphone) J'ai vérifié le cabinet d'avocats qui a envoyé la lettre à Aubry. Celle qui citait nos questions. C'est le cabinet Delacroix-Ferrand.
-(눈을 내리깔고 휴대폰을 연다) 오브리 변호사님께 편지를 보낸 법무법인을 확인해 봤어요. 우리 질문을 인용한 그 편지요. 들라크루아페랑 법무법인이에요.
+Karim: (il baisse les yeux, il sort son téléphone) J'ai vérifié le cabinet d'avocats qui a envoyé la lettre à Aubry. Celle qui citait nos questions. C'est le cabinet Delacroix-Ferrand.
+(눈을 내리깔고 휴대폰을 꺼낸다) 오브리 변호사님께 편지를 보낸 법무법인을 확인해 봤어요. 우리 질문을 인용한 그 편지요. 들라크루아페랑 법무법인이에요.
 Hélène: Le même cabinet que Valmont, dans l'affaire Canal-Nord.
 카날노르 사건 때 발몽 쪽이랑 같은 법무법인이네.
 Karim: Le même. (un silence) Et sur le site du cabinet, dans la liste des associés… (il tourne l'écran) Juliette Roche. Avocate d'affaires. Spécialiste des contrats industriels.
@@ -230,7 +230,7 @@ Julien: Pourquoi le toit ?
 Hélène: Parce qu'il n'y a pas de dossier partagé sur un toit. Et pas d'ordinateur ouvert.
 옥상엔 공유 폴더가 없으니까. 열린 컴퓨터도 없고.
 Karim: (à vingt-deux heures, dans l'escalier, il s'arrête au troisième étage, il se tourne vers Julien qui le raccompagne) Julien… Tu crois vraiment que ça peut être Camille ?
-(밤 열 시, 계단에서 3층에 멈춰 서서 배웅하던 쥘리앵에게 돌아서며) 쥘리앵… 정말 카미유일 수도 있다고 생각해요?
+(밤 열 시, 계단에서 4층에 멈춰 서서 배웅하던 쥘리앵에게 돌아서며) 쥘리앵… 정말 카미유일 수도 있다고 생각해요?
 Julien: (un long silence) Je ne crois pas que ce soit Camille. Je ne crois pas que ce soit Léa. (il regarde Karim) Mais il y a deux semaines, je ne croyais pas qu'un prix Albert-Londres puisse mentir non plus.
 (긴 침묵) 카미유라고는 생각하지 않아. 레아라고도 생각하지 않고. (카림을 바라보며) 그런데 2주 전엔 알베르 롱드르 상 수상자가 거짓말을 할 수 있다고도 생각하지 않았어.
 Karim: Et si c'était Thomas, et qu'il a tout organisé pour qu'on soupçonne les autres ?
@@ -286,7 +286,7 @@ Mère de Julien: Tu ne me l'avais jamais demandé. (un silence) Julien… J'ai s
 Julien: (il se fige) Ses carnets ? Je croyais qu'ils avaient disparu.
 (얼어붙으며) 수첩이요? 사라진 줄 알았는데요.
 Mère de Julien: J'ai dit à tout le monde qu'ils avaient disparu. C'était plus sûr. (un silence) Pas maintenant, Julien. Pas au téléphone. Un jour. Quand tu viendras. Si tu viens.
-다들한테 사라졌다고 했어. 그게 더 안전했으니까. (침묵) 지금은 안 돼, 쥘리앵. 전화로는 안 돼. 언젠가. 네가 올 때. 오기나 한다면.
+모두한테 사라졌다고 했어. 그게 더 안전했으니까. (침묵) 지금은 안 돼, 쥘리앵. 전화로는 안 돼. 언젠가. 네가 올 때. 오기나 한다면.
 Julien: (la voix serrée) Je viendrai, maman. Je te le promets.
 (목이 메어) 갈게요, 엄마. 약속해요.
 Mère de Julien: Tu dis ça tous les ans. (elle soupire) Dors, mon fils. Et fais attention à qui tu fais confiance. Ton père ne l'a pas fait.
@@ -331,7 +331,7 @@ le joueur de poker | 르 주외르 드 뽀께르 | 포커 선수 (B1)
 **pour que + 접속법 (B1):** pour qu'on soupçonne Léa(우리가 레아를 의심하도록) / assez intéressante pour qu'Orsenne veuille l'utiliser(오르센이 써먹고 싶을 만큼)
 **avant que + 접속법 (B1):** Avant que ça nous détruise.(그게 우리를 무너뜨리기 전에) / avant que son contact lui réponde
 **à condition que + 접속법 (B2):** à condition que les fausses informations ne causent de tort à personne(가짜 정보가 누구에게도 피해를 주지 않는다는 조건으로)
-**n'arriver pas à + 동사원형 (B1):** "~할 수가 없다". Je n'arrive pas à croire qu'on dise ça.(이런 말을 하다니 믿을 수가 없다) croire que 부정 뒤 접속법 dise.
+**ne pas arriver à + 동사원형 (B1):** "~할 수가 없다". Je n'arrive pas à croire qu'on dise ça.(이런 말을 하다니 믿을 수가 없다) croire que 부정 뒤 접속법 dise.
 **du moins (B2):** "적어도". Du moins, je l'espère.
 **laquelle (B1):** 의문 대명사(여성 단수). On attend de voir laquelle ressort.(어느 것이 나오는지 기다린다)
 **aucun(e) des trois (B1):** "셋 중 어느 것도". Aucune des trois informations ne sortira.
