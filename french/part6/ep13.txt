@@ -38,7 +38,7 @@ Camille: (elle rit) Ça, je sais encore faire.
 Léa: (plus doucement) Il a eu très peur, jeudi. Julien.
 (더 부드럽게) 목요일에 엄청 무서워했어. 쥘리앵.
 Camille: (elle regarde son café) Je sais. (un silence) Moi aussi, j'ai eu peur pour lui. C'est ridicule. C'est moi qui étais dans la tour.
-(커피를 내려다본다) 알아. (침묵) 나도 그 사람 때문에 무서웠어. 웃기지. 빌딩 안에 있던 건 나였는데.
+(커피를 내려다본다) 알아. (침묵) 나도 그 사람이 걱정돼서 무서웠어. 웃기지. 빌딩 안에 있던 건 나였는데.
 Léa: Ce n'est pas ridicule.
 웃기지 않아.
 Camille: (elle change de sujet) Tu as apporté des courgettes ? Je vais faire une soupe. Inès ne sait pas cuisiner. Camille, si.
@@ -89,13 +89,13 @@ Léa: Camille Roche.
 카미유 로슈.
 Camille: (un silence) Merci.
 (침묵) 고마워.
-Karim: (dimanche, dix-neuf heures ; au téléphone) La voiture grise est partie à seize heures. Une autre est arrivée. Blanche. Même casquette. (un silence) Ils changent de voiture. Pas de personne.
+Karim: (dimanche, dix-neuf heures ; au téléphone) La voiture grise est partie à seize heures. Une autre est arrivée. Blanche. Même casquette. (un silence) Ils changent de voiture. Pas de conducteur.
 (일요일 저녁 일곱 시. 전화로) 회색 차는 네 시에 갔어. 다른 차가 왔어. 흰색. 같은 모자. (침묵) 차를 바꾸네. 사람은 안 바꾸고.
 Julien: (au téléphone, depuis une autre voiture) Je suis garé rue des Dames. On fait comme prévu ?
 (전화로, 다른 차에서) 나 다므 거리에 세웠어. 계획대로 해?
 Karim: Comme prévu. Camille sort par la porte du parking, au sous-sol. Ma voiture est au niveau moins deux. (un silence) Lui, il regarde la porte de l'immeuble. Pas le parking.
 계획대로. 카미유는 지하 주차장 문으로 나와. 내 차는 지하 이 층에 있고. (침묵) 그 남자는 건물 문을 보고 있어. 주차장 말고.
-Léa: (dans le studio ; elle met son manteau) Je sors par la porte normale, avec ton bonnet. Il va me suivre, ou il va rester. Dans les deux cas, on saura.
+Léa: (dans le studio ; elle met son manteau) Je sors par la porte principale, avec ton bonnet. Il va me suivre, ou il va rester. Dans les deux cas, on saura.
 (원룸 안. 외투를 입는다) 난 네 비니 쓰고 정문으로 나갈게. 날 따라오든지, 남아 있든지. 어느 쪽이든 알 수 있어.
 Camille: (elle lui met son bonnet gris sur la tête) Tu ne cours pas. Tu marches. Tu vas au métro. Tu rentres chez toi.
 (자기 회색 비니를 레아 머리에 씌워 준다) 뛰지 마. 걸어. 지하철로 가. 집에 가.
@@ -216,7 +216,7 @@ Policier: (vingt heures ; au commissariat ; derrière le comptoir) Bonsoir. C'es
 Camille: Bonsoir. Je voudrais porter plainte.
 안녕하세요. 고소하고 싶어요.
 Policier: Pour quoi, madame ?
-무슨 건으로요, 부인?
+무슨 건으로요?
 Camille: (un silence) C'est une longue histoire. (un silence) Est-ce que vous avez du café ?
 (침묵) 긴 이야기예요. (침묵) 커피 있나요?
 Policier: (il la regarde, puis regarde Karim et Julien qui entrent, essoufflés) On a du café. Il est mauvais. (il prend un formulaire) Votre nom ?
@@ -281,7 +281,7 @@ Camille: Et je n'ai rien pris. Il va chercher. Il ne trouvera rien.
 그리고 난 아무것도 안 가져갔어요. 찾아보겠죠. 아무것도 못 찾을 거예요.
 Aubry: C'est ta meilleure protection. (un silence) La deuxième, c'est cette plainte. Ce soir, ton nom est dans un registre de police. Avec le sien à côté.
 그게 너의 가장 좋은 보호막이야. (침묵) 두 번째는 그 고소장이고. 오늘 밤 네 이름은 경찰 기록부에 있어. 그 사람 이름 옆에.
-Mira: (elle s'approche de Camille, timidement) Je ne vous connais pas beaucoup. (un silence) Mais vous avez fait ça aussi pour moi. Pour mon nom sur leur liste.
+Mira: (elle s'approche de Camille, timidement) Je ne vous connais pas très bien. (un silence) Mais vous avez fait ça aussi pour moi. Pour mon nom sur leur liste.
 (카미유에게 수줍게 다가간다) 당신을 잘 알진 못해요. (침묵) 하지만 저를 위해서도 이 일을 하셨죠. 그 사람들 명단에 있는 제 이름을 위해서.
 Camille: (elle lui prend la main) On a fait ça ensemble, Mira. (un silence) Tu sais ce que j'ai appris ce soir ? Ce n'est pas difficile de ne pas se retourner. C'est difficile de se retourner au bon nom.
 (그녀의 손을 잡는다) 우리가 같이 한 거야, 미라. (침묵) 오늘 밤 내가 뭘 배웠는지 알아? 뒤돌아보지 않는 건 어렵지 않아. 제 이름에 뒤돌아보는 게 어렵지.
@@ -292,7 +292,7 @@ Camille: (minuit ; son ancien téléphone, celui d'Inès, vibre sur la table ; t
 Karim: Ne réponds pas.
 받지 마.
 Camille: (elle regarde l'écran) C'est un message. (elle lit à voix haute, lentement) « Bonsoir, Camille. »
-(화면을 본다) 문자야. (천천히 소리 내어 읽는다) «안녕, 카미유.»
+(화면을 본다) 문자야. (천천히 소리 내어 읽는다) «안녕하세요, 카미유.»
 Léa: (à voix basse) De qui ?
 (낮은 목소리로) 누구한테서?
 Camille: (un long silence) De lui. (elle lit la suite) « Vos photos de chats me manqueront. Votre café aussi. Dites à Mme Vasseur que je lis toujours Le Phare avec attention. Surtout lundi. — V. H. »

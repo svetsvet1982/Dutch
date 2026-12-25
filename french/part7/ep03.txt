@@ -81,7 +81,7 @@ Karim: (il se fige) Le bar du Port. À l'Estaque. (un silence) Le même bar.
 (굳는다) 항구 바. 레스타크. (침묵) 같은 바야.
 Léa: (elle le regarde) Le même que quoi ?
 (그를 본다) 뭐랑 같은데?
-Karim: (il secoue la tête) Rien. (un silence) Une coïncidence. (à Léa, plus bas) Je ne peux pas te dire. Règle numéro un.
+Karim: (il secoue la tête) Rien. (un silence) Une coïncidence. (à Léa, plus bas) Je ne peux pas te le dire. Règle numéro un.
 (고개를 젓는다) 아무것도. (침묵) 우연이야. (레아에게, 더 낮게) 말할 수 없어. 규칙 일 번.
 Toinou: (il reprend son aiguille) Je ne vous ai rien dit. (un silence) Mais si vous voulez voir la porte numéro quatre la nuit, de la mer, il y a de la place sur mon bateau. (un silence) La mer, c'est à tout le monde.
 (다시 바늘을 집는다) 난 아무 말도 안 했어. (침묵) 하지만 밤에 바다에서 4번 출입구를 보고 싶으면 내 배에 자리가 있어. (침묵) 바다는 모두의 것이니까.
@@ -98,7 +98,7 @@ Léa: Je sais. (un silence) Mais c'est bizarre, de faire une enquête à côté 
 Karim: (il regarde le port, au loin) Je ne connais pas la fin, Léa. (un silence) Personne ne la connaît. C'est ça qui me fait peur.
 (멀리 항구를 바라본다) 나 결말 몰라, 레아. (침묵) 아무도 몰라. 그게 무서운 거야.
 Aubry: (dix-neuf heures ; au téléphone, en haut-parleur ; Léa et Karim sont dans la voiture de location) Un bateau de pêche. En mer. La nuit. (un long silence) Vous êtes dans les eaux publiques ?
-(저녁 일곱 시. 스피커폰. 레아와 카림은 렌터카 안에 있다) 고깃배라. 바다에서. 밤에. (긴 침묵) 공해상이야?
+(저녁 일곱 시. 스피커폰. 레아와 카림은 렌터카 안에 있다) 고깃배라. 바다에서. 밤에. (긴 침묵) 공공 수역이야?
 Léa: Dans la rade. Là où passent tous les bateaux de pêche, toutes les nuits. On ne s'approche pas des quais. On ne débarque pas.
 정박지 안이요. 모든 고깃배가 매일 밤 지나다니는 곳이요. 부두에 접근하지 않아요. 상륙하지도 않고요.
 Aubry: Et vous filmez quoi ?
@@ -298,7 +298,7 @@ Toinou: (au téléphone, la voix calme) Je ne dormais pas. (un silence) Je m'en 
 Léa: Vous avez peur ?
 무서우세요?
 Toinou: J'ai soixante-dix-huit ans. (un silence) J'ai eu peur en 1987, dans la tempête. Depuis, le reste, c'est du vent. (un silence) Dis à Karim que demain, je vais quand même pêcher. À trois heures. Comme d'habitude.
-나 일흔여덟이야. (침묵) 1987년 폭풍 때 무서웠지. 그 뒤로 나머지는 다 바람이야. (침묵) 카림한테 전해. 내일도 그래도 고기 잡으러 나간다고. 세 시에. 평소처럼.
+나 일흔여덟이야. (침묵) 1987년 폭풍 때 무서웠지. 그 뒤로 나머지는 다 바람이야. (침묵) 카림한테 전해. 내일도 어쨌든 고기 잡으러 나간다고. 세 시에. 평소처럼.
 Léa: (elle tape vite) Envoyé. Hélène, Gilles, Aubry. (un silence) Karim… demain, c'est mercredi.
 (빠르게 입력한다) 보냈어. 엘렌, 질, 오브리. (침묵) 카림… 내일 수요일이야.
 Karim: (il regarde la route, les mâchoires serrées) Je sais. (un silence) Mistral. Très fort.
@@ -334,7 +334,7 @@ la silhouette | 라 실루에뜨 | 실루엣 (B1)
 **faire semblant de (B1):** ~하는 척하다. ce que tout le monde fait semblant de ne pas voir.
 **조건법 과거 (B2):** Ils auraient ri. / Mon bateau aurait brûlé. 일어나지 않은 과거의 가정 결과.
 **ne… que (B1):** Vous ne filmez que dans l'espace public. / Il n'y a que des marées.
-**rien que (B2):** Rien qu'un pêcheur ne voie pas chaque nuit. (부정 + 접속법 관계절)
+**rien + que 관계절 (B2):** Rien qu'un pêcheur ne voie pas chaque nuit. (부정 선행사 rien + 접속법 관계절. '~만'을 뜻하는 rien que와 구별)
 **tant que (B2):** ~하는 한. Vous floutez son visage tant que vous n'avez pas une deuxième preuve.
 **ça se discute / ça s'impose (C1):** 대명동사의 수동적 의미. "논란의 여지가 있다 / 반박할 수 없다".
 **on dirait (B1):** ~인 것 같다. Tu aimes l'Estaque, on dirait.

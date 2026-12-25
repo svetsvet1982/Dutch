@@ -58,10 +58,10 @@ Kévin: (sa voix change) Je… je ne suis pas sûr de vouloir répondre. (un sil
 Léa: Pour l'instant, rien. Je vérifie. (un silence) Votre nom n'apparaîtra pas si vous ne voulez pas.
 지금은 아무것도요. 확인 중이에요. (침묵) 원하지 않으시면 이름은 안 나와요.
 Kévin: (un long silence) J'ai vingt-neuf ans. C'est mon premier vrai travail. (un silence) Je ne savais pas que c'était un problème. Personne ne m'a jamais dit que c'était un problème.
-(긴 침묵) 스물아홉이에요. 첫 번째 진짜 직장이에요. (침묵) 그게 문제인 줄 몰랐어요. 아무도 문제라고 한 적이 없어요.
+(긴 침묵) 스물아홉이에요. 제대로 된 첫 직장이에요. (침묵) 그게 문제인 줄 몰랐어요. 아무도 문제라고 한 적이 없어요.
 Léa: (doucement) Je comprends. (un silence) Merci de m'avoir répondu, monsieur Marchal.
 (조용히) 이해해요. (침묵) 대답해 주셔서 감사합니다, 마르샬 씨.
-Kévin: (un silence) Attendez. (un silence) Ne m'appelez plus sur ce numéro. Si vous avez besoin, écrivez-moi. Pas sur mon adresse du parti. (il raccroche)
+Kévin: (un silence) Attendez. (un silence) Ne m'appelez plus sur ce numéro. Si vous avez besoin, écrivez-moi. Pas à mon adresse du parti. (il raccroche)
 (침묵) 잠깐만요. (침묵) 이 번호로는 다시 전화하지 마세요. 필요하면 메일 주세요. 정당 주소 말고요. (끊는다)
 Léa: (elle pose le téléphone ; elle regarde ses notes) « Je n'y ai jamais mis les pieds. »
 (전화기를 내려놓는다. 메모를 본다) «발 한 번 들여놓은 적 없어요.»
@@ -94,7 +94,7 @@ Benoît: (au téléphone) Oui ? Je suis à l'Assemblée, je cours entre deux com
 Léa: Vous travaillez pour monsieur Sorel ?
 소렐 의원님 밑에서 일하세요?
 Benoît: Oui. Depuis trois ans. Je prépare ses amendements, ses questions au gouvernement, ses rendez-vous. (un silence) Pourquoi ?
-네. 3년째요. 수정안, 정부 질의, 약속을 준비해요. (침묵) 왜요?
+네. 3년째요. 수정안, 정부 질의, 일정을 준비해요. (침묵) 왜요?
 Léa: Il a quatre assistants. Vous connaissez les trois autres ?
 보좌관이 넷이시잖아요. 다른 세 명 아세요?
 Benoît: (un très long silence) Je… je travaille seul, au bureau. (un silence) Je connais leurs noms. Je ne les ai jamais vus ici. (un silence) Excusez-moi, je dois y aller.
@@ -110,11 +110,11 @@ Karim: (il se tait un moment ; puis il lit le quatrième nom, lentement) Kamila 
 Léa: (elle se fige) Nazarova ?
 (얼어붙으며) 나자로바요?
 Karim: Comme Bakhtiyor Nazarov. Le président de l'association culturelle de la rue de Tolbiac. (il tape) Kamila est sa nièce. Elle l'a écrit elle-même, sur un réseau social, il y a deux ans : « Fière de mon oncle Bakhtiyor pour le Navrouz. »
-바흐티요르 나자로프처럼. 톨비악 거리 문화협회 회장. (타이핑하며) 카밀라는 그의 조카야. 2년 전에 SNS에 직접 썼어. «나브루즈를 위한 우리 바흐티요르 삼촌이 자랑스러워.»
+바흐티요르 나자로프처럼. 톨비악 거리 문화협회 회장. (타이핑하며) 카밀라는 그의 조카야. 2년 전에 SNS에 직접 썼어. «나브루즈 축제, 우리 바흐티요르 삼촌이 자랑스러워.»
 Gilles: (très bas) La nièce du président d'une association contrôlée par l'ambassade de Kharzan. Payée par l'Assemblée nationale comme assistante d'un député français.
 (아주 작게) 하르잔 대사관이 통제하는 협회 회장의 조카. 국회에서 프랑스 의원 보좌관으로 월급을 받고.
 Karim: Et ce n'est pas tout. (il ouvre une autre page) Sur son profil professionnel, Kamila écrit : « Booker chez Étoile Models. Depuis 2022. »
-그리고 그게 다가 아니야. (다른 페이지를 열며) 카밀라 직업 프로필에 이렇게 써 있어. «에투알 모델스 부커. 2022년부터.»
+그리고 그게 다가 아니야. (다른 페이지를 열며) 카밀라 직업 프로필에 이렇게 쓰여 있어. «에투알 모델스 부커. 2022년부터.»
 Léa: (elle met une main sur sa bouche) Étoile Models.
 (손으로 입을 가리며) 에투알 모델스.
 Karim: (un silence) Une booker, c'est la personne qui organise le travail des mannequins. Qui les envoie aux séances photo. (un silence) Et aux soirées.
@@ -138,18 +138,18 @@ Léa: Kamila ?
 Karim: Kamila. Sur onze photos de soirées. Toujours au fond. Toujours avec sa tablette. (un silence) La même semaine, elle est déclarée à l'Assemblée comme assistante à temps plein.
 카밀라. 파티 사진 열한 장에. 항상 안쪽에. 항상 태블릿을 들고. (침묵) 같은 주에 국회엔 전일제 보좌관으로 신고돼 있고.
 Léa: (très bas) Et Daria ? Elle la connaît ?
-(아주 작게) 그럼 다리아는? 그 사람 알아?
+(아주 작게) 그럼 다리아는요? 그 사람 알아요?
 Karim: Forcément. C'est elle qui lui dit où aller, chaque soir. (un silence) Samedi, il faudra que Daria parte avant que Kamila regarde sa tablette.
 당연하지. 매일 밤 어디로 가라고 하는 사람이 그 사람이니까. (침묵) 토요일엔 카밀라가 태블릿을 보기 전에 다리아가 떠나야 해.
 Hélène: (derrière eux) Les soirées finissent tard le vendredi. Les bookers dorment le samedi matin. (un silence) Comme tout le monde dans ce métier. Sauf Daria.
 (그들 뒤에서) 금요일 파티는 늦게 끝나. 부커들은 토요일 아침에 자. (침묵) 이 업계 사람들이 다 그렇듯이. 다리아만 빼고.
-Kévin: (vendredi, onze heures ; un e-mail arrive sur l'adresse de Léa ; elle le lit à voix haute pour Karim) « Mademoiselle Morel. Hier, après votre appel, j'ai demandé à mon chef pourquoi j'étais payé par l'Assemblée. Il m'a dit : "Ne pose pas de questions, c'est normal, tout le monde fait ça." (un silence) Ce matin, il m'a dit que mon contrat se terminait fin avril. »
+Kévin: (vendredi, onze heures ; un e-mail arrive dans la boîte mail de Léa ; elle le lit à voix haute pour Karim) « Mademoiselle Morel. Hier, après votre appel, j'ai demandé à mon chef pourquoi j'étais payé par l'Assemblée. Il m'a dit : "Ne pose pas de questions, c'est normal, tout le monde fait ça." (un silence) Ce matin, il m'a dit que mon contrat se terminait fin avril. »
 (금요일 오전 열한 시. 레아의 메일 주소로 메일이 온다. 카림을 위해 소리 내어 읽는다) «모렐 기자님. 어제 통화 후에 왜 제가 국회에서 월급을 받는지 상사한테 물어봤어요. "질문하지 마, 정상이야, 다들 그렇게 해"라고 하더군요. (침묵) 오늘 아침엔 제 계약이 4월 말에 끝난다고 했어요.»
 Karim: (il soupire) Ils le jettent. Parce qu'il a posé une question.
 (한숨을 쉬며) 내쫓는 거네. 질문 하나 했다고.
-Léa: (elle continue de lire) « Je suis prêt à vous parler. Avec mon nom. J'ai gardé tous mes bulletins de salaire. Et les messages de mon chef qui me disent quelles affiches faire. (un silence) Je croyais en ce parti. Je ne crois pas en ceux qui me mentent. Kévin. »
-(계속 읽는다) «기자님께 말씀드릴 준비가 됐어요. 제 이름으로. 급여 명세서를 다 보관했어요. 그리고 어떤 포스터를 만들지 지시하는 상사 메시지도요. (침묵) 이 정당을 믿었어요. 하지만 저한테 거짓말하는 사람들은 믿지 않아요. 케뱅.»
-Gilles: (il s'approche) Un témoin. Avec son nom. Et des documents qu'il nous donne lui-même.
+Léa: (elle continue de lire) « Je suis prêt à vous parler. Sous mon vrai nom. J'ai gardé tous mes bulletins de salaire. Et les messages de mon chef qui me disent quelles affiches faire. (un silence) Je croyais en ce parti. Je ne crois pas en ceux qui me mentent. Kévin. »
+(계속 읽는다) «기자님께 말씀드릴 준비가 됐어요. 실명으로. 급여 명세서를 다 보관했어요. 그리고 어떤 포스터를 만들지 지시하는 상사 메시지도요. (침묵) 이 정당을 믿었어요. 하지만 저한테 거짓말하는 사람들은 믿지 않아요. 케뱅.»
+Gilles: (il s'approche) Un témoin. Sous son vrai nom. Et des documents qu'il nous donne lui-même.
 (다가오며) 증인. 실명으로. 그리고 본인이 직접 주는 자료까지.
 Aubry: (au haut-parleur) Ça, c'est solide. (un silence) Dites-lui qu'il a le droit d'être protégé. Un lanceur d'alerte ne peut pas être licencié pour avoir dit la vérité. La loi le protège.
 (스피커로) 그건 탄탄하네요. (침묵) 보호받을 권리가 있다고 전해 주세요. 내부고발자는 진실을 말했다는 이유로 해고될 수 없어요. 법이 보호해요.
@@ -160,8 +160,8 @@ Aubry: (vendredi, quinze heures, au téléphone, haut-parleur) Monsieur Marchal 
 Kévin: (au téléphone, la voix inquiète) Ils vont me poursuivre ? Pour avoir parlé ?
 (전화로, 불안한 목소리) 저를 고소할까요? 말했다고요?
 Aubry: Non. Vous n'avez rien volé. Vous avez parlé de votre propre travail et de vos propres bulletins de salaire. (un silence) Et si votre contrat se termine parce que vous avez posé une question, c'est eux qui auront un problème. Pas vous.
-아니요. 아무것도 훔치지 않으셨어요. 자기 일과 자기 급여 명세서에 대해 말했을 뿐이에요. (침묵) 그리고 질문 하나 했다고 계약이 끝난다면, 문제가 생기는 건 그쪽이에요. 당신이 아니라.
-Kévin: (un long silence) Mon père vote pour eux depuis vingt ans. (un silence) Il ne va pas me parler pendant longtemps.
+아니요. 아무것도 훔치지 않으셨어요. 본인 일과 본인 급여 명세서에 대해 말했을 뿐이에요. (침묵) 그리고 질문 하나 했다고 계약이 끝난다면, 문제가 생기는 건 그쪽이에요. 당신이 아니라.
+Kévin: (un long silence) Mon père vote pour eux depuis vingt ans. (un silence) Il ne va plus me parler pendant longtemps.
 (긴 침묵) 우리 아빠가 20년째 그 당을 찍어요. (침묵) 한동안 저랑 말 안 하실 거예요.
 Aubry: (doucement) Peut-être. Ou peut-être qu'un jour, il sera fier de vous. (un silence) Les pères changent d'avis plus souvent qu'on ne le croit.
 (조용히) 그럴지도요. 아니면 언젠가 자랑스러워하실지도요. (침묵) 아버지들은 생각보다 자주 마음을 바꿔요.
@@ -212,7 +212,7 @@ Léa: (elle se lève) Tu es là. (un silence) Tu as dormi ?
 Daria: Non. La soirée a fini à quatre heures. (un silence) Après, j'ai regardé le plafond. Et j'ai chanté la chanson de Mira. Dans ma tête. Toute la nuit.
 아니. 파티가 네 시에 끝났어. (침묵) 그다음엔 천장만 봤어. 그리고 미라 언니 노래를 불렀어. 머릿속으로. 밤새.
 Fatou: (elle sort une veste bleu foncé de son sac ; elle la tend à Daria) Pour toi. Je l'ai faite. (un silence) Tu pars sans valise. Alors tu pars avec une veste à toi.
-(가방에서 짙은 파란 재킷을 꺼내 다리아에게 내민다) 너 거야. 내가 만들었어. (침묵) 가방 없이 떠나잖아. 그러니까 네 재킷 하나는 입고 가.
+(가방에서 짙은 파란 재킷을 꺼내 다리아에게 내민다) 네 거야. 내가 만들었어. (침묵) 가방 없이 떠나잖아. 그러니까 네 재킷 하나는 입고 가.
 Daria: (elle regarde la veste, puis Fatou ; elle ne comprend pas tout de suite) Tu l'as faite ? Pour moi ?
 (재킷을, 그리고 파투를 본다. 바로 이해하지 못한다) 네가 만들었어? 날 위해?
 Fatou: Pour toi. (un petit sourire) Avec des boutons en bois. Les boutons en bois, ça porte bonheur.
@@ -224,7 +224,7 @@ Fatou: (elle rit doucement) Léa m'a montré ta photo. J'ai l'œil.
 Daria: (elle regarde le vieux manteau sur le banc) C'est le manteau de l'agence. (un silence) Je le laisse ici.
 (벤치 위 낡은 외투를 바라본다) 에이전시 외투야. (침묵) 여기 두고 갈래.
 Léa: (doucement) Tu le laisses ici.
-(조용히) 여기 두고 가자.
+(조용히) 여기 두고 가.
 Daria: (elle sort le dernier morceau de pain de sa poche ; elle s'accroupit ; Boris le pigeon s'approche de sa main) Au revoir, Boris. (un silence) Tu es le chef, maintenant. Fais attention aux autres.
 (주머니에서 마지막 빵 조각을 꺼낸다. 쪼그려 앉는다. 비둘기 보리스가 손으로 다가온다) 안녕, 보리스. (침묵) 이제 네가 대장이야. 다른 애들 잘 챙겨.
 Léa: (elle a les larmes aux yeux ; elle ne dit rien)
@@ -235,7 +235,7 @@ Valérie: (elle tend la main) Bonjour, Daria. Il y a une chambre pour vous. Avec
 (손을 내밀며) 안녕하세요, 다리아. 당신 방이 있어요. 창문이 있는. 그리고 열쇠도. (침묵) 열쇠는 당신이 갖고 있는 거예요.
 Daria: (elle regarde la main de Valérie ; puis elle la prend) Une clé à moi.
 (발레리의 손을 바라본다. 그러고는 잡는다) 내 열쇠.
-Valérie: À vous. Personne d'autre.
+Valérie: À vous. À personne d'autre.
 당신 거예요. 다른 누구 것도 아니고.
 Daria: (elle se tourne vers Léa ; elle la prend dans ses bras, très fort) Merci. (un silence) En novembre, je t'ai demandé de l'aide. Tu as mis quatre mois. (un petit rire à travers les larmes) Mais tu es venue.
 (레아 쪽으로 돌아서서 아주 세게 껴안는다) 고마워. (침묵) 11월에 도와달라고 했지. 넉 달 걸렸어. (눈물 속에 작게 웃으며) 하지만 와 줬어.
@@ -257,7 +257,7 @@ Fatou: (après un long silence) Tu sais ce que je pense ?
 (긴 침묵 후) 내가 무슨 생각 하는지 알아?
 Léa: Quoi ?
 뭔데?
-Fatou: Que Lana va se réveiller à midi. Et qu'elle va chercher Daria partout. (un petit sourire) Et qu'elle va trouver seulement un vieux manteau, sur un banc, au milieu des pigeons.
+Fatou: Que Lana va se réveiller à midi. Et qu'elle va chercher Daria partout. (un petit sourire) Et qu'elle ne va trouver qu'un vieux manteau, sur un banc, au milieu des pigeons.
 라나가 정오에 일어날 거라는 거. 그리고 다리아를 여기저기 찾겠지. (작게 웃으며) 그리고 비둘기들 한가운데 벤치 위에 놓인 낡은 외투 하나만 찾게 될 거라는 거.
 Léa: (elle rit à travers ses larmes) Et Boris.
 (눈물 속에 웃으며) 그리고 보리스.
@@ -294,7 +294,7 @@ Léa: (elle s'assoit à côté de Mira ; elle pleure enfin, longtemps) …
 Mira: (elle la prend dans ses bras ; elle chante, très doucement, la chanson des grands-mères) …
 (그녀를 껴안는다. 할머니들의 노래를 아주 작게 부른다) …
 Karim: (midi douze, dans sa voiture, de nouveau rue de Penthièvre ; au téléphone avec Hélène) Une femme blonde sort de l'immeuble en courant. En pyjama et en manteau. Lana. (un silence) Elle court vers le square.
-(정오 십이 분, 다시 팡티에브르 거리, 차 안에서 엘렌과 통화하며) 금발 여자가 건물에서 뛰어나와. 잠옷에 외투 차림. 라나야. (침묵) 공원 쪽으로 뛰어가.
+(낮 열두 시 십이 분, 다시 팡티에브르 거리, 차 안에서 엘렌과 통화하며) 금발 여자가 건물에서 뛰어나와. 잠옷에 외투 차림. 라나야. (침묵) 공원 쪽으로 뛰어가.
 Hélène: (au téléphone) Et ?
 (전화로) 그래서?
 Karim: (un long silence ; il regarde de loin) Elle s'arrête devant un banc. (un silence) Elle prend un vieux manteau. Elle le regarde. Elle regarde autour d'elle. (un silence) Il n'y a personne. Seulement des pigeons.
@@ -332,9 +332,9 @@ le fantôme | 르 팡똠 | 유령 (A2)
 **부정 표현 (A2):** ne… jamais / ne… plus / ne… rien / ne… personne / ne… nulle part : Elle n'ira nulle part.
 **il faut que / il ne faut pas (B1):** Il ne faut pas l'appeler.
 **Merci de + inf. passé (B2):** Merci de m'avoir répondu.
-**si + 현재, 미래 (A2):** Si tu l'appelles, elle prévient Lana.
+**si + 현재, 현재/미래 (A2):** Si tu l'appelles, elle prévient Lana.
 **avoir le droit de + inf. (B1):** Vous avez le droit d'être protégé.
 **pour avoir + p.p. (B2):** 이유. licencié pour avoir dit la vérité(진실을 말했다는 이유로 해고된).
-**Quand + 미래완료, 미래/명령 (B2):** Quand tu auras ta clé, tu m'envoies un message.
+**Quand + 미래완료, 미래/현재 (B2):** Quand tu auras ta clé, tu m'envoies un message.
 **mettre + 시간 (B1):** ~가 걸리다. Tu as mis quatre mois.(넉 달 걸렸다)
 **c'est… qui (B1):** C'est vous qui la gardez. / C'est elle qui va vous accompagner.

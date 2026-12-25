@@ -10,12 +10,12 @@ Karim: (il regarde son écran) Depuis hier soir, quarante sites sur cent cinquan
 Julien: (il arrive, sans cravate, un café à la main) Ils effacent les traces. (un silence) Heureusement qu'on a tout archivé.
 (넥타이 없이 커피를 들고 도착하며) 흔적을 지우는 거야. (침묵) 다 보관해 둬서 다행이다.
 Karim: Cent douze sites, captures certifiées. Ils peuvent effacer. Nous, on a la mémoire.
-사이트 112개, 인증 캡처. 그쪽은 지울 수 있어도. 우린 기억을 갖고 있죠.
+사이트 112개, 인증 캡처. 그쪽은 지울 수 있어요. 하지만 우리한텐 기억이 있죠.
 Gilles: Et Saint-Clair ?
 그럼 생클레르는?
 Julien: Jeudi soir. Le Cercle. Un hôtel particulier, avenue Montaigne. (un petit sourire fatigué) Bérénice m'a dit : « Cravate obligatoire. Et pas de téléphone. » Antoine Ferrand va bien s'amuser.
 목요일 밤. 르 세르클. 몽테뉴 대로의 개인 저택. (작고 지친 미소로) 베레니스가 «넥타이 필수. 휴대폰 금지»래요. 앙투안 페랑이 아주 즐거워하겠네요.
-Hélène: (elle prend son manteau) Moi, je vais au Zinc. Avec Léa. Mira a accepté de nous raconter son histoire. Du début.
+Hélène: (elle prend son manteau) Moi, je vais au Zinc. Avec Léa. Mira a accepté de nous raconter son histoire. Depuis le début.
 (외투를 집으며) 난 르 쟁에 가. 레아랑. 미라가 처음부터 이야기해 주기로 했어.
 Karim: Au Zinc ? Un lundi ?
 르 쟁? 월요일에?
@@ -52,8 +52,8 @@ Léa: (elle ouvre son carnet) Vous étiez journaliste à Kharzan. Depuis quand ?
 Mira: Depuis mes vingt-deux ans. J'ai commencé dans un journal officiel. On écrivait sur les récoltes de coton et les discours du président. (un rire) Chaque discours était « historique ». Il y avait trois discours historiques par semaine.
 스물두 살 때부터요. 관영 신문에서 시작했어요. 목화 수확이랑 대통령 연설에 대해 썼죠. (웃으며) 연설마다 «역사적»이었어요. 일주일에 역사적인 연설이 세 번씩 있었죠.
 Momo: (derrière le comptoir) Chez nous aussi, certains discours sont historiques. Surtout ceux qui sont longs.
-(카운터 뒤에서) 우리 나라에도 역사적인 연설은 있지. 특히 긴 연설들.
-Mira: (elle rit) Après trois ans, j'en avais assez. Avec deux amis, on a créé un site indépendant. Il s'appelait « Tash ». Ça veut dire « la pierre ».
+(카운터 뒤에서) 우리 나라에도 역사적인 연설은 있어요. 특히 긴 연설들이요.
+Mira: (elle rit) Au bout de trois ans, j'en avais assez. Avec deux amis, on a créé un site indépendant. Il s'appelait « Tash ». Ça veut dire « la pierre ».
 (웃으며) 3년 뒤엔 지겨워졌어요. 친구 둘이랑 독립 사이트를 만들었어요. 이름은 «타시». «돌»이라는 뜻이에요.
 Léa: La pierre ?
 돌이요?
@@ -127,7 +127,7 @@ Mira: Sept ans. « Diffusion de fausses informations portant atteinte à l'honne
 7년이요. «국가의 명예를 훼손하는 허위 정보 유포.» (씁쓸하게 웃으며) 우리 나라에선 진실이 늘 누군가의 명예를 훼손하죠.
 Hélène: Vous avez des nouvelles de lui ?
 소식은 들으세요?
-Mira: Une lettre tous les trois mois. Lue par la prison avant. (un silence) Dans la dernière, il a écrit : « Ici, il fait froid, mais j'apprends le français avec un vieux dictionnaire. Comme ça, quand je sortirai, je pourrai te rendre visite. » (sa voix tremble) Il sortira dans quatre ans. S'ils le laissent sortir.
+Mira: Une lettre tous les trois mois. Lue d'abord par la prison. (un silence) Dans la dernière, il a écrit : « Ici, il fait froid, mais j'apprends le français avec un vieux dictionnaire. Comme ça, quand je sortirai, je pourrai te rendre visite. » (sa voix tremble) Il sortira dans quatre ans. S'ils le laissent sortir.
 석 달에 한 번 편지요. 감옥이 먼저 읽고요. (침묵) 지난번 편지에 썼어요. «여긴 춥지만 낡은 사전으로 프랑스어를 배우고 있어. 그래야 나가면 누나 보러 갈 수 있지.» (목소리가 떨리며) 4년 뒤에 나와요. 내보내 준다면요.
 Léa: Comment ?
 어떻게요?
@@ -154,19 +154,19 @@ Léa: Votre mère, qu'est-ce qu'elle vous dit ?
 Mira: (un petit rire, triste et tendre) Elle me dit : « Ne t'inquiète pas, ma fille. Ils me parlent, ça me fait de la compagnie. » (sa voix casse) Elle a soixante-huit ans. Elle vit seule. Elle me ment pour que je ne pleure pas.
 (슬프고 다정한 작은 웃음) «걱정 마라, 딸아. 그 사람들이 말을 걸어 주니 말동무가 되네» 그러세요. (목소리가 갈라지며) 예순여덟이에요. 혼자 사세요. 제가 울지 않게 거짓말하시는 거예요.
 Momo: (il s'assoit enfin à la table, lourdement) Ma mère aussi, elle me ment. Elle me dit qu'elle n'a pas mal aux jambes. (un silence) Les mères mentent pour protéger. C'est le seul mensonge qui est permis.
-(마침내 탁자에 털썩 앉으며) 우리 엄마도 나한테 거짓말해. 다리 안 아프다고. (침묵) 엄마들은 지키려고 거짓말을 하지. 그게 유일하게 허락된 거짓말이야.
+(마침내 탁자에 털썩 앉으며) 우리 엄마도 나한테 거짓말해요. 다리 안 아프다고. (침묵) 엄마들은 지키려고 거짓말을 하죠. 그게 유일하게 허락된 거짓말이에요.
 Mira: (elle le regarde, elle sourit à travers ses larmes) Merci, Momo.
-(그를 바라보며 눈물 속에 웃는다) 고마워요, 모모.
+(그를 바라보며 눈물을 머금은 채 웃는다) 고마워요, 모모.
 Momo: (il regarde par la fenêtre) Ma mère est arrivée à Marseille en 1971. D'Oran. Avec une valise et trois enfants. Moi, j'avais deux ans. (un silence) Elle ne parlait pas français. Elle a appris avec les feuilletons à la télé.
-(창밖을 보며) 우리 엄마는 1971년에 마르세유에 왔어. 오랑에서. 가방 하나랑 애 셋 데리고. 난 두 살이었고. (침묵) 프랑스어를 못했어. TV 연속극으로 배웠지.
+(창밖을 보며) 우리 엄마는 1971년에 마르세유에 왔어요. 오랑에서. 가방 하나랑 애 셋 데리고. 난 두 살이었고요. (침묵) 프랑스어를 못했어요. TV 연속극으로 배웠죠.
 Mira: (elle sourit) Comme moi avec la météo marine.
 (웃으며) 저처럼요, 해상 일기예보로.
 Momo: (il rit) Elle connaissait par cœur toutes les répliques de « Dallas ». (un silence) Un jour, à la poste, un homme lui a dit : « Rentrez chez vous. » Elle lui a répondu, avec son accent : « Chez moi, c'est ici, monsieur. J'ai payé le timbre. »
-(웃으며) «댈러스» 대사를 다 외웠어. (침묵) 어느 날 우체국에서 어떤 남자가 «당신 나라로 돌아가»라고 했대. 엄마가 억양 섞인 말로 대답했지. «제 나라는 여기예요, 선생님. 우표값도 냈고요.»
+(웃으며) «댈러스» 대사를 다 외웠어요. (침묵) 어느 날 우체국에서 어떤 남자가 «당신 나라로 돌아가»라고 했대요. 엄마가 억양 섞인 말로 대답했죠. «제 나라는 여기예요, 선생님. 우표값도 냈고요.»
 Léa: (elle rit) Elle a dit ça ?
 (웃으며) 정말 그렇게 말하셨어요?
 Momo: Elle le raconte encore à tous les mariages. (il regarde Mira) Vous aussi, un jour, vous direz : « Chez moi, c'est ici. » Et personne ne pourra vous dire le contraire.
-결혼식 때마다 아직도 그 얘기를 해. (미라를 보며) 당신도 언젠가 «제 나라는 여기예요»라고 할 거예요. 그리고 아무도 아니라고 못 할 거고.
+결혼식 때마다 아직도 그 얘기를 해. (미라를 보며) 당신도 언젠가 «제 나라는 여기예요»라고 할 거예요. 그리고 아무도 아니라고 못 할 거예요.
 Mira: (doucement) Je vais apprendre « Dallas », alors.
 (조용히) 그럼 «댈러스»를 배워야겠네요.
 Hélène: Mira, le dossier pour l'asile. Maître Koffi a besoin de tout : vos articles, votre arrestation, les appels à votre mère. Vous avez des preuves ?
@@ -185,7 +185,7 @@ Hélène: (elle note le nom dans son carnet, sans rien dire) Timur.
 (아무 말 없이 수첩에 이름을 적는다) 티무르.
 Mira: (elle voit le geste) Vous notez tout, vous aussi.
 (그 동작을 보고) 당신도 다 적으시네요.
-Hélène: (un petit sourire) C'est un défaut de métier. (un silence) Est-ce que Timur sait où vous êtes, en ce moment ?
+Hélène: (un petit sourire) C'est une déformation professionnelle. (un silence) Est-ce que Timur sait où vous êtes, en ce moment ?
 (작게 웃으며) 직업병이에요. (침묵) 티무르는 지금 당신이 어디 있는지 알아요?
 Mira: (elle réfléchit) Non. Je lui ai dit que j'étais chez une amie. Il voulait venir m'apporter des papiers. Je lui ai dit que je passerais à son bureau. (un silence) Pourquoi ?
 (생각하며) 아니요. 친구 집에 있다고 했어요. 서류를 갖다주겠다고 했는데. 제가 사무실로 들르겠다고 했어요. (침묵) 왜요?
@@ -215,8 +215,8 @@ Hélène: (un long silence) Peut-être qu'ils ne savent pas. Peut-être qu'ils s
 (긴 침묵) 모를 수도 있어요. 슈아지 대로에 더 이상 없다는 것만 알고, 공포를 갖고 노는 걸 수도 있어요. (침묵) 그게 그들 방식이에요.
 Mira: Et si ce n'est pas un jeu ?
 그런데 장난이 아니면요?
-Hélène: Alors on le saura vite. Et on vous changera d'endroit. (un silence) Qui sait que vous êtes chez madame Bonnefoy ? Dites-moi tout le monde. Même les gens dont vous êtes sûre.
-그럼 곧 알게 되겠죠. 그리고 장소를 옮겨 드릴게요. (침묵) 보네푸아 부인 댁에 있다는 걸 누가 알아요? 전부 말해 주세요. 확실하다고 생각하는 사람까지.
+Hélène: Alors on le saura vite. Et on vous changera d'endroit. (un silence) Qui sait que vous êtes chez madame Bonnefoy ? Donnez-moi tous les noms. Même les gens dont vous êtes sûre.
+그럼 곧 알게 되겠죠. 그리고 장소를 옮겨 드릴게요. (침묵) 보네푸아 부인 댁에 있다는 걸 누가 알아요? 이름을 전부 말해 주세요. 확실하다고 생각하는 사람까지.
 Mira: (elle compte sur ses doigts) Vous. Léa. Karim. Madame Bonnefoy. Fernando. Maître Koffi. (un silence) C'est tout. Je n'ai rien dit à personne d'autre. Même pas à Timur. Je lui ai seulement dit que j'étais « chez une amie, dans un beau quartier ».
 (손가락으로 세며) 당신. 레아. 카림. 보네푸아 부인. 페르난도. 코피 변호사. (침묵) 그게 다예요. 다른 사람한테는 아무 말도 안 했어요. 티무르한테도요. «좋은 동네 친구 집에 있다»고만 했어요.
 Hélène: (elle ne dit rien ; elle note : « dans un beau quartier ») …
@@ -226,14 +226,14 @@ Léa: (elle regarde la phrase, puis Hélène ; elle ne dit rien non plus) …
 Léa: (pour changer de sujet) Et l'association culturelle ? Rue de Tolbiac ? Vous y alliez ?
 (화제를 바꾸려고) 그럼 문화협회는요? 톨비악 거리? 가셨었어요?
 Mira: La première année, oui. Je cherchais des gens de chez moi. Des gens qui parlaient ma langue. Il y avait des cours de danse, des fêtes, du plov le dimanche. (un silence) Puis, un soir, un homme que je ne connaissais pas m'a dit le nom de mon village. Le nom de la rue de ma mère. Et le numéro de la cellule de mon frère.
-첫해엔 갔어요. 고향 사람들을 찾았거든요. 우리말 하는 사람들. 춤 수업, 축제, 일요일엔 플로프. (침묵) 그러다 어느 날 밤, 모르는 남자가 내 마을 이름을 말했어요. 엄마가 사는 거리 이름. 그리고 남동생 감방 번호까지.
+첫해엔 갔어요. 고향 사람들을 찾았거든요. 우리말 하는 사람들. 춤 수업, 축제, 일요일엔 플로프. (침묵) 그러다 어느 날 밤, 모르는 남자가 제 마을 이름을 말했어요. 엄마가 사는 거리 이름. 그리고 남동생 감방 번호까지.
 Léa: (elle frissonne) …
 (몸을 떤다) …
 Mira: Il a souri. Il a dit : « Ton frère va bien. Pour l'instant. » (un silence) Je ne suis jamais retournée là-bas.
 웃더라고요. «네 동생은 잘 있어. 지금은» 했어요. (침묵) 다시는 거기 안 갔어요.
 Hélène: Vous connaissez le nom de cet homme ?
 그 남자 이름 아세요?
-Mira: Tout le monde l'appelait « le conseiller culturel ». (un silence) Il venait avec une voiture noire. Avec des plaques vertes. Des plaques diplomatiques.
+Mira: Tout le monde l'appelait « le conseiller culturel ». (un silence) Il venait dans une voiture noire. Avec des plaques vertes. Des plaques diplomatiques.
 다들 «문화 담당관»이라고 불렀어요. (침묵) 검은 차를 타고 왔어요. 초록 번호판. 외교 번호판이요.
 Hélène: (elle échange un regard avec Léa) Karim va aimer ça.
 (레아와 눈빛을 주고받으며) 카림이 좋아하겠네.
@@ -242,7 +242,7 @@ Léa: (elle ferme son carnet) Mira, merci. Pour tout. (un silence) Vous voulez c
 Mira: (elle regarde par la vitre du café ; dehors, Paris, le soleil de mars, des gens qui passent sans savoir) Oui. (un silence) Vous savez, depuis trois ans, je raconte cette histoire à des formulaires. À des fonctionnaires. À des machines. (un silence) C'est la première fois que je la raconte à des gens qui écoutent.
 (카페 유리창 밖을 바라본다. 밖에는 파리, 3월의 햇살, 아무것도 모른 채 지나가는 사람들) 네. (침묵) 3년 동안 이 이야기를 서류한테 했어요. 공무원한테. 기계한테. (침묵) 들어 주는 사람들한테 얘기하는 건 처음이에요.
 Momo: (il se lève, il prend le verre vide de Mira) Encore un thé ? Avec du sucre dans la bouche ?
-(일어나서 미라의 빈 잔을 집으며) 홍차 한 잔 더? 입에 설탕 넣고?
+(일어나서 미라의 빈 잔을 집으며) 홍차 한 잔 더 드릴까요? 입에 설탕 넣고요?
 Mira: (elle rit enfin) Avec du sucre dans la bouche.
 (마침내 웃으며) 입에 설탕 넣고요.
 Léa: (quinze heures, au téléphone, en marchant dans la rue avec Hélène) Madame Bonnefoy ? C'est Léa. Tout va bien chez vous ?
@@ -250,17 +250,17 @@ Léa: (quinze heures, au téléphone, en marchant dans la rue avec Hélène) Mad
 Mme Bonnefoy: (au téléphone) Tout va très bien, ma chère. Sauf une chose. (un silence) Fernando veut vous parler.
 (전화로) 아주 좋아요. 한 가지만 빼고. (침묵) 페르난도가 할 말이 있대요.
 Le concierge: (au téléphone, la voix basse) Mademoiselle. Ce matin, à neuf heures, un homme est venu. Un livreur, il a dit. Avec un paquet. Il m'a demandé s'il y avait « une jeune femme brune aux cheveux longs, au septième ». (un silence) Le paquet n'avait pas de nom.
-(전화로, 낮은 목소리) 아가씨. 오늘 아침 아홉 시에 남자가 왔어요. 택배 기사라고 했어요. 소포를 들고. «7층에 긴 머리 갈색 머리 젊은 여자»가 있냐고 물었어요. (침묵) 소포엔 이름이 없었어요.
+(전화로, 낮은 목소리) 아가씨. 오늘 아침 아홉 시에 남자가 왔어요. 택배 기사라고 했어요. 소포를 들고. «7층에 긴 갈색 머리의 젊은 여자»가 있냐고 물었어요. (침묵) 소포엔 이름이 없었어요.
 Léa: (elle s'arrête sur le trottoir) Et vous avez répondu quoi ?
 (인도에서 멈춰 서며) 그래서 뭐라고 하셨어요?
 Le concierge: Que le septième était vide depuis dix ans. Que madame Bonnefoy vivait seule avec ses tableaux. (un silence) Il est reparti avec son paquet. Il n'avait pas l'air d'un livreur. Les livreurs sont toujours pressés. Lui, il a regardé l'immeuble pendant cinq minutes.
 7층은 10년째 비어 있다고 했어요. 보네푸아 마님은 그림들이랑 혼자 사신다고. (침묵) 소포를 들고 돌아갔어요. 택배 기사 같지 않았어요. 택배 기사들은 항상 바쁘잖아요. 그 사람은 5분 동안 건물을 쳐다봤어요.
 Hélène: (elle prend le téléphone) Fernando, c'est Hélène Vasseur. Merci. (un silence) Ce soir, Mira ne rentre pas chez vous. Elle dort ailleurs. Dites à madame Bonnefoy que ce n'est pas sa faute.
-(전화를 받으며) 페르난도, 엘렌 바쇠르예요. 고마워요. (침묵) 오늘 밤 미라는 거기 안 가요. 다른 데서 자요. 보네푸아 부인께 부인 잘못이 아니라고 전해 주세요.
+(전화를 넘겨받으며) 페르난도, 엘렌 바쇠르예요. 고마워요. (침묵) 오늘 밤 미라는 거기 안 가요. 다른 데서 자요. 보네푸아 부인께 부인 잘못이 아니라고 전해 주세요.
 Le concierge: (un silence) Madame Simone va être furieuse. Elle avait préparé un gâteau.
 (침묵) 시몬 마님이 엄청 화내실 거예요. 케이크를 준비해 두셨거든요.
 Hélène: (dix-sept heures, à la rédaction, devant le bureau de Karim) Deux choses. Un : un « conseiller culturel » qui vient à l'association de la rue de Tolbiac dans une voiture noire aux plaques diplomatiques. Je veux son nom. Sources publiques seulement.
-(오후 다섯 시, 편집국 카림 자리 앞에서) 두 가지. 하나: 외교 번호판 단 검은 차를 타고 톨비악 거리 협회에 오는 «문화 담당관». 이름이 알고 싶어. 공개 출처만.
+(오후 다섯 시, 편집국 카림 자리 앞에서) 두 가지. 하나: 외교 번호판 단 검은 차를 타고 톨비악 거리 협회에 오는 «문화 담당관». 이름을 알고 싶어. 공개 출처만.
 Karim: (il note) Les plaques diplomatiques ont des codes. Le pays, le rang. On peut savoir à quelle ambassade elles appartiennent sans rien pirater. Il suffit de regarder.
 (적으며) 외교 번호판엔 코드가 있어요. 나라, 직급. 아무것도 해킹하지 않고도 어느 대사관 건지 알 수 있어요. 보기만 하면 돼요.
 Hélène: Deux : un traducteur assermenté. Timur. Kharzan. À Paris depuis dix ans. (un silence) Les listes officielles des traducteurs auprès des tribunaux sont publiques.
@@ -268,7 +268,7 @@ Hélène: Deux : un traducteur assermenté. Timur. Kharzan. À Paris depuis dix 
 Karim: (il lève les yeux) L'ami de Mira ?
 (눈을 들며) 미라 친구?
 Hélène: L'ami de Mira. (un silence) Je ne l'accuse de rien. Je veux juste savoir qui est la personne qui connaît tous ses papiers. Son adresse d'avant. Et son « beau quartier ».
-미라 친구. (침묵) 아무것도 고발하는 거 아니야. 그녀 서류를 전부 아는 사람이 누군지 알고 싶을 뿐이야. 전 주소. 그리고 그녀의 «좋은 동네».
+미라 친구. (침묵) 그 사람한테 아무 혐의도 두는 거 아니야. 그녀 서류를 전부 아는 사람이 누군지 알고 싶을 뿐이야. 전 주소. 그리고 그녀의 «좋은 동네».
 Karim: (doucement) Et si c'est vraiment un ami ?
 (조용히) 그런데 진짜 친구면요?
 Hélène: Alors tant mieux. Et je lui offrirai un café chez Momo pour m'excuser. (un silence) Mais en janvier, j'avais un collègue qui m'offrait des croissants. Et une couronne en papier.
@@ -278,7 +278,7 @@ Karim: (il se lève) Et ce soir, Mira dort où ?
 Hélène: (un silence) Je ne sais pas encore. Pas chez madame Bonnefoy. Pas à l'hôtel : un hôtel demande une pièce d'identité.
 (침묵) 아직 몰라. 보네푸아 부인 댁은 안 되고. 호텔도 안 돼. 호텔은 신분증을 달라고 하니까.
 Karim: Chez moi. (un petit sourire) Six étages sans ascenseur. Le meilleur système de sécurité de Paris. Moi, je dors ici, sur mes deux chaises. J'ai l'habitude.
-우리 집. (작게 웃으며) 엘리베이터 없는 6층. 파리 최고의 보안 시스템. 난 여기 의자 두 개 위에서 잘게요. 익숙해요.
+우리 집. (작게 웃으며) 엘리베이터 없는 6층. 파리 최고의 보안 시스템. 전 여기 의자 두 개 위에서 잘게요. 익숙해요.
 Hélène: (elle le regarde) Tu es sûr ?
 (그를 바라보며) 정말?
 Karim: Ma mère m'a dit, la semaine dernière : « Quand quelqu'un frappe à ta porte la nuit, tu ouvres. » (un silence) Elle parlait des voisins. Mais je pense que ça marche aussi pour les exilées.
