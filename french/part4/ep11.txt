@@ -1,5 +1,5 @@
 # 4부 11화. Allô, Kandara ? (칸다라와의 통화)
-수준: A2~C1 혼합 (중심 B2) | 장소: 카림의 집(비밀 통화실)·화면 너머 바마로의 한 방 | 시간: 1월 27일 화요일 밤
+수준: A2~C1 혼합 (중심 B2) | 장소: 편집국·카림의 집(비밀 통화실)·화면 너머 바마로의 한 방 | 시간: 1월 27일 화요일~28일 수요일
 핵심 표현: La ligne coupe · En échange d'armes · en passant par · Il m'a dit qu'il avait vu
 
 ## 대화
@@ -147,8 +147,8 @@ Julien: (il se lève) Orsenne Défense.
 (일어서며) 오르센 데팡스.
 Karim: Des caisses d'Orsenne. Livrées à l'armée kandaraise. Retrouvées vides dans une zone du Front du Nord.
 오르센 상자들. 칸다라 군에 인도된. 북부 전선 지역에서 빈 채로 발견된.
-Léa: (très bas) Le contrat d'Orsenne prévoyait la livraison de lance-missiles ? Pour défendre les hélicoptères ?
-(아주 작게) 오르센 계약에 미사일 발사기 인도도 포함돼 있었어요? 헬기를 방어하려고?
+Léa: (très bas) Le contrat d'Orsenne prévoyait la livraison de lance-missiles ? Pour se défendre contre les hélicoptères ?
+(아주 작게) 오르센 계약에 미사일 발사기 인도도 포함돼 있었어요? 헬기에 맞서 방어하려고?
 Karim: (il cherche dans ses notes) Le volet « équipements complémentaires ». Quarante millions. Non détaillé. (il lève les yeux) On n'a jamais su ce qu'il y avait dedans.
 (메모를 뒤지며) «부가 장비» 부문. 4천만. 세부 내역 없음. (눈을 들며) 그 안에 뭐가 있었는지 끝내 몰랐죠.
 Julien: Maintenant, on commence à savoir.

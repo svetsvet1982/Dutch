@@ -137,8 +137,8 @@ Karim: C'est possible. Mais difficile. Et Pradel n'a montré les questions à pe
 가능하죠. 그런데 어려워요. 그리고 프라델은 질문을 아무한테도 안 보여 줬대요. 맹세했어요.
 Julien: Ou quelqu'un est entré dans notre dossier partagé. Depuis l'extérieur. Comme pour le calendrier, en novembre.
 아니면 누가 외부에서 우리 공유 폴더에 들어왔거나. 11월에 캘린더 때처럼.
-Karim: (il secoue la tête) J'ai vérifié toute la nuit. Toutes les connexions au dossier, depuis mardi. (il tourne son écran) Aucune connexion extérieure. Aucune adresse inconnue. Seulement nos six comptes. Depuis nos ordinateurs. Ici. Dans la rédaction.
-(고개를 저으며) 밤새 확인했어요. 화요일 이후 폴더 접속 기록 전부. (화면을 돌리며) 외부 접속은 없어요. 모르는 주소도 없고요. 우리 여섯 계정뿐이에요. 우리 컴퓨터에서. 여기. 편집국 안에서.
+Karim: (il secoue la tête) J'ai vérifié toute la nuit. Toutes les connexions au dossier, depuis mardi. (il tourne son écran) Aucune connexion extérieure. Aucune adresse inconnue. Seulement nos comptes. Les six de l'équipe, et celui d'Aubry.
+(고개를 저으며) 밤새 확인했어요. 화요일 이후 폴더 접속 기록 전부. (화면을 돌리며) 외부 접속은 없어요. 모르는 주소도 없고요. 우리 계정뿐이에요. 팀원 여섯 명 계정하고 오브리 변호사님 계정.
 Léa: (très bas) Alors la fuite vient de l'intérieur.
 (아주 작게) 그럼 유출은 내부에서 온 거네요.
 Hélène: (un long silence) Qui a ouvert le document « Questions Pradel », entre mardi onze heures et mercredi après-midi ?
