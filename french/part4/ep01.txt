@@ -19,8 +19,8 @@ Camille: (elle arrive avec deux cafés) Bonne année ! Tu sais qui arrive aujour
 (커피 두 잔을 들고 오며) 새해 복 많이 받아! 오늘 누가 오는지 알지?
 Léa: Le nouveau collègue. Thomas Guérin.
 새 동료요. 토마 게랭.
-Camille: (elle regarde l'horloge) Neuf heures. Il est en avance ou en retard, à ton avis ?
-(시계를 보며) 아홉 시래. 네 생각엔 일찍 올 것 같아, 늦게 올 것 같아?
+Camille: (elle regarde l'horloge) Il arrive à neuf heures. Il est en avance ou en retard, à ton avis ?
+(시계를 보며) 아홉 시에 온대. 네 생각엔 일찍 올 것 같아, 늦게 올 것 같아?
 Léa: En avance. Il a l'air très organisé.
 일찍이요. 아주 꼼꼼해 보여요.
 Thomas: (la porte s'ouvre, il entre avec une grande boîte de pâtisserie) Bonjour ! Bonne année à tous !
@@ -249,8 +249,8 @@ Karim: (il regarde Léa, puis Thomas) Tu poses beaucoup de questions, pour quelq
 (레아를 보고 토마를 보며) 아무것도 안 묻는 사람치고는 질문이 많네.
 Thomas: (il rit) Déformation professionnelle. Pardon. Je me tais. Je mange.
 (웃으며) 직업병이야. 미안. 입 다물게. 먹을게.
-Léa: (à midi, à son bureau, elle regarde Thomas qui parle au téléphone dans le couloir, à voix basse, en se tournant vers le mur) …
-(정오, 자기 책상에서 복도에서 벽 쪽으로 몸을 돌린 채 작은 목소리로 통화하는 토마를 바라본다) …
+Léa: (à quinze heures, à son bureau, elle regarde Thomas qui parle au téléphone dans le couloir, à voix basse, en se tournant vers le mur) …
+(오후 세 시, 자기 책상에서 복도에서 벽 쪽으로 몸을 돌린 채 작은 목소리로 통화하는 토마를 바라본다) …
 Camille: (elle s'assoit sur le bureau de Léa) Tu le regardes.
 (레아의 책상에 걸터앉으며) 저 사람 보고 있네.
 Léa: Il parle beaucoup au téléphone. Depuis ce matin.
@@ -295,10 +295,10 @@ Hélène: Pas encore. (elle allume la télévision) Le journal de vingt heures.
 아직은. (텔레비전을 켜며) 저녁 8시 뉴스.
 Présentateur: (à la télévision) Le ministère des Affaires étrangères a communiqué ce soir le nom du diplomate enlevé ce matin au Kandara. Il s'agit de Pierre-Yves Lemaire, quarante-sept ans, premier secrétaire à l'ambassade de France à Bamaro. Aucune revendication pour l'instant.
 (텔레비전에서) 외교부는 오늘 아침 칸다라에서 납치된 외교관의 이름을 오늘 저녁 공개했습니다. 바마로 주재 프랑스 대사관의 1등 서기관 피에르이브 르메르 씨, 47세입니다. 아직 범행을 주장하는 단체는 없습니다.
-Julien: (il regarde l'écran) Treize heures après Thomas.
-(화면을 바라보며) 토마보다 열세 시간 늦게.
-Hélène: (elle éteint la télévision) Treize heures après Thomas. (elle regarde par la fenêtre, la neige qui tombe sur Paris) Tu te souviens du message d'Ariane, à Noël ?
-(텔레비전을 끄며) 토마보다 열세 시간 늦게. (파리에 내리는 눈을 창밖으로 바라보며) 크리스마스에 온 아리안의 메시지 기억나?
+Julien: (il regarde l'écran) Dix heures après Thomas.
+(화면을 바라보며) 토마보다 열 시간 늦게.
+Hélène: (elle éteint la télévision) Dix heures après Thomas. (elle regarde par la fenêtre, la neige qui tombe sur Paris) Tu te souviens du message d'Ariane, à Noël ?
+(텔레비전을 끄며) 토마보다 열 시간 늦게. (파리에 내리는 눈을 창밖으로 바라보며) 크리스마스에 온 아리안의 메시지 기억나?
 Julien: « Faites attention à qui vous ouvrez la porte cet hiver. »
 «이번 겨울엔 누구에게 문을 열어 주는지 조심하세요.»
 Hélène: (un long silence) Ce matin, on a ouvert la porte. Et il nous a offert des chouquettes.
