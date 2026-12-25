@@ -4,7 +4,7 @@
 
 ## 대화
 Karim: (dans la voiture de location, sur l'autoroute) Rappelle-moi pourquoi je suis là. Je suis journaliste de données. Mon métier, c'est les tableaux Excel, pas les autoroutes.
-(렌터카 안, 고속도로에서) 내가 왜 여기 있는지 다시 말해 줘. 난 데이터 기자야. 내 일은 엑셀 표지, 고속도로가 아니라고.
+(렌터카 안, 고속도로에서) 내가 왜 여기 있는지 다시 말해 줘. 난 데이터 기자야. 내 일은 고속도로가 아니라 엑셀 표라고.
 Julien: Parce que tu sais lire une plaque d'immatriculation, chercher une société en trente secondes et faire des photos de nuit.
 번호판을 읽을 줄 알고, 30초 만에 회사를 검색하고, 밤에 사진을 찍을 줄 아니까.
 Karim: N'importe qui peut faire ça.
@@ -20,7 +20,7 @@ Karim: (il regarde le GPS) Encore vingt kilomètres. On arrive à l'aire du Pert
 Julien: Parfait. Les camions de Rabier passent le mardi soir, mais on ne sait pas à quelle heure. On va peut-être attendre toute la nuit.
 좋아. 라비에 씨가 말한 트럭은 화요일 밤에 지나간다는데, 몇 시인지는 몰라. 밤새 기다려야 할 수도 있어.
 Karim: Toute la nuit sur une aire d'autoroute. Avec des sandwichs en plastique et du café de machine.
-고속도로 휴게소에서 밤새. 비닐에 싼 샌드위치랑 자판기 커피를 먹으면서.
+고속도로 휴게소에서 밤새. 비닐 포장 샌드위치랑 자판기 커피로 때우면서.
 Julien: Tu as déjà fait une planque ?
 잠복해 본 적 있어?
 Karim: Une planque ? Comme dans les films policiers ? Non, jamais.
@@ -38,7 +38,7 @@ Julien: Le Perthus, c'est le principal passage entre la France et l'Espagne. Des
 Karim: Du vin en vrac. Dans des camions-citernes. Comme de l'essence.
 벌크 와인. 탱크로리에 실어서. 기름처럼.
 Julien: Exactement. Et ce n'est pas illégal, attention. Beaucoup de vin espagnol entre en France légalement. Le problème, c'est ce qu'on en fait après.
-맞아. 그리고 그건 불법이 아니야, 알아 둬. 스페인 와인은 대부분 합법적으로 프랑스에 들어와. 문제는 그다음에 그걸로 뭘 하느냐지.
+맞아. 그리고 그건 불법이 아니야, 알아 둬. 스페인 와인이 합법적으로 프랑스에 많이 들어와. 문제는 그다음에 그걸로 뭘 하느냐지.
 Karim: Si on le vend comme du vin espagnol, c'est légal. Si on le vend comme un grand cru de Saint-Émilion…
 스페인 와인이라고 팔면 합법이고. 생테밀리옹 그랑크뤼라고 팔면…
 Julien: … c'est une fraude. Une tromperie sur l'origine. Et c'est un délit pénal.
@@ -50,7 +50,7 @@ Julien: Gare-toi au fond, près des camions. Pas devant la station-service. On v
 Karim: (il se gare) Voilà. Vue parfaite sur l'entrée des poids lourds. Et sur la cafétéria.
 (차를 대며) 됐다. 화물차 입구랑 카페테리아가 한눈에 보여.
 Julien: Bien. Je vais chercher deux cafés. Et j'en profite pour écouter les routiers.
-좋아. 커피 두 잔 사 올게. 그김에 트럭 기사들 얘기도 좀 들어 보고.
+좋아. 커피 두 잔 사 올게. 그 김에 트럭 기사들 얘기도 좀 들어 보고.
 Julien: (à la cafétéria) Deux cafés, s'il vous plaît. Un allongé et un double.
 (카페테리아에서) 커피 두 잔 주세요. 아롱제 하나랑 더블 하나요.
 Caissière: Ça fait quatre euros quatre-vingts. Vous voulez un sandwich avec ?
@@ -148,7 +148,7 @@ Karim: Ce jour-là, je me suis dit : les chiffres, eux, ne mentent pas. Si je mo
 Julien: Ta famille est toujours là-bas ?
 가족은 아직 거기 계셔?
 Karim: Ma mère, oui. Et mon petit frère, Yanis. Il a vingt-trois ans. Il travaille au port, sur les docks. Il dit que c'est un bon travail.
-엄마는 그래. 그리고 남동생 야니스. 스물세 살이야. 항구에서, 부두에서 일해. 좋은 일자리래.
+엄마는 거기 계셔. 그리고 남동생 야니스. 스물세 살이야. 항구에서, 부두에서 일해. 좋은 일자리래.
 Julien: Tu n'as pas l'air convaincu.
 별로 믿는 눈치가 아닌데.
 Karim: (il regarde dehors) Le port de Marseille, c'est compliqué. Il y a beaucoup d'argent qui passe par là. Pas toujours propre. Enfin… Yanis est un bon garçon.
@@ -190,7 +190,7 @@ Karim: Ce soir ? Un mardi soir. Exactement comme Rabier l'a dit.
 Julien: Camille, écoute-moi bien. Tu restes dans ton lit. Tu ne sors pas. Si tu entends un camion, tu nous envoies juste un message.
 카미유, 잘 들어. 침대에 있어. 나가지 마. 트럭 소리가 들리면 메시지만 보내.
 Camille: D'accord, d'accord. Pas de folie. Bonne planque, les garçons.
-알았어, 알았어. 무리 안 할게. 잠복 잘해, 남자들.
+알았어, 알았어. 무리 안 할게. 잠복 잘해, 둘 다.
 Karim: (il raccroche) Elle va sortir, hein ?
 (전화를 끊으며) 나갈 거지, 그렇지?
 Julien: Évidemment qu'elle va sortir.
@@ -233,8 +233,8 @@ Julien: On les suit. Mais de loin. Garde tes distances. Au moins trois cents mè
 따라가. 하지만 멀리서. 거리를 유지해. 최소 300미터. 그리고 저쪽이 서도 바로 뒤에 서면 안 돼.
 Karim: Trois cents mètres, la nuit, sur l'autoroute. Avec des dizaines de camions blancs. Facile.
 밤에, 고속도로에서, 300미터. 하얀 트럭이 수십 대인데. 쉽겠네.
-Julien: Retiens la lumière arrière. Il a un feu gauche plus faible que le droit. Je l'ai vu quand il est entré.
-뒤쪽 불빛을 기억해. 왼쪽 미등이 오른쪽보다 약해. 들어올 때 봤어.
+Julien: Retiens bien ses feux arrière. Il a le feu gauche plus faible que le droit. Je l'ai vu quand il est entré.
+후미등을 잘 기억해 둬. 왼쪽 미등이 오른쪽보다 약해. 들어올 때 봤어.
 Karim: (impressionné) Tu as remarqué ça ?
 (감탄하며) 그걸 봤어?
 Julien: Quatre-vingt-quinze pour cent d'ennui, Karim. On a le temps d'observer.
@@ -256,7 +256,7 @@ Karim: Tu es sûr ? On va finir dans un fossé.
 Julien: Roule doucement. Il connaît la route, nous non. Laisse-le prendre de l'avance.
 천천히 가. 저쪽은 길을 알고 우리는 모르잖아. 앞서가게 둬.
 Karim: (téléphone qui vibre) Message de Camille : « Lumières dans le chai neuf. Portail de derrière ouvert. Ils attendent quelqu'un. »
-(휴대폰이 울린다) 카미유 메시지야. «새 저장고에 불이 켜졌어. 뒷문 열려 있어. 누굴 기다리고 있어.»
+(휴대폰이 진동한다) 카미유 메시지야. «새 저장고에 불이 켜졌어. 뒷문 열려 있어. 누굴 기다리고 있어.»
 Julien: Elle est sortie.
 나갔구나.
 Karim: Évidemment qu'elle est sortie.
@@ -291,12 +291,12 @@ Karim: Un gros 4x4. Il roule vite. Il se rapproche.
 큰 사륜구동차야. 빨리 달려. 가까워지고 있어.
 Julien: Reste calme. Ne roule pas plus vite. On est des touristes perdus qui rentrent à l'hôtel.
 침착해. 더 빨리 달리지 마. 우린 호텔로 돌아가는 길 잃은 관광객이야.
-Karim: Il est collé à nous. Il allume ses pleins phares. Je ne vois plus rien !
+Karim: Il est collé derrière nous. Il allume ses pleins phares. Je ne vois plus rien !
 바짝 붙었어. 상향등을 켰어. 아무것도 안 보여!
 Julien: Continue. Ne t'arrête surtout pas.
 계속 가. 절대 서지 마.
-Karim: (au carrefour de l'autoroute) Il… il ralentit. Il fait demi-tour. Il repart vers Saint-Émilion.
-(고속도로 교차로에서) 저… 속도를 줄인다. 유턴해. 생테밀리옹 쪽으로 돌아가.
+Karim: (près de l'entrée de l'autoroute) Il… il ralentit. Il fait demi-tour. Il repart vers Saint-Émilion.
+(고속도로 입구 근처에서) 저… 속도를 줄인다. 유턴해. 생테밀리옹 쪽으로 돌아가.
 Julien: (il expire lentement) Il voulait juste qu'on sache qu'il nous a vus.
 (천천히 숨을 내쉬며) 우리를 봤다는 걸 알려 주고 싶었던 거야.
 Karim: Et il a eu tout le temps de noter notre plaque.
@@ -330,11 +330,11 @@ faire demi-tour | 페르 드미뚜르 | 유턴하다, 되돌아가다 (B1)
 **Garde tes distances (B1):** "거리를 유지해". 직역하면 "네 거리를 지켜라". 추적 장면뿐 아니라 "사람과 거리를 두다"는 뜻으로도 씁니다. (Il garde ses distances avec ses collègues.)
 **se faire remarquer (B1):** "눈에 띄다, 주목받다". On ne se fait pas remarquer.(눈에 띄지 않게 한다) · Il ne veut pas se faire remarquer. se faire + 동사원형은 "~당하다/~되다"의 뜻입니다.
 **sans + 동사원형 / sans être + 과거분사 (B1):** "~하지 않고". On veut tout voir sans être vus.(들키지 않고 모든 것을 보고 싶다) vus는 on(우리 = 쥘리앵과 카림)에 맞춘 남성 복수입니다.
-**en profiter pour (B1):** "그 기회에 ~하다, ~하는 김에". J'en profite pour écouter les routiers.(그김에 기사들 얘기를 들어 볼게)
+**en profiter pour (B1):** "그 기회에 ~하다, ~하는 김에". J'en profite pour écouter les routiers.(그 김에 기사들 얘기를 들어 볼게)
 **퍼센트와 시간 (A2~B1):** quatre-vingt-quinze pour cent(95%) · vers minuit(자정쯤) · à vingt-trois heures quarante(23시 40분) · à trois heures et demie(3시 반) · quatre heures du matin(새벽 4시)
 **ne… à personne / personne ne… (A2):** Il ne parle à personne.(아무하고도 말하지 않는다) · Je ne pose pas de questions.(질문하지 않는다) 부정문에서 부정관사 des는 de로 바뀝니다.
 **évidemment que + 직설법 (B1, 구어):** "당연히 ~지". Évidemment qu'elle va sortir.(당연히 나가겠지) 같은 구조: Bien sûr que oui !(당연하지!)
-**과거의 습관: comme d'habitude (A2):** "늘 하던 대로". Comme d'habitude, par la route de derrière. 비슷한 말: d'habitude(보통은), comme toujours(언제나처럼)
+**습관 표현: comme d'habitude (A2):** "늘 하던 대로". Comme d'habitude, par la route de derrière. 비슷한 말: d'habitude(보통은), comme toujours(언제나처럼)
 **à ton avis (B1):** "네 생각엔". Ils disent quoi, à ton avis ? 정중하게는 à votre avis. 의견을 물을 때 문장 끝이나 앞에 붙입니다.
 **laisser + 사람 + 동사원형 (B1):** "~이 ~하게 두다". Laisse-le prendre de l'avance.(그가 앞서가게 둬) 명령형에서 대명사는 동사 뒤에 하이픈으로 붙습니다.
 **de loin / de près (A2):** "멀리서 / 가까이서". On les suit, mais de loin. 반대: regarder de près(자세히 보다)

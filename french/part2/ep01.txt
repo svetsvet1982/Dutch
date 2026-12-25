@@ -18,9 +18,9 @@ Karim: Très bien. Avant d'être élu, il travaillait dans un grand cabinet d'ar
 Léa: Valmont Construction ?
 발몽 건설?
 Karim: Valmont Construction. Au moins six projets ensemble entre 1998 et 2006.
-발몽 건설. 1998년부터 2006년 사이에 최소 여섯 건을 같이 했어.
+발몽 건설. 1998년에서 2006년 사이에 최소 여섯 건을 같이 했어.
 Camille: (elle arrive avec son casque de vélo) Vous parlez de Pujol ? Je l'ai interviewé une fois, il y a trois ans. Sur les pistes cyclables.
-(자전거 헬멧을 들고 들어오며) 퓌졸 얘기 하는 거야? 3년 전에 한 번 인터뷰한 적 있어. 자전거 도로 건으로.
+(자전거 헬멧을 들고 들어오며) 퓌졸 얘기하는 거야? 3년 전에 한 번 인터뷰한 적 있어. 자전거 도로 건으로.
 Léa: Il est comment ?
 어떤 사람이야?
 Camille: Charmant. Cultivé. Il cite des poètes. Il te sert un café lui-même et il se souvient de ton prénom. Et à la fin de l'entretien, tu te rends compte qu'il n'a répondu à aucune de tes questions.
@@ -84,7 +84,7 @@ Julien: Peut-être.
 Hélène: Mais je n'aime pas les coïncidences non plus. (elle regarde Julien) D'accord. Vous travaillez sur Canal-Nord. Julien, Léa et Karim. Camille, tu finis ton enquête sur les loyers d'abord.
 그런데 나도 우연은 안 좋아해. (쥘리앵을 보며) 좋아. 카날노르 취재해. 쥘리앵, 레아, 카림. 카미유는 월세 취재부터 마무리하고.
 Camille: Les propriétaires du dix-huitième vont être tristes de ne plus me voir.
-18구 집주인들이 나를 더 못 봐서 슬퍼하겠네.
+18구 집주인들이 나를 더 이상 못 봐서 슬퍼하겠네.
 Léa: (à voix basse, à Julien) Je reste sur l'enquête ? Même après la fin de Belcastel ?
 (쥘리앵에게 작은 목소리로) 나 계속 이 취재에 남는 거야? 벨카스텔이 끝났는데도?
 Julien: Tu as commencé une nouvelle page dans ton carnet, non ? « Canal-Nord. Ce que l'on sait. Ce que l'on croit. »
@@ -117,8 +117,8 @@ Serveur: Si je le connais ! Mon cousin Rachid habite là-bas. Rue de l'Écluse. 
 알다마다! 내 사촌 라시드가 거기 살아. 에클뤼즈 거리. 그러니까… 살았었지.
 Léa: Il habitait ? Il a déménagé ?
 살았었다고요? 이사 갔어요?
-Serveur: On l'a fait partir. Son immeuble va être détruit pour construire les nouveaux logements. La Ville lui a proposé un appartement à Sevran. À vingt kilomètres. Loin de son travail, loin de ses enfants à l'école.
-쫓겨났지. 새 주택을 짓는다고 그 건물을 허문대. 시에서 세브랑에 있는 아파트를 제안했어. 20킬로미터 떨어진 데. 직장에서도 멀고, 학교 다니는 애들한테서도 멀고.
+Serveur: On l'a fait partir. Son immeuble va être détruit pour construire les nouveaux logements. La Ville lui a proposé un appartement à Sevran. À vingt kilomètres. Loin de son travail, loin de l'école de ses enfants.
+쫓겨났지. 새 주택을 짓는다고 그 건물을 허문대. 시에서 세브랑에 있는 아파트를 제안했어. 20킬로미터 떨어진 데. 직장에서도 멀고, 애들 학교에서도 멀고.
 Karim: Et les nouveaux logements, ils seront pour qui ?
 그럼 새 주택은 누구를 위한 건데?
 Serveur: (il hausse les épaules) Pas pour Rachid, en tout cas. Ils disent « logements mixtes ». Ça veut dire : un peu de logement social, et beaucoup d'appartements à dix mille euros le mètre carré.
@@ -130,7 +130,7 @@ Serveur: Avec le nouveau parc, la piscine, le canal rénové… le quartier va d
 Julien: Ton cousin accepterait de nous parler ?
 네 사촌이 우리랑 얘기해 줄까?
 Serveur: Rachid ? Il ne parle que de ça depuis deux ans. Il sera content que quelqu'un l'écoute enfin. Je lui donne votre numéro.
-라시드? 2년째 그 얘기밖에 안 해. 드디어 누가 들어 준다면 좋아할 거야. 너희 번호 줄게.
+라시드? 2년째 그 얘기밖에 안 해. 드디어 누가 들어 준다면 좋아할 거야. 걔한테 너희 번호 줄게.
 Léa: Merci, Momo !
 고마워요, 모모!
 Serveur: Et voilà trois hachis parmentier. Faits maison. Je le répète : vraiment faits maison.
@@ -151,7 +151,7 @@ Karim: Et ?
 그래서?
 Serveur: Et rien. Une lettre de deux lignes. « Votre candidature n'a pas été retenue. » Trois semaines plus tard, j'ai vu dans le journal : Maréchal, Pujol, et un grand ruban rouge.
 그리고 아무것도. 두 줄짜리 편지 한 통. «귀하의 지원은 채택되지 않았습니다.» 3주 뒤에 신문에서 봤지. 마레샬, 퓌졸, 그리고 커다란 빨간 테이프.
-Julien: Tu sais combien tu proposais comme loyer ?
+Julien: Tu sais combien tu avais proposé comme loyer ?
 임대료로 얼마를 제시했는지 기억나?
 Serveur: Huit mille euros par mois. C'était beaucoup pour moi. Mais je voulais vraiment ce pavillon.
 한 달에 8천 유로. 나한텐 큰돈이었지. 그래도 그 파비용을 정말 갖고 싶었어.
@@ -166,7 +166,7 @@ Serveur: (il secoue la tête) Je pensais que j'avais perdu parce que je n'étais
 Julien: Tu as gardé ton dossier ? Et la lettre de refus ?
 그 서류랑 거절 편지는 갖고 있어?
 Serveur: Tout est dans un carton, à la maison. Je te l'apporte demain. (plus bas) Julien… s'il te plaît. Trouve pourquoi.
-집에 상자 하나에 다 있어. 내일 가져다줄게. (더 낮게) 쥘리앵… 부탁이야. 왜 그랬는지 알아내 줘.
+집에 있는 상자에 다 들어 있어. 내일 가져다줄게. (더 낮게) 쥘리앵… 부탁이야. 왜 그랬는지 알아내 줘.
 Sophie: (à quatorze heures, à la rédaction) Léa ? Il y a une lettre pour toi. Arrivée par la poste ce matin.
 (오후 두 시, 편집국에서) 레아? 너한테 편지 왔어. 오늘 아침 우편으로.
 Léa: Pour moi ? Personne ne m'écrit ici. Je suis là depuis cinq semaines.
@@ -174,7 +174,7 @@ Léa: Pour moi ? Personne ne m'écrit ici. Je suis là depuis cinq semaines.
 Sophie: « Léa Morel, Le Phare. » Écriture à la main. Pas d'expéditeur.
 «레아 모렐, 〈Le Phare〉.» 손 글씨야. 보낸 사람은 없고.
 Léa: (elle regarde l'enveloppe, puis Julien) Julien… Pas d'expéditeur.
-(봉투를 보다가 쥘리앵을 보며) 쥘리앵… 보낸 사람이 없대.
+(봉투를 보다가 쥘리앵을 보며) 쥘리앵… 보낸 사람이 없어.
 Julien: (il s'approche) Encore elle !
 (다가오며) 또 그 사람이야!
 Karim: Ariane ? Elle écrit à Léa, maintenant ?
@@ -205,10 +205,10 @@ Karim: (il calcule) Cent quarante-trois millions deux cent douze mille, moins ce
 (계산하며) 1억 4,321만 2천에서 1억 4,319만 8천을 빼면…
 Léa: Quatorze mille euros. La différence est de quatorze mille euros. Sur cent quarante-trois millions !
 1만 4천 유로. 차이가 1만 4천 유로야. 1억 4,300만 유로에서!
-Camille: C'est moins de un pour dix mille.
+Camille: C'est moins d'un pour dix mille.
 만분의 일도 안 되잖아.
-Karim: C'est impossible. Une entreprise qui calcule seule ses coûts ne tombe jamais aussi près. Jamais. Normalement, l'écart est de cinq, dix, quinze pour cent.
-말도 안 돼. 혼자 비용을 계산한 회사가 그렇게 가깝게 맞힐 수는 없어. 절대로. 보통 차이가 5, 10, 15퍼센트는 나.
+Karim: C'est impossible. Une entreprise qui calcule seule ses coûts ne tombe jamais aussi juste. Jamais. Normalement, l'écart est de cinq, dix, quinze pour cent.
+말도 안 돼. 혼자 비용을 계산한 회사가 그렇게 정확히 맞힐 수는 없어. 절대로. 보통 차이가 5, 10, 15퍼센트는 나.
 Julien: À moins de connaître le prix à l'avance.
 미리 가격을 알고 있지 않는 한은.
 Léa: Ça te dit quelque chose, ce chiffre, Karim ? Cent quarante-trois millions ?
@@ -250,8 +250,8 @@ Julien: Parfait.
 Léa: (à seize heures, au téléphone, haut-parleur) Allô, monsieur Rachid ? Je suis Léa Morel, du Phare. Momo m'a donné votre numéro.
 (오후 네 시, 스피커폰으로) 여보세요, 라시드 씨? 〈Le Phare〉의 레아 모렐이에요. 모모가 번호를 줬어요.
 Rachid: (au téléphone) Ah, oui ! Momo m'a appelé. Vous voulez parler de Canal-Nord ?
-(전화로) 아, 네! 모모한테 전화 왔었어요. 카날노르 얘기 하시려고요?
-Léa: Oui. Momo nous a dit que vous avez dû quitter votre appartement.
+(전화로) 아, 네! 모모한테 전화 왔었어요. 카날노르 얘기하시려고요?
+Léa: Oui. Momo nous a dit que vous aviez dû quitter votre appartement.
 네. 모모 말로는 아파트에서 나가셔야 했다고요.
 Rachid: Rue de l'Écluse, numéro douze. J'y ai vécu quinze ans. Mes trois enfants sont nés là. Et un jour, une lettre de la Ville : « Votre immeuble sera démoli dans le cadre du projet Canal-Nord. »
 에클뤼즈 거리 12번지. 거기서 15년을 살았어요. 아이 셋이 다 거기서 태어났고요. 그런데 어느 날 시에서 편지가 왔어요. «귀하의 건물은 카날노르 사업에 따라 철거될 예정입니다.»
@@ -279,8 +279,8 @@ Aubry: (il lit) Une estimation confidentielle de la Ville… Ce document est cou
 (읽으며) 시의 기밀 추정가라… 이 문서는 영업 비밀과 공공계약의 기밀 유지 대상입니다. 이걸 넘긴 사람은 잘못을 저질렀지요. 하지만 여러분은 아닙니다.
 Léa: Pas nous ?
 저희는 아니라고요?
-Aubry: Un journaliste qui reçoit un document confidentiel et le publie dans l'intérêt général est protégé. La Cour européenne des droits de l'homme l'a dit plusieurs fois. Le secret des sources, c'est le « chien de garde » de la démocratie.
-기밀 문서를 받아서 공익을 위해 보도하는 기자는 보호받습니다. 유럽인권재판소가 여러 차례 그렇게 판결했지요. 취재원 비밀 보호는 민주주의의 «감시견»입니다.
+Aubry: Un journaliste qui reçoit un document confidentiel et le publie dans l'intérêt général est protégé. La Cour européenne des droits de l'homme l'a dit plusieurs fois. La presse, c'est le « chien de garde » de la démocratie.
+기밀 문서를 받아서 공익을 위해 보도하는 기자는 보호받습니다. 유럽인권재판소가 여러 차례 그렇게 판결했지요. 언론은 민주주의의 «감시견»입니다.
 Karim: Le chien de garde… J'aime bien.
 감시견이라… 마음에 드네요.
 Aubry: Mais un chien de garde qui aboie sans raison finit à la fourrière. Vérifiez tout, mes amis. Les chiffres, les dates, l'heure de l'e-mail. Tout.
@@ -309,7 +309,7 @@ l'appel d'offres (m.) | 라뻴 도프르 | 입찰 공고 (B2)
 le marché public | 르 마르셰 쀠블리끄 | 공공계약, 관급 공사 (B2)
 le lot | 르 로 | (입찰의) 구획, 공구 (B2)
 la commission | 라 꼬미시옹 | 위원회 (B1)
-l'estimation confidentielle | 레스띠마시옹 꽁피당시엘 | 기밀 추정가 (C1)
+l'estimation confidentielle (f.) | 레스띠마시옹 꽁피당시엘 | 기밀 추정가 (C1)
 l'offre (f.) | 로프르 | 입찰서, 제안 (B1)
 la rénovation urbaine | 라 레노바시옹 위르벤 | 도시 재생 (B2)
 le logement social | 르 로쥬망 쏘시알 | 사회 주택, 공공 임대 주택 (B1)

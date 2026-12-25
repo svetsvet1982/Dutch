@@ -137,8 +137,8 @@ Julien: C'est-à-dire ?
 무슨 말씀이시죠?
 Comte: Belcastel Négoce, que je dirige également, achète et vend des vins de toute la région. Des vins de partenaires, de vignerons amis. Il est tout à fait possible que des acheteurs étrangers, mal informés, confondent les deux étiquettes.
 제가 함께 운영하는 벨카스텔 네고스는 이 지역 전체의 와인을 사고팝니다. 협력 업체와 친한 포도 재배자들의 와인이지요. 정보가 부족한 외국 구매자들이 두 라벨을 혼동할 가능성은 충분히 있습니다.
-Julien: Mais les importations que nous avons relevées mentionnent explicitement « Château Belcastel, Saint-Émilion grand cru ». Pas « Belcastel Négoce ».
-하지만 저희가 확인한 수입 기록에는 «벨카스텔 네고스»가 아니라 «샤토 벨카스텔, 생테밀리옹 그랑크뤼»라고 분명히 적혀 있습니다.
+Julien: Mais les déclarations d'importation que nous avons relevées mentionnent explicitement « Château Belcastel, Saint-Émilion grand cru ». Pas « Belcastel Négoce ».
+하지만 저희가 확인한 수입 신고서에는 «벨카스텔 네고스»가 아니라 «샤토 벨카스텔, 생테밀리옹 그랑크뤼»라고 분명히 적혀 있습니다.
 Fabre: (il intervient) Mon client n'est pas responsable des déclarations faites par des importateurs étrangers, dans des pays dont la rigueur administrative n'est pas toujours exemplaire.
 (끼어들며) 제 의뢰인은 행정의 엄격함이 늘 모범적이지는 않은 나라들에서 외국 수입업자들이 한 신고에 대해 책임이 없습니다.
 Julien: Bien. Deuxième question. Chaque mardi soir, un camion-citerne de la société espagnole Transportes Ribera livre plusieurs milliers de litres de vin dans votre chai neuf. De quel vin s'agit-il, et à quoi sert-il ?
@@ -147,8 +147,8 @@ Comte: (son sourire disparaît une seconde, puis revient) Transportes Ribera… 
 (미소가 1초간 사라졌다가 다시 돌아온다) 트란스포르테스 리베라라… 제 상사가 거래하는 운송 회사를 다 알지는 못합니다. 저희는 여러 가지를 납품받지요. 장비, 양조용 제품…
 Julien: Dans un camion-citerne ? La nuit ? Depuis l'Espagne ?
 탱크로리로요? 밤에요? 스페인에서요?
-Comte: (sèchement) Monsieur, je ne vous permets pas ce ton. Vous êtes ici chez moi.
-(딱딱하게) 이보시오, 그런 말투는 용납하지 않겠습니다. 여긴 내 집이오.
+Comte: (sèchement) Monsieur, je ne vous permets pas de me parler sur ce ton. Vous êtes ici chez moi.
+(딱딱하게) 이보시오, 그런 말투로 말하는 건 용납하지 않겠습니다. 여긴 내 집이오.
 Julien: Je vous prie de m'excuser si mon ton vous a déplu. Mais vous n'avez pas répondu à ma question. Quel vin contiennent ces citernes ?
 제 말투가 불쾌하셨다면 사과드립니다. 하지만 제 질문에 답하지 않으셨습니다. 그 탱크로리에는 어떤 와인이 들어 있습니까?
 Fabre: Mon client ne répondra pas à des insinuations fondées sur on ne sait quelle surveillance nocturne, dont la légalité reste d'ailleurs à démontrer.
@@ -211,7 +211,7 @@ Julien: Oui. Et c'est justement ça qui est intéressant. Une question fermée s
 응. 바로 그게 흥미로운 점이야. 분명한 대답이 없는 닫힌 질문, 그 자체가 이미 정보거든.
 Léa: Et les questions ouvertes ? Elles ne servent à rien ?
 그럼 열린 질문은? 쓸모없어?
-Julien: Au contraire. Au début d'un entretien, on pose des questions ouvertes. « Comment ? Pourquoi ? Racontez-moi. » La personne parle, se détend. Et parfois, elle dit plus qu'elle ne voulait.
+Julien: Au contraire. Au début d'un entretien, on pose des questions ouvertes. « Comment ? Pourquoi ? Racontez-moi. » La personne parle, se détend. Et parfois, elle en dit plus qu'elle ne voulait.
 오히려 반대야. 인터뷰 초반엔 열린 질문을 해. «어떻게요? 왜요? 말씀해 주세요.» 그러면 상대가 말을 하면서 긴장을 풀지. 그리고 가끔은 말하려던 것보다 더 많이 말해.
 Léa: Comme Rabier, à Bordeaux.
 보르도의 라비에 씨처럼.
@@ -247,7 +247,7 @@ Julien: (il regarde par la fenêtre) Non. Ce qui me fait peur, ce sont les gens 
 (창밖을 보며) 아니. 내가 무서워하는 건 질문에 답하지 않는 사람들이야. 저 사람은 답했어. 엉터리로. 그래도 답은 했지.
 Léa: « Je vous garantis que le Château Belcastel respecte toutes les règles de son appellation. » Il n'a pas dit : « Il n'y a que mon vin dans mes bouteilles. »
 «샤토 벨카스텔은 원산지 명칭의 모든 규정을 지키고 있다고 보장합니다.» «내 병엔 내 와인만 들어 있다»고는 안 했어.
-Julien: Exactement. Il a évité la question. Avec son avocat à côté, il ne voulait pas mentir clairement devant un enregistreur.
+Julien: Exactement. Il a évité la question. Avec son avocat à côté, il ne voulait pas mentir ouvertement devant un enregistreur.
 바로 그거야. 질문을 피했어. 변호사가 옆에 있으니 녹음기 앞에서 대놓고 거짓말하고 싶지 않았던 거지.
 Léa: C'est déjà une sorte d'aveu, non ?
 그것도 일종의 자백 아니야?
@@ -324,7 +324,7 @@ l'aveu (m.) | 라뵈 | 자백, 고백 (B2)
 bavard(e) | 바바르(드) | 수다스러운 (B1)
 
 ## 문법·표현 정리
-**Je ne vous permets pas (C1):** "그런 건 용납하지 않겠소". permettre à quelqu'un de…(~에게 ~을 허락하다)의 부정. 직접목적어 없이 쓰면 상대의 무례를 꾸짖는 격식 있는 표현이 됩니다. Je ne vous permets pas ce ton.(그런 말투는 용납 못 합니다)
+**Je ne vous permets pas (C1):** "그런 건 용납하지 않겠소". permettre à quelqu'un de…(~에게 ~을 허락하다)의 부정. Je ne vous permets pas ! 처럼 단독으로 써도 상대의 무례를 꾸짖는 격식 있는 표현이 됩니다. Je ne vous permets pas de me parler sur ce ton.(그런 말투로 말하는 건 용납 못 합니다)
 **Mon nom est synonyme de… (C1):** "내 이름은 ~와 같은 뜻이다". être synonyme de + 명사 = "~의 대명사이다". Son nom est synonyme de qualité.(그의 이름은 품질의 대명사다)
 **Vous n'avez pas répondu à ma question (B1):** répondre à + 명사. 정치인·권력자 인터뷰에서 기자가 가장 자주 쓰는 말입니다. 공손하게: Je me permets d'insister.(다시 여쭙겠습니다)
 **sous réserve de / sous réserve que + 접속법 (C1):** "~을 전제로, ~라는 조건으로". sous réserve de ce que vous publierez · sous réserve que les faits soient confirmés.(사실이 확인된다는 조건으로)

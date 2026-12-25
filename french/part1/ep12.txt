@@ -57,11 +57,11 @@ Nathalie: D'accord. Merci.
 알겠어요. 감사합니다.
 Léa: (pendant qu'elles attendent) Vos documents originaux, ils sont toujours chez votre sœur ?
 (기다리는 동안) 원본 서류는 아직 언니 댁에 있어요?
-Nathalie: Toujours. Les classeurs volés contenaient seulement de vieilles plannings, des menus, des contrats de fournisseurs. Ils n'ont rien trouvé d'important.
+Nathalie: Toujours. Les classeurs volés contenaient seulement de vieux plannings, des menus, des contrats de fournisseurs. Ils n'ont rien trouvé d'important.
 그대로요. 도둑맞은 서류철엔 옛날 근무표, 메뉴, 공급업체 계약서밖에 없었어요. 중요한 건 하나도 못 찾았을 거예요.
 Léa: Ils ne savent pas que vous avez gardé des copies des tickets Z ?
 지라르 씨가 Z 리포트 사본을 보관하고 있다는 건 모르는 거죠?
-Nathalie: Maintenant, ils se doutent. Sinon, pourquoi chercher chez moi ? (elle serre son sac) J'ai peur, Léa. Pour la première fois, j'ai vraiment peur.
+Nathalie: Maintenant, ils s'en doutent. Sinon, pourquoi chercher chez moi ? (elle serre son sac) J'ai peur, Léa. Pour la première fois, j'ai vraiment peur.
 이제는 짐작하겠죠. 그게 아니면 왜 우리 집을 뒤졌겠어요? (가방을 꼭 쥐며) 무서워요, 레아. 처음으로 정말 무서워요.
 Léa: (elle prend sa main) Vous n'êtes plus seule. On est là.
 (그녀의 손을 잡으며) 이제 혼자가 아니에요. 저희가 있잖아요.
@@ -70,7 +70,7 @@ Julien: (au parc des Buttes-Chaumont, l'après-midi) Il a dit qu'il viendrait à
 Léa: Qui est-ce ?
 누구야?
 Julien: Un inspecteur de l'hygiène. Il travaille au service qui contrôle les restaurants parisiens. Il m'a écrit hier soir, après la demande officielle que tu as envoyée à la préfecture.
-위생 점검관이야. 파리 식당들을 점검하는 부서에서 일해. 네가 경찰청에 공식 요청서를 보낸 뒤로 어젯밤에 나한테 연락이 왔어.
+위생 점검관이야. 파리 식당들을 점검하는 부서에서 일해. 네가 경찰청에 공식 요청서를 보낸 뒤에, 어젯밤 나한테 연락이 왔어.
 Léa: Il a vu ma demande ?
 내 요청서를 봤대?
 Julien: Ta demande a fait le tour du service. Apparemment, tout le monde en parle. Et quelqu'un a décidé de nous parler.
@@ -261,7 +261,7 @@ Maréchal: (il se penche en avant) Qui vous a raconté ça ?
 (몸을 앞으로 숙이며) 누가 그런 얘기를 했습니까?
 Julien: Je ne m'exprime pas sur nos sources.
 저희 취재원에 대해서는 말씀드리지 않습니다.
-Maréchal: Vos sources… Laissez-moi deviner. Une ancienne employée, licenciée pour vol, qui veut se venger ? Madame Girard a été condamnée par les prud'hommes, vous savez. Elle volait dans la caisse.
+Maréchal: Vos sources… Laissez-moi deviner. Une ancienne employée, licenciée pour vol, qui veut se venger ? Madame Girard a été déboutée par les prud'hommes, vous savez. Elle volait dans la caisse.
 취재원이라… 맞혀 볼까요. 절도로 해고되어 복수하고 싶어 하는 전 직원? 지라르 씨는 노동 법원에서 패소했어요, 아시죠. 계산대에서 돈을 훔쳤으니까.
 Léa: (calmement) Nous n'avons cité aucun nom, monsieur Maréchal. C'est vous qui parlez de madame Girard.
 (침착하게) 저희는 어떤 이름도 말하지 않았어요, 마레샬 씨. 지라르 씨 얘기를 꺼낸 건 당신이에요.
@@ -291,7 +291,7 @@ Hélène: (le soir, à la rédaction, deux lettres à la main) Bon. Je ne vais p
 (저녁, 편집국에서 편지 두 통을 들고) 좋아. 돌려 말하지 않을게. 최고장이 두 통 왔어. 오늘 오후에 특송으로.
 Karim: De qui ?
 누구한테서?
-Hélène: Une de l'avocat du Château Belcastel, Maître Fabre. Une de l'avocat du groupe Maréchal. Même ton, même menace : si nous publions, plainte en diffamation. Et ils demandent des dommages et intérêts de deux millions d'euros chacun.
+Hélène: L'une de l'avocat du Château Belcastel, Maître Fabre. L'autre de l'avocat du groupe Maréchal. Même ton, même menace : si nous publions, plainte en diffamation. Et ils demandent des dommages et intérêts de deux millions d'euros chacun.
 하나는 샤토 벨카스텔 변호사 파브르. 하나는 마레샬 그룹 변호사. 같은 어조, 같은 협박이야. 보도하면 명예훼손으로 고소하겠대. 그리고 각각 200만 유로씩 손해배상을 청구하겠대.
 Léa: Quatre millions d'euros ?
 400만 유로요?

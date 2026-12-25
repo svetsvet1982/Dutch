@@ -70,7 +70,7 @@ Léa: Merci, madame ! Bonne journée !
 Boulangère: Bonne journée ! Et écrivez la vérité, hein !
 좋은 하루 보내요! 그리고 진실을 써 줘요!
 Léa: (devant le chantier) Oh… Il est énorme, ce panneau.
-(공사장 앞에서) 와… 간판 엄청 크다.
+(공사장 앞에서) 와… 안내판 엄청 크다.
 Julien: (il lit) « Ville de Paris. Projet Canal-Nord. Maître d'ouvrage : Ville de Paris. Entreprise générale : Valmont Construction. Fin des travaux : 2027. »
 (읽으며) «파리시. 카날노르 사업. 발주처: 파리시. 종합 시공사: 발몽 건설. 준공: 2027년.»
 Léa: 2027 ? Mais ils n'ont rien construit !
@@ -81,8 +81,8 @@ Léa: (elle regarde) Il y a… une grue. Des tas de terre. Deux ou trois ouvrier
 (들여다보며) 크레인 하나… 흙더미들. 일꾼 두세 명. 그게 다야.
 Julien: Pour un chantier de cent quarante millions d'euros. Deux ou trois ouvriers.
 1억 4천만 유로짜리 공사에. 일꾼 두세 명이라.
-Rachid: Certains jours, il y en a vingt. D'autres jours, personne. Il n'y a jamais de rythme.
-어떤 날은 스무 명이고. 어떤 날은 아무도 없어요. 일정한 리듬이 없어요.
+Rachid: Certains jours, il y en a vingt. D'autres jours, personne. Il n'y a aucune régularité.
+어떤 날은 스무 명이고. 어떤 날은 아무도 없어요. 전혀 일정하지가 않아요.
 Léa: Et ils ont tous un casque Valmont ?
 그럼 다들 발몽 헬멧을 쓰고 있어요?
 Rachid: Justement non. Regardez leurs gilets.
@@ -113,9 +113,9 @@ Zé: Le gilet, c'est BTP Horizon. Mais moi, je suis payé par Rapid'Œuvre. Je v
 조끼는 BTP 오리종이에요. 그런데 저는 라피드 외브르에서 돈을 받아요. 포르투갈에서 왔어요. 라피드 외브르가 저를 데려왔어요.
 Julien: Et c'est qui, le patron ?
 그럼 사장은 누구예요?
-Zé: Le patron ? Il y en a trois ! Valmont, Horizon, Rapid'Œuvre. Chacun donne des ordres. Personne ne paie à l'heure.
+Zé: Le patron ? Il y en a trois ! Valmont, Horizon, Rapid'Œuvre. Chacun donne des ordres. Personne ne paie à temps.
 사장이요? 세 명이에요! 발몽, 오리종, 라피드 외브르. 다들 지시만 하고. 제때 돈 주는 사람은 아무도 없어요.
-Léa: Personne ne paie à l'heure ?
+Léa: Personne ne paie à temps ?
 아무도 제때 안 준다고요?
 Zé: (il baisse la voix) On n'est pas payés depuis deux mois. Rapid'Œuvre dit : « Horizon ne nous paie pas. » Horizon dit : « Valmont ne nous paie pas. » Et Valmont, on ne le voit jamais.
 (목소리를 낮추며) 두 달째 돈을 못 받았어요. 라피드 외브르는 «오리종이 우리한테 안 준다»고 하고. 오리종은 «발몽이 우리한테 안 준다»고 하고. 그리고 발몽은 얼굴도 못 봐요.
@@ -193,7 +193,7 @@ Léa: Un Coca, s'il vous plaît.
 콜라 주세요.
 Julien: Une eau.
 물이요.
-Ahmet: (il prépare les kebabs) Journalistes… Vous écrivez sur le chantier ? Il faut écrire sur les ouvriers. Ils viennent manger ici le midi. Ils me demandent du crédit. Ils ne sont pas payés.
+Ahmet: (il prépare les kebabs) Journalistes… Vous écrivez sur le chantier ? Il faut écrire sur les ouvriers. Ils viennent manger ici le midi. Ils me demandent de leur faire crédit. Ils ne sont pas payés.
 (케밥을 만들며) 기자라… 공사장에 대해 쓰는 거야? 일꾼들에 대해 써야 해. 점심때 여기 와서 밥을 먹는데, 외상을 해 달래. 돈을 못 받았거든.
 Léa: Vous leur faites crédit ?
 외상을 주세요?
@@ -232,10 +232,10 @@ Léa: En théorie…
 Julien: En pratique, il y a beaucoup d'abus. Des heures non payées, des salaires en retard, des logements indignes. Et les ouvriers ne parlent pas français, ils ne connaissent pas leurs droits.
 실제로는 남용이 많아. 임금 안 주는 노동 시간, 밀린 월급, 형편없는 숙소. 게다가 일꾼들은 프랑스어를 못하고, 자기 권리도 몰라.
 Léa: Comme Moussa, mais avec des papiers.
-무사 같은 거네, 서류만 있을 뿐.
+무사랑 똑같네, 서류가 있다는 것만 다르고.
 Julien: (il hoche la tête) Avec des papiers. Mais pas avec plus de protection.
 (고개를 끄덕이며) 서류는 있지. 하지만 보호를 더 받는 건 아니야.
-Léa: (après le repas, dans la rue) Je n'ai pas compris une chose. Valmont a gagné le marché. Mais ce n'est pas Valmont qui travaille. C'est BTP Horizon. Et les ouvriers sont payés par Rapid'Œuvre.
+Léa: (après le repas, dans la rue) Il y a une chose que je ne comprends pas. Valmont a gagné le marché. Mais ce n'est pas Valmont qui travaille. C'est BTP Horizon. Et les ouvriers sont payés par Rapid'Œuvre.
 (식사를 마치고 길에서) 하나가 이해가 안 돼. 발몽이 계약을 땄잖아. 그런데 일하는 건 발몽이 아니야. BTP 오리종이지. 그리고 일꾼들은 라피드 외브르에서 돈을 받고.
 Julien: C'est la sous-traitance en cascade. Valmont gagne le marché. Valmont donne le travail à un sous-traitant, BTP Horizon. Horizon le donne à un autre sous-traitant, Rapid'Œuvre. À chaque étape, quelqu'un prend sa part.
 그게 연쇄 하도급이야. 발몽이 계약을 따고, 하도급 업체인 BTP 오리종한테 일을 넘겨. 오리종은 또 다른 하도급 업체인 라피드 외브르한테 넘기고. 단계마다 누군가 자기 몫을 떼어 가지.
@@ -246,7 +246,7 @@ Julien: Exactement. C'est légal jusqu'à un certain point. La sous-traitance es
 Léa: Et qui accepte les sous-traitants, à la Ville ?
 그럼 시에서 하도급 업체를 승인하는 사람은 누군데?
 Julien: (il s'arrête) Le service de l'urbanisme. Sous l'autorité de l'adjoint chargé de l'urbanisme.
-(멈춰 서며) 도시계획과. 도시계획 담당 부시장의 권한 아래에 있는.
+(멈춰 서며) 도시계획과. 도시계획 담당 부시장 소관이지.
 Léa: Pujol. Encore.
 퓌졸. 또.
 Julien: Note le nom : BTP Horizon. Karim va chercher à qui appartient cette société.
@@ -282,7 +282,7 @@ Tiago: (un jeune homme arrive en courant derrière eux) Attendez ! S'il vous pla
 Julien: (il se retourne) Oui ?
 (돌아서며) 네?
 Tiago: (essoufflé) Vous… journalistes ? Mon collègue Zé, il m'a dit.
-(숨을 헐떡이며) 당신들… 기자? 내 동료 제가 말해 줬어요.
+(숨을 헐떡이며) 당신들… 기자? 내 동료 제(Zé)가 말해 줬어요.
 Léa: Oui. On est journalistes. Ça va ? Respirez.
 네. 기자예요. 괜찮아요? 숨 좀 쉬어요.
 Tiago: Moi, Tiago. Portugal aussi. (il sort un papier froissé de sa poche) Regardez. Mon contrat. Rapid'Œuvre. Et regardez la date du chantier.

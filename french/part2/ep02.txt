@@ -45,7 +45,7 @@ Karim: (à la rédaction, à neuf heures) Bon. J'ai passé la nuit sur les docum
 (아홉 시, 편집국에서) 자. 아리안 문서를 붙잡고 밤을 새웠어. 좋은 소식부터 들을래, 나쁜 소식부터 들을래?
 Léa: Encore ? Tu fais toujours ça.
 또? 넌 맨날 그러더라.
-Karim: C'est mon style. La bonne : les documents ont l'air authentiques. L'estimation de la Ville utilise exactement le même modèle que d'autres estimations rendues publiques, après la signature des contrats.
+Karim: C'est mon style. La bonne : les documents ont l'air authentiques. L'estimation de la Ville utilise exactement le même modèle que d'autres estimations rendues publiques après la signature des contrats.
 내 스타일이야. 좋은 소식: 문서는 진짜 같아. 시의 추정가 문서는 계약 서명 후에 공개된 다른 추정가 문서들과 똑같은 양식을 써.
 Julien: Rendues publiques comment ?
 어떻게 공개됐는데?
@@ -94,7 +94,7 @@ Karim: (il rit) Non. C'est une lettre administrative. D'abord, l'objet. « Objet
 Léa: (elle tape) D'accord. Et après ?
 (입력하며) 알았어. 그다음엔?
 Karim: « Madame la Maire, en application des articles L. 311-1 et suivants du code des relations entre le public et l'administration, je vous prie de bien vouloir me communiquer les documents suivants. »
-«시장님, 공공과 행정의 관계에 관한 법전 L. 311-1조 이하에 따라, 다음 문서들을 제게 열람시켜 주시기 바랍니다.»
+«시장님, 공공과 행정의 관계에 관한 법전 L. 311-1조 이하에 따라, 다음 문서들을 제게 열람하게 해 주시기 바랍니다.»
 Léa: Je dois écrire tous ces numéros ?
 그 숫자들을 전부 써야 해?
 Karim: Oui. Ça montre que tu connais la loi. L'administration répond plus vite quand elle voit qu'on connaît ses droits.
@@ -135,7 +135,7 @@ Léa: Dans le vingtième. Un studio de dix-huit mètres carrés, au sixième ét
 20구. 엘리베이터 없는 6층의 18제곱미터짜리 원룸. 한 달에 850유로.
 Julien: Huit cent cinquante pour dix-huit mètres carrés… Bienvenue à Paris.
 18제곱미터에 850이라… 파리에 온 걸 환영해.
-Léa: Ma mère pleure chaque fois qu'elle voit les photos. À Lyon, avec ce prix, j'aurais un trois-pièces.
+Léa: Ma mère pleure chaque fois qu'elle voit les photos. À Lyon, pour ce prix, j'aurais un trois-pièces.
 엄마는 사진 볼 때마다 울어. 리옹에선 그 돈이면 방 세 개짜리 집에 살 텐데.
 Julien: (il montre une rue) Regarde, à gauche. La rue des Archives. Elle va jusqu'à l'Hôtel de Ville. Toujours tout droit.
 (길 하나를 가리키며) 봐, 왼쪽. 아르시브 거리야. 시청까지 이어져. 계속 직진.
@@ -243,7 +243,7 @@ Faure: (à la porte) Une dernière chose. Le chantier de Canal-Nord n'avance pas
 (문에서) 마지막으로 하나. 카날노르 공사는 진척이 없어요. 주민들은 1년 전에 쫓겨났는데 지어진 건 거의 없죠. 거기서 진짜 누가 일하는지 가서 보세요. 간판 말고, 현장에서요.
 Léa: (dans les couloirs de l'Hôtel de Ville) Elle a eu peur, elle aussi. Comme l'inspecteur. Comme la directrice de la préfecture.
 (시청 복도에서) 저 사람도 겁먹었었네. 점검관처럼. 경찰청 부국장처럼.
-Julien: Tout le monde a peur, Léa. La différence, c'est ce qu'on fait avec sa peur.
+Julien: Tout le monde a peur, Léa. La différence, c'est ce qu'on fait de sa peur.
 다들 무서워해, 레아. 차이는 그 두려움을 갖고 뭘 하느냐지.
 Léa: Elle a voté contre. Elle a fait inscrire sa question au procès-verbal. C'est déjà quelque chose.
 반대표를 던졌고, 자기 질문을 회의록에 남겼잖아. 그것만 해도 대단한 거지.
@@ -279,7 +279,7 @@ Léa: (à voix basse) Il est là, derrière cette porte ?
 (작은 목소리로) 저 문 뒤에 있는 거야?
 Roux: (la porte s'ouvre, un homme d'une quarantaine d'années sort, souriant) Je peux vous aider ? Vous cherchez quelqu'un ?
 (문이 열리고 마흔쯤 된 남자가 웃으며 나온다) 도와드릴까요? 누구 찾으세요?
-Julien: Non, merci. Nous passions.
+Julien: Non, merci. Nous ne faisions que passer.
 아니요, 괜찮습니다. 지나가던 길이에요.
 Roux: (il regarde Léa, puis Julien, et son sourire se fige) Monsieur Marchetti, je crois ? Du Phare ? Stéphane Roux, directeur de cabinet. Très heureux de vous rencontrer. J'ai beaucoup aimé votre article sur le vin.
 (레아를 보고 쥘리앵을 보더니 미소가 굳는다) 마르케티 씨 맞지요? 〈Le Phare〉의? 비서실장 스테판 루입니다. 만나서 정말 반갑습니다. 와인 기사 아주 재밌게 읽었어요.
@@ -325,7 +325,7 @@ le parvis | 르 빠르비 | (건물 앞) 광장 (B2)
 
 ## 문법·표현 정리
 **Ça ne peut pas être un hasard (B1):** "우연일 리가 없다". pouvoir의 부정 + être = 강한 추측. 비슷한 말: Ce n'est pas une coïncidence.
-**Quelqu'un leur a donné le prix (B1):** 간접목적 대명사 leur(그들에게)는 동사 앞, 조동사 앞에 옵니다. Quelqu'un leur a donné le prix. (lui = 그/그녀에게, leur = 그들에게)
+**Quelqu'un leur a donné le prix (B1):** 간접목적 대명사 leur(그들에게)는 동사 앞, 복합과거에서는 조동사 앞에 옵니다. Quelqu'un leur a donné le prix. (lui = 그/그녀에게, leur = 그들에게)
 **le procès-verbal (B2):** "회의록, 조서". 줄여서 le PV라고 많이 씁니다. 경찰의 PV는 "벌금 딱지"라는 뜻도 됩니다: J'ai eu un PV.(딱지 뗐어)
 **Chacun son tour (B1):** "각자 차례대로". 원래 "줄 서서 차례를 지키자"는 일상 표현이지만, 여기서는 담합한 회사들이 돌아가며 낙찰받는 것을 비꼬는 말로 쓰입니다.
 **faire exprès de + 동사원형 (B2):** "일부러 ~하다". Une entreprise fait exprès de proposer un prix trop élevé.(회사가 일부러 너무 높은 가격을 써낸다) 부정: Je ne l'ai pas fait exprès.(일부러 그런 거 아니야)

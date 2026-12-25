@@ -87,7 +87,7 @@ Karim: Pour l'année dernière, j'arrive à environ soixante mille bouteilles im
 작년 기준으로, 샤토 벨카스텔이라는 이름으로 아시아에 수입된 병이 대략 6만 병이야.
 Léa: Soixante mille ? Mais il ne peut en produire que trente-cinq mille !
 6만 병? 그런데 생산할 수 있는 건 3만 5천 병뿐이잖아!
-Karim: Attends, ce n'est pas fini. Troisième source : les ventes aux enchères. J'ai trouvé encore trois mille bouteilles vendues dans des enchères en Asie et aux États-Unis.
+Karim: Attends, ce n'est pas fini. Troisième source : les ventes aux enchères. J'ai trouvé encore trois mille bouteilles vendues aux enchères en Asie et aux États-Unis.
 잠깐, 아직 안 끝났어. 세 번째 출처: 경매. 아시아와 미국 경매에서 팔린 병을 3천 병 더 찾았어.
 Hélène: Ça fait déjà soixante-trois mille. Presque le double de la production.
 벌써 6만 3천 병이네. 생산량의 거의 두 배.
@@ -105,7 +105,7 @@ Hélène: (elle s'assoit lentement) Attendez. Il y a peut-être une explication 
 (천천히 앉으며) 잠깐. 합법적인 설명이 있을 수도 있어. 샤토가 다른 곳에 포도밭을 사거나 땅을 빌렸을 수도 있잖아…
 Karim: J'y ai pensé. J'ai vérifié le cadastre et les déclarations de récolte. Huit hectares, depuis dix ans. Pas un mètre de plus.
 그것도 생각했어. 포도밭 대장이랑 수확 신고서를 확인했어. 10년째 8헥타르야. 1미터도 더 없어.
-Julien: Et s'il avait des stocks ? Des vieilles bouteilles gardées pendant des années ?
+Julien: Et s'il avait des stocks ? De vieilles bouteilles gardées pendant des années ?
 그럼 재고가 있었다면? 몇 년 동안 쌓아 둔 오래된 병들 말이야.
 Karim: Pour un ou deux ans, peut-être. Mais ça fait six ans que les ventes sont au même niveau. Aucune cave au monde ne peut tenir ce rythme.
 1~2년이라면 몰라도. 판매량이 6년째 같은 수준이야. 세상 어떤 저장고도 그런 속도를 버틸 수 없어.
@@ -161,7 +161,7 @@ Léa: Donc, soit Maréchal perd de l'argent sur chaque bouteille…
 그러니까 마레샬이 병마다 손해를 보고 있거나…
 Julien: … soit il achète ce vin beaucoup moins cher. Parce qu'il sait que ce n'est pas du vrai Belcastel.
 …아니면 그 와인을 훨씬 싸게 사고 있거나. 진짜 벨카스텔이 아니라는 걸 알기 때문에.
-Hélène: Doucement. Une carte des vins ne prouve rien. Il a peut-être eu une bonne affaire. Un lot ancien, une faillite…
+Hélène: Doucement. Une carte des vins ne prouve rien. Il a peut-être fait une bonne affaire. Un lot ancien, une faillite…
 천천히. 와인 리스트로는 아무것도 증명 못 해. 좋은 거래를 했을 수도 있어. 오래된 재고나 파산한 곳의 물건 같은…
 Karim: Pour quarante restaurants, pendant cinq ans ? Ça ferait beaucoup de bonnes affaires.
 식당 40곳에, 5년 동안? 그럼 좋은 거래가 참 많았겠네.
@@ -189,7 +189,7 @@ Hélène: Attends, attends. Je n'ai encore rien autorisé.
 잠깐, 잠깐. 난 아직 아무것도 허락 안 했어.
 Camille: Hélène, regarde ce mur. Trois fois plus de bouteilles que de raisin. Si on veut savoir d'où vient le reste, il faut quelqu'un à l'intérieur.
 엘렌, 이 벽 좀 봐. 포도보다 병이 세 배 많아. 나머지가 어디서 오는지 알고 싶으면 안에 누군가 있어야 해.
-Hélène: (après un long silence) Je vais appeler Bernard. S'il dit oui, tu y vas. Avec trois conditions.
+Hélène: (après un long silence) Je vais appeler Bernard. S'il dit oui, tu y vas. À trois conditions.
 (한참 침묵한 뒤) 베르나르한테 전화할게. 그 사람이 된다고 하면 가. 조건은 세 가지야.
 Camille: Je t'écoute.
 말해 봐.
@@ -209,10 +209,10 @@ Léa: (à voix basse, à Karim) Elle est sévère, mais elle est gentille, en fa
 (카림에게 작은 목소리로) 엄격하지만 사실 다정하네.
 Karim: Ne lui dis jamais ça non plus.
 그 말도 절대 하지 마.
-Hélène: (elle met son téléphone sur haut-parleur) Bernard ? C'est Hélène. Tu es sur haut-parleur, toute l'équipe est là.
+Hélène: (elle met son téléphone sur haut-parleur) Bernard ? C'est Hélène. Vous êtes sur haut-parleur, toute l'équipe est là.
 (휴대폰을 스피커폰으로 바꾸며) 베르나르? 엘렌이에요. 스피커폰이에요, 팀 전원이 여기 있어요.
-Aubry: (au téléphone) Bonjour à tous. Je devine, au ton de ta voix, qu'il s'agit d'une infiltration.
-(전화로) 모두 안녕하십니까. 목소리 톤을 보니 위장잠입 건이군요.
+Aubry: (au téléphone) Bonjour à tous. Je devine, au ton de votre voix, qu'il s'agit d'une infiltration.
+(전화로) 모두 안녕하십니까. 목소리 톤을 보니 위장 잠입 건이군요.
 Hélène: Camille a été embauchée comme vendangeuse au Château Belcastel. Elle commence lundi.
 카미유가 샤토 벨카스텔에 포도 따는 일꾼으로 채용됐어요. 월요일에 시작해요.
 Aubry: Bien. La jurisprudence admet l'enquête sous couverture, à condition qu'elle réponde à un intérêt public réel et qu'aucun autre moyen ne permette d'obtenir l'information. Les chiffres de Karim semblent satisfaire la première condition.
@@ -236,7 +236,7 @@ Aubry: Troisièmement, la vie privée. Vous filmez le travail, les chais, les ca
 Camille: C'est clair. Merci, Maître.
 분명하네요. 감사합니다, 변호사님.
 Aubry: Ne me remerciez pas. Revenez entière. C'est tout ce que je demande. Bonne journée à tous.
-고맙다고 하지 말고, 무사히 돌아오세요. 그게 제가 바라는 전부입니다. 모두 좋은 하루 보내세요.
+고맙다고 하지 마시고, 무사히 돌아오세요. 그게 제가 바라는 전부입니다. 모두 좋은 하루 보내세요.
 Hélène: (elle raccroche) Voilà. Bernard a dit oui. Tu y vas.
 (전화를 끊으며) 됐어. 베르나르가 된다고 했어. 가.
 Julien: Bon. Le programme de la semaine prochaine. Lundi, Camille entre au château. Mardi soir, je vais au Perthus avec Karim, pour les camions.
@@ -296,7 +296,7 @@ Léa et Karim: (ensemble) Colonne de droite.
 Julien: (il rit) Bon, je vois que je deviens prévisible.
 (웃으며) 좋아, 내가 뻔한 사람이 되어 가는구나.
 Léa: (elle range ses affaires) C'est déjà noté. (son téléphone vibre) Oh… Julien. Un message. Numéro masqué. Pour moi.
-벌써 적었어. (휴대폰이 울린다) 어… 쥘리앵. 메시지야. 발신자 번호 없음. 나한테 왔어.
+(짐을 챙기며) 벌써 적었어. (휴대폰이 진동한다) 어… 쥘리앵. 메시지야. 발신자 번호 없음. 나한테 왔어.
 Julien: Pour toi ? Qu'est-ce qu'il dit ?
 너한테? 뭐라고 왔어?
 Léa: (elle lit) « Bien compté, Léa. Maintenant, regardez qui boit. Ariane. »
