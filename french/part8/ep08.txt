@@ -99,6 +99,8 @@ Aubry: (immédiatement) Ça, c'est une hypothèse. (un silence) Vous n'avez aucu
 (즉시) 그건 가설이야. (침묵) 그 명단이랑 그 차량 사이에 아무 연결 고리가 없어. 하나도. 그건 안 써.
 Léa: Je sais. (un silence) Je le note. Dans mon carnet. Pas dans l'article.
 알아요. (침묵) 적어 둘게요. 내 수첩에. 기사엔 말고.
+Julien: (il la regarde, un petit sourire) Ton père écrivait tout, dirait ma mère.
+(그녀를 보며 작게 웃는다) 우리 엄마라면 «너희 아버지는 다 적었어»라고 하겠네.
 Mira: (elle est arrivée pendant la discussion ; elle regarde l'écran, très calme) Dans mon pays, on appelait ça « les cousins ». (un silence) Des hommes qui venaient aux conférences de presse avec un carnet. Ils posaient de bonnes questions. Ils payaient les cafés.
 (이야기 도중에 도착했다. 아주 차분하게 화면을 본다) 우리나라에선 그런 사람들을 «사촌들»이라고 불렀어요. (침묵) 수첩 들고 기자회견에 오는 남자들. 좋은 질문을 했어요. 커피값도 냈고요.
 Karim: Et ?
@@ -111,8 +113,6 @@ Mira: Ils ne publiaient jamais rien. (un silence) Un vrai journaliste, tu peux l
 아무것도 발표하지 않았어요. (침묵) 진짜 기자는 그 사람이 쓴 걸 읽을 수 있어요. 사촌은 찾고 또 찾아도… 아무것도 없어요. 미소만 있죠.
 Julien: (un silence) Jonas l'avait dit en juin. « Je n'ai jamais lu un article de Luca Ferri. »
 (침묵) 요나스가 유월에 말했었지. «루카 페리 기사를 한 번도 읽은 적이 없다.»
-Julien: (il la regarde, un petit sourire) Ton père écrivait tout, dirait ma mère.
-(그녀를 보며 작게 웃는다) 우리 엄마라면 «너희 아버지는 다 적었어»라고 하겠네.
 Lambrechts: (dix heures ; en visioconférence, ses lunettes rouges sur le nez, elle ne sourit pas) Il n'est pas midi. Je ne souris pas. (un silence) Mais je vous écoute.
 (열 시. 화상회의. 빨간 안경을 코에 걸고, 웃지 않는다) 아직 정오가 아니에요. 난 안 웃어요. (침묵) 하지만 듣고 있어요.
 Jonas: (dans une autre fenêtre, à Cologne ; il a les cheveux en désordre) Karim m'a envoyé les registres suisses à six heures. (un silence) J'ai vérifié. Tout est exact.
@@ -157,7 +157,7 @@ Julien: (son téléphone vibre sur la table ; il regarde l'écran ; tout le mond
 (탁자 위에서 휴대폰이 진동한다. 화면을 본다. 모두 입을 다문다) 이제 연락하네.
 Julien: (il lit à voix haute) « Ciao Julien. Désolé pour mon silence. Des problèmes personnels. (un silence) J'ai des documents sur Saint-Clair. Les années quatre-vingt-dix. La Corse. Je pense que ça va vous intéresser. Demain, onze heures, gare Montparnasse ? Le café en haut. Luca. »
 (소리 내어 읽는다) «차오, 쥘리앵. 연락 못 해서 미안해요. 개인적인 문제가 있었어요. (침묵) 생클레르에 관한 문서가 있어요. 구십 년대. 코르시카. 관심 있을 거예요. 내일 열한 시, 몽파르나스역? 위층 카페. 루카.»
-Karim: (un silence glacé) La Corse. Les années quatre-vingt-dix. (un silence) Le jour où ta mère arrive avec les carnets.
+Karim: (un silence glacé) La Corse. Les années quatre-vingt-dix. (un silence) Le lendemain de l'arrivée de ta mère avec les carnets.
 (얼어붙은 침묵) 코르시카. 구십 년대. (침묵) 너희 엄마가 수첩 들고 오신 바로 다음 날.
 Julien: (il regarde le canapé où sa mère vient de se réveiller) Comment il sait ?
 (어머니가 막 깨어난 소파를 본다) 어떻게 알았지?
@@ -201,8 +201,8 @@ Marie: (depuis le lit, les yeux fermés) J'entends tout, Julien. (un silence) Et
 (침대에서 눈을 감은 채) 다 들려, 쥘리앵. (침묵) 그리고 저 애 말이 맞아.
 Camille: (elle rit doucement, la tête sur son épaule) Dors. (un silence) Demain, tu poses tes questions. Et tu reviens.
 (그의 어깨에 머리를 기대고 조용히 웃는다) 자. (침묵) 내일 질문하고. 그리고 돌아와.
-Julien: (vingt heures ; il prépare ses questions sur une feuille ; Léa relit par-dessus son épaule) Première question : « Pour quel journal travaillez-vous ? » (un silence) Deuxième : « Qui vous paie ? »
-(밤 여덟 시. 종이에 질문을 준비한다. 레아가 어깨 너머로 다시 읽는다) 첫 번째 질문: «어느 신문사에서 일하세요?» (침묵) 두 번째: «누가 돈을 줍니까?»
+Julien: (jeudi, huit heures ; il prépare ses questions sur une feuille ; Léa relit par-dessus son épaule) Première question : « Pour quel journal travaillez-vous ? » (un silence) Deuxième : « Qui vous paie ? »
+(목요일 오전 여덟 시. 종이에 질문을 준비한다. 레아가 어깨 너머로 다시 읽는다) 첫 번째 질문: «어느 신문사에서 일하세요?» (침묵) 두 번째: «누가 돈을 줍니까?»
 Léa: Trop direct. Il va partir. (un silence) Commence par ce qu'il connaît. Les filiales italiennes. Laisse-le parler.
 너무 직접적이에요. 가 버릴 거예요. (침묵) 그 사람이 아는 걸로 시작해요. 이탈리아 자회사. 말하게 놔둬요.
 Julien: (il la regarde) Depuis quand tu me donnes des conseils d'interview ?

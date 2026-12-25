@@ -3,8 +3,8 @@
 핵심 표현: un embargo · On se met d'accord sur… · publication simultanée · Je propose que…
 
 ## 대화
-Léa: (lundi, sept heures ; gare du Nord ; elle tend un billet à Julien) Thalys de sept heures vingt-cinq. Une heure vingt-deux jusqu'à Bruxelles. (un silence) Gilles a dit : « Pas de première classe. Pas de gaufre à la gare. »
-(월요일 아침 일곱 시. 파리 북역. 쥘리앵에게 표를 건넨다) 일곱 시 이십오 분 탈리스. 브뤼셀까지 한 시간 이십이 분. (침묵) 질이 그랬어요. «일등석 금지. 역에서 와플 금지.»
+Léa: (lundi, six heures ; gare du Nord ; elle tend un billet à Julien) Thalys de six heures vingt-cinq. Une heure vingt-deux jusqu'à Bruxelles. (un silence) Gilles a dit : « Pas de première classe. Pas de gaufre à la gare. »
+(월요일 아침 여섯 시. 파리 북역. 쥘리앵에게 표를 건넨다) 여섯 시 이십오 분 탈리스. 브뤼셀까지 한 시간 이십이 분. (침묵) 질이 그랬어요. «일등석 금지. 역에서 와플 금지.»
 Karim: (il arrive en courant, son sac sur le dos) Pas de gaufre ? En Belgique ? (un silence) C'est une violation des droits de l'homme.
 (가방을 메고 뛰어온다) 와플 금지? 벨기에에서? (침묵) 그건 인권 침해야.
 Julien: (il sourit) Il a dit « à la gare ». Il n'a rien dit sur la Grand-Place.
@@ -49,8 +49,8 @@ Julien: (il sourit) Je sais. (un silence) Je me méfie de tout le monde. Camille
 (웃는다) 알아. (침묵) 난 다 의심하지. 금요일에 카미유가 그러더라.
 Karim: (huit heures cinquante ; ils traversent la Grand-Place ; les façades dorées brillent au soleil ; une odeur de sucre chaud) Une gaufre. Une seule. (un silence) Ce n'est pas la gare.
 (여덟 시 오십 분. 그랑플라스를 가로지른다. 금빛 건물 정면들이 햇빛에 반짝인다. 따뜻한 설탕 냄새) 와플. 딱 하나. (침묵) 역이 아니잖아.
-Léa: (elle rit) Après la réunion. (un silence) Hélène a dit : pas de gaufre avant le travail. Comme le bœuf bourguignon.
-(웃는다) 회의 끝나고. (침묵) 엘렌이 그랬잖아. 일 전엔 와플 금지. 뵈프 부르기뇽처럼.
+Léa: (elle rit) Après la réunion. (un silence) Gilles a dit : pas de gaufre avant le travail. Comme le bœuf bourguignon.
+(웃는다) 회의 끝나고. (침묵) 질이 그랬잖아. 일 전엔 와플 금지. 뵈프 부르기뇽처럼.
 Karim: (il regarde le marchand de gaufres avec tristesse) Cette rédaction est une dictature.
 (슬픈 눈으로 와플 장수를 본다) 이 편집국은 독재야.
 Julien: (il regarde les façades) C'est la plus belle place du monde, paraît-il. (un silence) Et nous, on va s'enfermer dans une salle de réunion sans fenêtre.
@@ -141,8 +141,8 @@ Léa: Huit mois. (un silence) Notre source n'a pas huit mois.
 여덟 달. (침묵) 우리 출처는 여덟 달이 없어요.
 Jonas: (il la regarde) Alors nos huit mois serviront à vos quelques jours. (un silence) C'est ça, un consortium.
 (그녀를 본다) 그럼 우리의 여덟 달이 당신들의 며칠에 쓰이겠죠. (침묵) 그게 컨소시엄이에요.
-Luca: (il note très vite sur son téléphone) Incroyable. Incroyable. (un silence) Et votre ingénieur, il a parlé de l'Allemagne ?
-(휴대폰에 아주 빠르게 적는다) 믿을 수 없네. 믿을 수 없어. (침묵) 그럼 당신들 엔지니어는 독일 얘기도 했어요?
+Luca: (il note très vite dans son carnet) Incroyable. Incroyable. (un silence) Et votre ingénieur, il a parlé de l'Allemagne ?
+(수첩에 아주 빠르게 적는다) 믿을 수 없네. 믿을 수 없어. (침묵) 그럼 당신들 엔지니어는 독일 얘기도 했어요?
 Julien: (calmement) Nous n'avons pas dit que nous avions un ingénieur, Luca.
 (침착하게) 우리가 엔지니어가 있다고 한 적 없는데요, 루카.
 Luca: (un rire rapide) Pardon ! Pardon ! Je pensais… Les articles sur les forges, ça vient toujours d'un ingénieur, non ? C'était une supposition. (un silence) Mon français n'est pas parfait.
@@ -183,8 +183,8 @@ Luca: (il note quelque chose, très vite)
 (아주 빠르게 뭔가를 적는다)
 Marie: (elle regarde Luca, puis Julien) Et Le Phare propose quoi ?
 (루카를 보고, 쥘리앵을 본다) 그럼 르 파르는 뭘 제안하죠?
-Julien: Nos questions à la forge et à Orsenne Métaux sont déjà parties. Les réponses sont arrivées. Notre avocat a relu. (un silence) Je propose le lundi vingt-deux juin. Six heures du matin. Une semaine. Assez pour Jonas. Pas trop pour notre source.
-우리 질문은 이미 단조 공장이랑 오르센 메토에 갔어요. 답변도 왔고요. 우리 변호사가 다시 읽었어요. (침묵) 유월 이십이일 월요일을 제안해요. 아침 여섯 시. 일주일. 요나스한테 충분하고. 우리 출처한텐 너무 길지 않은.
+Julien: Nos questions à la forge et à Orsenne Métaux sont déjà parties. Les réponses arrivent cette semaine. Notre avocat a relu. (un silence) Je propose le lundi vingt-deux juin. Six heures du matin. Une semaine. Assez pour Jonas. Pas trop pour notre source.
+우리 질문은 이미 단조 공장이랑 오르센 메토에 갔어요. 답변은 이번 주에 와요. 우리 변호사가 다시 읽었어요. (침묵) 유월 이십이일 월요일을 제안해요. 아침 여섯 시. 일주일. 요나스한테 충분하고. 우리 출처한텐 너무 길지 않은.
 Jonas: (il calcule) Une semaine. (un silence) Si mon avocat ne dort pas, c'est possible. (un petit sourire) Il ne dort jamais, de toute façon.
 (계산한다) 일주일. (침묵) 제 변호사가 잠을 안 자면 가능해요. (작게 웃으며) 어차피 그 사람은 절대 안 자요.
 Marie: (elle regarde chacun) On se met d'accord sur le vingt-deux juin, six heures, heure de Bruxelles ? (un silence) Publication simultanée. Quatre journaux. Quatre pays.
@@ -253,8 +253,8 @@ Julien: (il lui serre la main) À bientôt, Luca.
 (그와 악수한다) 또 봐요, 루카.
 Luca: (il le prend dans ses bras) À bientôt, Julien ! (un silence ; à l'oreille) Fais attention à ta source. Les forges, c'est un milieu dangereux. (il recule, souriant) Ciao !
 (그를 끌어안는다) 또 봐요, 쥘리앵! (침묵. 귀에 대고) 출처 조심해요. 단조 공장은 위험한 동네예요. (웃으며 물러선다) 차오!
-Karim: (seize heures ; sur la Grand-Place, une gaufre à la main, couverte de sucre glace) Enfin. (un silence) Après le travail. Hélène ne peut rien dire.
-(오후 네 시. 그랑플라스. 슈거파우더로 뒤덮인 와플을 들고) 드디어. (침묵) 일 끝나고. 엘렌도 아무 말 못 해.
+Karim: (seize heures ; sur la Grand-Place, une gaufre à la main, couverte de sucre glace) Enfin. (un silence) Après le travail. Gilles ne peut rien dire.
+(오후 네 시. 그랑플라스. 슈거파우더로 뒤덮인 와플을 들고) 드디어. (침묵) 일 끝나고. 질도 아무 말 못 해.
 Léa: (elle lui vole un morceau) Gilles a dit pas à la gare. On n'est pas à la gare.
 (한 조각 뺏어 먹는다) 질은 역에서 금지라고 했잖아. 여긴 역이 아니고.
 Julien: (il regarde la place, pensif) Marie a raison. (un silence) Les journalistes ne sont jamais entre amis. Mais parfois, il y a une gaufre au milieu.

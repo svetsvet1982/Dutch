@@ -111,8 +111,8 @@ Expert: (un homme d'une cinquantaine d'années, barbe grise, s'avance à la barr
 (회색 수염의 오십 대 남자가 증언대로 나온다) 맹세합니다. (침묵) 원본 테이프를 감정했습니다. 구십 년대에 흔했던 상표의 자기 테이프. 끊긴 데 없음. 배경 소음 연속. 갈매기 소리가 한 번도 끊기지 않습니다.
 Présidente: Et les voix ?
 그럼 목소리는요?
-Expert: J'ai comparé la voix du conseiller de 1997 avec l'enregistrement de l'entretien du vingt-sept juillet. (un silence) Trente ans de différence. Mais la même personne. Avec une très forte probabilité.
-1997년 보좌관 목소리를 7월 27일 인터뷰 녹음과 비교했습니다. (침묵) 삼십 년 차이. 하지만 같은 사람입니다. 매우 높은 확률로요.
+Expert: J'ai comparé la voix du conseiller de 1997 avec l'enregistrement de l'entretien du vingt-sept juillet. (un silence) Presque trente ans de différence. Mais la même personne. Avec une très forte probabilité.
+1997년 보좌관 목소리를 7월 27일 인터뷰 녹음과 비교했습니다. (침묵) 거의 삼십 년 차이. 하지만 같은 사람입니다. 매우 높은 확률로요.
 Lacombe: Et le fait qu'elle ait été enregistrée sans autorisation ?
 그럼 허가 없이 녹음됐다는 사실은요?
 Présidente: (sans attendre la réponse d'Aubry) Maître Lacombe. (un silence) Une conférence de presse est faite pour que les journalistes l'enregistrent. C'est même un peu le principe. (un silence) Témoin suivant.
@@ -127,8 +127,8 @@ Thomas: (il lève la main ; elle tremble un peu) Je le jure.
 (손을 든다. 조금 떨린다) 맹세합니다.
 Présidente: Votre relation avec les parties ?
 당사자들과의 관계는?
-Thomas: (un silence) J'ai travaillé au Phare pendant deux ans. (un silence) Et pendant ces deux ans, j'ai été payé par Argos pour leur transmettre des informations sur le journal. Trois mille euros par mois. En liquide, puis par une société de conseil.
-(침묵) 르 파르에서 이 년 동안 일했습니다. (침묵) 그리고 그 이 년 동안 신문사 정보를 넘기는 대가로 아르고스에서 돈을 받았습니다. 한 달에 삼천 유로. 처음엔 현금으로, 그다음엔 컨설팅 회사를 통해서.
+Thomas: (un silence) J'ai travaillé au Phare pendant presque deux ans. (un silence) Et pendant tout ce temps, j'ai été payé par Argos pour leur transmettre des informations sur le journal. Trois mille euros par mois. En liquide, puis par une société de conseil.
+(침묵) 르 파르에서 이 년 가까이 일했습니다. (침묵) 그리고 그동안 내내 신문사 정보를 넘기는 대가로 아르고스에서 돈을 받았습니다. 한 달에 삼천 유로. 처음엔 현금으로, 그다음엔 컨설팅 회사를 통해서.
 Présidente: Qui vous a recruté ?
 누가 당신을 포섭했습니까?
 Thomas: M. Marc Dorval. Directeur de la sécurité d'Argos. (un silence) Dans un café près de la gare Saint-Lazare. En octobre, il y a deux ans.
@@ -201,8 +201,8 @@ Présidente: (quinze heures) Madame la procureure, vos réquisitions.
 (오후 세 시) 검사님, 구형하시죠.
 Procureure: (une femme jeune, sérieuse, se lève) Madame la présidente. (un silence) Le ministère public a examiné les quarante et un passages. (un silence) Il les a comparés aux pièces. Une par une.
 (젊고 진지한 여성이 일어선다) 재판장님. (침묵) 검찰은 마흔한 개 구절을 검토했습니다. (침묵) 증거와 하나하나 대조했습니다.
-Procureure: (un silence) Nous constatons que chaque fait publié repose sur un document public, un témoignage direct ou un enregistrement réalisé avec l'accord de la personne concernée. (un silence) Nous constatons que toutes les personnes mises en cause ont été interrogées avant publication. (un silence) Nous constatons l'absence d'animosité personnelle dans les termes employés.
-(침묵) 우리는 보도된 모든 사실이 공공 문서, 직접 증언, 또는 당사자 동의하에 이루어진 녹음에 근거하고 있음을 확인합니다. (침묵) 의혹 대상자 전원이 보도 전에 질문을 받았음을 확인합니다. (침묵) 사용된 표현에 개인적 적의가 없음을 확인합니다.
+Procureure: (un silence) Nous constatons que chaque fait publié repose sur un document public, un témoignage direct ou un enregistrement réalisé publiquement ou avec l'accord de la personne concernée. (un silence) Nous constatons que toutes les personnes mises en cause ont été interrogées avant publication. (un silence) Nous constatons l'absence d'animosité personnelle dans les termes employés.
+(침묵) 우리는 보도된 모든 사실이 공공 문서, 직접 증언, 또는 공개적으로나 당사자 동의하에 이루어진 녹음에 근거하고 있음을 확인합니다. (침묵) 의혹 대상자 전원이 보도 전에 질문을 받았음을 확인합니다. (침묵) 사용된 표현에 개인적 적의가 없음을 확인합니다.
 Procureure: (un silence) Le ministère public estime que la bonne foi des prévenus est établie. (un silence) Il requiert la relaxe.
 (침묵) 검찰은 피고인들의 선의가 입증되었다고 판단합니다. (침묵) 무죄를 구형합니다.
 Léa: (au troisième rang, à voix basse, à Karim) La procureure demande la relaxe ? (un silence) C'est possible, ça ?

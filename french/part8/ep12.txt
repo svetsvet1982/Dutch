@@ -169,8 +169,8 @@ Julien: (il appuie sur « lecture » ; le magnétophone grésille ; des chaises,
 («재생»을 누른다. 녹음기가 지직거린다. 의자 소리, 갈매기 소리. 그러다 억양 섞인 앙주의 굵은 목소리) «앙주 마르케티, 주간지입니다. 쉬드바티망 앵쉴레르라는 회사를 아십니까?»
 Saint-Clair: (sur la cassette, la voix jeune) « Monsieur… Marchetti, n'est-ce pas ? Je ne connais pas cette société. (un silence) Vous écrivez beaucoup, monsieur Marchetti. On me l'a dit. »
 (카세트에서, 젊은 목소리) «선생님… 마르케티 씨, 맞죠? 저는 그 회사를 모릅니다. (침묵) 많이 쓰시죠, 마르케티 씨. 그렇게 들었어요.»
-Julien: (il appuie sur « stop » ; un silence total dans la bibliothèque ; on entend seulement une horloge) Vingt et un mars 1997. Conférence de presse du ministère, au port de Bastia. (un silence) Vous avez dit son nom, monsieur Saint-Clair. Avant qu'il se présente complètement.
-(«정지»를 누른다. 서재에 완전한 침묵. 시계 소리만 들린다) 1997년 3월 21일. 바스티아 항구, 부처 기자회견. (침묵) 그분 이름을 부르셨습니다, 생클레르 씨. 그분이 자기소개를 다 마치기도 전에.
+Julien: (il appuie sur « stop » ; un silence total dans la bibliothèque ; on entend seulement une horloge) Vingt et un mars 1997. Conférence de presse du ministère, au port de Bastia. (un silence) Vous saviez qui il était, monsieur Saint-Clair. Bien avant qu'il se présente.
+(«정지»를 누른다. 서재에 완전한 침묵. 시계 소리만 들린다) 1997년 3월 21일. 바스티아 항구, 부처 기자회견. (침묵) 그분이 누군지 알고 계셨습니다, 생클레르 씨. 그분이 자기소개를 하기 훨씬 전부터.
 Saint-Clair: (pour la première fois, il ne sourit plus ; il regarde le magnétophone, longtemps) Où avez-vous trouvé ça ?
 (처음으로 웃지 않는다. 녹음기를 오래 바라본다) 그걸 어디서 찾았죠?
 Julien: Dans le magnétophone de mon père. (un silence) Ma mère l'a gardé vingt-trois ans. (un silence) Un expert d'un laboratoire de Lyon confirmera que la bande n'a pas été modifiée. Et une journaliste présente ce jour-là a accepté de témoigner.
@@ -333,7 +333,7 @@ le procureur | 르 프로뀌뢰르 | 검사 (B2)
 **대과거 (B2):** Il avait souri. / Il était allé voir Ange. / une société que vous aviez recommandée. (과거보다 더 이전)
 **j'ai dû + 동사원형 (B2):** 추측의 devoir. J'ai dû appeler… = 아마 전화했을 것이다.
 **pour que + 접속법 (B2):** pour que la procédure soit respectée / pour qu'un port se construise.
-**avant que + 접속법 (B2):** avant qu'il se présente complètement.
+**avant que + 접속법 (B2):** bien avant qu'il se présente.
 **si c'en était un, il serait… (C1):** si + 반과거, 조건법 현재 = 현재 사실 반대 가정.
 **Disons que… (B2):** "~라고 해 두죠". 말을 바꾸거나 누그러뜨릴 때.
 **Touché. (C1):** 펜싱에서 온 말. 상대 지적이 맞았음을 인정.

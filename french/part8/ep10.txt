@@ -181,8 +181,8 @@ Karim: (il revient avec son café, les yeux rouges) On répond comment ?
 (빨개진 눈으로 커피를 들고 돌아온다) 어떻게 대응해요?
 Aubry: Avec la vérité. Et des chiffres. (un silence) Karim, tu publies tout. Le nombre de donateurs. Le don moyen. Le pourcentage de dons venus de l'étranger. (un silence) Sans noms. Les noms, ça ne regarde personne.
 진실로. 그리고 숫자로. (침묵) 카림, 전부 공개해. 기부자 수. 평균 기부액. 해외 기부 비율. (침묵) 이름은 빼고. 이름은 아무도 상관할 일이 아니야.
-Karim: (il tape déjà) Vingt-huit mille donateurs. Don moyen : vingt-quatre euros. (un silence) Dons depuis l'étranger : deux virgule trois pour cent. Surtout des Français qui vivent en Belgique et en Allemagne.
-(벌써 타이핑 중이다) 기부자 이만팔천 명. 평균 기부액: 이십사 유로. (침묵) 해외 기부: 2.3퍼센트. 주로 벨기에랑 독일에 사는 프랑스인들.
+Karim: (il tape déjà) Vingt-huit mille donateurs. Don moyen : vingt-deux euros. (un silence) Dons depuis l'étranger : deux virgule trois pour cent. Surtout des Français qui vivent en Belgique et en Allemagne.
+(벌써 타이핑 중이다) 기부자 이만팔천 명. 평균 기부액: 이십이 유로. (침묵) 해외 기부: 2.3퍼센트. 주로 벨기에랑 독일에 사는 프랑스인들.
 Aubry: (il hoche la tête) Et le plus gros don ?
 (고개를 끄덕인다) 그리고 최고 기부액은?
 Karim: Mille euros. (un silence) Quatorze personnes. Un ancien juge. Une chirurgienne. Un chauffeur de taxi qui a écrit : « J'ai lu les Argos Files dans mon taxi, entre deux clients. »
@@ -241,8 +241,8 @@ Marie: (elle monte dans le train ; les portes se ferment ; à travers la vitre, 
 (기차에 오른다. 문이 닫힌다. 유리창 너머로 손을 들고 소리 없이 입 모양으로 말한다) 자랑스러워했을 거야.
 Karim: (dimanche, dix-huit heures ; au Zinc ; toute l'équipe est serrée autour d'une table ; l'ordinateur de Karim est au milieu ; le compteur affiche : 987 340 €) Douze mille six cent soixante euros. (un silence) Il manque douze mille six cent soixante euros.
 (일요일 저녁 여섯 시. 르 쟁. 팀 전원이 탁자 하나에 빽빽이 모였다. 가운데 카림의 노트북. 계기판: 987,340 €) 만이천육백육십 유로. (침묵) 만이천육백육십 유로 남았어요.
-Gilles: (il ne quitte pas l'écran des yeux) Quarante-sept heures. (un silence) On a lancé il y a quarante-sept heures et demie.
-(화면에서 눈을 떼지 않는다) 마흔일곱 시간. (침묵) 마흔일곱 시간 반 전에 시작했어.
+Gilles: (il ne quitte pas l'écran des yeux) Quarante-six heures. (un silence) On a lancé il y a quarante-six heures et demie.
+(화면에서 눈을 떼지 않는다) 마흔여섯 시간. (침묵) 마흔여섯 시간 반 전에 시작했어.
 Camille: (elle se ronge les ongles) Allez… allez…
 (손톱을 깨문다) 제발… 제발…
 Momo: (il apporte des verres) Personne ne boit avant le million. (un silence) C'est la règle de la maison.
@@ -267,8 +267,8 @@ Julien: (il s'arrête au milieu des cris ; un long silence) Quelqu'un qui connai
 (환호 속에서 멈춘다. 긴 침묵) 우리 아빠를 알았던 누군가. (침묵) 아빠 글을 읽던 누군가.
 Hélène: (elle se lève, son verre à la main ; peu à peu, tout le monde se tait) Il y a deux jours, j'ai dit non à trois millions d'euros. (un silence) Ce soir, trente-neuf mille personnes nous ont donné un million. (un silence) C'est moins d'argent. (un silence) Et c'est beaucoup plus que ça.
 (잔을 들고 일어선다. 차츰 모두 조용해진다) 이틀 전에 나는 삼백만 유로를 거절했어. (침묵) 오늘 밤 삼만구천 명이 우리에게 백만 유로를 줬어. (침묵) 더 적은 돈이야. (침묵) 그리고 그보다 훨씬 더 큰 거야.
-Hélène: (un silence) Demain, on trouve un imprimeur. Un hébergeur. (un silence) Et on retourne au travail. (un silence) Parce que trente-neuf mille personnes attendent le prochain article.
-(침묵) 내일 인쇄소를 찾고. 호스팅 업체를 찾자. (침묵) 그리고 다시 일하자. (침묵) 삼만구천 명이 다음 기사를 기다리고 있으니까.
+Hélène: (un silence) Demain, on signe avec l'imprimeur. Avec l'hébergeur. (un silence) Et on retourne au travail. (un silence) Parce que trente-neuf mille personnes attendent le prochain article.
+(침묵) 내일 인쇄소랑 계약하고. 호스팅 업체랑도 계약하자. (침묵) 그리고 다시 일하자. (침묵) 삼만구천 명이 다음 기사를 기다리고 있으니까.
 Gilles: (il lève son verre) Au Phare !
 (잔을 든다) 르 파르를 위하여!
 Tous: Au Phare !

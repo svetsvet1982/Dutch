@@ -185,8 +185,8 @@ Marcellin: (il se tourne vers Gilles) Monsieur Ravel ? (un silence) Vous avez tr
 (질 쪽으로 돌아선다) 라벨 씨? (침묵) 당신도 삼십 퍼센트가 있죠. 당신도 삼백만을 거절합니까?
 Gilles: (un silence ; il regarde Hélène, puis Marcellin) Ma mère était notre première abonnée. En 2014. Elle a payé un an d'avance. (un silence) Elle disait : « Je fais un placement sur mon fils. »
 (침묵. 엘렌을 보고, 마르셀랭을 본다) 우리 어머니가 첫 번째 구독자였어요. 2014년에. 일 년 치를 선불로 내셨죠. (침묵) 그러셨어요. «아들한테 투자하는 거야.»
-Gilles: (il se lève) Je ne vendrai pas le placement de ma mère. (un silence) La porte est là, monsieur Marcellin. (un silence) Momo vous raccompagne.
-(일어선다) 어머니의 투자를 팔지 않겠습니다. (침묵) 문은 저쪽입니다, 마르셀랭 씨. (침묵) 모모가 배웅해 드릴 겁니다.
+Gilles: (toujours debout) Je ne vendrai pas le placement de ma mère. (un silence) La porte est là, monsieur Marcellin. (un silence) Momo vous raccompagne.
+(여전히 선 채로) 어머니의 투자를 팔지 않겠습니다. (침묵) 문은 저쪽입니다, 마르셀랭 씨. (침묵) 모모가 배웅해 드릴 겁니다.
 Marcellin: (il prend son dossier ; à la porte, il se retourne) Une dernière chose. (un silence) La société des lecteurs. Dix pour cent. Ce sont des milliers de petits porteurs. (un silence) Beaucoup ont plus de soixante-dix ans. Ils ont besoin d'argent, eux aussi.
 (서류철을 챙긴다. 문 앞에서 돌아선다) 마지막으로 하나. (침묵) 독자 협회. 십 퍼센트. 수천 명의 소액 주주들이죠. (침묵) 많은 사람이 일흔이 넘었어요. 그 사람들도 돈이 필요하죠.
 Hélène: (froidement) La société des lecteurs ne vend que si son assemblée générale le décide. À la majorité. (un silence) Allez leur demander. Un par un. (un silence) Vous serez surpris.
@@ -271,8 +271,8 @@ Julien: (un petit sourire) Une dame de quatre-vingt-onze ans qui croyait que j'�
 (작게 웃으며) 날 손자로 착각한 아흔한 살 할머니 한 분. (침묵) 그리고 이렇게 말한 아저씨 한 분. «우리 동네 비둘기에 대한 기사를 드디어 써 주면 팔겠소.»
 Camille: (elle rit) Karim va écrire sur les pigeons.
 (웃는다) 카림이 비둘기 기사 쓰겠네.
-Julien: (il regarde Paris) Tu sais ce qu'une dame m'a dit, ce soir ? Elle a quatre-vingts ans. Elle habite à Rennes. (un silence) Elle a dit : « Monsieur, j'ai acheté une part de votre journal en 2015 pour vingt euros. Monsieur Marcellin m'en propose six cents. (un silence) Je refuse. Parce que mes vingt euros ont acheté quelque chose qui vaut plus que six cents. »
-(파리를 바라본다) 오늘 밤 어떤 할머니가 나한테 뭐라고 했는지 알아? 여든 살. 렌에 사셔. (침묵) 그러시더라. «2015년에 당신네 신문사 지분을 이십 유로에 샀어요. 마르셀랭 씨가 육백 유로를 제안하네요. (침묵) 거절해요. 내 이십 유로로 산 건 육백 유로보다 값진 거니까요.»
+Julien: (il regarde Paris) Tu sais ce qu'une dame m'a dit, ce soir ? Elle a quatre-vingts ans. Elle habite à Rennes. (un silence) Elle a dit : « Monsieur, j'ai acheté une part de votre journal en 2015 pour cinquante euros. Monsieur Marcellin m'en propose huit cents. (un silence) Je refuse. Parce que mes cinquante euros ont acheté quelque chose qui vaut plus que huit cents. »
+(파리를 바라본다) 오늘 밤 어떤 할머니가 나한테 뭐라고 했는지 알아? 여든 살. 렌에 사셔. (침묵) 그러시더라. «2015년에 당신네 신문사 지분을 오십 유로에 샀어요. 마르셀랭 씨가 팔백 유로를 제안하네요. (침묵) 거절해요. 내 오십 유로로 산 건 팔백 유로보다 값진 거니까요.»
 Camille: (doucement) Quoi ?
 (조용히) 뭘 샀는데?
 Julien: (un silence) Elle a dit : « Le droit de savoir. »

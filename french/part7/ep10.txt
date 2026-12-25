@@ -35,8 +35,8 @@ Nicolas: Même Hélène ?
 엘렌도?
 Léa: (elle regarde Karim et Aubry) Surtout pas Hélène. (un silence) Je rentre ce soir, Nicolas. Comme promis. Tous les soirs.
 (카림과 오브리를 본다) 특히 엘렌은 절대. (침묵) 오늘 밤 들어갈게, 니콜라. 약속대로. 매일 밤.
-Léa: (huit heures ; dans le TGV, les champs défilent par la fenêtre) Maître, qu'est-ce que vous allez lui dire, exactement ?
-(아침 여덟 시. TGV 안. 창밖으로 들판이 지나간다) 변호사님, 그 사람한테 정확히 뭐라고 하실 거예요?
+Léa: (huit heures et demie ; dans le TGV, les champs défilent par la fenêtre) Maître, qu'est-ce que vous allez lui dire, exactement ?
+(아침 여덟 시 반. TGV 안. 창밖으로 들판이 지나간다) 변호사님, 그 사람한테 정확히 뭐라고 하실 거예요?
 Aubry: (il plie son journal) La vérité. Qu'il existe une loi qui protège les lanceurs d'alerte. Qu'elle a des conditions. Et que si on les respecte, son employeur ne peut ni le licencier, ni le sanctionner, ni le poursuivre pour avoir parlé.
 (신문을 접는다) 사실을. 내부고발자를 보호하는 법이 있다는 것. 그 법엔 조건이 있다는 것. 그리고 그 조건을 지키면 고용주가 그를 해고하지도, 징계하지도, 말했다는 이유로 고소하지도 못한다는 것.
 Karim: Quelles conditions ?
@@ -97,10 +97,10 @@ Josiane: (elle regarde les trois Parisiens, puis Hugo, longtemps) Un café crèm
 (파리 사람 셋을 보고, 위고를 오래 본다) 카페 크렘. (침묵. 더 낮게) 여기선 난 아무것도 안 보고 아무것도 안 들어, 얘야. 그것도 늘 그렇듯이.
 Hugo: (quand elle est partie, il souffle) Elle connaissait mon père. (un silence) Mon père aussi travaillait à la forge. Il était fondeur. Il est mort d'un cancer à cinquante-neuf ans. (un silence) Il disait : « La forge, c'est l'honneur du village. On y fait des pièces qui doivent durer soixante ans. »
 (그녀가 가자 숨을 내쉰다) 우리 아버지를 아셨어요. (침묵) 아버지도 단조 공장에서 일했어요. 주조공이었죠. 쉰아홉에 암으로 돌아가셨어요. (침묵) 그러셨어요. «단조 공장은 마을의 자랑이다. 거기선 육십 년을 버텨야 하는 부품을 만든다.»
-Aubry: (doucement) Monsieur Lemoine… (un silence) Pardon. Hugo. Je m'appelle Pierre Aubry. Je suis l'avocat du journal. (un silence) Avant que vous disiez quoi que ce soit, je vais vous expliquer vos droits. Ensuite, vous déciderez.
-(부드럽게) 르무안 씨… (침묵) 죄송해요. 위고 씨. 전 피에르 오브리입니다. 신문사 변호사죠. (침묵) 무슨 말씀이든 하시기 전에 권리를 설명해 드리겠습니다. 그다음에 결정하세요.
+Aubry: (doucement) Monsieur… (un silence) Pardon. Hugo. Je m'appelle Pierre Aubry. Je suis l'avocat du journal. (un silence) Avant que vous disiez quoi que ce soit, je vais vous expliquer vos droits. Ensuite, vous déciderez.
+(부드럽게) 선생님… (침묵) 죄송해요. 위고 씨. 전 피에르 오브리입니다. 신문사 변호사죠. (침묵) 무슨 말씀이든 하시기 전에 권리를 설명해 드리겠습니다. 그다음에 결정하세요.
 Hugo: (il sursaute) Vous connaissez mon nom ?
-(움찔한다) 제 성을 아세요?
+(움찔한다) 제 이름을 아세요?
 Aubry: (calmement) Non. Je l'ai entendu à l'instant. La patronne vous a appelé Hugo, et votre père était fondeur ici. (un silence) Dans un village, les noms se devinent vite. C'est pour ça qu'on doit être très prudents. Pour vous.
 (침착하게) 아니요. 방금 들었어요. 주인 아주머니가 위고라고 불렀고, 아버지가 여기 주조공이었다고 하셨죠. (침묵) 마을에선 이름은 금방 짐작돼요. 그래서 아주 조심해야 하는 거예요. 당신을 위해서.
 Hugo: (il ferme les yeux une seconde) Lemoine. (un silence) Hugo Lemoine. Ingénieur qualité. Quarante et un ans. (un silence) Voilà. Maintenant, vous savez tout.
@@ -139,10 +139,10 @@ Léa: (doucement) Et le lendemain ?
 (조용히) 그다음 날은요?
 Hugo: Le lendemain, je suis retourné aux archives. Et j'ai ouvert le dossier d'à côté. (un silence) C'est comme ça que ça commence. On ouvre le dossier d'à côté. Et après, on ne peut plus s'arrêter.
 그다음 날 기록 보관소에 다시 갔어요. 그리고 옆 서류철을 열었죠. (침묵) 그렇게 시작되는 거예요. 옆 서류철을 열고. 그다음엔 멈출 수가 없어요.
-Karim: Et ce n'était pas vrai ?
-그런데 사실이 아니었어요?
-Hugo: (il sort de sa sacoche une chemise cartonnée, sans l'ouvrir) Il y a trois ans, j'ai vu un dossier où un chiffre avait été rayé. À la main. Le taux de carbone d'une pièce. (un silence) Le chiffre d'origine était au-dessus de la limite. Le nouveau chiffre, écrit au stylo, était juste en dessous.
-(가방에서 판지 서류철을 꺼내지만 열지 않는다) 삼 년 전에 숫자 하나에 줄이 그어진 서류철을 봤어요. 손으로. 어떤 부품의 탄소 함량. (침묵) 원래 숫자는 한계치보다 높았어요. 펜으로 쓴 새 숫자는 한계치 바로 아래였고요.
+Karim: Et qu'est-ce que vous avez trouvé ?
+그래서 뭘 찾으셨어요?
+Hugo: (il sort de sa sacoche une chemise cartonnée, sans l'ouvrir) Il y a trois ans, dans ce premier dossier, un chiffre avait été rayé. À la main. Le taux de carbone d'une pièce. (un silence) Le chiffre d'origine était au-dessus de la limite. Le nouveau chiffre, écrit au stylo, était juste en dessous.
+(가방에서 판지 서류철을 꺼내지만 열지 않는다) 삼 년 전, 그 첫 서류철에서 숫자 하나에 줄이 그어져 있었어요. 손으로. 어떤 부품의 탄소 함량. (침묵) 원래 숫자는 한계치보다 높았어요. 펜으로 쓴 새 숫자는 한계치 바로 아래였고요.
 Léa: Une erreur de frappe ?
 오타였을까요?
 Hugo: C'est ce que j'ai pensé. Une fois. (un silence) Puis j'en ai trouvé un deuxième. Un dixième. Un cinquantième. (un silence) Aux archives, j'en ai compté plus de deux cents. Sur vingt ans. On les appelle, entre nous, « les dossiers barrés ».

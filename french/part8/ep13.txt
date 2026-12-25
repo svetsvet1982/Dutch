@@ -39,7 +39,7 @@ Julien: La loi sur la liberté de la presse. (un silence) Avant, il fallait dema
 언론 자유법. (침묵) 그전엔 신문을 내려면 허가를 받아야 했어. 그 뒤로는 일단 내. 그리고 거짓말하면 재판받는 거지. 나중에. 먼저가 아니라.
 Léa: (elle note dans son carnet) « Après. Pas avant. » (un silence) C'est beau.
 (수첩에 적는다) «나중에. 먼저가 아니라.» (침묵) 멋지다.
-Greffière: (dix-huit heures ; dans la salle presque vide ; la juge lit, rapidement, sans lever la tête) « Par ces motifs… le tribunal… rejette la demande d'interdiction présentée par la société Orsenne et autres… condamne les demandeurs aux dépens. »
+Juge: (dix-huit heures ; dans la salle presque vide ; la juge lit, rapidement, sans lever la tête) « Par ces motifs… le tribunal… rejette la demande d'interdiction présentée par la société Orsenne et autres… condamne les demandeurs aux dépens. »
 (저녁 여섯 시. 거의 빈 법정. 재판장이 고개도 들지 않고 빠르게 읽는다) «이상의 이유로… 재판부는… 오르센 외의 금지 신청을 기각한다… 소송 비용은 신청인 부담으로 한다.»
 Hélène: (elle ferme les yeux ; un long souffle)
 (눈을 감는다. 긴 숨)
@@ -141,8 +141,8 @@ Hélène: (un silence) Ton père a fait le travail. Il a vérifié. Il a demand�
 (침묵) 너희 아버지는 할 일을 했어. 확인했고. 답변을 요청했어. 그런데 기사를 빼앗겼지. (침묵) 그분 이름 없이 그분 작업을 보도할 순 없었어. (침묵) 이름을 잊는 신문이 되고 싶지 않았어.
 Julien: (un long silence) Merci.
 (긴 침묵) 고마워.
-Hélène: (elle boit son café) Ne me remercie pas. (un silence) Demain, si le procès tourne mal, c'est ton nom et le sien qui seront attaqués. Pas le mien.
-(커피를 마신다) 고마워하지 마. (침묵) 내일 재판이 잘못되면, 공격받는 건 네 이름이랑 그분 이름이야. 내 이름이 아니라.
+Hélène: (elle boit son café) Ne me remercie pas. (un silence) En septembre, si le procès tourne mal, c'est ton nom et le sien qui seront attaqués. Pas le mien.
+(커피를 마신다) 고마워하지 마. (침묵) 9월에 재판이 잘못되면, 공격받는 건 네 이름이랑 그분 이름이야. 내 이름이 아니라.
 Julien: (il regarde le ciel qui commence à pâlir derrière Montmartre) Il a déjà été attaqué. (un silence) Cette fois, on sera nombreux à le défendre.
 (몽마르트르 너머 희미하게 밝아 오는 하늘을 본다) 이미 공격받았었어. (침묵) 이번엔 지켜 줄 사람이 많을 거야.
 Hélène: (cinq heures cinquante-cinq ; toute l'équipe est debout autour de l'ordinateur de Karim ; les cinq fenêtres européennes sont ouvertes ; personne ne parle) …
@@ -175,10 +175,10 @@ Mira: (elle lit sur son téléphone) L'AFP reprend. Reuters reprend. (un silence
 (휴대폰으로 읽는다) AFP가 받아썼어요. 로이터도요. (침묵) 망명 중인 카르잔 라디오가 기사를 생방송으로 읽고 있어요. 카르잔어로.
 Hélène: (sept heures et demie ; son téléphone vibre ; elle lit ; son visage se ferme) Marcellin. (un silence) « Bien joué, madame Vasseur. Mon offre tient toujours. Le prix a doublé. »
 (일곱 시 반. 휴대폰이 진동한다. 읽는다. 얼굴이 굳는다) 마르셀랭. (침묵) «잘하셨네요, 바쇠르 국장님. 제 제안은 여전히 유효합니다. 가격은 두 배가 됐고요.»
-Gilles: (au téléphone, depuis le train de Lille) Six millions ? (un silence) Pour un journal qu'il voulait racheter un euro il y a trois semaines ?
-(릴발 기차에서 전화로) 육백만? (침묵) 삼 주 전엔 일 유로에 사겠다던 신문을?
-Karim: Le prix de la vérité monte vite. (un silence) Aussi vite que les actions d'Orsenne descendent. Moins onze pour cent à l'ouverture de la Bourse.
-진실의 값은 빨리 오르네요. (침묵) 오르센 주가가 떨어지는 속도만큼. 증시 개장하자마자 마이너스 11퍼센트.
+Gilles: (au téléphone, depuis l'imprimerie de Lille) Six millions ? (un silence) Pour un journal qu'il voulait racheter un euro il y a trois semaines ?
+(릴 인쇄소에서 전화로) 육백만? (침묵) 삼 주 전엔 일 유로에 사겠다던 신문을?
+Karim: Le prix de la vérité monte vite. (un silence) Aussi vite que les actions d'Orsenne descendent. Moins onze pour cent attendus à l'ouverture de la Bourse.
+진실의 값은 빨리 오르네요. (침묵) 오르센 주가가 떨어지는 속도만큼. 증시 개장 때 마이너스 11퍼센트 예상이래요.
 Hélène: (elle tape une réponse, puis l'efface ; elle tape de nouveau) « Monsieur Marcellin. Trente-neuf mille personnes possèdent déjà ce journal. Demandez-leur. » (un silence ; elle envoie)
 (답장을 쓰다가 지운다. 다시 쓴다) «마르셀랭 씨. 삼만구천 명이 이미 이 신문을 소유하고 있어요. 그분들께 물어보세요.» (침묵. 보낸다)
 Aubry: (sans lever les yeux) Juridiquement inexact. (un silence) Ils ont donné, ils n'ont pas acheté de parts.
@@ -189,8 +189,8 @@ Aubry: (un petit sourire) Ça, je ne plaide pas. (un silence) Mais je suis d'acc
 (작게 웃으며) 그건 내가 변론하는 영역이 아니야. (침묵) 하지만 동의해.
 Camille: (elle regarde le site du Courrier de Paris) Et Le Courrier de Paris ? (un silence) Rien. Pas une ligne. Leur page d'accueil parle de la canicule.
 (르 쿠리에 드 파리 사이트를 본다) 그럼 르 쿠리에 드 파리는? (침묵) 아무것도. 한 줄도 없어. 첫 페이지엔 폭염 얘기만 있네.
-Julien: (sept heures ; son téléphone vibre ; un message de sa mère) « Le kiosque de la place Saint-Nicolas a reçu dix exemplaires. Je les ai tous achetés. Il en reste zéro. Le marchand est furieux. Maman. »
-(일곱 시. 휴대폰이 진동한다. 어머니의 메시지) «생니콜라 광장 가판대에 열 부가 들어왔어. 내가 전부 샀어. 남은 거 영 부. 가판대 주인이 화났어. 엄마.»
+Julien: (huit heures ; son téléphone vibre ; un message de sa mère) « Le kiosque de la place Saint-Nicolas a reçu dix exemplaires. Je les ai tous achetés. Il en reste zéro. Le marchand est furieux. Maman. »
+(여덟 시. 휴대폰이 진동한다. 어머니의 메시지) «생니콜라 광장 가판대에 열 부가 들어왔어. 내가 전부 샀어. 남은 거 영 부. 가판대 주인이 화났어. 엄마.»
 Camille: (elle lit par-dessus son épaule ; elle éclate de rire) Elle a acheté tout le stock de Bastia.
 (그의 어깨 너머로 읽는다. 폭소한다) 바스티아 재고를 전부 사셨네.
 Julien: (il rit, les larmes aux yeux) Elle va les distribuer au village. (un silence) Un par famille. Comme pour l'église.
