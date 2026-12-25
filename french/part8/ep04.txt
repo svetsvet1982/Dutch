@@ -38,15 +38,15 @@ Léa: (elle sort un stylo et écrit sur son avant-bras : AUBRY et un numéro) C'
 Léa: (quatorze heures ; place de la Sorbonne ; des centaines d'étudiants, des pancartes, de la musique, un grand soleil) Il y a beaucoup de monde. (un silence) Et beaucoup de policiers.
 (오후 두 시. 소르본 광장. 수백 명의 학생, 피켓, 음악, 쨍한 햇살) 사람 엄청 많다. (침묵) 경찰도 엄청 많고.
 Jade: (une étudiante de vingt ans, cheveux verts, une pancarte à la main) Tu es journaliste ? (un silence) C'est écrit sur ton bras.
-(초록 머리의 스무 살 여대생이 피켓을 들고) 기자예요? (침묵) 팔에 쓰여 있네.
+(초록 머리의 스무 살 여대생이 피켓을 들고) 기자야? (침묵) 팔에 쓰여 있네.
 Léa: Oui. Au Phare. (un silence) Je peux te poser des questions ?
 응. 르 파르. (침묵) 질문해도 돼?
 Jade: (elle sourit) Le Phare ! Le journal du croissant ! (un silence) Oui, pose tes questions.
 (웃는다) 르 파르! 크루아상 신문! (침묵) 응, 물어봐.
 Léa: Pourquoi tu es là ?
 왜 여기 왔어?
-Jade: (elle montre sa pancarte : « MON VISAGE N'EST PAS UNE DONNÉE ») Parce que je veux pouvoir manifester sans être fichée. (un silence) Si une caméra reconnaît mon visage, ma future entreprise peut le savoir. Mon université aussi. Mes parents aussi.
-(피켓을 보여 준다. «내 얼굴은 데이터가 아니다») 기록당하지 않고 시위할 수 있었으면 해서. (침묵) 카메라가 내 얼굴을 알아보면 미래 회사도 알 수 있잖아. 대학도. 부모님도.
+Jade: (elle montre sa pancarte : « MON VISAGE N'EST PAS UNE DONNÉE ») Parce que je veux pouvoir manifester sans être fichée. (un silence) Si une caméra reconnaît mon visage, mon futur employeur peut le savoir. Mon université aussi. Mes parents aussi.
+(피켓을 보여 준다. «내 얼굴은 데이터가 아니다») 기록당하지 않고 시위할 수 있었으면 해서. (침묵) 카메라가 내 얼굴을 알아보면 나중에 일할 회사도 알 수 있잖아. 대학도. 부모님도.
 Sami: (un garçon de vingt-deux ans, à côté d'elle, un mégaphone à la main) Et moi, mon père est venu d'Algérie. (un silence) Il me dit toujours : « Ne te fais pas remarquer. » Aujourd'hui, je veux qu'on me remarque. Mais pas par une machine.
 (그녀 옆, 확성기를 든 스물두 살 남학생) 그리고 나는, 우리 아버지가 알제리에서 왔어. (침묵) 늘 그러셔. «눈에 띄지 마라.» 오늘은 눈에 띄고 싶어. 근데 기계 말고.
 Léa: (elle filme avec son petit appareil) Tu peux répéter ça ? Pour la vidéo ?
@@ -141,7 +141,7 @@ Jade: (elle crie) Lacrymo ! Couvrez-vous le visage !
 (소리친다) 최루탄! 얼굴 가려!
 Léa: (elle tousse ; ses yeux brûlent) J'ai mal aux yeux ! (un silence) Je ne vois rien !
 (기침한다. 눈이 따갑다) 눈 아파! (침묵) 아무것도 안 보여!
-Sami: (il lui tend une petite bouteille) Tiens ! Du sérum ! Mets-le dans tes yeux ! (un silence) Ne frotte pas ! Surtout, ne frotte pas !
+Sami: (il lui tend une petite bouteille) Tiens ! Du sérum ! Mets-en dans tes yeux ! (un silence) Ne frotte pas ! Surtout, ne frotte pas !
 (작은 병을 내민다) 자! 식염수! 눈에 넣어! (침묵) 비비지 마! 절대 비비지 마!
 Léa: (elle verse le sérum dans ses yeux, en pleurant) Merci… merci…
 (울면서 눈에 식염수를 넣는다) 고마워… 고마워…
@@ -172,7 +172,7 @@ Léa: (elle hésite) Je… Je suis stagiaire. Je n'ai pas encore de carte. (un s
 Policier: (il ricane) Pas de carte. Pas de journaliste. (un silence) Un brassard, n'importe qui peut en acheter un.
 (비웃는다) 기자증 없음. 기자 아님. (침묵) 완장은 아무나 살 수 있잖아.
 Léa: (elle recule, en filmant toujours) Reculez ! Je ne fais rien de mal ! Je filme !
-(계속 촬영하며 뒤로 물러선다) 물러서세요! 전 아무 잘못도 안 해요! 찍고 있을 뿐이에요!
+(계속 촬영하며 뒤로 물러선다) 물러서세요! 전 아무 잘못도 안 하고 있어요! 찍고 있을 뿐이에요!
 Policier: (il attrape son appareil) Donne-moi ça !
 (그녀의 카메라를 잡는다) 그거 내놔!
 Léa: (elle tient l'appareil de toutes ses forces) Non ! Lâchez-moi ! (un silence) Lâchez-moi !
@@ -215,7 +215,7 @@ Adolescent: Théo. (un silence) J'ai seize ans.
 테오. (침묵) 열여섯 살.
 Léa: (elle sourit) Je connais un autre Théo. Il a neuf ans. Son papa est très courageux. (un silence) Toi aussi, tu vas être courageux. Tu vas dire la vérité à ta mère.
 (웃는다) 나 다른 테오도 알아. 아홉 살이야. 그 애 아빠가 아주 용감해. (침묵) 너도 용감할 거야. 엄마한테 사실대로 말할 거야.
-Adolescent: (il essuie ses yeux avec son épaule) Elle va crier.
+Adolescent: (il s'essuie les yeux avec l'épaule) Elle va crier.
 (어깨로 눈물을 닦는다) 소리 지를 거야.
 Sami: (de l'autre côté) Elle va crier. (un silence) Et après, elle va te faire un chocolat chaud. (un petit sourire) C'est toujours comme ça, les mères.
 (맞은편에서) 소리 지르겠지. (침묵) 그다음엔 핫초코를 만들어 줄 거야. (작게 웃으며) 엄마들은 늘 그래.
@@ -246,7 +246,7 @@ Policier: (un très court silence ; quelque chose change dans son regard ; il no
 Hélène: (dix-huit heures ; à la rédaction ; son téléphone sonne ; un numéro inconnu) Allô ?
 (저녁 여섯 시. 편집국. 휴대폰이 울린다. 모르는 번호) 여보세요?
 Jade: (au téléphone, essoufflée, la voix pleine de larmes) Madame Vasseur ? Je m'appelle Jade. Je suis étudiante. (un silence) Léa Morel… Ils l'ont arrêtée. Boulevard Saint-Michel. Elle filmait. Elle a crié votre nom.
-(전화로, 숨이 차고 울먹이는 목소리) 바쇠르 씨? 저 자드예요. 대학생이에요. (침묵) 레아 모렐… 경찰이 잡아갔어요. 생미셸 대로에서. 촬영하고 있었어요. 당신 이름을 외쳤어요.
+(전화로, 숨이 차고 울먹이는 목소리) 바쇠르 씨? 저 자드예요. 대학생이에요. (침묵) 레아 모렐… 경찰이 잡아갔어요. 생미셸 대로에서. 촬영하고 있었어요. 바쇠르 씨 이름을 외쳤어요.
 Hélène: (elle se lève d'un bond ; sa chaise tombe) Arrêtée ? (un silence) Où ? Quel commissariat ?
 (벌떡 일어선다. 의자가 넘어진다) 체포됐다고? (침묵) 어디? 어느 경찰서?
 Jade: Je ne sais pas. Ils l'ont mise dans un camion blanc. (un silence) Elle a dit : « Appelez Le Phare. » Alors j'appelle.
@@ -277,10 +277,10 @@ Hélène: (elle hoche la tête) Et Karim… (un silence) Le camion. Panoptès. E
 (고개를 끄덕인다) 그리고 카림… (침묵) 그 트럭. 파놉테스. 가스 전인 네 시에 그 애가 찍었어. (침묵) 파놉테스를 누가 만드는지 찾아봐.
 Karim: (il commence à taper) Je cherche déjà.
 (입력하기 시작한다) 벌써 찾고 있어요.
-Julien: (dix-huit heures vingt ; il entre en courant avec Camille) On a appris. (un silence) Aubry, on vient avec toi.
+Julien: (dix-huit heures vingt ; il entre en courant avec Camille) On a appris la nouvelle. (un silence) Aubry, on vient avec toi.
 (저녁 여섯 시 이십 분. 카미유와 함께 뛰어 들어온다) 소식 들었어요. (침묵) 오브리, 같이 갈게요.
-Aubry: (il prend sa sacoche) Non. Moi seul. (un silence) Un avocat dans un commissariat, c'est normal. Trois journalistes, c'est une provocation.
-(가방을 집는다) 아니. 나 혼자. (침묵) 경찰서에 변호사 한 명은 정상이야. 기자 세 명은 도발이고.
+Aubry: (il prend sa sacoche) Non. J'y vais seul. (un silence) Un avocat dans un commissariat, c'est normal. Trois journalistes, c'est une provocation.
+(가방을 집는다) 아니. 나 혼자 갈게. (침묵) 경찰서에 변호사 한 명은 정상이야. 기자 세 명은 도발이고.
 Camille: (elle hésite, puis hoche la tête) Alors on va voir Jade. L'étudiante. Pour la vidéo.
 (망설이다가 고개를 끄덕인다) 그럼 우린 자드를 만나러 갈게요. 그 대학생. 영상 때문에.
 Hélène: (son téléphone sonne encore ; elle regarde l'écran) Nicolas. (un silence ; elle décroche) Nicolas, c'est Hélène. (un silence) Oui. Je sais. (un silence) Elle va bien. Elle a été arrêtée, mais elle va bien. Notre avocat y va maintenant.
@@ -292,7 +292,7 @@ Hélène: (elle ferme les yeux, émue) Alors vous l'avez protégée mieux que mo
 Léa: (dix-neuf heures ; dans une petite cellule du commissariat, assise sur un banc de béton ; on lui a pris son sac, sa ceinture, ses lacets ; mais pas ses chaussettes ; elle regarde le mur et murmure) On ne lâche rien. (un silence) On ne lâche rien.
 (저녁 일곱 시. 경찰서 작은 유치장. 콘크리트 벤치에 앉아 있다. 가방, 벨트, 신발 끈을 빼앗겼다. 하지만 양말은 아니다. 벽을 보며 중얼거린다) 절대 포기 안 해. (침묵) 절대 포기 안 해.
 Policière: (dix-neuf heures trente ; une jeune policière ouvre la petite fenêtre de la porte et lui tend un gobelet d'eau) Tenez. (un silence) Votre avocat est arrivé. Il attend l'officier.
-(저녁 일곱 시 반. 젊은 여경이 문의 작은 창을 열고 물 한 컵을 건넨다) 여기요. (침묵) 변호사님 오셨어요. 경찰관을 기다리고 계세요.
+(저녁 일곱 시 반. 젊은 여경이 문의 작은 창을 열고 물 한 컵을 건넨다) 여기요. (침묵) 변호사님 오셨어요. 사법경찰관을 기다리고 계세요.
 Léa: (elle prend le gobelet) Merci. (un silence) Maître Aubry ?
 (컵을 받는다) 고마워요. (침묵) 오브리 변호사님이요?
 Policière: (un petit sourire) Un monsieur avec un chapeau de paille. Il a demandé à l'accueil si vous aviez mangé. (un silence) Il a apporté un croissant. On n'a pas le droit de vous le donner. (un silence) Mais il insiste.

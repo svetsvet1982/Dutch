@@ -44,10 +44,10 @@ Mira: (elle arrive avec Daria, toutes les deux portent un bouquet de fleurs jaun
 Daria: (timidement) Et ici, on peut rester devant ?
 (수줍게) 그럼 여기선 앞에 있어도 돼요?
 Léa: (doucement) Ici, on peut rester devant. (un silence) C'est même pour ça qu'on est là.
-(조용히) 여기선 앞에 있어도 돼. (침묵) 우리가 여기 있는 게 바로 그 이유야.
-Gilles: (il arrive en vélo, essoufflé, un journal sous le bras) Vous avez vu ? Les kiosques de la gare Saint-Lazare sont vides. Plus un seul Phare. (un silence) Cinq mille exemplaires imprimés en plus. Tout est parti avant huit heures.
+(조용히) 여기선 앞에 있어도 돼. (침묵) 바로 그래서 우리가 여기 있는 거야.
+Gilles: (il arrive à vélo, essoufflé, un journal sous le bras) Vous avez vu ? Les kiosques de la gare Saint-Lazare sont vides. Plus un seul Phare. (un silence) Cinq mille exemplaires imprimés en plus. Tout est parti avant huit heures.
 (자전거를 타고 숨을 헐떡이며 신문을 옆구리에 끼고 온다) 봤어? 생라자르 역 가판대가 텅 비었어. 르 파르가 한 부도 없어. (침묵) 오천 부 더 찍었는데. 여덟 시 전에 다 나갔어.
-Lévêque: (un vieil homme aux cheveux blancs en désordre, une canne à la main, s'approche lentement) Bonjour, mademoiselle. (un silence) Je suis venu par le métro. À soixante-quinze ans. Ligne trois. Quarante minutes debout.
+Lévêque: (un vieil homme aux cheveux blancs en désordre, une canne à la main, s'approche lentement) Bonjour, mademoiselle. (un silence) Je suis venu en métro. À soixante-quinze ans. Ligne trois. Quarante minutes debout.
 (흰머리가 헝클어진 노인이 지팡이를 짚고 천천히 다가온다) 안녕하세요, 아가씨. (침묵) 지하철 타고 왔어요. 일흔다섯에. 3호선. 사십 분 서서.
 Léa: (surprise, émue) Professeur Lévêque !
 (놀라고 감동해서) 레베크 교수님!
@@ -81,10 +81,10 @@ Julien: Julien Marchetti. Trente-huit ans. Né à Bastia. Journaliste depuis sei
 쥘리앵 마르케티. 서른여덟 살. 바스티아 출생. 기자 십육 년 차. 르 파르에서 구 년. (침묵) 아버지도 기자였습니다. 2003년에 돌아가셨습니다.
 Vidal: (il note) Je sais. (un silence) Ange Marchetti. Un quotidien régional, puis un petit hebdomadaire. Une enquête sur des marchés publics qui n'a jamais été publiée.
 (적는다) 압니다. (침묵) 앙주 마르케티. 지역 일간지, 그다음엔 작은 주간지. 끝내 보도되지 못한 공공 계약 탐사.
-Julien: (il se raidit) Vous avez bien préparé.
+Julien: (il se raidit) Vous avez bien préparé votre dossier.
 (몸이 굳는다) 준비 잘하셨네요.
 Vidal: (sans expression) C'est mon métier, monsieur Marchetti. (un silence) Le vingt-deux juin, vous avez signé un article qui décrit le contenu d'une annexe technique à un contrat entre Orsenne Défense et le ministère de l'Intérieur de la République de Kharzan. (un silence) Cette annexe est classifiée au niveau « Secret ». Vous le saviez ?
-(무표정하게) 그게 제 일입니다, 마르케티 씨. (침묵) 유월 이십이일, 당신은 오르센 디펑스와 하르잔 공화국 내무부 간 계약의 기술 부속서 내용을 묘사한 기사에 서명했습니다. (침묵) 그 부속서는 «비밀» 등급으로 분류되어 있습니다. 알고 있었습니까?
+(무표정하게) 그게 제 일입니다, 마르케티 씨. (침묵) 유월 이십이일, 당신은 오르센 디펑스와 하르잔 공화국 내무부 간 계약의 기술 부속서 내용을 기술한 기사에 서명했습니다. (침묵) 그 부속서는 «비밀» 등급으로 분류되어 있습니다. 알고 있었습니까?
 Julien: (calmement) Non. (un silence) Le document que j'ai consulté ne portait aucune mention de classification. Aucun tampon. Aucune marque.
 (침착하게) 아니요. (침묵) 제가 열람한 문서엔 기밀 분류 표시가 전혀 없었습니다. 도장도. 표시도.
 Vidal: Vous l'avez consulté. Où ? Quand ? (un silence) Par quel moyen ?
@@ -212,7 +212,7 @@ Lévêque: (quatorze heures ; une journaliste de télévision lui tend un micro 
 Journaliste TV: Vous soutenez Le Phare ?
 르 파르를 지지하십니까?
 Lévêque: (il réfléchit) Je soutiens les documents. (un silence) Les documents de cette forge mentaient. Le Phare l'a montré. Le reste, c'est de la politique. Et à mon âge, je n'ai plus le temps pour la politique.
-(생각한다) 저는 문서를 지지합니다. (침묵) 그 단조 공장의 문서는 거짓말을 했습니다. 르 파르는 그걸 보여 줬죠. 나머지는 정치입니다. 그리고 내 나이엔 정치에 쓸 시간이 없어요.
+(생각한다) 저는 문서를 지지합니다. (침묵) 그 단조 공장의 문서는 거짓말을 했습니다. 르 파르는 그걸 보여 줬죠. 나머지는 정치입니다. 그리고 제 나이엔 정치에 쓸 시간이 없어요.
 Momo: (il lui tend un croissant quand la caméra s'éloigne) Professeur. (un silence) Vous parlez mieux que les ministres.
 (카메라가 멀어지자 그에게 크루아상을 내민다) 교수님. (침묵) 장관들보다 말씀을 잘하시네요.
 Vidal: (quinze heures ; dans la salle d'audition ; il pousse une photo vers Julien) Une dernière chose. (un silence) Connaissez-vous cet homme ?
@@ -237,7 +237,7 @@ Aubry: Comme Lacombe à Nouméa. Comme Delmas à Montrouge. (un silence) Les fon
 누메아의 라콩브처럼. 몽루주의 델마처럼. (침묵) 정직한 공무원들은 끝에 늘 진짜 문장 하나가 있어. 문 앞까지 기다리기만 하면 돼.
 Camille: (dans la salle d'attente, elle se lève d'un bond quand elle les voit) Julien !
 (대기실에서 그들을 보자 벌떡 일어선다) 쥘리앵!
-Julien: (il la prend dans ses bras) Cinq heures. (un silence) Ils m'ont posé cent questions. J'ai répondu à soixante. J'ai refusé quarante.
+Julien: (il la prend dans ses bras) Cinq heures. (un silence) Ils m'ont posé cent questions. J'ai répondu à soixante. J'en ai refusé quarante.
 (그녀를 안는다) 다섯 시간. (침묵) 질문 백 개를 했어. 예순 개에 답했고. 마흔 개를 거부했어.
 Camille: (elle sort le croissant écrasé de la poche de sa veste) Tu n'as pas mangé le croissant de Momo.
 (그의 재킷 주머니에서 짓눌린 크루아상을 꺼낸다) 모모 크루아상 안 먹었네.
@@ -274,7 +274,7 @@ Aubry: (il pose son carnet sur la table) Et il nous a dit l'essentiel. À la por
 Gilles: Ça veut dire quoi, pour nous ?
 그게 우리한테 무슨 뜻이에요?
 Aubry: Ça veut dire que si l'annexe a été classifiée après le vingt-deux juin, l'accusation s'effondre. (un silence) On ne peut pas compromettre un secret qui n'existait pas encore. (un silence) Et ça voudrait dire que quelqu'un, chez Orsenne ou au ministère, a fabriqué ce secret pour nous punir.
-그 부속서가 유월 이십이일 이후에 기밀로 분류됐다면 혐의가 무너진다는 뜻이야. (침묵) 아직 존재하지도 않던 비밀을 누설할 수는 없으니까. (침묵) 그리고 오르센이나 국방부의 누군가가 우리를 벌하려고 그 비밀을 만들어 냈다는 뜻이 되겠지.
+그 부속서가 유월 이십이일 이후에 기밀로 분류됐다면 혐의가 무너진다는 뜻이야. (침묵) 아직 존재하지도 않던 비밀을 누설할 수는 없으니까. (침묵) 그리고 오르센이나 정부 부처의 누군가가 우리를 벌하려고 그 비밀을 만들어 냈다는 뜻이 되겠지.
 Hélène: (un long silence) Fabriquer un secret. (un silence) Saint-Clair a été directeur de cabinet à la Défense.
 (긴 침묵) 비밀을 만들어 낸다. (침묵) 생클레르가 국방부 비서실장이었지.
 Aubry: Nous n'avons aucune preuve. (un silence) Mais nous avons une date à chercher. Et quelqu'un, quelque part, connaît cette date.
