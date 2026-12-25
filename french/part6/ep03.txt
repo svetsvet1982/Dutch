@@ -21,12 +21,12 @@ Léa: Une filature inversée.
 거꾸로 미행.
 Julien: (il sourit) Camille serait fière de nous.
 (웃으며) 카미유가 자랑스러워하겠네.
-Mira: (elle regarde Julien) Et si ils m'attrapent ? Dans la rue ?
+Mira: (elle regarde Julien) Et s'ils m'attrapent ? Dans la rue ?
 (쥘리앵을 바라보며) 그런데 길에서 저를 잡으면요?
 Julien: Ils ne vont pas vous attraper. Ils veulent savoir où vous dormez. Pas vous enlever en plein jour, devant tout le monde. (un silence) Et nous serons là. Toujours à moins de cinquante mètres.
 안 잡을 거예요. 당신이 어디서 자는지 알고 싶은 거지, 대낮에 모두가 보는 앞에서 납치하려는 게 아니에요. (침묵) 그리고 우리가 있을 거예요. 항상 50미터 안에.
 Hélène: (elle donne à Mira un petit objet rond et gris) Le bouton de Karim. Si vous avez peur, vraiment peur, vous appuyez trois secondes. Et on arrive.
-(미라에게 둥글고 작은 회색 물건을 건네며) 카림의 버튼이에요. 무서우면, 정말 무서우면, 3초 누르세요. 그럼 우리가 가요.
+(미라에게 둥글고 작은 회색 물건을 건네며) 카림의 버튼이에요. 무서우면, 정말 무서우면, 3초 동안 누르세요. 그럼 우리가 가요.
 Mira: (elle le met dans sa poche) Un caillou.
 (주머니에 넣으며) 조약돌.
 Karim: (il sourit) Un caillou très intelligent.
@@ -38,7 +38,7 @@ Julien: Dans la rue. Comme toujours.
 Léa: (neuf heures trente, dans la rue, à côté de Karim, avant de se séparer) J'ai les mains froides.
 (아홉 시 반, 흩어지기 전 거리에서 카림 옆에서) 손이 차가워요.
 Karim: C'est normal. Moi aussi. (il sourit) La première filature de Camille, elle a vomi dans une poubelle avant de commencer. Elle me l'a raconté.
-정상이야. 나도 그래. (웃으며) 카미유는 첫 미행 때 시작 전에 쓰레기통에 토했대. 직접 말해 줬어.
+당연해. 나도 그래. (웃으며) 카미유는 첫 미행 때 시작 전에 쓰레기통에 토했대. 직접 말해 줬어.
 Léa: (elle rit) Camille ? Vraiment ?
 (웃으며) 카미유가요? 진짜요?
 Karim: Vraiment. (un silence) La peur, c'est bien. Ça veut dire que tu fais attention. Le jour où tu n'as plus peur, c'est là que tu fais des erreurs.
@@ -66,7 +66,7 @@ Léa: (sans hésiter) Mon copain. Il est toujours en retard.
 Léa: (elle regarde la rue : des gens qui marchent, des mères avec des poussettes, un livreur, deux vieux messieurs qui parlent devant un kiosque) Je ne vois rien de bizarre.
 (거리를 본다. 걷는 사람들, 유모차 끄는 엄마들, 택배 기사, 신문 가판대 앞에서 얘기하는 할아버지 둘) 이상한 건 안 보여요.
 Karim: Normal. Les gens bizarres ne ressemblent pas à des gens bizarres. (un silence) Cherche quelqu'un qui ne fait rien. Qui attend. Qui ne regarde pas son téléphone, mais qui le tient.
-정상이야. 이상한 사람은 이상한 사람처럼 안 생겼어. (침묵) 아무것도 안 하는 사람을 찾아. 기다리는 사람. 휴대폰을 보지는 않는데 손에 들고만 있는 사람.
+당연하지. 이상한 사람은 이상한 사람처럼 안 생겼어. (침묵) 아무것도 안 하는 사람을 찾아. 기다리는 사람. 휴대폰을 보지는 않는데 손에 들고만 있는 사람.
 Léa: (elle regarde encore ; devant le kiosque, un homme d'une trentaine d'années, une veste en cuir noire, il tient un journal mais ne tourne pas les pages) Il y a un homme. Devant le kiosque. Une veste en cuir. Il lit un journal. Mais il ne tourne pas les pages.
 (다시 본다. 가판대 앞, 서른 살쯤 된 남자, 검은 가죽 재킷, 신문을 들고 있지만 페이지를 넘기지 않는다) 남자가 있어요. 가판대 앞. 가죽 재킷. 신문을 읽어요. 근데 페이지를 안 넘겨요.
 Karim: Bien vu. (un silence) Depuis combien de temps ?
@@ -82,7 +82,7 @@ Léa: (elle regarde l'homme à la veste en cuir) Il a levé les yeux. Il a regar
 Julien: (dans l'oreillette) Il prévient quelqu'un.
 (이어폰 속) 누군가한테 알리는 거야.
 Karim: Et la voiture grise ? Quelqu'un la voit ?
-그럼 회색 차는? 누구 보여?
+그럼 회색 차는? 본 사람 있어?
 Julien: Pas encore.
 아직.
 Mira: (onze heures, elle sort de l'école avec un grand sac en tissu plein de livres ; elle marche vers le métro Tolbiac) …
@@ -96,7 +96,7 @@ Julien: J'y vais.
 Léa: (elle sort de la boulangerie, elle marche, son croissant à la main ; elle regarde les vitrines) Il marche vite. Il ne regarde pas derrière lui.
 (빵집에서 나와 크루아상을 손에 들고 걷는다. 쇼윈도를 본다) 빨리 걸어요. 뒤를 안 봐요.
 Karim: Normal. Il pense qu'il est le chasseur. (un silence) Les chasseurs ne regardent jamais derrière eux.
-정상이야. 자기가 사냥꾼이라고 생각하니까. (침묵) 사냥꾼은 절대 뒤를 안 봐.
+당연하지. 자기가 사냥꾼이라고 생각하니까. (침묵) 사냥꾼은 절대 뒤를 안 봐.
 Léa: (devant le métro Tolbiac) Mira descend l'escalier. L'homme aussi.
 (톨비악 역 앞) 미라가 계단을 내려가요. 남자도요.
 Julien: (dans l'oreillette, sur le quai) Je suis sur le quai. Direction La Courneuve. Je vois Mira. Elle attend au milieu du quai.
@@ -104,7 +104,7 @@ Julien: (dans l'oreillette, sur le quai) Je suis sur le quai. Direction La Courn
 Léa: (elle arrive sur le quai ; elle reste près de l'escalier, derrière une affiche de cinéma) L'homme est à côté d'un distributeur de boissons. À dix mètres d'elle.
 (승강장에 도착한다. 영화 포스터 뒤, 계단 근처에 있다) 남자는 음료 자판기 옆에 있어요. 그녀한테서 10미터.
 Karim: (il arrive aussi, par l'autre escalier) Et il y a quelqu'un d'autre.
-(그도 다른 계단으로 도착한다) 그리고 다른 사람이 있어.
+(그도 다른 계단으로 도착한다) 그리고 다른 사람도 있어.
 Léa: Qui ?
 누구요?
 Karim: (très bas) Une femme. Manteau beige. Cheveux blonds, courts. Un sac de sport. (un silence) Elle était dans la boulangerie avec toi, Léa. À la table du fond.
@@ -138,7 +138,7 @@ Julien: (dans l'oreillette) Elle descend. L'homme aussi. Il est derrière elle. 
 Léa: La femme reste assise. (un silence) Elle ne descend pas !
 여자는 그대로 앉아 있어요. (침묵) 안 내려요!
 Karim: (il réfléchit une seconde) Elle reste dans le métro. Pour voir si quelqu'un suit l'homme. (un silence) Pour voir si quelqu'un nous suit, nous.
-(1초 생각하며) 지하철에 남는 거야. 누가 그 남자를 따라가는지 보려고. (침묵) 누가 우리를 따라가는지 보려고.
+(1초 생각하며) 지하철에 남는 거야. 누가 그 남자를 따라가는지 보려고. (침묵) 누가 우리를 따라오는지 보려고.
 Léa: Alors on descend ou pas ?
 그럼 내려요, 말아요?
 Karim: (très bas) On ne descend pas. Julien suit Mira et l'homme. Nous, on reste avec la femme. On ne la perd pas.
@@ -146,7 +146,7 @@ Karim: (très bas) On ne descend pas. Julien suit Mira et l'homme. Nous, on rest
 Julien: (dans l'oreillette, essoufflé) Ligne 6. Direction Nation. Mira est sur le quai. L'homme aussi. (un silence) Il téléphone.
 (이어폰 속, 숨을 헐떡이며) 6호선. 나시옹 방향. 미라는 승강장에 있어. 남자도. (침묵) 전화하고 있어.
 Julien: (dans la ligne 6 ; le métro sort du tunnel et roule au-dessus de la Seine, sur le pont de Bercy ; il est debout dans la même voiture que l'homme à la veste en cuir, au fond) Il regarde autour de lui. (un silence) Il m'a vu. Je crois qu'il m'a vu.
-(6호선 안. 지하철이 터널을 빠져나와 베르시 다리 위로 센강을 건넌다. 가죽 재킷 남자와 같은 칸 안쪽에 서 있다) 주위를 둘러봐. (침묵) 날 봤어. 본 것 같아.
+(6호선 안. 지하철이 터널을 빠져나와 베르시 다리 위로 센강을 건넌다. 가죽 재킷 남자와 같은 칸 안쪽에 서 있다) 주위를 둘러보고 있어. (침묵) 날 봤어. 본 것 같아.
 Karim: (dans l'oreillette) Change de wagon ! À la prochaine station. Descends, et remonte dans la voiture d'à côté.
 (이어폰 속) 칸 바꿔! 다음 역에서. 내렸다가 옆 칸에 다시 타.
 Julien: (à la station Quai de la Gare, il descend, il marche trois pas sur le quai, il remonte dans la voiture suivante juste avant que les portes se ferment) C'est fait. Je suis dans la voiture d'après.
@@ -154,12 +154,12 @@ Julien: (à la station Quai de la Gare, il descend, il marche trois pas sur le q
 Karim: Il te regarde encore ?
 아직도 너 쳐다봐?
 Julien: (il regarde à travers la vitre entre les voitures) Non. Il regarde Mira. (un silence) Il a oublié le monsieur avec le vélo pliant.
-(칸 사이 유리를 통해 보며) 아니. 미라를 봐. (침묵) 접이식 자전거 든 아저씨는 잊어버렸네.
+(칸 사이 유리를 통해 보며) 아니. 미라를 보고 있어. (침묵) 접이식 자전거 든 아저씨는 잊어버렸네.
 Karim: Tu as un vélo pliant ?
 접이식 자전거 있어?
 Julien: Je l'ai acheté hier. Un homme avec un vélo pliant, personne ne le soupçonne. (un silence) On le tient. Il ne sait pas qu'on est là.
 어제 샀어. 접이식 자전거 든 남자는 아무도 의심 안 해. (침묵) 잡았다. 우리가 여기 있는 걸 몰라.
-Léa: (dans la ligne 7, le métro repart ; la femme au manteau beige se lève à la station suivante, Tolbiac… non, Les Gobelins) Elle se lève !
+Léa: (dans la ligne 7, le métro repart ; la femme au manteau beige se lève à la station suivante, Les Gobelins) Elle se lève !
 (7호선, 지하철이 다시 출발한다. 다음 역 레 고블랭에서 베이지 코트 여자가 일어선다) 일어나요!
 Karim: Elle descend aux Gobelins. On descend aussi. Pas tout de suite. À la dernière seconde.
 레 고블랭에서 내리네. 우리도 내려. 바로 말고. 마지막 순간에.
@@ -172,7 +172,7 @@ Léa: (elle regarde partout) Là ! L'escalier ! Le manteau beige !
 Karim: On la suit. Doucement. Pas trop près.
 따라가자. 천천히. 너무 가까이 말고.
 Julien: (dans l'oreillette) Mira est à Bercy. Elle sort. Elle va au café. (un silence) L'homme reste dehors. Devant la gare. Il regarde le café.
-(이어폰 속) 미라는 베르시야. 나가. 카페로 가. (침묵) 남자는 밖에 있어. 역 앞에. 카페를 보고 있어.
+(이어폰 속) 미라는 베르시야. 나간다. 카페로 간다. (침묵) 남자는 밖에 있어. 역 앞에. 카페를 보고 있어.
 Mira: (au même moment, au café en face de la gare de Bercy ; elle s'assoit près de la fenêtre ; elle commande un thé ; elle ouvre un livre, mais elle ne lit pas) …
 (같은 시각, 베르시 역 맞은편 카페. 창가에 앉아 차를 주문한다. 책을 펴지만 읽지 않는다) …
 Le serveur: (il pose le thé) Un thé noir. Du sucre ?
@@ -196,7 +196,7 @@ Léa: (elle veut tourner la tête vers le coin de la rue) Elle est où ? Je ne l
 Karim: (très bas, il lui prend le bras) Ne te retourne pas. Jamais. Même quand tu as peur de la perdre.
 (아주 작게, 그녀 팔을 잡으며) 뒤돌아보지 마. 절대. 놓칠까 봐 무서워도.
 Karim: (il regarde le reflet dans la vitrine) Elle s'est arrêtée au coin. Elle regarde derrière elle. (un silence) Ne bouge pas. Parle-moi des chaussures.
-(쇼윈도에 비친 모습을 보며) 모퉁이에서 멈췄어. 뒤를 봐. (침묵) 움직이지 마. 신발 얘기 해.
+(쇼윈도에 비친 모습을 보며) 모퉁이에서 멈췄어. 뒤를 보고 있어. (침묵) 움직이지 마. 신발 얘기해.
 Léa: (elle parle, d'une voix normale) Je voudrais les rouges. Mais elles coûtent cent vingt euros. C'est trop cher pour une stagiaire.
 (평범한 목소리로 말한다) 빨간 거 갖고 싶어요. 근데 120유로예요. 인턴한텐 너무 비싸요.
 Karim: (en souriant, pour la femme qui regarde peut-être) Je te les offrirai pour ton anniversaire. L'année prochaine.
@@ -249,8 +249,8 @@ Karim: (un petit sourire) Bien. (un silence) Maintenant, on rentre. Par trois ch
 (작게 웃으며) 좋아. (침묵) 이제 돌아가자. 서로 다른 세 길로.
 Julien: (dans le taxi, à côté de Mira, quinze heures ; le chauffeur fait le troisième tour de la place de la Nation) Encore une fois, s'il vous plaît.
 (오후 세 시, 택시 안 미라 옆. 기사가 나시옹 광장을 세 번째 돌고 있다) 한 번 더 부탁해요.
-Le chauffeur: (il regarde dans son rétroviseur) Monsieur, c'est la troisième fois. Vous êtes sûr que vous êtes perdus ?
-(백미러를 보며) 손님, 세 번째예요. 길 잃으신 거 확실해요?
+Le chauffeur: (il regarde dans son rétroviseur) Monsieur, c'est la troisième fois. Vous êtes sûr que vous n'êtes pas perdus ?
+(백미러를 보며) 손님, 세 번째예요. 정말 길 잃으신 거 아니에요?
 Julien: (il sourit) On fait du tourisme. On aime beaucoup cette place.
 (웃으며) 관광 중이에요. 이 광장이 아주 좋아서요.
 Mira: (elle rit doucement, pour la première fois de la journée) À Kharzan, les chauffeurs de taxi posent des questions. Et ils écrivent les réponses dans un carnet.
