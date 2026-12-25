@@ -171,8 +171,8 @@ Camille: (elle s'appuie sur la rambarde) Il y a un mètre entre nos deux balcons
 (난간에 기댄다) 우리 발코니 사이가 일 미터야. (침묵) 피곤할 땐 일 미터도 멀지.
 Julien: (il regarde l'espace vide entre les deux balcons) Ne saute pas. On est au troisième étage.
 (두 발코니 사이 빈 공간을 본다) 뛰지 마. 사 층이야.
-Julien: (midi ; sur le balcon de la chambre 12 ; il appelle Paris) Hélène ? On est arrivés. (un silence) Il est minuit chez vous, je sais. Pardon.
-(정오. 12호 발코니. 파리에 전화한다) 엘렌? 도착했어요. (침묵) 거긴 자정이죠, 알아요. 죄송해요.
+Julien: (midi ; sur le balcon de la chambre 12 ; il appelle Paris) Hélène ? On est arrivés. (un silence) Il est trois heures du matin chez vous, je sais. Pardon.
+(정오. 12호 발코니. 파리에 전화한다) 엘렌? 도착했어요. (침묵) 거긴 새벽 세 시죠, 알아요. 죄송해요.
 Hélène: (au téléphone, la voix endormie) Je ne dormais pas. (un silence) Comment c'est ?
 (전화로, 잠긴 목소리) 안 자고 있었어. (침묵) 어때?
 Julien: C'est beau. Et c'est triste. (un silence) Un chauffeur de taxi kanak qui a perdu son cousin. Une réceptionniste caldoche dont le frère a perdu son magasin. Deux tristesses différentes dans la même matinée.
@@ -295,8 +295,8 @@ Julien: (vingt-trois heures ; dans le couloir de l'hôtel, entre la porte 12 et 
 (밤 열한 시. 호텔 복도, 12호 문과 14호 문 사이) 잘 자, 카미유.
 Camille: (elle a la clé de la 14 dans la main ; elle ne l'utilise pas tout de suite) Julien. (un silence) Merci d'avoir dit « Mon père était corse ». Ce soir. (un silence) Tu ne parles jamais de ton père.
 (14호 열쇠를 손에 쥐고 있다. 바로 쓰지 않는다) 쥘리앵. (침묵) 오늘 밤 «우리 아버지는 코르시카 사람이었어요»라고 해 줘서 고마워. (침묵) 넌 아버지 얘기를 절대 안 하잖아.
-Julien: (il regarde le sol) Ici, c'était facile. (un silence) Ici, tout le monde parle de ses morts comme s'ils étaient encore là. Le cousin d'Eloi. Le frère de la réceptionniste. (un silence) Ça m'a donné envie.
-(바닥을 내려다본다) 여기선 쉬웠어. (침묵) 여기선 다들 죽은 사람들을 아직 곁에 있는 것처럼 얘기하잖아. 엘루아의 사촌. 호텔 직원의 오빠. (침묵) 그래서 나도 그러고 싶어졌어.
+Julien: (il regarde le sol) Ici, c'était facile. (un silence) Ici, tout le monde parle de ses absents comme s'ils étaient encore là. Le cousin d'Eloi. Le frère de la réceptionniste. (un silence) Ça m'a donné envie.
+(바닥을 내려다본다) 여기선 쉬웠어. (침묵) 여기선 다들 곁을 떠난 사람들을 아직 곁에 있는 것처럼 얘기하잖아. 엘루아의 사촌. 호텔 직원의 오빠. (침묵) 그래서 나도 그러고 싶어졌어.
 Camille: (elle s'approche et l'embrasse sur la joue, doucement) Bonne nuit, Julien. (un silence) À jeudi, pour la coutume.
 (다가가 그의 뺨에 살며시 입을 맞춘다) 잘 자, 쥘리앵. (침묵) 목요일에 관습 의례 때 봐.
 Julien: (il sourit, la main sur la joue) On se voit demain matin, au petit-déjeuner.
