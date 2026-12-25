@@ -22,7 +22,7 @@ Camille: (elle l'embrasse sur les deux joues) Meilleurs vœux, Léa. Je te souha
 Léa: (elle rit) Calme ? Au Phare ?
 (웃으며) 조용한 거? 르 파르에서?
 Camille: Je te souhaite des choses impossibles. C'est le principe des vœux.
-불가능한 걸 바라는 거야. 그게 덕담의 원리지.
+불가능한 걸 바라는 거야. 덕담이란 원래 그런 거지.
 Momo: (il entre avec un grand plat) Bonne année ! J'ai apporté des pastillas ! Au poulet et aux amandes !
 (큰 접시를 들고 들어오며) 새해 복 많이 받아! 파스티야 가져왔어! 닭고기랑 아몬드!
 Karim: Momo ! Tu es toujours là quand on a faim !
@@ -32,7 +32,7 @@ Momo: C'est mon métier. (il pose le plat) Et ma résolution pour cette année :
 Léa: Tu as pris des résolutions, toi, Karim ?
 카림은 결심했어요?
 Karim: Oui. Dormir six heures par nuit. (il réfléchit) Bon… cinq.
-응. 하룻밤에 여섯 시간 자기. (생각하며) 뭐… 다섯 시간.
+응. 매일 밤 여섯 시간 자기. (생각하며) 뭐… 다섯 시간.
 Camille: L'année dernière, tu avais dit huit.
 작년엔 여덟 시간이라고 했잖아.
 Karim: L'année dernière, je ne connaissais pas Ariane.
@@ -68,7 +68,7 @@ Léa: (elle lui donne un petit coup de coude) Ce n'est pas vrai !
 Thomas: (il s'approche, souriant, la main tendue) Nicolas ! Enfin ! On a beaucoup entendu parler de toi. Thomas Guérin.
 (웃으며 손을 내밀고 다가오며) 니콜라! 드디어! 얘기 많이 들었어. 토마 게랭이야.
 Nicolas: (il lui serre la main) Ah, le prix Albert-Londres ? Léa m'a parlé de vous.
-(그와 악수하며) 아, 알베르 롱드르 상? 레아가 얘기했어요.
+(그와 악수하며) 아, 알베르 롱드르 상? 레아한테 얘기 들었어요.
 Thomas: (il rit) Tu peux me tutoyer. Ici, tout le monde se tutoie. Tu es professeur où ?
 (웃으며) 말 놔도 돼. 여기선 다들 반말해. 어디서 선생님 해?
 Nicolas: Dans un collège à Montreuil. Professeur de français.
@@ -82,7 +82,7 @@ Léa: (elle regarde Thomas, puis Nicolas, sans rien dire)
 Patricia: (elle entre avec une boîte de chocolats) Bonsoir ! Bonne année ! Je ne suis pas en retard ?
 (초콜릿 상자를 들고 들어오며) 안녕하세요! 새해 복 많이 받으세요! 늦진 않았죠?
 Léa: (elle court vers elle) Patricia ! Tu es venue !
-(그녀에게 달려가며) 파트리시아! 왔구나!
+(그녀에게 달려가며) 파트리시아! 와 주셨네요!
 Patricia: Hélène m'a invitée. (elle regarde autour d'elle) Alors c'est ici, le fameux Phare. C'est plus petit que le préfabriqué de Canal-Nord !
 엘렌이 초대했어. (주위를 둘러보며) 여기가 그 유명한 르 파르구나. 카날노르 가건물보다 작네!
 Léa: (elle rit) Et le chauffage marche mieux.
@@ -98,7 +98,7 @@ Marcel: (le vieux bouquiniste entre derrière elle, son béret à la main) Bonso
 Camille: Marcel ! Entrez ! Vous avez fini votre Simenon ?
 마르셀 할아버지! 들어오세요! 심농 다 읽으셨어요?
 Marcel: J'ai fini le mien et le vôtre. (il sourit) Vous ne lisez jamais les livres que vous m'achetez, mademoiselle Camille.
-내 것도 다 읽고 아가씨 것도 다 읽었소. (웃으며) 아가씨는 나한테 사 간 책을 절대 안 읽더구먼, 카미유 아가씨.
+내 것도 다 읽고 아가씨 것도 다 읽었소. (웃으며) 카미유 아가씨는 나한테 사 간 책을 절대 안 읽더구먼.
 Camille: (elle rit) Vous m'avez démasquée.
 (웃으며) 들켰네요.
 Marcel: (il regarde Léa) Et vous, la petite. Vous avez commencé Le Bouchon de cristal ?
@@ -138,7 +138,7 @@ Aubry: (il entre, essoufflé, un bouquet de fleurs à la main) Pardon pour le re
 Hélène: (surprise) Bernard ! Des fleurs ?
 (놀라서) 베르나르! 꽃이요?
 Aubry: Trente ans que je vous défends devant les tribunaux. Je peux bien vous offrir des fleurs une fois par an.
-30년 동안 법정에서 당신을 변호했잖아요. 일 년에 한 번쯤은 꽃을 드릴 수 있죠.
+30년 동안 법정에서 당신을 변호해 왔잖아요. 일 년에 한 번쯤은 꽃을 드릴 수 있죠.
 Karim: (à voix basse, à Léa) Ils sont mignons.
 (레아에게 작게) 귀엽다, 저 두 분.
 Léa: (à voix basse) Chut !
@@ -154,11 +154,11 @@ Julien: (il lève son verre) Au sucré et au salé !
 Tous: Au sucré et au salé !
 단맛과 짠맛을 위하여!
 Karim: Un jeu ! « Qui a dit ça ? » Je lis une phrase de l'année. Vous devinez qui l'a dite.
-게임하자! «누가 한 말일까?» 올해 나온 문장을 읽을게. 누가 했는지 맞혀 봐.
+게임하자! «누가 한 말일까?» 작년에 나온 말을 읽을게. 누가 했는지 맞혀 봐.
 Hélène: D'accord. Mais pas de travail.
 좋아. 그런데 일 얘기는 안 돼.
-Karim: Ce n'est pas du travail. C'est de la culture. (il lit son téléphone) Première phrase : « Les mains sur les genoux, ma petite ! »
-일 얘기 아니에요. 교양이죠. (휴대폰을 읽으며) 첫 문장: «손은 무릎 위에, 아가씨!»
+Karim: Ce n'est pas du travail. C'est de la culture. (il lit sur son téléphone) Première phrase : « Les mains sur les genoux, ma petite ! »
+일 얘기 아니에요. 교양이죠. (휴대폰을 보고 읽으며) 첫 문장: «손은 무릎 위에, 아가씨!»
 Léa: (elle rit) Madame Bonnefoy ! À Drouot !
 (웃으며) 보네푸아 할머니! 드루오에서!
 Karim: Bravo ! Deuxième : « Lenoir sous Renoir. »
@@ -208,7 +208,7 @@ Karim: (en passant, il ferme l'ordinateur de Julien d'un geste discret)
 Léa: (à voix basse, à Nicolas) Karim l'a vu aussi.
 (니콜라에게 작게) 카림도 봤어.
 Nicolas: (à voix basse) Vu quoi ? Il ne faisait rien.
-(작게) 뭘 봐? 아무것도 안 했는데.
+(작게) 뭘 봤다는 거야? 아무것도 안 했는데.
 Léa: (elle hésite) Rien. Tu as raison. Il ne faisait rien.
 (망설이며) 아무것도. 네 말이 맞아. 아무것도 안 했어.
 Thomas: (il s'approche d'eux, souriant, une petite boîte à la main) Léa ! J'ai quelque chose pour toi. Ce n'est pas pour l'échange. C'est pour demain.
@@ -252,7 +252,7 @@ Camille: (à voix très basse) Onze jours. Il a l'air d'avoir vieilli de dix ans
 Thomas: (il regarde l'écran, le visage fermé) Ce drap noir… Je connais cette mise en scène. Le groupe du Front du Nord. J'ai vu leurs vidéos au Sahel. Ils ne tuent pas les otages qui ont de la valeur. Ils les gardent. Longtemps.
 (굳은 얼굴로 화면을 바라보며) 저 검은 천… 이 연출 알아요. 북부 전선 그룹. 사헬에서 그들 영상을 봤어요. 가치 있는 인질은 죽이지 않아요. 붙잡아 두죠. 오래.
 Léa: (elle se tourne vers lui) De la valeur ?
-(그 쪽으로 돌아서며) 가치요?
+(그쪽으로 돌아서며) 가치요?
 Thomas: Ce qu'on peut échanger contre lui. (il baisse les yeux) Pardon. Ce n'est pas le moment.
 그와 맞바꿀 수 있는 것. (눈을 내리깔며) 미안. 지금 할 얘기가 아니네.
 Hélène: (un long silence, puis elle reprend son verre) Je vous avais dit : pas de Kandara ce soir. (sa voix tremble un peu) Mais le Kandara n'écoute pas nos règles.

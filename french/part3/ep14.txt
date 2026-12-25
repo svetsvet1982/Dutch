@@ -19,8 +19,8 @@ Julien: Les Italiens vont être furieux. Giulia avait raison.
 이탈리아 사람들 엄청 화나겠다. 줄리아 말이 맞았어.
 Karim: (à huit heures) Une ambassadrice de Delaunay vient de réagir sur les réseaux. Une actrice très célèbre. Elle écrit : « Je suis choquée. Je ne porterai plus cette marque tant que toute la lumière ne sera pas faite. »
 (여덟 시) 들로네 홍보대사 한 명이 방금 소셜 미디어에 반응했어요. 아주 유명한 배우요. «충격받았다. 모든 진상이 밝혀질 때까지 이 브랜드를 더 이상 착용하지 않겠다»고 썼어요.
-Léa: Elle devait défiler cet après-midi ?
-그 배우 오늘 오후에 패션쇼에 나오기로 돼 있었어요?
+Léa: Elle devait venir au défilé cet après-midi ?
+그 배우 오늘 오후 패션쇼에 오기로 돼 있었어요?
 Karim: Au premier rang. Comme invitée d'honneur.
 맨 앞줄에. 귀빈으로.
 Hélène: (elle sourit) La journée va être longue pour Lachesse.
@@ -36,7 +36,7 @@ Lachesse: Sur… l'ensemble de l'article. Son ton. Sa date de publication. Le jo
 Hélène: Le ton n'est pas un délit, madame de Lachesse. Et la date a été fixée par les quarante-huit heures que nous vous avons laissées pour répondre. Vous avez choisi de ne pas répondre personnellement.
 논조는 범죄가 아니에요, 드 라셰스 씨. 그리고 날짜는 답변하시라고 드린 48시간에 따라 정해진 거예요. 당신은 개인적으로 답하지 않기로 선택하셨고요.
 Lachesse: (un silence) Le courriel que vous citez a été sorti de son contexte.
-(침묵) 인용하신 이메일은 맥락에서 벗어나 있어요.
+(침묵) 인용하신 이메일은 맥락에서 떼어 낸 거예요.
 Hélène: Alors donnez-nous le contexte. Nous le publierons. Intégralement. C'est votre droit de réponse.
 그럼 맥락을 알려 주세요. 게재하겠습니다. 전문으로. 그게 당신의 반론권이에요.
 Lachesse: (un long silence) Je… vous rappellerai.
@@ -46,7 +46,7 @@ Hélène: Je n'en doute pas. Bonne journée.
 Julien: (après l'appel) Elle n'a pas dit que le mail était faux.
 (통화가 끝난 뒤) 이메일이 가짜라고는 안 했네요.
 Aubry: Elle a dit « sorti de son contexte ». Dans le langage des avocats, ça veut dire : « C'est bien moi qui l'ai écrit. »
-«맥락에서 벗어났다»고 했죠. 변호사 언어로는 «제가 쓴 게 맞습니다»라는 뜻이에요.
+«맥락에서 떼어 냈다»고 했죠. 변호사 언어로는 «제가 쓴 게 맞습니다»라는 뜻이에요.
 Camille: Et elle ne rappellera pas.
 그리고 다시 전화 안 하겠지.
 Léa: (son téléphone vibre) Fatou. « On est devant le Grand Palais. On est déjà cinquante. Rokia est là. Viens. »
@@ -80,11 +80,11 @@ Léa: Combien vous étiez, à Romans ?
 Josiane: Deux cent quarante. Avec des contrats, des congés, une cantine, un syndicat. (elle sourit tristement) On cousait les mêmes sacs. Exactement les mêmes. Moi aussi, je cousais le fond du Céleste.
 240명이요. 계약서, 휴가, 구내식당, 노조도 있었고요. (슬프게 웃으며) 우린 똑같은 가방을 꿰맸어요. 정확히 똑같은. 나도 셀레스트 바닥을 꿰맸어요.
 Rokia: (elle s'approche, elle a entendu) Vous aussi, le fond ?
-(다가와서, 들었다) 아주머니도 바닥을요?
+(이야기를 듣고 다가오며) 아주머니도 바닥을요?
 Josiane: (elle la regarde, puis elle prend sa main valide) Moi aussi. Pendant vingt ans. On faisait le même travail, madame. Sauf que moi, je rentrais chez moi le soir.
 (그녀를 바라보다 성한 손을 잡으며) 나도요. 20년 동안. 우린 같은 일을 했어요, 부인. 다만 난 저녁이면 집에 돌아갔죠.
 Rokia: (émue) Et moi, j'étais enfermée.
-(감동해서) 그리고 난 갇혀 있었고요.
+(울컥해서) 그리고 난 갇혀 있었고요.
 Léa: (elle note, la gorge serrée) Deux femmes. Le même fond de sac. À huit ans d'écart.
 (목이 메어 적으며) 두 여자. 같은 가방 바닥. 8년의 차이를 두고.
 Rokia: (au premier rang, la main dans un pansement, elle lève sa main bandée devant les caméras) Ils montrent leurs sacs ! Nous, on montre nos mains !
@@ -114,7 +114,7 @@ Léa: Elles pourront travailler légalement ?
 Madame Garnier: Avec ce titre, oui. Elles auront le droit de travailler. Elles seront protégées.
 그 체류증이 있으면요. 일할 권리가 생길 겁니다. 보호받게 될 거고요.
 Rokia: (elle s'approche, elle a entendu) Et mes enfants ? Je pourrai les faire venir ?
-(다가와서, 들었다) 그럼 우리 애들은요? 데려올 수 있나요?
+(이야기를 듣고 다가오며) 그럼 우리 애들은요? 데려올 수 있나요?
 Madame Garnier: (doucement) Ce sera plus long, madame. Mais ce sera possible. Un jour.
 (조용히) 그건 더 오래 걸릴 거예요, 부인. 하지만 가능할 거예요. 언젠가는요.
 Rokia: (elle prend la main de Léa) Un jour. Tu entends ? Un jour.
@@ -134,9 +134,9 @@ Camille: Nos badges disent « Presse ». La presse a le droit d'être là. Les c
 Léa: (elle regarde : des dizaines de jeunes femmes très grandes, maquillées, en peignoir, des coiffeurs, des habilleuses qui courent) C'est un autre monde.
 (둘러본다. 화장을 하고 가운을 입은 키 큰 젊은 여자들 수십 명, 미용사들, 뛰어다니는 의상 담당자들) 다른 세상이네.
 Habilleuse: (elle passe en courant avec des robes sur les bras) Pardon ! Pardon ! (elle s'arrête, elle regarde son téléphone, elle crie) Quoi ? Annulé ? Le défilé est annulé ?
-(드레스를 팔에 걸고 뛰어 지나가다가) 죄송해요! 죄송해요! (멈춰서 휴대폰을 보고 소리친다) 뭐? 취소? 패션쇼가 취소됐다고?
+(드레스를 팔에 걸고 뛰어 지나가다가) 실례해요! 실례해요! (멈춰서 휴대폰을 보고 소리친다) 뭐? 취소? 패션쇼가 취소됐다고?
 Organisateur: (un homme avec un casque et un micro, il frappe dans ses mains) Tout le monde, s'il vous plaît ! Écoutez-moi ! Sur décision de la direction, le défilé est annulé. Je répète : le défilé est annulé. Merci à tous. Vous serez payés.
-(헤드셋과 마이크를 쓴 남자가 손뼉을 치며) 여러분, 주목해 주세요! 들어 보세요! 경영진의 결정으로 패션쇼가 취소됐습니다. 다시 말합니다. 패션쇼가 취소됐습니다. 모두 감사합니다. 보수는 지급될 겁니다.
+(마이크 달린 헤드셋을 쓴 남자가 손뼉을 치며) 여러분, 주목해 주세요! 들어 보세요! 경영진의 결정으로 패션쇼가 취소됐습니다. 다시 말합니다. 패션쇼가 취소됐습니다. 모두 감사합니다. 보수는 지급될 겁니다.
 Mannequin: (une jeune femme, en anglais puis en français) What ? Annulé ? Mais pourquoi ?
 (젊은 여자가 영어로 말하다 프랑스어로) 뭐라고요? 취소? 그런데 왜요?
 Organisateur: À cause de… (il hésite) …circonstances exceptionnelles. Rangez vos affaires, s'il vous plaît.
@@ -169,7 +169,7 @@ Daria: (très bas) Kharzan.
 (아주 작게) 하르잔.
 Léa: (doucement) Comment vous vous appelez ?
 (조용히) 이름이 뭐예요?
-Daria: Daria. (elle regarde vers la porte, elle prend la main de Léa, très fort) Passeport… elle a mon passeport. Je ne peux pas partir. Je ne peux pas…
+Daria: Daria. (elle regarde vers la porte, elle serre très fort la main de Léa) Passeport… elle a mon passeport. Je ne peux pas partir. Je ne peux pas…
 다리아. (문 쪽을 보며 레아의 손을 아주 세게 잡는다) 여권… 그 여자가 내 여권을 갖고 있어요. 떠날 수 없어요. 떠날 수…
 Léa: Qui ? Qui a votre passeport ?
 누구요? 누가 여권을 갖고 있어요?
@@ -249,7 +249,7 @@ Karim: Le parquet de Bobigny a ouvert une enquête pour traite des êtres humain
 보비니 검찰이 인신매매, 불법 고용, 기만적 상행위 혐의로 수사를 개시했어요. 아틀리에 프레스티지를 겨냥해서. 그리고 «수사로 신원이 밝혀질 기타 모든 사람»도요.
 Aubry: « Toute autre personne. » La formule que les avocats de la Maison redoutent le plus.
 «기타 모든 사람.» 메종 변호사들이 가장 두려워하는 문구죠.
-Léa: (son téléphone vibre) Fatou. « Rokia a été interviewée par trois télévisions. Ses enfants l'ont vue au Mali. Sur internet. Le grand a dit : "Maman est célèbre." » (elle sourit)
+Léa: (son téléphone vibre) Fatou. « Rokia a été interviewée par trois chaînes de télé. Ses enfants l'ont vue au Mali. Sur internet. Le grand a dit : "Maman est célèbre." » (elle sourit)
 (전화가 진동한다) 파투예요. «로키아 언니가 방송 세 곳이랑 인터뷰했어. 말리에서 애들이 인터넷으로 봤대. 큰애가 "엄마 유명해졌다"고 했대.» (웃는다)
 Hélène: (elle regarde Léa) Tu as l'air ailleurs.
 (레아를 보며) 넋이 나간 것 같네.
@@ -265,8 +265,8 @@ Léa: Alors on ne fait rien ?
 그럼 아무것도 안 해요?
 Hélène: On fait ce qu'on sait faire. On cherche. Doucement. Sans bruit. On ouvre un dossier. (elle prend un dossier vide et écrit sur la couverture) « Étoile Models. »
 우리가 할 줄 아는 걸 하는 거야. 찾는다. 조용히. 소리 없이. 서류철을 하나 만들고. (빈 서류철을 집어 표지에 쓴다) «에투알 모델스.»
-Karim: (depuis son bureau) Et je vous dis tout de suite une chose bizarre. J'ai cherché les mannequins de l'agence sur les réseaux sociaux. Daria a un compte. Créé il y a deux ans. Cent quarante photos. Toutes publiées par l'agence. Pas une seule par elle.
-(자기 자리에서) 그리고 이상한 점 하나 바로 말씀드릴게요. 소셜 미디어에서 그 에이전시 모델들을 찾아봤어요. 다리아 계정이 있어요. 2년 전에 만들어졌고. 사진 140장. 전부 에이전시가 올렸어요. 본인이 올린 건 단 한 장도 없어요.
+Karim: (depuis son bureau) Et il y a déjà un truc bizarre. J'ai cherché les mannequins de l'agence sur les réseaux sociaux. Daria a un compte. Créé il y a deux ans. Cent quarante photos. Toutes publiées par l'agence. Pas une seule par elle.
+(자기 자리에서) 그리고 벌써 이상한 점이 하나 있어요. 소셜 미디어에서 그 에이전시 모델들을 찾아봤어요. 다리아 계정이 있어요. 2년 전에 만들어졌고. 사진 140장. 전부 에이전시가 올렸어요. 본인이 올린 건 단 한 장도 없어요.
 Léa: Elle n'a pas le droit d'avoir son propre téléphone…
 자기 휴대폰을 가질 권리가 없는 거예요…
 Karim: Et la dernière photo, publiée il y a une heure. Daria, souriante, devant la tour Eiffel. Légende : « Belle journée à Paris ! »

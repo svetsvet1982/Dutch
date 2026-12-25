@@ -20,7 +20,7 @@ Léa: Compris.
 Julien: (à la sortie du RER, devant un immense hall gris) Villepinte. Le parc des expositions. Douze halls. Mille exposants. Soixante pays.
 (RER 출구에서 거대한 회색 전시관 앞에 서서) 빌팽트. 전시장. 전시관 열두 개. 출품 업체 천 곳. 60개국.
 Agent de sécurité: (à l'entrée, il vérifie les badges, il passe un détecteur de métaux) Vos badges. Votre sac, mademoiselle. Ouvrez-le.
-(입구에서 출입증을 확인하고 금속 탐지기를 대며) 출입증요. 가방도요, 아가씨. 열어 주세요.
+(입구에서 출입증을 확인하고 금속 탐지기를 대며) 출입증이요. 가방도요, 아가씨. 열어 주세요.
 Léa: (elle ouvre son sac) Un appareil photo, un carnet, des stylos. Et un sandwich.
 (가방을 열며) 카메라, 수첩, 펜. 그리고 샌드위치.
 Agent de sécurité: (il sourit) Le sandwich n'est pas une arme. Vous pouvez passer.
@@ -65,10 +65,10 @@ Julien: Toi aussi, tu as une réputation, ici. Il t'a appelé par ton prénom.
 너도 여기서 명성이 있네. 그 사람이 네 이름을 부르던데.
 Thomas: Douze ans à couvrir les ventes d'armes. Je connais la moitié des commerciaux du salon. (il montre un autre stand) Et l'autre moitié me connaît.
 12년 동안 무기 거래를 취재했잖아. 이 전시회 영업 사원 절반은 알아. (다른 부스를 가리키며) 나머지 절반은 날 알고.
-Léa: (elle s'approche d'un blindé exposé, elle lit le panneau) « Le Rempart. Véhicule blindé de transport de troupes. Protection contre les mines et les engins explosifs. » (elle regarde le prix) Il n'y a pas de prix.
+Léa: (elle s'approche d'un blindé exposé, elle lit le panneau) « Le Rempart. Véhicule blindé de transport de troupes. Protection contre les mines et les engins explosifs. » (elle cherche le prix) Il n'y a pas de prix.
 (전시된 장갑차로 다가가 안내판을 읽으며) «랑파르. 병력 수송 장갑차. 지뢰 및 폭발물 방호.» (가격을 찾아보며) 가격이 없네요.
-Julien: Dans les armes, il n'y a jamais de prix affiché. Le prix dépend du client. Et de ce qu'il paie à côté.
-무기엔 절대 가격이 표시돼 있지 않아. 가격은 고객에 따라 달라. 그리고 옆으로 뭘 더 내느냐에 따라.
+Julien: Dans l'armement, il n'y a jamais de prix affiché. Le prix dépend du client. Et de ce qu'il paie à côté.
+무기 업계엔 절대 가격이 표시돼 있지 않아. 가격은 고객에 따라 달라. 그리고 옆으로 뭘 더 내느냐에 따라.
 Léa: À côté ?
 옆으로요?
 Julien: Les commissions. Le volet « formation ». Les « bons offices ». C'est la raison pour laquelle un contrat d'armement peut être si juteux. Pour tout le monde. Sauf pour le contribuable.
@@ -119,13 +119,13 @@ Julien: (il regarde discrètement) L'écusson vert et or. Je crois que c'est l'a
 (몰래 쳐다보며) 초록색과 금색 휘장. 칸다라 군대 같아.
 Thomas: (il regarde aussi) Le général au centre, c'est Koné. Le chef d'état-major de l'armée de l'air kandaraise. Celui qui a signé le contrat des hélicoptères.
 (그도 쳐다보며) 가운데 장군은 코네야. 칸다라 공군 참모총장. 헬기 계약에 서명한 사람.
-Julien: Un de leurs diplomates français est enlevé depuis trois jours, et le général kandarais boit du champagne au salon VIP d'Orsenne.
+Julien: Un diplomate français a été enlevé chez eux il y a trois jours, et le général kandarais boit du champagne au salon VIP d'Orsenne.
 그쪽 나라에서 프랑스 외교관이 납치된 지 사흘째인데, 칸다라 장군은 오르센 VIP 라운지에서 샴페인을 마시고 있네.
 Léa: (elle prend une photo, très vite, sans flash) Et l'homme à côté du général ? Cheveux blancs, costume clair, il parle avec les mains.
 (플래시 없이 아주 빠르게 사진을 찍으며) 그럼 장군 옆의 남자는요? 흰머리에 밝은 정장, 손짓을 하며 말하고 있어요.
 Thomas: (un silence) Je ne sais pas.
 (침묵) 모르겠는데.
-Julien: (il regarde Thomas, puis l'homme) Tu connais la moitié des gens du salon. Et tu ne connais pas lui ?
+Julien: (il regarde Thomas, puis l'homme) Tu connais la moitié des gens du salon. Et lui, tu ne le connais pas ?
 (토마를 보고, 그 남자를 보며) 이 전시회 사람 절반을 안다면서. 그 사람은 모른다고?
 Thomas: (il hausse les épaules) Il y a beaucoup d'hommes aux cheveux blancs dans les salons VIP.
 (어깨를 으쓱하며) VIP 라운지엔 흰머리 남자가 많아.
@@ -264,8 +264,8 @@ Léa: Ce n'est peut-être rien. Un catalogue. Un menu.
 Julien: Peut-être. (il la regarde) Mais quelqu'un, là-haut, voulait que tu prennes cette photo. « Les autres photos sont plus précieuses. Faites-en bon usage. »
 그럴지도. (그녀를 바라보며) 그런데 저 위의 누군가는 네가 이 사진을 찍기를 원했어. «다른 사진들은 더 소중하죠. 잘 쓰세요.»
 Léa: (elle range l'appareil dans son sac, elle le serre contre elle) Elle était là. Juste devant moi. Pendant une seconde.
-(카메라를 가방에 넣고 꼭 껴안으며) 바로 내 앞에 있었어요. 1초 동안.
-Julien: (il regarde le hall gris, illuminé dans la nuit qui tombe) Et elle a risqué beaucoup pour cette seconde.
+(카메라를 가방에 넣고 꼭 껴안으며) 바로 제 앞에 있었어요. 1초 동안.
+Julien: (il regarde le hall gris, illuminé dans la nuit qui tombe) Et elle a beaucoup risqué pour cette seconde.
 (해 지는 어스름 속에 불 밝힌 회색 전시관을 바라보며) 그리고 그 1초를 위해 많은 걸 걸었지.
 Hélène: (à dix-neuf heures, à la rédaction, elle regarde la photo de l'enveloppe sur l'écran de Karim) Le général Koné. Malaurie. Une enveloppe beige.
 (저녁 일곱 시, 편집국에서 카림의 화면에 뜬 봉투 사진을 보며) 코네 장군. 말로리. 베이지색 봉투.
@@ -333,7 +333,7 @@ la maquette | 라 마께뜨 | 모형 (B1)
 **se tutoyer (B1):** "서로 반말하다". Depuis Dakar, on se tutoie. 반대: se vouvoyer. 관계의 친밀도를 드러내는 중요한 단서.
 **en savoir autant que (B2):** "~만큼 알다". Vous en savez autant que moi.(저만큼 아시네요)
 **faire bon usage de (B2):** "~을 잘 활용하다". Faites-en bon usage.(그걸 잘 쓰세요) en = des photos.
-**Je suis sûr que vous n'avez pris aucune photo (B2):** 확신을 가장한 경고. 단정적 직설법 + aucun… ne로 압박.
+**Je suis sûr que vous n'avez pris aucune photo (B2):** 확신을 가장한 경고. 단정적 직설법 + ne… aucun으로 압박.
 **au bout de (B1):** "~ 끝에, ~ 후에". au bout de cinq minutes(5분 뒤면)
 **à la place de (A2):** "~ 대신". des chars à la place des voitures(자동차 대신 탱크)
 **ne… jamais de (A2):** Il n'y a jamais de prix affiché.(가격이 표시돼 있는 법이 없다)
