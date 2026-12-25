@@ -1,5 +1,5 @@
 # 3부 13화. La chaîne (공급망)
-수준: A2~C1 혼합 (중심 B2) | 장소: 카림의 작업 공간·편집국 회의실·피렌체와의 화상 통화 | 시간: 12월 셋째 주 화요일~목요일
+수준: A2~C1 혼합 (중심 B2) | 장소: 카림의 작업 공간·편집국 회의실·피렌체와의 화상 통화 | 시간: 12월 셋째 주 화요일~금요일
 핵심 표현: un sous-traitant de sous-traitant · cinquante fois moins · Ils ne pouvaient pas ne pas savoir · plus… que jamais
 
 ## 대화
@@ -7,7 +7,7 @@ Karim: (mardi, à neuf heures, il a couvert un mur entier de feuilles, de flèch
 (화요일 오전 아홉 시, 벽 한 면 전체를 종이, 화살표, 포스트잇으로 덮어 놓고) 사슬에 오신 걸 환영해요. 앉으세요. 시간 좀 걸릴 거예요.
 Léa: (elle regarde le mur) On dirait une enquête de police dans un film.
 (벽을 바라보며) 영화 속 경찰 수사판 같아요.
-Karim: Dans les films, ils ont des stagiaires pour coller les post-it. Moi, j'ai passé deux nuits.
+Karim: Dans les films, ils ont des stagiaires pour coller les post-it. Moi, j'y ai passé deux nuits.
 영화에선 포스트잇 붙이는 인턴이 있잖아. 난 이틀 밤을 새웠어.
 Hélène: Commence par le début. Par le veau.
 처음부터 시작해. 송아지부터.
@@ -60,7 +60,7 @@ Karim: J'ai fait le calcul avec ce que Fatou et Rokia nous ont dit. Les poignée
 Camille: Neuf euros pour cinq personnes.
 다섯 명한테 9유로라.
 Karim: Ensuite, Atelier Prestige facture le sac fini à Maison Delaunay. (il montre un document) J'ai trouvé une facture. Dans les déclarations de Rodier : il a gardé un bon de livraison d'Atelier Prestige, avec le prix de vente à Delaunay. Cinquante-trois euros par sac.
-그다음 아틀리에 프레스티지가 완성된 가방을 메종 들로네에 청구해요. (서류 하나를 보여 주며) 송장을 하나 찾았어요. 로디에 진술 자료에요. 아틀리에 프레스티지 납품서를 하나 보관하고 있었는데, 들로네에 판 가격이 적혀 있어요. 가방 하나에 53유로.
+그다음 아틀리에 프레스티지가 완성된 가방을 메종 들로네에 청구해요. (서류 하나를 보여 주며) 송장을 하나 찾았어요. 로디에 진술 자료에 있었어요. 아틀리에 프레스티지 납품서를 하나 보관하고 있었는데, 들로네에 판 가격이 적혀 있어요. 가방 하나에 53유로.
 Hélène: Cinquante-trois euros. Et le prix en boutique ?
 53유로. 그럼 매장 가격은?
 Léa: Deux mille six cents euros.
@@ -142,7 +142,7 @@ Karim: (il montre une autre partie du mur) C'est la partie la plus incroyable. L
 Julien: Et ?
 그래서?
 Karim: (il ouvre une visioconférence sur son ordinateur) Je préfère qu'elle vous le dise elle-même.
-(컴퓨터에서 화상 회의를 연다) 직접 말씀드리는 게 좋을 것 같아요.
+(컴퓨터에서 화상 회의를 연다) 줄리아가 직접 말씀드리는 게 좋을 것 같아요.
 Giulia: (à l'écran, dans une rue de Florence, avec un fort accent italien) Buongiorno ! Bonjour à tous ! Vous m'entendez ?
 (화면 속 피렌체의 거리에서, 강한 이탈리아 억양으로) 본조르노! 다들 안녕하세요! 들리세요?
 Hélène: Très bien. Merci, Giulia.
@@ -166,7 +166,7 @@ Léa: « Nous, on fait le voyage. »
 Karim: Le sac fait deux mille kilomètres en camion, Paris-Florence-Paris, pour gagner le droit d'être appelé « italien ». Et le droit de coûter deux mille six cents euros.
 가방이 «이탈리아산»이라 불릴 권리를 얻으려고 파리-피렌체-파리, 트럭으로 2천 킬로미터를 달리는 거예요. 그리고 2,600유로짜리가 될 권리를요.
 Hélène: Giulia, l'employé accepterait d'être cité ?
-줄리아, 그 직원이 인용되는 걸 받아들일까요?
+줄리아, 그 직원이 인용되는 데 동의할까요?
 Giulia: Sans son nom, oui. Il est en colère. Il travaillait dans une vraie maroquinerie, avant. Elle a fermé. Il dit que les vrais artisans florentins sont au chômage, pendant que les sacs « italiens » sont cousus en banlieue parisienne.
 이름만 빼면 돼요. 화가 나 있거든요. 예전엔 진짜 가죽 공방에서 일했대요. 그 공방은 문을 닫았고요. 진짜 피렌체 장인들은 실업자가 됐는데 «이탈리아산» 가방은 파리 교외에서 꿰매고 있다고요.
 Julien: Grazie, Giulia. Vraiment.
@@ -214,7 +214,7 @@ Karim: (il sourit) Et un serveur, ça ne ment pas.
 Hélène: Bien. Jeudi, on envoie nos questions à Delaunay, à Atelier Prestige et à madame de Lachesse personnellement. Quarante-huit heures. Et on publie… (elle regarde le calendrier) …lundi matin.
 좋아. 목요일에 들로네, 아틀리에 프레스티지, 그리고 드 라셰스 씨 개인에게 질문지를 보낸다. 48시간. 그리고 보도는… (달력을 보며) …월요일 아침.
 Camille: Lundi ? C'est le jour du défilé Delaunay. Au Grand Palais. La collection de printemps.
-월요일이요? 그날 들로네 패션쇼가 있는 날이에요. 그랑 팔레에서. 봄 컬렉션.
+월요일이요? 들로네 패션쇼가 있는 날이에요. 그랑 팔레에서. 봄 컬렉션.
 Hélène: (un petit sourire) Je sais.
 (옅은 미소를 지으며) 알아.
 Julien: Hélène… Publier le jour du défilé, ils vont dire que c'est une attaque. Un coup médiatique.
@@ -238,7 +238,7 @@ Léa: Et votre mère ?
 Bastien: (il soupire) Je lui ai tout raconté hier soir. Elle a pris son sac Delaunay, celui de son mariage. Elle l'a regardé longtemps. Et elle a dit : « Je me demande qui l'a cousu. »
 (한숨 쉬며) 어젯밤에 다 말씀드렸어요. 결혼할 때 산 들로네 가방을 꺼내셨어요. 한참 보시더니 그러셨어요. «누가 이걸 꿰맸을까.»
 Léa: (émue) C'est la bonne question.
-(감동해서) 그게 바로 맞는 질문이에요.
+(감동해서) 그게 바로 던져야 할 질문이에요.
 Bastien: Elle a ajouté : « Je suis fière de toi. Mais tu aurais pu me le dire avant que j'achète le nouveau. » (il rit) Elle en a acheté un le mois dernier.
 그리고 덧붙이셨어요. «네가 자랑스럽구나. 그런데 새 거 사기 전에 말해 줄 수도 있었잖니.» (웃으며) 지난달에 하나 사셨거든요.
 Léa: (elle rit aussi) Dites-lui qu'il y a peut-être une couture de Rokia dedans.
@@ -275,8 +275,8 @@ Léa: (elle lit) Rang trois. Il y a une semaine, Lachesse disait qu'« aucune en
 (읽으며) 3차까지. 일주일 전엔 라셰스가 «세상 어떤 기업도» 그렇게 할 수 없다고 했잖아요.
 Hélène: (elle sourit) Une semaine. Il leur a fallu une semaine, un incendie et un journaliste pour devenir capables de l'impossible.
 (웃으며) 일주일. 불가능한 일을 할 수 있게 되는 데 일주일, 화재 한 번, 그리고 기자 한 명이 필요했네.
-Léa: (vendredi soir, sur le toit du journal, avec Julien) Lundi, pendant que les mannequins marchent au Grand Palais, notre article sera en ligne. C'est un peu cruel, non ?
-(금요일 저녁, 신문사 옥상에서 쥘리앵과 함께) 월요일에 모델들이 그랑 팔레를 걷는 동안 우리 기사가 올라가잖아요. 좀 잔인하지 않아요?
+Léa: (vendredi soir, sur le toit du journal, avec Julien) Lundi, pendant que les mannequins défileront au Grand Palais, notre article sera en ligne. C'est un peu cruel, non ?
+(금요일 저녁, 신문사 옥상에서 쥘리앵과 함께) 월요일에 모델들이 그랑 팔레 런웨이를 걷는 동안 우리 기사가 올라가잖아요. 좀 잔인하지 않아요?
 Julien: Pour qui ?
 누구한테?
 Léa: Pour les mannequins. Les couturières de la collection. Les gens qui travaillent honnêtement chez Delaunay. Ils n'ont rien fait.
@@ -294,7 +294,7 @@ Julien: Avec sa main bandée ?
 Léa: Avec sa main bandée. Elle a dit : « Ils montrent leurs sacs. Moi, je vais montrer mes mains. »
 붕대 감은 손으로요. 그러더라고요. «그 사람들은 가방을 보여 주잖아. 난 내 손을 보여 줄 거야.»
 Julien: (un long silence) Ça, c'est un meilleur titre que tous ceux qu'on a trouvés.
-(긴 침묵) 그게 우리가 찾은 어떤 제목보다 낫다.
+(긴 침묵) 그게 우리가 찾은 어떤 제목보다 낫네.
 Léa: Tu crois qu'Hélène acceptera ce titre ?
 엘렌이 그 제목을 받아들일까요?
 Julien: Ce n'est pas un titre. C'est une citation. Et une citation, c'est un fait. Aubry n'aura aucune objection.
@@ -329,7 +329,7 @@ le défilé | 르 데필레 | 패션쇼 (B1)
 **cinquante fois moins (B2):** 배수 비교. cinquante fois plus cher que(50배 더 비싼), deux fois moins que(절반). Le sac est vendu cinquante fois plus cher que ce qu'il coûte.
 **Ils ne pouvaient pas ne pas savoir (B2):** 이중 부정 = 강한 긍정. "몰랐을 리가 없다" = 분명히 알았다. Je ne peux pas ne pas réagir.(반응하지 않을 수 없다)
 **plus… que jamais (B2):** "그 어느 때보다 더". La marque gagne plus que jamais. Et paie moins que jamais.
-**비교급 기본 (A2):** plus… que / moins… que / aussi… que(형용사), autant que(동사·명사). Le cuir est plus cher que les accessoires.
+**비교급 기본 (A2):** plus… que / moins… que / aussi… que(형용사·부사), autant que(동사), autant de… que(명사). Le cuir est plus cher que les accessoires.
 **최상급 (B1):** la matière la plus chère du sac(가방에서 가장 비싼 재료) / une des plus élevées de l'industrie(업계에서 가장 높은 것 중 하나)
 **dix fois plus de sacs que (B2):** 명사의 배수 비교: plus de + 명사 + que. dix fois plus de sacs que vingt-deux personnes peuvent en faire.
 **diviser par / multiplier par (B1):** Deux mille six cents divisé par cinquante-trois.(2,600 나누기 53) 숫자 표현: pour mille(1,000분의).
