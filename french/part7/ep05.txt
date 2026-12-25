@@ -50,7 +50,7 @@ Yanis: Tu l'as déjà fait ! (un silence) Il y a dix ans. Tu es parti à Paris a
 Karim: (il est touché en plein cœur ; il ne répond pas)
 (정곡을 찔린다. 대답하지 못한다)
 Aubry: (il se lève, calmement) Je vais prendre l'air. (un silence) Messieurs, vous avez dix ans à vous dire. Je ne suis pas avocat pour ce genre de procès.
-(차분하게 일어선다) 바람 좀 쐬고 올게. (침묵) 두 분은 십 년 치 할 말이 있겠군. 이런 종류의 재판엔 난 변호사가 아니라서.
+(차분하게 일어선다) 바람 좀 쐬고 올게. (침묵) 두 분은 십 년 치 할 말이 있겠군. 이런 재판은 내 분야가 아니라서.
 Yanis: (après le départ d'Aubry, il ramasse la chaise ; ses mains tremblent) Pardon. (un silence) Je n'aurais pas dû dire ça.
 (오브리가 나간 뒤 의자를 일으켜 세운다. 손이 떨린다) 미안. (침묵) 그 말은 하지 말았어야 했는데.
 Karim: (doucement) Si. Tu aurais dû le dire il y a dix ans. (un silence) Tu as raison. Je suis parti. Je voulais écrire. Je voulais sortir du quartier. Et je t'ai laissé porter tous les sacs.
@@ -102,7 +102,7 @@ Fred: (il ferme les yeux) Ferrero. (un silence) Le mardi et le jeudi, surtout. D
 Léa: Et on vous a demandé de faire quoi ?
 그리고 당신한테는 뭘 하라고 했어요?
 Fred: La même chose qu'à tout le monde. Ne pas voir. (un silence) Et puis, un jour, plus. Prêter mon badge. J'ai dit non. (un silence) Trois jours plus tard, ma voiture brûlait. Devant la fenêtre de la chambre de ma fille.
-다들한테 한 거랑 똑같아요. 보지 말라. (침묵) 그러다 어느 날, 더. 출입증을 빌려 달라. 거절했어요. (침묵) 사흘 뒤에 내 차가 불탔어요. 우리 딸 방 창문 앞에서.
+다른 사람들한테 한 거랑 똑같아요. 보지 말라. (침묵) 그러다 어느 날, 더. 출입증을 빌려 달라. 거절했어요. (침묵) 사흘 뒤에 내 차가 불탔어요. 우리 딸 방 창문 앞에서.
 Léa: (doucement) Vous avez porté plainte ?
 (조용히) 고소하셨어요?
 Fred: Contre X. (un rire amer) X, à Marseille, c'est tout le monde et personne. (un silence) Et puis je suis parti. Ici, il pleut. Mais personne ne brûle ma voiture.
@@ -116,9 +116,9 @@ Léa: (elle ne répond pas)
 Fred: (un long silence) Si celui-là parle… je parlerai aussi. (un silence) On ne laisse pas un pote seul sur le quai. Même à Lyon.
 (긴 침묵) 그 사람이 말하면… 나도 말할게요. (침묵) 친구를 부두에 혼자 두진 않죠. 리옹에 있어도.
 Grand-mère: (jeudi, dix-huit heures ; dans un petit appartement de la Croix-Rousse, elle pose un plat fumant devant Léa) Le gratin de cardons. (un silence) Tu fais une tête d'enterrement. Mange d'abord, raconte après.
-(목요일 저녁 여섯 시. 크루아루스의 작은 아파트. 김이 나는 그릇을 레아 앞에 놓는다) 카르동 그라탱. (침묵) 장례식 얼굴이구나. 먼저 먹고, 얘기는 나중에.
+(목요일 저녁 여섯 시. 크루아루스의 작은 아파트. 김이 나는 그릇을 레아 앞에 놓는다) 카르동 그라탱. (침묵) 얼굴이 초상집 같구나. 먼저 먹고, 얘기는 나중에.
 Léa: (elle goûte) C'est comme quand j'avais dix ans. (un silence) Mamie, aujourd'hui, un homme m'a dit qu'il avait une fille de trois ans. Et qu'il avait peur pour elle. Parce qu'il avait dit non.
-(맛을 본다) 열 살 때랑 똑같다. (침묵) 할머니, 오늘 어떤 남자가 세 살 딸이 있대요. 그리고 딸 때문에 무섭대요. 거절했다는 이유로.
+(맛을 본다) 열 살 때랑 똑같다. (침묵) 할머니, 오늘 어떤 남자가 세 살 딸이 있다고 했어요. 그리고 딸이 걱정돼서 겁이 난대요. 거절했다는 이유로.
 Grand-mère: (elle s'assoit en face d'elle) Dire non, ça coûte toujours. (un silence) En 1943, ma mère a dit non à un voisin qui voulait savoir qui dormait dans notre grenier. Il l'a regardée pendant deux ans comme on regarde une ennemie.
 (그 맞은편에 앉는다) 거절은 늘 대가가 따르지. (침묵) 1943년에 우리 엄마가 우리 다락에 누가 자는지 알고 싶어 하는 이웃한테 거절했어. 그 이웃은 이 년 동안 엄마를 적처럼 쳐다봤지.
 Léa: Et après ?
@@ -154,7 +154,7 @@ Malika: (elle s'assoit à côté de lui ; elle allume la petite lampe) Ce matin,
 Yanis: (il devient blanc) Tu l'as vu ?
 (하얗게 질린다) 봤어?
 Malika: Je suis vieille, Yanis. Pas aveugle. (un silence) Je lui ai souri. Et je lui ai dit : « Vous voulez aussi une photo de mes courgettes ? »
-나 늙었어, 야니스. 장님은 아니고. (침묵) 그 남자한테 웃어 줬지. 그리고 그랬어. «내 애호박 사진도 찍어 줄래요?»
+나 늙었어, 야니스. 장님은 아니고. (침묵) 그 남자한테 웃어 줬지. 그리고 그랬어. «내 애호박 사진도 찍고 싶어요?»
 Yanis: (malgré tout, il rit, puis les larmes montent) Maman…
 (그럼에도 웃다가 눈물이 차오른다) 엄마…
 Malika: (elle prend sa main) La télé. La machine à laver. Les maillots. (un silence) Je sais d'où vient l'argent. Je le sais depuis le premier jour.
@@ -165,7 +165,7 @@ Malika: Parce que je voulais que ce soit toi qui me le dises. (un silence) Ton p
 네가 나한테 말해 주길 바랐으니까. (침묵) 너희 아버지는 나한테 다 말했어. 무서운 것까지. 특히 무서운 걸.
 Yanis: (la voix brisée) Ils veulent mon badge, maman. Pour une nuit. Cent mille euros. Ils ont dit que tu aurais ton appartement. (un silence) Et ils ont dit que si je disais non… ce serait dommage. Pour toi.
 (갈라진 목소리로) 그 사람들이 내 출입증을 원해, 엄마. 하룻밤. 십만 유로. 엄마가 아파트를 갖게 될 거래. (침묵) 그리고 내가 거절하면… 엄마한테 안된 일이 될 거래.
-Malika: (elle serre sa main très fort) Écoute-moi bien, mon fils. (un silence) Je ne veux pas que tu fasses ça pour moi. Je ne veux pas d'un appartement payé avec ta vie. Je préfère un loyer toute ma vie et un fils qui me regarde dans les yeux.
+Malika: (elle serre sa main très fort) Écoute-moi bien, mon fils. (un silence) Je ne veux pas que tu fasses ça pour moi. Je ne veux pas d'un appartement payé avec ta vie. Je préfère payer un loyer toute ma vie et avoir un fils qui me regarde dans les yeux.
 (그의 손을 아주 세게 잡는다) 잘 들어, 우리 아들. (침묵) 나 때문에 그런 짓 하는 거 원하지 않아. 네 목숨으로 산 아파트 필요 없어. 평생 집세 내면서 내 눈을 똑바로 보는 아들이 있는 게 나아.
 Yanis: Mais s'ils te font du mal…
 근데 그 사람들이 엄마를 해치면…
@@ -286,7 +286,7 @@ Hélène: (samedi, dix heures ; au téléphone avec Karim) Ta mère va bien ?
 Karim: (au téléphone) Elle a fait une liste de courses de deux pages pour un policier. Avec un dessin de la bonne tomate. (un silence) Elle va bien.
 (전화로) 경찰관한테 두 쪽짜리 장보기 목록을 써 주셨어요. 좋은 토마토 그림까지 그려서. (침묵) 괜찮으세요.
 Hélène: (un petit rire, puis plus sérieuse) Karim. Reste à Marseille aussi longtemps qu'il faut. (un silence) Ici, on continue. Le dossier d'Ariane parle de nickel. De Nouvelle-Calédonie. Julien et Camille partent pour Nouméa dimanche prochain.
-(작게 웃다가 더 진지하게) 카림. 마르세유에 필요한 만큼 있어. (침묵) 여기선 계속 갈게. 아리안 서류에 니켈 얘기가 있어. 뉴칼레도니아. 쥘리앵이랑 카미유가 다음 주 일요일에 누메아로 떠나.
+(작게 웃다가 더 진지하게) 카림. 마르세유에 필요한 만큼 있어. (침묵) 여기선 우리가 계속할게. 아리안 서류에 니켈 얘기가 있어. 뉴칼레도니아. 쥘리앵이랑 카미유가 다음 주 일요일에 누메아로 떠나.
 Karim: (il regarde son frère et sa mère, sur le balcon) Nouméa. (un silence) Dites-leur de faire attention aux bateaux. (un petit sourire) Et aux gens qui comptent les sacs des autres.
 (발코니 위 동생과 어머니를 본다) 누메아라. (침묵) 배 조심하라고 전해 주세요. (작게 웃으며) 그리고 남의 자루를 세는 사람들도.
 Karim: (samedi, midi ; quelque part dans Marseille, sur un balcon inconnu, Malika et Yanis sont à côté de lui ; il lit l'article sur son téléphone, sans un mot)
@@ -329,13 +329,13 @@ la garde à vue | 라 가르드 아 뷔 | (경찰) 구금 (C1)
 **Il faut que tu parles à la juge (B1):** il faut que + 접속법. parler → que tu parles. 강한 당위, 그래서 야니스가 반발한다.
 **Je ne veux pas que + 접속법 (B1):** 의지 동사 + 접속법. Je ne veux pas que tu me sauves. / Je ne veux pas que tu fasses ça pour moi.
 **Je veux que tu sois mon frère (B1):** être → que tu sois. 불규칙 접속법: être (sois), avoir (aies), faire (fasses), aller (ailles).
-**c'est toi qui… + 접속법 (B2):** Je voulais que ce soit toi qui me le dises.
+**que ce soit toi qui… + 접속법 (B2):** Je voulais que ce soit toi qui me le dises. (vouloir que 뒤라 ce soit, 관계절 qui 안도 접속법 dises)
 **Le douanier a été interpellé (B2):** 수동태 복합과거. 기사 문체. a également été placé en garde à vue.
 **조건법 과거: 후회 (B2):** Je n'aurais pas dû dire ça. / Tu aurais dû le dire il y a dix ans.
 **quoi que + 접속법 (B2):** Quoi que tu décides, je reste à côté de toi.
 **où que + 접속법 (B2):** Où qu'on aille. / Où qu'on soit.
 **même si + 직설법 (B1):** Même si je prête mon badge ? (si 뒤엔 접속법 아님)
-**préférer… à… (B1):** Je préfère un loyer toute ma vie et un fils qui me regarde dans les yeux.
+**préférer + 부정법 (B1):** Je préfère payer un loyer toute ma vie et avoir un fils qui me regarde dans les yeux. (비교 대상은 préférer A à B / plutôt que로)
 **en vouloir à quelqu'un de + inf. (B2):** Je ne t'en veux pas d'être parti. / Je t'en veux d'être revenu maintenant.
 **tant que (B2):** Tant qu'il n'est pas mis en cause par la justice.
 **se laisser faire (B2):** 가만히 있다, 저항하지 않다. Il se laisse faire.
