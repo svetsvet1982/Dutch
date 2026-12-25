@@ -10,7 +10,16 @@ import html, os, re, subprocess, sys, tempfile
 sys.path.insert(0, os.path.dirname(__file__))
 from check_analysis import entries  # noqa: E402
 
-CHROME = os.environ.get('CHROME', '/opt/pw-browsers/chromium-1194/chrome-linux/chrome')
+def _find_chrome():
+    import glob
+    for pat in ('/opt/pw-browsers/chromium-*/chrome-linux*/chrome', '/opt/pw-browsers/chromium/chrome-linux*/chrome'):
+        hits = sorted(glob.glob(pat))
+        if hits:
+            return hits[-1]
+    return 'chromium'
+
+
+CHROME = os.environ.get('CHROME') or _find_chrome()
 
 CSS = """
 @page { size: A4; margin: 16mm 14mm 16mm 14mm; }
