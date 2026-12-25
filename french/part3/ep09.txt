@@ -51,8 +51,8 @@ Aubry: Les faits montrent qu'un directeur de la fondation a commandé des copies
 사실이 보여 주는 건, 재단의 한 이사가 복제품을 주문했다는 것. 재단이 보안 회사에 돈을 냈고 그 회사 대표가 창문 사진을 찍었다는 것. 재단이 비정상적인 가격으로 랏을 샀다는 것. 재단이 기관으로서 뭔가를 «조직했다»는 건 보여 주지 않아요.
 Julien: Donc ?
 그래서요?
-Aubry: Donc : « Selon nos informations, le directeur des acquisitions de la Fondation Orsenne aurait commandé, il y a deux ans, des copies des huit bijoux. » Le conditionnel. Le nom de la personne. Le titre. La source.
-그러니까: «저희가 입수한 정보에 따르면, 오르센 재단 매입 담당 이사가 2년 전 보석 여덟 점의 복제품을 주문한 것으로 보인다.» 조건법. 그 사람의 이름. 직함. 출처.
+Aubry: Donc : « Selon nos informations, le directeur des acquisitions de la Fondation Orsenne, Henri Duclos, aurait commandé, il y a deux ans, des copies des huit bijoux. » Le conditionnel. Le nom de la personne. Le titre. La source.
+그러니까: «저희가 입수한 정보에 따르면, 오르센 재단 매입 담당 이사 앙리 뒤클로가 2년 전 보석 여덟 점의 복제품을 주문한 것으로 보인다.» 조건법. 그 사람의 이름. 직함. 출처.
 Léa: (elle note) « Selon nos informations… aurait commandé… »
 (메모하며) «저희가 입수한 정보에 따르면… 주문한 것으로 보인다…»
 Aubry: Et chaque fait qui concerne la fondation elle-même doit s'appuyer sur un document : les comptes de Sentinelle, les communiqués d'acquisition, les résultats de Drouot. Pas d'interprétation dans les phrases. L'interprétation, c'est le lecteur qui la fait.
@@ -271,7 +271,7 @@ Hélène: Et le titre ?
 제목은?
 Karim: « Musée Valois : ce que la Fondation Orsenne n'a pas dit. » Avec la note de Morand. Celle signée Villiers. Et une phrase ajoutée cette nuit : « Henri Duclos a quitté la France pour Dubaï la veille de la conférence de presse du parquet. »
 «발루아 박물관: 오르센 재단이 말하지 않은 것.» 모랑의 메모도 같이. 빌리에가 서명한 그 메모. 그리고 어젯밤 추가한 문장 하나. «앙리 뒤클로는 검찰 기자회견 전날 두바이로 출국했다.»
-Julien: (il regarde l'écran) La première fois que le nom « Orsenne » est imprimé en titre. Dans un journal.
+Julien: (il regarde l'écran) La première fois que le nom « Orsenne » est écrit en titre. Dans un journal.
 (화면을 바라보며) «오르센»이라는 이름이 신문 제목에 실린 건 이번이 처음이야.
 Léa: (doucement) Hélène avait dit : « Un nom pareil, on ne l'écrit qu'une fois. »
 (조용히) 엘렌이 그랬잖아요. «그런 이름은 단 한 번만 쓰는 거다.»

@@ -117,8 +117,8 @@ Julien: Et si un incendie se déclare cette nuit ? Avec toi dedans ?
 그럼 오늘 밤 불이라도 나면? 네가 안에 있는데?
 Léa: (un silence) Alors Camille appelle les pompiers. C'est le plan.
 (침묵) 그럼 카미유가 소방관을 부르겠죠. 그게 계획이에요.
-Hélène: (elle réfléchit longtemps) Deux nuits de plus. Pas cinq. Jeudi, c'est la dernière. Vendredi matin, quoi qu'il arrive, Bernard écrit à l'inspection du travail et au procureur. Avec la photo.
-(한참 생각하다가) 이틀 밤만 더. 닷새는 안 돼. 목요일이 마지막이야. 금요일 아침엔 무슨 일이 있어도 베르나르가 노동 감독청과 검찰에 서한을 보낸다. 사진과 함께.
+Hélène: (elle réfléchit longtemps) Trois nuits de plus. Pas cinq. Jeudi, c'est la dernière. Vendredi matin, quoi qu'il arrive, Bernard écrit à l'inspection du travail et au procureur. Avec la photo.
+(한참 생각하다가) 사흘 밤만 더. 닷새는 안 돼. 목요일이 마지막이야. 금요일 아침엔 무슨 일이 있어도 베르나르가 노동 감독청과 검찰에 서한을 보낸다. 사진과 함께.
 Aubry: Et d'ici là, Léa, vous repérez tout ce qui peut servir en cas de danger. Un point d'eau. Une fenêtre. Un objet pour casser une vitre.
 그리고 그때까지, 레아, 위험할 때 쓸 수 있는 건 전부 파악해 두세요. 물 나오는 곳. 창문. 유리를 깰 수 있는 물건.
 Léa: Il y a un évier dans les toilettes. Et des chutes de tissu partout.
@@ -127,8 +127,8 @@ Camille: Si quelque chose brûle, tu mouilles le tissu, tu le mets devant ta bou
 뭔가 타면 천을 적셔서 입에 대고, 바닥 가까이 있어. 불보다 연기가 먼저 사람을 죽여.
 Léa: (elle note) Tissu mouillé. Près du sol.
 (메모하며) 젖은 천. 바닥 가까이.
-Julien: (il la regarde) Deux nuits. Et si tu sens quelque chose de bizarre, n'importe quoi, tu envoies le message. Promets.
-(그녀를 바라보며) 이틀 밤. 그리고 뭔가 이상한 느낌이 들면, 뭐든, 메시지를 보내. 약속해.
+Julien: (il la regarde) Trois nuits. Et si tu sens quelque chose de bizarre, n'importe quoi, tu envoies le message. Promets.
+(그녀를 바라보며) 사흘 밤. 그리고 뭔가 이상한 느낌이 들면, 뭐든, 메시지를 보내. 약속해.
 Léa: Promis.
 약속해요.
 Julien: Je déteste ce métier, parfois.
@@ -213,8 +213,8 @@ Mei: Ici, personne ne me demande ce que j'étais avant. Seulement combien de sac
 여기선 아무도 내가 예전에 뭐였는지 묻지 않아. 가방을 몇 개 만드는지만 묻지.
 Rodier: (il ouvre la porte de son bureau) C'est quoi, ce bruit ? Au travail !
 (사무실 문을 열며) 이게 무슨 소리야? 일해!
-Léa: (jeudi, quatrième nuit, à une heure du matin, Rodier met son manteau) Je sors une heure. Personne ne bouge. (il ferme la porte à clé de l'extérieur)
-(목요일, 넷째 날 밤, 새벽 한 시, 로디에가 외투를 입는다) 한 시간 나갔다 온다. 아무도 움직이지 마. (밖에서 문을 잠근다)
+Rodier: (jeudi, quatrième nuit, à une heure du matin, il met son manteau) Je sors une heure. Personne ne bouge. (il ferme la porte à clé de l'extérieur)
+(목요일, 넷째 날 밤, 새벽 한 시, 외투를 입는다) 한 시간 나갔다 온다. 아무도 움직이지 마. (밖에서 문을 잠근다)
 Léa: (à Fatou, à voix basse) Il part souvent comme ça ?
 (파투에게 작게) 저렇게 자주 나가?
 Fatou: Le jeudi. Il va jouer aux cartes dans un bar. Il revient vers trois heures. Parfois plus tard.

@@ -107,10 +107,10 @@ Lenoir: Célèbres comme… les paysages de Corot. Vous connaissez Corot ?
 유명하지, 그러니까… 코로의 풍경처럼. 코로 알아요?
 Léa: Un peu. Les arbres, la lumière, les étangs…
 조금요. 나무, 빛, 연못…
-Lenoir: Les arbres, la lumière, les étangs. Exactement. (il dessine) Corot a peint huit cents tableaux dans sa vie. Il y en a trois mille en Amérique. (il rit) Vous voyez le problème ?
-나무, 빛, 연못. 바로 그거야. (그리며) 코로는 평생 그림 800점을 그렸어. 그런데 미국에만 3천 점이 있지. (웃으며) 뭐가 문제인지 알겠어요?
-Léa: (elle rit aussi) Il y a deux mille deux cents faux.
-(같이 웃으며) 가짜가 2,200점 있다는 거네요.
+Lenoir: Les arbres, la lumière, les étangs. Exactement. (il dessine) Corot a peint trois mille tableaux dans sa vie. Il y en a dix mille en Amérique. (il rit) Vous voyez le problème ?
+나무, 빛, 연못. 바로 그거야. (그리며) 코로는 평생 그림 3천 점을 그렸어. 그런데 미국에만 1만 점이 있지. (웃으며) 뭐가 문제인지 알겠어요?
+Léa: (elle rit aussi) Il y a sept mille faux.
+(같이 웃으며) 가짜가 7천 점 있다는 거네요.
 Lenoir: Au moins. Et quelques-uns sont de moi. (il lève les yeux) Je vous choque ?
 적어도. 그리고 몇 점은 내 거지. (눈을 들며) 충격받았어요?
 Léa: Non. Ma grand-mère dit que tout le monde a un passé.
@@ -333,7 +333,7 @@ par cœur | 빠르 꾀르 | 외워서, 훤히 (A2)
 **imparfait 배경 + passé composé 사건 (B1):** Il avait peur (배경). Il m'a appelé (사건). Il roulait depuis cinquante ans… Il est mort.
 **ne… plus rien (B1):** "더 이상 아무것도 ~않다". Je n'ai plus rien à perdre.(더 잃을 게 없다)
 **comme si + 반과거 (B1):** "마치 ~하듯이". Regardez-moi comme si vous pensiez à quelqu'un que vous aimez.
-**Il y en a trois mille (A2):** en = de tableaux de Corot. 수량 표현에서 명사 반복을 피합니다.
+**Il y en a dix mille (A2):** en = de tableaux de Corot. 수량 표현에서 명사 반복을 피합니다.
 **Je vous choque ? (A2):** choquer qn "~에게 충격을 주다". 구어 의문문(억양만 올림).
 **se connaître (B1):** 상호 대명동사 "서로 알게 되다". On s'est connus en 1987.(우리는 1987년에 알게 됐다) 복수 일치 connus.
 **aurait adoré (B1):** 조건법 과거 "~했다면 아주 좋아했을 것이다". Marius aurait adoré.

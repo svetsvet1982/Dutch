@@ -59,8 +59,8 @@ Karim: J'ai fait le calcul avec ce que Fatou et Rokia nous ont dit. Les poignée
 파투랑 로키아가 말해 준 걸로 계산해 봤어. 손잡이, 바닥, 옆면, 마무리… 가방 하나를 완성하는 데 임금이 약 9유로. 여자 네다섯 명이 나눠 갖고.
 Camille: Neuf euros pour cinq personnes.
 다섯 명한테 9유로라.
-Karim: Ensuite, Atelier Prestige facture le sac fini à Maison Delaunay. (il montre un document) J'ai trouvé une facture. Dans les déclarations de Rodier : il a gardé un bon de livraison d'Atelier Prestige, avec le prix de vente à Delaunay. Cinquante-trois euros par sac.
-그다음 아틀리에 프레스티지가 완성된 가방을 메종 들로네에 청구해요. (서류 하나를 보여 주며) 송장을 하나 찾았어요. 로디에 진술 자료에 있었어요. 아틀리에 프레스티지 납품서를 하나 보관하고 있었는데, 들로네에 판 가격이 적혀 있어요. 가방 하나에 53유로.
+Karim: Ensuite, Atelier Prestige facture le sac fini à Maison Delaunay. (il montre un document) J'ai trouvé une preuve. Dans les déclarations de Rodier : il a gardé un bon de livraison d'Atelier Prestige, avec le prix de vente à Delaunay. Cinquante-trois euros par sac.
+그다음 아틀리에 프레스티지가 완성된 가방을 메종 들로네에 청구해요. (서류 하나를 보여 주며) 증거를 하나 찾았어요. 로디에 진술 자료에 있었어요. 아틀리에 프레스티지 납품서를 하나 보관하고 있었는데, 들로네에 판 가격이 적혀 있어요. 가방 하나에 53유로.
 Hélène: Cinquante-trois euros. Et le prix en boutique ?
 53유로. 그럼 매장 가격은?
 Léa: Deux mille six cents euros.
@@ -191,8 +191,8 @@ Karim: Et cinq. (il ouvre un fichier sur son écran) J'ai comparé les deux vers
 그리고 다섯. (화면에서 파일 하나를 연다) 바스티앙 보고서의 두 버전을 비교했어요. 원본과 수정본. 메타데이터를 보면 수정본은 «dir.conformite» 계정으로 저장됐어요. 준법감시 이사요.
 Hélène: Et ?
 그리고?
-Karim: Et Bastien m'a envoyé hier soir un dernier mail. Un échange interne, de la même semaine. (il lit) « Merci de revoir le rapport Prestige. Une suspension des commandes avant le lancement de la collection d'hiver n'est pas envisageable. O. »
-그리고 바스티앙이 어젯밤 마지막 메일을 보내왔어요. 같은 주의 내부 메일이에요. (읽으며) «프레스티지 보고서를 재검토해 주세요. 겨울 컬렉션 출시 전에 주문을 중단하는 건 고려할 수 없습니다. O.»
+Karim: Et Bastien m'a envoyé hier soir un dernier mail. Un échange interne, de la même semaine. (il lit) « Merci de revoir le rapport Prestige. Une suspension des commandes avant le lancement de la collection de printemps n'est pas envisageable. O. »
+그리고 바스티앙이 어젯밤 마지막 메일을 보내왔어요. 같은 주의 내부 메일이에요. (읽으며) «프레스티지 보고서를 재검토해 주세요. 봄 컬렉션 출시 전에 주문을 중단하는 건 고려할 수 없습니다. O.»
 Léa: (elle se fige) « O. »
 (얼어붙으며) «O.»
 Karim: Envoyé depuis l'adresse ombeline.delachesse@maisondelaunay.com.

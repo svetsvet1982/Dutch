@@ -163,8 +163,8 @@ Karim: Le verre. Les caméras. Les huit gardiens. Tout ce qui a manqué samedi.
 유리. 카메라. 경비원 여덟 명. 토요일에 없었던 것 전부네.
 Léa: Et il y a une deuxième page. Un tableau de suivi. Mis à jour il y a six mois. (elle lit) « Mesures réalisées : deux sur quatorze. Motif : le budget de sûreté avait été réduit de quarante pour cent l'année précédente. »
 그리고 두 번째 페이지가 있어요. 이행 현황표요. 6개월 전에 갱신됐어요. (읽으며) «이행된 조치: 14개 중 2개. 사유: 보안 예산이 전년도에 40퍼센트 삭감되었음.»
-Julien: Le budget avait été réduit avant même que l'audit soit remis. Ils savaient que l'aile était vulnérable, et ils ont coupé quand même.
-감사 보고서가 제출되기도 전에 예산이 이미 삭감돼 있었던 거네. 그 동이 취약하다는 걸 알면서도 어쨌든 깎은 거야.
+Julien: Le budget avait été réduit avant même que les mesures soient lancées. Ils savaient que l'aile était vulnérable, et ils ont coupé quand même.
+조치들이 시작되기도 전에 예산이 이미 삭감돼 있었던 거네. 그 동이 취약하다는 걸 알면서도 어쨌든 깎은 거야.
 Léa: Qui a décidé de réduire le budget ?
 예산 삭감은 누가 결정했어요?
 Karim: (il cherche) Le conseil d'administration du musée. Présidé par… un représentant du ministère de la Culture. Et regardez la liste des membres. (il pointe l'écran) « Représentant du mécénat : Fondation Orsenne. »
@@ -326,12 +326,12 @@ la mâchoire | 라 마슈아르 | 턱 (B2)
 
 ## 문법·표현 정리
 **Ils savaient exactement où aller (B1):** savoir + 의문사 + 동사원형. "어디로 가야 할지 알다". savoir quand venir(언제 와야 할지 알다), savoir quoi dire(뭘 말해야 할지 알다). savoir의 imparfait(지속된 상태).
-**Le budget avait été réduit (B2):** 수동태 대과거 = avoir 반과거 + été + 과거분사. 과거의 한 시점(감사 보고서 제출)보다 더 이전에 완료된 일. Le verre renforcé avait été retiré du projet.
+**Le budget avait été réduit (B2):** 수동태 대과거 = avoir 반과거 + été + 과거분사. 과거의 한 시점(조치 시행)보다 더 이전에 완료된 일. Le verre renforcé avait été retiré du projet.
 **plus-que-parfait 능동 (B2):** Ils avaient choisi avant.(그 전에 골라 놨었다) / Un audit avait identifié la fenêtre.(감사 보고서가 그 창문을 지목했었다) 과거 속의 과거.
 **image par image (B2):** "프레임 하나하나, 한 장씩". 같은 구조: seconde par seconde(초 단위로), phrase par phrase, pas à pas(한 걸음씩).
 **Ça ne tient pas debout (B2):** "말이 안 돼, 앞뒤가 안 맞아". 직역: 똑바로 서 있지 못한다. 논리가 무너진 주장에.
 **qui auraient eu une idée (B2):** 조건법 과거로 "~했다는(가정된) 이야기". 의심스러운 가설을 거리 두며 말할 때. Quatre voyous qui auraient eu une idée un vendredi soir.
-**avant que + 접속법 (B2):** avant même que l'audit soit remis(감사 보고서가 제출되기도 전에) même가 강조.
+**avant que + 접속법 (B2):** avant même que les mesures soient lancées(조치들이 시작되기도 전에) même가 강조.
 **Pourquoi un mécène voterait-il… ? (B2):** 명사 주어 + 조건법 + 도치(-il). "왜 ~하겠는가?" 의문과 놀라움.
 **qu'on aurait laissée ouverte (C1):** 조건법 과거 + 과거분사 성 일치. une porte qu'on aurait laissée ouverte(누군가 열어 두었을 법한 문) 직접목적어(que = la porte)가 앞에 있어 laissée.
 **Soit… soit… (B2):** "~이거나 ~이거나". Soit il est très bête, soit il est très sûr de lui.

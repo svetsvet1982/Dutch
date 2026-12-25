@@ -12,7 +12,7 @@ Camille: Un peu. Si vous ne reconnaissez personne, dites-le. Ce n'est pas grave.
 Marcel: (il regarde longtemps, il touche une photo) Celui-là. Le quatrième. Je ne le connais pas, mais c'est lui. Même tête, même façon de se tenir. Droit comme un piquet.
 (한참 보다가 사진 한 장을 짚으며) 이 사람. 네 번째. 모르는 사람이지만 이 사람이에요. 같은 얼굴, 같은 자세. 말뚝처럼 꼿꼿하잖아요.
 Camille: (elle retourne la photo, sans rien dire)
-(아무 말 없이 사진을 뒤집는다) …필리프 가르노.
+(아무 말 없이 사진을 뒤집는다)
 Marcel: Alors ? J'ai réussi l'examen ?
 그래서? 시험 통과했소?
 Camille: (elle sourit) Avec mention très bien.
@@ -295,7 +295,7 @@ Léa: Pourquoi ?
 왜요?
 Julien: Parce que personne ne pose de questions.
 아무도 질문하지 않으니까.
-Hélène: (elle se lève) Alors on va en poser. Camille et Julien, Genève, la semaine prochaine. Léa, tu restes ici avec Karim. Les comptes de Sentinelle Sûreté. Qui les a payés, combien, quand.
+Hélène: (elle se lève) Alors on va en poser. Camille et Julien, Genève, la semaine prochaine. Léa, tu restes ici avec Karim. Les comptes de Sentinelle Sûreté. Qui a payé, combien, quand.
 (일어서며) 그럼 우리가 질문하러 가지. 카미유와 쥘리앵은 다음 주 제네바. 레아는 카림이랑 여기 남아. 상티넬 쉬르테의 회계. 누가 돈을 냈는지, 얼마를, 언제.
 Léa: (déçue) Je ne vais pas à Genève ?
 (실망해서) 저는 제네바 안 가요?
