@@ -32,7 +32,7 @@ Karim: Sentinelle Technologies. (un silence) La société qui fabrique Panoptès
 Julien: (un long silence) Un journaliste italien qui écrit ses PDF avec un logiciel payé par une société de surveillance française.
 (긴 침묵) 이탈리아 기자가 프랑스 감시 회사가 돈 낸 프로그램으로 PDF를 만든다.
 Karim: Attends. Ce n'est pas tout. (un silence) Les photos de l'usine de Brescia. Les fichiers originaux, ceux qu'il a envoyés par la plateforme du consortium. (un silence) Les données de l'appareil sont encore dedans.
-기다려. 그게 다가 아니야. (침묵) 브레시아 공장 사진들. 그 사람이 컨소시엄 플랫폼으로 보낸 원본 파일. (침묵) 카메라 데이터가 아직 안에 남아 있어.
+잠깐. 그게 다가 아니야. (침묵) 브레시아 공장 사진들. 그 사람이 컨소시엄 플랫폼으로 보낸 원본 파일. (침묵) 카메라 데이터가 아직 안에 남아 있어.
 Julien: Et ?
 그래서?
 Karim: (il clique) Date : vingt-huit mai, quatorze heures douze. (un silence) Coordonnées GPS : quarante-huit degrés cinquante-trois nord, deux degrés quatorze est.
@@ -60,7 +60,7 @@ Aubry: (un silence) Mais une licence de logiciel, ce n'est pas une preuve. Une l
 Julien: Benedetti Consulting. (un silence) Claire nous a dit que dans les factures d'Orsenne, Luca apparaissait sous ce nom. Une société de conseil à Lugano.
 베네데티 컨설팅. (침묵) 클레르가 오르센 청구서에 루카가 그 이름으로 나온다고 했어. 루가노의 컨설팅 회사.
 Karim: (il tape déjà) La Suisse a un registre du commerce public. En ligne. Gratuit. (un silence) N'importe qui peut savoir qui dirige une société.
-(벌써 타이핑 중이다) 스위스엔 공개 상업 등기부가 있어. 온라인으로. 무료로. (침묵) 누구나 회사를 누가 운영하는지 알 수 있어.
+(벌써 타이핑 중이다) 스위스엔 공개 상업 등기부가 있어. 온라인으로. 무료로. (침묵) 회사를 누가 운영하는지 누구나 알 수 있어.
 Aubry: (il s'assoit) Ça, c'est une source. Une source publique, à laquelle tout citoyen a accès. (un silence) Allez-y.
 (앉는다) 그건 출처지. 모든 시민이 접근할 수 있는 공개 출처. (침묵) 해 봐.
 Karim: (un silence ; il lit) Benedetti Consulting SA. Lugano. Créée il y a quatre ans. (un silence) Administrateur unique : maître Paolo Rinaldi. Avocat.
@@ -86,7 +86,7 @@ Julien: Comme Thomas. (un silence) Mais en mieux. Thomas, on l'a recruté. Luca,
 Hélène: Qu'est-ce qu'il a vu, pendant les deux semaines où il était dans le consortium ?
 컨소시엄에 있던 이 주 동안 그 사람이 뭘 봤지?
 Karim: (il consulte un fichier) La plateforme garde un journal des connexions. Je l'ai demandé à Jonas hier soir. (un silence) Luca s'est connecté quarante-trois fois. Il a ouvert les dossiers belge et allemand. Et un document qui n'est pas à nous… (un silence) La liste des partenaires. Avec leurs numéros de téléphone.
-(파일을 확인한다) 플랫폼엔 접속 기록이 남아. 어젯밤 요나스한테 요청했어. (침묵) 루카는 마흔세 번 접속했어. 벨기에랑 독일 자료를 열었고. 그리고 우리 것이 아닌 문서 하나… (침묵) 파트너 명단. 전화번호까지.
+(파일을 확인한다) 플랫폼엔 접속 기록이 남아요. 어젯밤 요나스한테 요청했어요. (침묵) 루카는 마흔세 번 접속했어요. 벨기에랑 독일 자료를 열었고요. 그리고 우리 것이 아닌 문서 하나… (침묵) 파트너 명단. 전화번호까지.
 Hélène: (elle ferme les yeux) Les numéros de tout le monde.
 (눈을 감는다) 모두의 전화번호.
 Léa: (elle a posé son sac sans bruit ; elle est pâle) Le numéro de Julien était sur cette liste ?
@@ -122,9 +122,9 @@ Lambrechts: (un long silence) J'ai invité cet homme. (un silence) Il m'a écrit
 Karim: Il était charmant avec tout le monde.
 그 사람은 모두한테 매력적이었어요.
 Lambrechts: (sèchement) Je ne suis pas tout le monde. (un silence) J'ai vingt ans de métier. On m'a eue comme une stagiaire.
-(딱딱하게) 난 모두가 아니에요. (침묵) 이 일 이십 년 했어요. 인턴처럼 당했네요.
+(딱딱하게) 난 아무나가 아니에요. (침묵) 이 일 이십 년 했어요. 인턴처럼 당했네요.
 Léa: (doucement) Les stagiaires vérifient, madame.
-(조용히) 인턴들은 확인하는데요, 부인.
+(조용히) 인턴들은 확인하는데요, 선생님.
 Lambrechts: (elle la regarde à travers l'écran ; un long silence ; puis, pour la première fois, l'ombre d'un sourire) Il est dix heures dix. (un silence) Vous avez de la chance.
 (화면 너머로 그녀를 본다. 긴 침묵. 그러고는 처음으로 미소 비슷한 것) 열 시 십 분이네요. (침묵) 운이 좋네요.
 Jonas: (il consulte une feuille) J'ai rappelé Il Corriere Lombardo ce matin. Le rédacteur en chef, cette fois. (un silence) Le journal auquel Luca disait appartenir n'a publié que deux brèves signées de son nom. Il y a cinq ans. Sur des courses de vélo.
@@ -146,23 +146,23 @@ Aubry: (il écrit) Trois sources publiques. Indépendantes. Vérifiables par n'i
 Jonas: Ce qui m'inquiète, c'est la suite. (un silence) Luca sait que nous avons exclu son nom. Il sait que nous enquêtons sur Saint-Clair. (un silence) Lequel des deux va-t-il protéger ? Argos ou Saint-Clair ?
 내가 걱정되는 건 그다음이에요. (침묵) 루카는 우리가 자기를 뺀 걸 알아요. 우리가 생클레르를 취재하는 것도 알고요. (침묵) 둘 중 누구를 지킬까요? 아르고스? 생클레르?
 Hélène: Les deux. (un silence) Argos travaille pour Saint-Clair depuis le début.
-둘 다. (침묵) 아르고스는 처음부터 생클레르를 위해 일했어요.
+둘 다. (침묵) 아르고스는 처음부터 생클레르를 위해 일해 왔어요.
 Lambrechts: Alors on publie. (un silence) Un faux journaliste dans un consortium européen. C'est une histoire. Une vraie.
 그럼 보도해요. (침묵) 유럽 컨소시엄 안의 가짜 기자. 그건 기사예요. 진짜 기사.
-Aubry: (il se penche vers l'écran) Pas encore. (un silence) Avant d'écrire qu'un homme n'est pas ce qu'il dit, on lui pose la question. C'est la règle. Le contradictoire.
+Aubry: (il se penche vers l'écran) Pas encore. (un silence) Avant d'écrire qu'un homme n'est pas celui qu'il prétend être, on lui pose la question. C'est la règle. Le contradictoire.
 (화면 쪽으로 몸을 숙인다) 아직은 안 돼요. (침묵) 누군가가 자기 말과 다른 사람이라고 쓰기 전에, 그 사람한테 질문을 해요. 그게 규칙이에요. 반론권.
 Lambrechts: Il ne répond plus depuis trois semaines.
 삼 주째 연락이 안 되는데요.
 Julien: (son téléphone vibre sur la table ; il regarde l'écran ; tout le monde se tait) Il répond maintenant.
 (탁자 위에서 휴대폰이 진동한다. 화면을 본다. 모두 입을 다문다) 이제 연락하네.
-Julien: (il lit à voix haute) « Ciao Julien. Désolé pour mon silence. Des problèmes personnels. (un silence) J'ai des documents sur Saint-Clair. Les années quatre-vingt-dix. La Corse. Je pense que ça vous intéresse. Demain, onze heures, gare Montparnasse ? Le café en haut. Luca. »
+Julien: (il lit à voix haute) « Ciao Julien. Désolé pour mon silence. Des problèmes personnels. (un silence) J'ai des documents sur Saint-Clair. Les années quatre-vingt-dix. La Corse. Je pense que ça va vous intéresser. Demain, onze heures, gare Montparnasse ? Le café en haut. Luca. »
 (소리 내어 읽는다) «차오, 쥘리앵. 연락 못 해서 미안해요. 개인적인 문제가 있었어요. (침묵) 생클레르에 관한 문서가 있어요. 구십 년대. 코르시카. 관심 있을 거예요. 내일 열한 시, 몽파르나스역? 위층 카페. 루카.»
 Karim: (un silence glacé) La Corse. Les années quatre-vingt-dix. (un silence) Le jour où ta mère arrive avec les carnets.
 (얼어붙은 침묵) 코르시카. 구십 년대. (침묵) 너희 엄마가 수첩 들고 오신 바로 다음 날.
 Julien: (il regarde le canapé où sa mère vient de se réveiller) Comment il sait ?
 (어머니가 막 깨어난 소파를 본다) 어떻게 알았지?
 Aubry: Il ne sait peut-être rien. (un silence) Votre mère est arrivée à la gare de Lyon avec un sac. Votre visage est passé à la télévision. Votre père a un nom. (un silence) Quelqu'un qui surveille peut deviner le reste.
-아무것도 모를 수도 있어요. (침묵) 어머님은 가방 하나 들고 리옹역에 도착하셨어요. 당신 얼굴은 텔레비전에 나왔고. 당신 아버지는 이름이 있어요. (침묵) 감시하는 사람이면 나머진 짐작할 수 있죠.
+아무것도 모를 수도 있어. (침묵) 어머님은 가방 하나 들고 리옹역에 도착하셨어. 자네 얼굴은 텔레비전에 나왔고. 아버님 이름도 알려져 있지. (침묵) 감시하는 사람이면 나머진 짐작할 수 있어.
 Marie: (elle s'est levée ; elle s'approche, en chaussons, le visage sévère) Qui est-ce ?
 (일어났다. 실내화 차림으로 다가온다. 얼굴이 엄하다) 누구니?
 Julien: (un silence) Un homme qui dit qu'il est journaliste, maman.
@@ -178,7 +178,7 @@ Camille: (elle vient d'arriver ; elle a entendu la fin) Non.
 Julien: Camille. (un silence) C'est un café. Dans une gare. À onze heures du matin. Avec des centaines de gens. (un silence) Et c'est notre seule chance de lui poser la question.
 카미유. (침묵) 카페야. 역 안에 있는. 오전 열한 시에. 사람들 수백 명이랑. (침묵) 그리고 그 사람한테 질문할 유일한 기회야.
 Aubry: Il a raison. (un silence) Mais il n'y va pas seul. Et il ne prend aucun document. Ni carnet. Ni clé. Rien. (un silence) S'il vous donne quelque chose, vous ne le touchez pas.
-쥘리앵 말이 맞아. (침묵) 하지만 혼자 가지 않아. 그리고 서류는 아무것도 안 가져가. 수첩도. 열쇠도. 아무것도. (침묵) 그 사람이 뭘 주면 손대지 마요.
+쥘리앵 말이 맞아. (침묵) 하지만 혼자 가지 않아. 그리고 서류는 아무것도 안 가져가. 수첩도. 열쇠도. 아무것도. (침묵) 그 사람이 뭘 주면 손대지 마.
 Julien: Pourquoi ?
 왜요?
 Aubry: (calmement) Parce qu'un journaliste qui accepte des documents d'Argos devant une caméra de gare… (un silence) C'est le titre dont Argos rêve depuis six mois. « Le Phare reçoit des documents volés. »
@@ -207,7 +207,7 @@ Léa: Trop direct. Il va partir. (un silence) Commence par ce qu'il connaît. Le
 너무 직접적이에요. 가 버릴 거예요. (침묵) 그 사람이 아는 걸로 시작해요. 이탈리아 자회사. 말하게 놔둬요.
 Julien: (il la regarde) Depuis quand tu me donnes des conseils d'interview ?
 (그녀를 본다) 언제부터 나한테 인터뷰 조언을 했어?
-Léa: Depuis que j'ai passé vingt-six heures en garde à vue. (un silence) Le commandant Vidal ne m'a jamais posé une question directe. Il me laissait parler. Et il écoutait ce que je ne disais pas.
+Léa: Depuis que j'ai passé vingt-six heures en garde à vue. (un silence) Le commandant Vidal ne m'a jamais posé de question directe. Il me laissait parler. Et il écoutait ce que je ne disais pas.
 유치장에서 스물여섯 시간 보낸 뒤로요. (침묵) 비달 경감은 한 번도 직접적인 질문을 안 했어요. 날 말하게 했죠. 그리고 내가 말하지 않는 걸 들었어요.
 Julien: (un silence ; il barre ses deux questions) Tu as raison. (un silence) On garde la question directe pour la fin. Celle à laquelle il ne pourra pas répondre.
 (침묵. 질문 두 개에 줄을 긋는다) 네 말이 맞아. (침묵) 직접적인 질문은 마지막에 하자. 그 사람이 대답할 수 없는 질문.
@@ -236,7 +236,7 @@ Luca: (il s'assoit, pose l'enveloppe sur la table entre eux) Vous avez l'air fat
 Julien: (il ne regarde pas l'enveloppe) Parlez-moi de Brescia. (un silence) L'usine. Vos photos. Vous y êtes allé quand ?
 (봉투를 보지 않는다) 브레시아 얘기 좀 해 주세요. (침묵) 그 공장. 당신 사진들. 언제 갔어요?
 Luca: (un sourire) Fin mai. Une journée magnifique. Il faisait chaud. (un silence) Le gardien m'a laissé entrer pour un café. Les Italiens, vous savez…
-(미소) 오월 말에요. 멋진 날이었죠. 더웠어요. (침묵) 경비원이 커피 한 잔 하라고 들여보내 줬어요. 이탈리아 사람들이란, 알잖아요…
+(미소) 오월 말에요. 멋진 날이었죠. 더웠어요. (침묵) 경비원이 커피 한잔하라고 들여보내 줬어요. 이탈리아 사람들이란, 알잖아요…
 Julien: Le vingt-huit mai ?
 5월 28일?
 Luca: (un très léger temps d'arrêt) Peut-être. Je ne me souviens plus exactement.
@@ -330,7 +330,7 @@ soulagé(e) | 술라제 | 안도한 (B1)
 **Lequel des deux ? (B2):** 의문대명사 lequel/laquelle/lesquels/lesquelles = 어느 것. Laquelle ? (= quelle société / quelle erreur)
 **전치사 + lequel (B2):** la tour dans laquelle Argos a ses bureaux / la plateforme sur laquelle il a déposé les fichiers.
 **auquel / à laquelle / auxquels (B2):** à + lequel 축약. une source publique à laquelle tout citoyen a accès / les sociétés auxquelles il est lié / la question à laquelle il ne pourra pas répondre.
-**duquel / de laquelle (C1):** de + lequel. le dossier duquel il a parlé (보통은 dont을 더 씀).
+**duquel / de laquelle (C1):** de + lequel. 복합 전치사 뒤에서 씀: la tour au pied de laquelle la photo a été prise / le café en face duquel il attend. (de 단독이면 dont: le dossier dont il a parlé)
 **se faire passer pour (B2):** ~인 척하다. Il s'est fait passer pour un journaliste.
 **ça se prête / ça se partage (B2):** 대명동사의 수동적 의미. Une licence, ça se prête.
 **avant que + 접속법 (B2):** Avant que vous soyez trop contents…

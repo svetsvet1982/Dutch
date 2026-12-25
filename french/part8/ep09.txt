@@ -8,7 +8,7 @@ Léa: (vendredi, neuf heures ; ligne 13, terminus Saint-Denis–Université ; el
 Julien: Le Marais, c'est l'ancien site. Les documents d'avant la Révolution. (un silence) Ici, à Pierrefitte, il y a tout ce que l'État a écrit depuis 1790. Les ministères. Les cabinets. (un silence) Trois cents kilomètres de rayonnages.
 마레는 옛날 건물이야. 혁명 이전 문서들. (침묵) 여기 피에르피트엔 1790년 이후 국가가 쓴 모든 게 있어. 부처들. 장관 비서실들. (침묵) 서가 길이가 삼백 킬로미터.
 Marie: (elle serre le sac de cuir contre elle) Trois cents kilomètres de papiers. (un silence) Et Ange avait vingt-trois carnets.
-(가죽 가방을 꼭 끌어안는다) 삼백 킬로미터나 되는 서류. (침묵) 그리고 앙주는 수첩 스물세 권이었지.
+(가죽 가방을 꼭 끌어안는다) 삼백 킬로미터나 되는 서류. (침묵) 그리고 앙주한테는 수첩이 스물세 권 있었지.
 Julien: Ses carnets nous disent où chercher, maman. (un silence) Sans eux, on chercherait pendant dix ans.
 엄마, 아빠 수첩이 어디서 찾아야 할지 알려 줘. (침묵) 수첩 없으면 십 년을 찾아야 할 거야.
 Agent d'accueil: (à l'entrée ; il regarde leurs sacs) Bonjour. Vous avez une carte de lecteur ? (un silence) Les sacs restent au vestiaire. Seulement des crayons à papier dans la salle. Pas de stylo.
@@ -26,7 +26,7 @@ Léa: À Lyon. Ma mère est infirmière. Mon père répare des ascenseurs. (un s
 Marie: Ils savent que tu as dormi en prison ?
 네가 유치장에서 잔 거 아시니?
 Léa: (elle rougit) En garde à vue. (un silence) Ma mère a pleuré au téléphone. Mon père a dit : « Tu as dit la vérité ? » J'ai dit oui. Il a dit : « Alors dors bien. »
-(얼굴이 빨개진다) 유치장이요. (침묵) 엄마는 전화로 울었어요. 아빠는 «진실을 말했니?» 하더라고요. 그렇다고 했죠. 그랬더니 «그럼 푹 자라» 하셨어요.
+(얼굴이 빨개진다) 유치장이요. (침묵) 엄마는 전화하면서 우셨어요. 아빠는 «진실을 말했니?» 하시더라고요. 그렇다고 했죠. 그랬더니 «그럼 푹 자라» 하셨어요.
 Marie: (elle hoche la tête, satisfaite) Un homme bien, ton père.
 (흐뭇하게 고개를 끄덕인다) 좋은 분이구나, 너희 아버지.
 Léa: (un silence) Demain, je pars dans le Jura. Avec Nicolas. Ses grands-parents ont une ferme. Des vaches. Du comté. (un silence) Quatre jours sans ordinateur.
@@ -40,13 +40,13 @@ Ferrat: (dix heures ; salle de lecture ; une femme d'une soixantaine d'années, 
 Julien: Merci de nous recevoir si vite.
 이렇게 빨리 만나 주셔서 감사합니다.
 Ferrat: (elle sourit) Les journalistes ne viennent pas assez souvent. (un silence) Ils préfèrent les documents qui fuient. Ils oublient les documents qui dorment.
-(웃는다) 기자들은 충분히 자주 오지 않아요. (침묵) 새어 나오는 문서를 좋아하죠. 잠자는 문서는 잊어버리고요.
+(웃는다) 기자들은 잘 안 와요. (침묵) 새어 나오는 문서를 좋아하죠. 잠자는 문서는 잊어버리고요.
 Ferrat: (elle pose une liste sur la table) Vous cherchez les archives du cabinet du ministre de l'Équipement, 1996-1998. Dossiers sur les ports de Corse. (un silence) Bonne nouvelle : elles ont plus de vingt-cinq ans. La plupart sont communicables de plein droit.
 (탁자에 목록을 놓는다) 1996~1998년 건설부 장관 비서실 기록을 찾으시죠. 코르시카 항구 관련 서류. (침묵) 좋은 소식이에요. 이십오 년이 넘었어요. 대부분 당연히 열람할 수 있어요.
 Léa: De plein droit ? Ça veut dire quoi ?
 당연히요? 무슨 뜻이에요?
 Ferrat: Ça veut dire que n'importe quel citoyen peut les lire. Vous, moi, votre boulanger. (un silence) Sans demander la permission. Sans expliquer pourquoi. (un silence) C'est la loi. Les archives publiques appartiennent au public.
-어떤 시민이든 읽을 수 있다는 뜻이에요. 당신이든, 나든, 동네 빵집 주인이든. (침묵) 허락을 구하지 않고. 이유를 설명하지 않고. (침묵) 그게 법이에요. 공공 기록은 공공의 것이에요.
+어떤 시민이든 읽을 수 있다는 뜻이에요. 여러분이든, 저든, 동네 빵집 주인이든. (침묵) 허락을 구하지 않고. 이유를 설명하지 않고. (침묵) 그게 법이에요. 공공 기록은 공공의 것이에요.
 Julien: Et les autres ? Vous avez dit « la plupart ».
 그럼 나머지는요? «대부분»이라고 하셨는데요.
 Ferrat: (un silence) Certains documents touchent à la vie privée, ou à la sécurité de l'État. Pour ceux-là, c'est cinquante ans. (un silence) Sauf dérogation. On peut la demander. C'est le ministère qui décide.
@@ -59,12 +59,12 @@ Marie: (doucement) Il disait que les archivistes et les journalistes font le mê
 (조용히) 그 사람이 기록 관리인이랑 기자는 같은 일을 한다고 했어요. (침묵) 한쪽은 기억을 지키고. 다른 쪽은 기억을 깨운다고.
 Ferrat: (elle regarde Marie, émue) Je vais l'écrire au-dessus de mon bureau, celle-là.
 (감동해서 마리를 본다) 그 말 제 책상 위에 써 붙여 놔야겠네요.
-Léa: Comment ces papiers arrivent ici ? (un silence) Les ministres les envoient ?
+Léa: Comment ils arrivent ici, ces papiers ? (un silence) Les ministres les envoient ?
 이 서류들은 어떻게 여기 와요? (침묵) 장관들이 보내요?
-Ferrat: La loi les oblige. Quand un ministre quitte son poste, son cabinet doit verser ses archives. (un silence) Les notes, les lettres, les dossiers. Tout appartient à l'État. Rien à lui.
+Ferrat: La loi les y oblige. Quand un ministre quitte son poste, son cabinet doit verser ses archives. (un silence) Les notes, les lettres, les dossiers. Tout appartient à l'État. Rien à lui.
 법이 그렇게 하도록 해요. 장관이 자리를 떠나면 비서실은 기록을 이관해야 해요. (침묵) 메모, 편지, 서류. 전부 국가 소유예요. 장관 것은 하나도 없어요.
 Julien: Et ils le font ?
-그리고 실제로 그래요?
+그래서 실제로 그렇게 해요?
 Ferrat: (un silence) Pas toujours. Certains cabinets passent leurs dernières nuits devant la broyeuse. (un silence) Mais celui-là… Le directeur de cabinet de l'époque était un homme d'ordre. Il a tout versé. Six cartons.
 (침묵) 항상은 아니죠. 어떤 비서실은 마지막 밤들을 파쇄기 앞에서 보내요. (침묵) 하지만 그 비서실은… 당시 비서실장이 꼼꼼한 사람이었어요. 전부 이관했어요. 상자 여섯 개.
 Marie: Et ce qui n'est pas versé ?
@@ -74,18 +74,18 @@ Ferrat: Ça disparaît, madame. (un silence) Les archives, ce n'est pas tout ce 
 Marie: (elle serre le sac de cuir) Comme les carnets.
 (가죽 가방을 꼭 쥔다) 수첩처럼.
 Ferrat: (doucement) Comme les carnets. (un silence) Vous êtes archiviste aussi, madame. Depuis vingt-trois ans. Sous des draps de mariage.
-(부드럽게) 수첩처럼요. (침묵) 부인도 기록 관리인이에요. 이십삼 년째. 결혼식 이불 밑에서.
+(부드럽게) 수첩처럼요. (침묵) 부인도 기록 관리인이에요. 이십삼 년째. 혼수 이불 밑에서.
 Ferrat: (onze heures ; un magasinier pousse un chariot avec six cartons gris ; elle les pose sur la table) Cartons 1 à 6. Cabinet du ministre. Corse, ports et aménagement, 1996-1998. (un silence) Gants en coton. On tourne les pages par le coin. On ne mouille pas son doigt.
 (열한 시. 서고 직원이 회색 상자 여섯 개를 실은 카트를 민다. 그녀가 탁자 위에 놓는다) 상자 1번부터 6번. 장관 비서실. 코르시카, 항만과 개발, 1996~1998. (침묵) 면장갑 끼세요. 쪽은 모서리로 넘기고요. 손가락에 침 묻히지 마세요.
 Léa: (elle met les gants blancs ; elle ouvre le premier carton ; une odeur de vieux papier) Ça sent… la bibliothèque de ma grand-mère.
 (흰 장갑을 낀다. 첫 번째 상자를 연다. 오래된 종이 냄새) 냄새가… 우리 할머니 서재 같아요.
-Julien: (il sort une chemise cartonnée, écrit dessus : « Port de commerce de Bastia — appel d'offres 1997 ») Voilà. (un silence) Le même mot que dans le carnet. « Appel d'offres. »
+Julien: (il sort une chemise cartonnée, sur laquelle on lit : « Port de commerce de Bastia — appel d'offres 1997 ») Voilà. (un silence) Le même mot que dans le carnet. « Appel d'offres. »
 (종이 서류철을 꺼낸다. 겉에 «바스티아 상업항 — 1997년 입찰»이라고 쓰여 있다) 여기 있다. (침묵) 수첩에 있는 단어랑 똑같아. «입찰.»
 Léa: (elle lit la première page, une note tapée à la machine) « Note pour Monsieur le Ministre. Objet : extension du port de commerce de Bastia. » (un silence) « Après examen des offres, il fut décidé que le lot numéro deux serait attribué à la société Sud-Bâtiment Insulaire. »
 (첫 쪽, 타자기로 친 메모를 읽는다) «장관님께 드리는 메모. 주제: 바스티아 상업항 확장.» (침묵) «입찰서 검토 후, 2번 구역은 쉬드바티망 앵쉴레르 사에 낙찰하기로 결정되었다.»
 Léa: (elle s'arrête) « Il fut décidé ». (un silence) C'est du passé simple, ça ? On ne parle jamais comme ça.
 (멈춘다) «Il fut décidé». (침묵) 이거 단순과거예요? 아무도 이렇게 말 안 하잖아요.
-Ferrat: (elle sourit) On ne le parle pas. On l'écrit. (un silence) Le passé simple, c'est le temps des romans, des livres d'histoire… et des notes administratives de l'époque. (un silence) « Il fut décidé que… » : une décision sans visage. Personne ne décide. C'est décidé.
+Ferrat: (elle sourit) On ne le dit pas. On l'écrit. (un silence) Le passé simple, c'est le temps des romans, des livres d'histoire… et des notes administratives de l'époque. (un silence) « Il fut décidé que… » : une décision sans visage. Personne ne décide. C'est décidé.
 (웃는다) 말로는 안 쓰죠. 글로 써요. (침묵) 단순과거는 소설, 역사책… 그리고 그 시절 행정 메모의 시제예요. (침묵) «Il fut décidé que…»: 얼굴 없는 결정. 아무도 결정하지 않았어요. 결정됐을 뿐이죠.
 Julien: (amer) Le temps préféré des gens qui ne veulent pas signer.
 (씁쓸하게) 서명하기 싫은 사람들이 제일 좋아하는 시제네요.
@@ -144,7 +144,7 @@ Ferrat: Sans flash. Pour votre usage personnel et vos recherches. (un silence) E
 Julien: (il photographie la lettre, puis la note) « Archives nationales, carton trois. » (un silence) N'importe quel lecteur. (un silence) C'est la plus belle source du monde.
 (편지를, 그다음 메모를 찍는다) «국립 기록 보관소, 3번 상자.» (침묵) 어떤 독자든. (침묵) 세상에서 제일 아름다운 출처네.
 Karim: (treize heures ; au téléphone, en haut-parleur, à voix basse dans la cafétéria des Archives) Sud-Bâtiment Insulaire. J'ai cherché dans le registre du commerce. (un silence) Société créée en janvier 1997. Deux mois avant l'appel d'offres. (un silence) Et en 2001, elle a été rachetée par… tu devines ?
-(오후 한 시. 기록 보관소 카페테리아에서 스피커폰으로, 낮은 목소리로) 쉬드바티망 앵쉴레르. 상업 등기부 찾아봤어. (침묵) 1997년 1월 설립. 입찰 두 달 전. (침묵) 그리고 2001년에 인수한 곳이… 맞혀 봐?
+(오후 한 시. 기록 보관소 카페테리아에서 스피커폰으로, 낮은 목소리로) 쉬드바티망 앵쉴레르. 상업 등기부 찾아봤어. (침묵) 1997년 1월 설립. 입찰 두 달 전. (침묵) 그리고 2001년에 인수한 곳이… 짐작 가?
 Julien: Orsenne.
 오르센.
 Karim: Orsenne Construction. (un silence) Qui est devenue Orsenne tout court. (un silence) Le premier contrat de l'empire, c'est un port en Corse.
@@ -171,7 +171,7 @@ Marie: (elle la regarde droit dans les yeux) Je crois ce que je peux prouver, ma
 (그녀의 눈을 똑바로 본다) 난 증명할 수 있는 걸 믿어, 아가씨. (침묵) 그리고 아무것도 증명할 수 없어. 그러니 아무 말도 안 해. (침묵) 그것도 앙주가 가르쳐 준 거야.
 Aubry: (au téléphone, une autre voix entre dans la conversation) Je vous écoute depuis deux minutes. (un silence) Attention. Des faits de 1997, c'est prescrit depuis longtemps. Personne ne sera jugé pour ça.
 (전화로 다른 목소리가 끼어든다) 이 분째 듣고 있었어. (침묵) 조심해. 1997년 일은 공소시효가 지난 지 오래야. 그걸로 재판받을 사람은 아무도 없어.
-Julien: On ne veut pas le faire juger, Aubry. On veut qu'on sache.
+Julien: On ne veut pas le faire juger, Aubry. On veut que les gens sachent.
 재판받게 하려는 게 아니에요, 오브리. 사람들이 알게 하려는 거예요.
 Aubry: (un silence) Alors vous écrivez les faits. Seulement les faits. « Une lettre du préfet, conservée aux Archives nationales, mentionne une recommandation téléphonique de M. Saint-Clair. » (un silence) Pas « corruption ». Pas « truquage ». Les mots du document. Rien d'autre.
 (침묵) 그럼 사실만 써. 사실만. «국립 기록 보관소에 보존된 도지사 편지에는 생클레르 씨의 전화 추천이 언급되어 있다.» (침묵) «부패» 아니야. «조작» 아니야. 문서에 있는 단어만. 다른 건 없이.
@@ -194,7 +194,7 @@ Léa: (dans un souffle) Le contradictoire. (un silence) Ton père a fait exactem
 Julien: (il regarde la lettre de son père ; ses mains, dans les gants blancs, tremblent) Il a écrit à Saint-Clair. (un silence) Il lui a demandé sa version. Poliment. Comme un journaliste.
 (아버지의 편지를 본다. 흰 장갑 낀 손이 떨린다) 아빠가 생클레르한테 편지를 썼어. (침묵) 그의 입장을 물었어. 정중하게. 기자답게.
 Ferrat: (elle s'est approchée ; elle montre le coin supérieur de la lettre) Regardez. Il y a une annotation. Au crayon. Une autre écriture.
-(다가왔다. 편지 오른쪽 위 모서리를 가리킨다) 보세요. 메모가 있어요. 연필로. 다른 글씨체로.
+(다가왔다. 편지 위쪽 모서리를 가리킨다) 보세요. 메모가 있어요. 연필로. 다른 글씨체로.
 Julien: (il se penche ; il lit à voix très basse) « Ne pas répondre. Voir avec nos amis à Bastia. » (un silence) Et des initiales. « É.S.C. »
 (몸을 숙인다. 아주 낮은 목소리로 읽는다) «답변하지 말 것. 바스티아의 우리 친구들과 상의할 것.» (침묵) 그리고 이니셜. «É.S.C.»
 Marie: (un long silence ; puis, très doucement) L'article n'est jamais sorti. (un silence) En novembre, le directeur du journal a dit à Ange qu'il n'y avait plus de place. (un silence) En décembre, on lui a retiré l'enquête.
@@ -234,7 +234,7 @@ Ferrat: (elle vérifie sur son ordinateur ; un silence) Il est à part. Non comm
 Julien: La vie privée de qui ?
 누구 사생활요?
 Ferrat: (un petit sourire triste) C'est toujours la question, avec ce motif. (un silence) Vous pouvez demander une dérogation. C'est votre droit. Je vous donne le formulaire.
-(슬프게 작게 웃는다) 그 사유엔 늘 그 질문이 따라붙죠. (침묵) 특별 열람 허가를 신청할 수 있어요. 당신 권리예요. 신청서 드릴게요.
+(슬프게 작게 웃는다) 그 사유엔 늘 그 질문이 따라붙죠. (침묵) 특별 열람 허가를 신청할 수 있어요. 정당한 권리예요. 신청서 드릴게요.
 Julien: Combien de temps ?
 얼마나 걸려요?
 Ferrat: Deux mois. Parfois six. (un silence) Parfois le ministère dit non. (un silence) Mais un refus aussi, c'est un document. Avec une date. Et une signature.
@@ -244,7 +244,7 @@ Léa: (elle remplit déjà le formulaire au crayon) Motif de la demande : « Rec
 Julien: (il la regarde ; un petit sourire) Toi, tu signes. (un silence) Pas comme lui.
 (그녀를 본다. 작게 웃는다) 넌 서명해. (침묵) 그 사람처럼 말고.
 Ferrat: (elle range le formulaire dans une enveloppe) Si le ministère refuse, vous pouvez saisir la CADA. La Commission d'accès aux documents administratifs. (un silence) Gratuit. Sans avocat.
-(신청서를 봉투에 넣는다) 부처가 거절하면 CADA에 제소할 수 있어요. 행정 문서 열람 위원회요. (침묵) 무료예요. 변호사 없이.
+(신청서를 봉투에 넣는다) 부처가 거절하면 CADA에 심의를 요청할 수 있어요. 행정 문서 열람 위원회요. (침묵) 무료예요. 변호사 없이.
 Léa: (elle note) CADA. (un silence) Encore un sigle.
 (적는다) CADA. (침묵) 또 약어네.
 Ferrat: Et autre chose. (un silence) Les préfectures aussi versent leurs archives. Pas ici. Aux archives départementales. (un silence) La préfecture de Haute-Corse, c'est à Bastia.
@@ -296,7 +296,7 @@ Marie: Je ne sais pas. (un silence) Mais moi, j'y serai à neuf heures.
 Momo: (il pose un verre de thé à la menthe devant elle) Madame Marchetti. (un silence) L'omelette ?
 (그녀 앞에 민트차 한 잔을 놓는다) 마르케티 부인. (침묵) 오믈렛은요?
 Marie: (elle goûte, longuement) Elle est bonne. (un silence ; Momo sourit, fier) Il manque un peu de sel.
-(오래 맛본다) 맛있어요. (침묵. 모모가 뿌듯하게 웃는다) 소금이 좀 부족하네.
+(오래 맛본다) 맛있어요. (침묵. 모모가 뿌듯하게 웃는다) 소금이 좀 부족하네요.
 Julien: (vingt-trois heures ; à la rédaction, seul, devant son écran ; il tape) « Monsieur, je prépare un article sur l'attribution du lot numéro deux du port de commerce de Bastia, en 1997. Je souhaiterais connaître votre version des faits avant publication. »
 (밤 열한 시. 편집국. 화면 앞에 혼자. 타이핑한다) «선생님, 저는 1997년 바스티아 상업항 2번 구역 낙찰에 관한 기사를 준비하고 있습니다. 보도 전에 귀하의 입장을 듣고 싶습니다.»
 Julien: (il s'arrête ; il regarde la photo de la lettre d'Ange sur son téléphone ; il ajoute une ligne) « Mon père, Ange Marchetti, vous a posé la même question le douze octobre 1998. Il n'a jamais reçu de réponse. »
