@@ -8,7 +8,7 @@ Hélène: (jeudi, huit heures trente, à la rédaction ; elle met son manteau) A
 Gilles: Un ancien des services ?
 정보기관 출신?
 Hélène: Un ancien du contre-espionnage. À la retraite. (un silence) Il ne nous dira rien de secret. Mais il peut nous dire si on se trompe.
-방첩 출신. 은퇴했고. (침묵) 비밀은 하나도 안 말해 줄 거야. 하지만 우리가 틀렸는지는 말해 줄 수 있지.
+방첩 출신. 은퇴했고. (침묵) 비밀은 하나도 말 안 해 줄 거야. 하지만 우리가 틀렸는지는 말해 줄 수 있지.
 Julien: (à son bureau, il ajuste une cravate grise devant un petit miroir) Et moi, ce soir, je vais voir des gens qui ne disent jamais rien de secret non plus. (un petit sourire) Dans un club où les murs ont plus de cent ans.
 (자기 책상에서 작은 거울 앞에 회색 넥타이를 고쳐 매며) 그리고 난 오늘 밤 비밀은 절대 말 안 하는 또 다른 사람들을 만나. (작게 웃으며) 벽이 100년도 넘은 클럽에서.
 Léa: Le Cercle.
@@ -78,15 +78,15 @@ Roussel: (il se lève, il va à la fenêtre ; le chien le suit) Il est d'usage q
 Karim: Et le conseiller culturel ?
 그럼 문화 참사관은요?
 Roussel: (sans se retourner) Nul n'ignore que, dans mon ancien métier, certains titres diplomatiques sont plus… élastiques que d'autres. « Conseiller culturel ». « Attaché commercial ». « Deuxième secrétaire chargé des affaires consulaires ». (un silence) Ce sont des titres qui permettent de rencontrer beaucoup de monde, sans que personne ne pose de questions.
-(돌아보지 않고) 제 옛 직업 세계에선 어떤 외교 직함들이 다른 것보다 더… 신축적이라는 걸 모르는 사람이 없어요. «문화 참사관». «상무관». «영사 업무 담당 2등 서기관». (침묵) 아무도 질문하지 않는 가운데 많은 사람을 만날 수 있게 해 주는 직함들이죠.
+(돌아보지 않고) 내 옛 직업 세계에선 어떤 외교 직함들이 다른 것보다 더… 신축적이라는 걸 모르는 사람이 없어요. «문화 참사관». «상무관». «영사 업무 담당 2등 서기관». (침묵) 아무도 질문하지 않는 가운데 많은 사람을 만날 수 있게 해 주는 직함들이죠.
 Léa: Vous voulez dire que c'est un espion ?
 그러니까 스파이라는 말씀이세요?
 Roussel: (il se retourne, il la regarde) Je n'ai rien dit, mademoiselle. (un silence) J'ai dit que certains titres sont élastiques. Vous tirez vos propres conclusions. C'est votre métier. Pas le mien.
-(돌아서서 그녀를 바라본다) 전 아무 말도 안 했어요, 아가씨. (침묵) 어떤 직함들은 신축적이라고 했을 뿐이에요. 결론은 직접 내리세요. 그건 당신 일이지. 제 일이 아니에요.
+(돌아서서 그녀를 바라본다) 난 아무 말도 안 했어요, 아가씨. (침묵) 어떤 직함들은 신축적이라고 했을 뿐이에요. 결론은 직접 내리세요. 그건 당신 일이지. 내 일이 아니에요.
 Aubry: (un petit sourire) Il fait toujours ça. Il te dit tout sans rien dire.
 (작게 웃으며) 늘 저래요. 아무 말도 안 하면서 다 말해 주죠.
 Roussel: (il se rassoit) Mais ces hommes ne travaillent jamais seuls. Ils ont besoin de gens dans la communauté. Des yeux. Des oreilles. (un silence) Et ce ne sont presque jamais les gens que l'on soupçonne.
-(다시 앉으며) 하지만 그런 사람들은 절대 혼자 일하지 않아요. 교민 사회 안에 사람이 필요하죠. 눈. 귀. (침묵) 그리고 그건 거의 언제나 의심받는 사람들이 아니에요.
+(다시 앉으며) 하지만 그런 사람들은 절대 혼자 일하지 않아요. 교민 사회 안에 사람이 필요하죠. 눈. 귀. (침묵) 그리고 그게 의심받는 사람들인 경우는 거의 없어요.
 Hélène: Qui, alors ?
 그럼 누구예요?
 Roussel: (il compte sur ses doigts) Le chauffeur de taxi qui conduit tout le monde à l'aéroport. Le commerçant qui prête de l'argent aux nouveaux arrivants. Le prêtre ou l'imam qui écoute les confessions. (un silence) Et surtout, le traducteur. Celui qui aide pour les papiers.
@@ -94,7 +94,7 @@ Roussel: (il compte sur ses doigts) Le chauffeur de taxi qui conduit tout le mon
 Léa: (son stylo s'arrête) Le traducteur.
 (펜이 멈춘다) 번역사.
 Roussel: Réfléchissez. Un exilé arrive. Il ne parle pas la langue. Il a peur. Il doit remplir des dizaines de formulaires : la préfecture, l'asile, le logement, la banque. (un silence) Qui lit tous ses papiers ? Qui connaît son adresse, son histoire, les noms de sa famille, les raisons de sa fuite ? Qui connaît ses peurs ?
-생각해 보세요. 망명자가 도착해요. 말을 못 해요. 겁에 질려 있고요. 서류를 수십 장 채워야 해요. 도청, 망명, 주거, 은행. (침묵) 누가 그 서류를 다 읽죠? 누가 그의 주소, 사연, 가족 이름, 도망친 이유를 알죠? 누가 그의 두려움을 알죠?
+생각해 보세요. 망명자가 도착해요. 이 나라 말을 못 해요. 겁에 질려 있고요. 서류를 수십 장 채워야 해요. 도청, 망명, 주거, 은행. (침묵) 누가 그 서류를 다 읽죠? 누가 그의 주소, 사연, 가족 이름, 도망친 이유를 알죠? 누가 그의 두려움을 알죠?
 Karim: (très bas) Le traducteur.
 (아주 작게) 번역사.
 Roussel: Et l'exilé est reconnaissant. Il l'invite à dîner. Il lui fait confiance. Il lui raconte tout. (un silence) C'est l'informateur parfait. Il n'a même pas besoin de voler les informations. On les lui donne. Avec un merci.
@@ -106,7 +106,7 @@ Roussel: (il remarque le regard) Je vois que je ne vous apprends rien.
 Hélène: (doucement) Vous nous confirmez une peur. C'est différent.
 (조용히) 두려움 하나를 확인해 주시는 거죠. 그건 달라요.
 Roussel: (il hoche la tête) Méfiez-vous de ceux qui vous aident. (un silence) C'est la phrase la plus triste de mon ancien métier. Et la plus vraie.
-(고개를 끄덕이며) 당신을 돕는 사람들을 경계하세요. (침묵) 제 옛 직업에서 가장 슬픈 문장이에요. 그리고 가장 진실한 문장이고요.
+(고개를 끄덕이며) 당신을 돕는 사람들을 경계하세요. (침묵) 내 옛 직업에서 가장 슬픈 문장이에요. 그리고 가장 진실한 문장이고요.
 Karim: Mais comment on fait la différence ? Entre quelqu'un qui aide vraiment et quelqu'un qui… travaille pour eux ?
 그럼 어떻게 구별해요? 진짜 돕는 사람이랑… 그들을 위해 일하는 사람을?
 Roussel: (il réfléchit) On ne la fait pas en regardant les gens. On la fait en regardant les coïncidences. (un silence) Quand un exilé déménage, et que trois jours plus tard, sa mère reçoit un appel qui parle du nouveau quartier… on se demande : qui savait ? Et on fait la liste. Et on la réduit. Lentement.
@@ -172,7 +172,7 @@ Karim: (un petit sourire) Non. C'est moi qui l'ai dit.
 Roussel: (un silence ; il regarde Karim avec une sorte d'amusement) Vous auriez fait un bon analyste. Dommage que vous soyez journaliste.
 (침묵. 일종의 재미를 느끼며 카림을 바라본다) 좋은 분석관이 됐을 텐데. 기자라니 아깝네요.
 Karim: (il rit) Ma mère dit la même chose. Elle voulait que je sois fonctionnaire.
-(웃으며) 우리 엄마도 똑같은 말을 해요. 내가 공무원이 되길 바라셨거든요.
+(웃으며) 우리 엄마도 똑같은 말을 해요. 제가 공무원이 되길 바라셨거든요.
 Karim: Et les exilés eux-mêmes ? Comment ils peuvent se protéger ?
 그럼 망명자들 본인은요? 어떻게 자기를 보호할 수 있어요?
 Roussel: (il réfléchit) Des choses simples. Ne jamais prendre le même chemin deux jours de suite. Ne pas publier de photos qui montrent leur fenêtre. Changer de téléphone. (un silence) Et surtout, garder une trace de chaque menace. Une date, une heure, des mots exacts. La peur s'oublie. Les traces restent.
@@ -188,7 +188,7 @@ Roussel: Alors c'est un crime commis sur notre sol. (son regard devient dur) Et 
 Léa: Monsieur Roussel… une dernière question. (un silence) Si quelqu'un est en danger, une exilée par exemple, et qu'on sait qu'on la suit… qu'est-ce qu'on doit faire ?
 루셀 씨… 마지막 질문이요. (침묵) 만약 누가 위험에 처해 있다면, 예를 들어 망명자가, 그리고 누가 그녀를 미행하는 걸 안다면… 어떻게 해야 해요?
 Roussel: (son visage devient sérieux) Ce que vous faites déjà, je suppose. La cacher. Changer ses habitudes. Ne dire à personne où elle dort. (un silence) Et un jour, il faudra la confier à des gens dont c'est le métier. Mes anciens collègues. La police.
-(얼굴이 진지해진다) 이미 하고 있는 걸 하겠죠, 아마. 숨기고. 습관을 바꾸고. 어디서 자는지 아무한테도 말하지 않고. (침묵) 그리고 언젠가는 그 일이 직업인 사람들한테 맡겨야 해요. 제 옛 동료들. 경찰.
+(얼굴이 진지해진다) 이미 하고 있는 걸 하겠죠, 아마. 숨기고. 습관을 바꾸고. 어디서 자는지 아무한테도 말하지 않고. (침묵) 그리고 언젠가는 그 일이 직업인 사람들한테 맡겨야 해요. 내 옛 동료들. 경찰.
 Léa: Mais si quelqu'un à la préfecture travaille pour eux ? « Nos amis à la préfecture » ?
 하지만 도청에서 누가 그들을 위해 일한다면요? «도청의 친구들»?
 Roussel: (un long silence ; il regarde Aubry, puis Léa) Mademoiselle, il y a des gens bien partout. Et des gens moins bien partout. (un silence) Dans ce cas, on ne va pas à la préfecture. On va plus haut. Ou à côté.

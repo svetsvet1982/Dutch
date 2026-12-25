@@ -105,7 +105,7 @@ Léa: (très bas) Les photos souvenirs que personne ne voit jamais.
 (아주 작게) 아무도 못 보는 기념사진.
 Daria: (elle la regarde, surprise) Tu connais ?
 (놀라서 그녀를 바라보며) 알아?
-Léa: Quelqu'un en a parlé. En riant. (un silence) Daria, tu n'es pas obligée de me dire plus. Tu as déjà dit beaucoup.
+Léa: Quelqu'un en a parlé. En riant. (un silence) Daria, tu n'es pas obligée de m'en dire plus. Tu as déjà dit beaucoup.
 누가 그 얘길 했어. 웃으면서. (침묵) 다리아, 더 말 안 해도 돼. 이미 많이 말했어.
 Daria: (elle secoue la tête) Non. Je veux dire. (un silence) Une soirée, en février. Un homme est venu me parler. Pas un invité. Un homme de mon pays. Un homme de l'ambassade. Il m'a montré une photo. Une femme avec des longs cheveux noirs. Il a dit : « Tu connais cette femme ? Elle s'appelle Mira. »
 (고개를 저으며) 아니. 말하고 싶어. (침묵) 2월에 어떤 파티에서. 한 남자가 나한테 말을 걸었어. 손님 아니고. 우리 나라 남자. 대사관 남자. 사진을 보여 줬어. 긴 검은 머리 여자. «이 여자 알아? 이름은 미라야» 했어.
@@ -210,7 +210,7 @@ Fatou: (elle pose sa tasse) Ça veut dire quoi ?
 Karim: (il éteint l'écran du téléphone) Ça veut dire que les « photos souvenirs » ne sont pas faites pour se souvenir. (un silence) Elles sont faites pour que ces hommes n'oublient jamais qu'ils doivent quelque chose à quelqu'un.
 (휴대폰 화면을 끈다) «기념사진»이 기억하려고 찍는 게 아니라는 뜻이야. (침묵) 이 남자들이 누군가한테 뭔가를 빚졌다는 걸 절대 잊지 않게 하려고 찍는 거지.
 Léa: (elle regarde par la fenêtre ; le boulevard se réveille ; les premiers magasins ouvrent) Daria a dit : « Je ne suis pas mannequin. Je suis décoration. » (un silence) Elle se trompe. Elle n'est pas décoration. (un silence) Elle est témoin.
-(창밖을 본다. 대로가 깨어난다. 첫 가게들이 문을 연다) 다리아가 «난 모델이 아니야. 장식품이야»라고 했대요. (침묵) 틀렸어요. 장식품이 아니에요. (침묵) 증인이에요.
+(창밖을 본다. 대로가 깨어난다. 첫 가게들이 문을 연다) 다리아가 «난 모델이 아니야. 장식품이야»라고 했어요. (침묵) 틀렸어요. 장식품이 아니에요. (침묵) 증인이에요.
 Fatou: (elle lève sa tasse de chocolat) À Daria.
 (핫초코 잔을 들며) 다리아를 위해.
 Karim: (il lève la sienne) À Daria. (un silence) Et à Boris.
@@ -332,9 +332,9 @@ le témoin | 르 떼무앵 | 증인 (B1)
 **간단한 문장 (A2):** 주어 + 동사 + 목적어. Je viens de Kyzyl-Su. Je ne parle pas bien français. Personne ne sait.
 **부정 표현 (A2):** ne… pas / ne… jamais / ne… plus / personne ne… : Personne ne m'a envoyée. / Je n'ai plus fait de photos.
 **C'est toi qui… (B1):** 강조. C'est toi qui as pris ma main. / C'est toi qui décides.
-**명령문 (A2):** Prends la photo. / Envoie-la à toi. / Efface-la. 대명사는 동사 뒤, 하이픈.
+**명령문 (A2):** Prends la photo. / Envoie-la toi-même. / Efface-la. 대명사는 동사 뒤, 하이픈.
 **avant que + 접속법 (B1):** Avant que je change d'avis.(내 마음이 바뀌기 전에)
-**ne pas être obligé(e) de + inf. (B1):** Tu n'es pas obligée de me dire plus.(더 말 안 해도 돼)
+**ne pas être obligé(e) de + inf. (B1):** Tu n'es pas obligée de m'en dire plus.(더 말 안 해도 돼)
 **pour que + 접속법 (B1):** Elles sont faites pour que ces hommes n'oublient jamais…
 **comme si + 반과거 (B1):** Je pars. Comme si je ne te connaissais pas.
 **se tromper (B1):** 틀리다. Elle se trompe.

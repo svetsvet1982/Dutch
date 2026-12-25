@@ -52,7 +52,7 @@ Hélène: (elle regarde Julien ; Julien regarde la table ; puis il hoche la têt
 Léa: (jeudi, dix-huit heures, dans une petite salle de classe au premier étage d'un immeuble de l'avenue d'Ivry ; cinq élèves, un tableau blanc, des affiches d'un pays de montagnes) Sa-lam. Sa-lam-at.
 (목요일 오후 여섯 시, 이브리 대로 건물 2층 작은 교실. 학생 다섯 명, 화이트보드, 산이 많은 나라의 포스터들) 살-람. 살-라-마트.
 Mira: (une femme de trente-deux ans, des cheveux noirs très longs attachés avec un crayon ; elle rit) Presque, Léa ! « Salamat ». Plus doucement à la fin. Comme si vous disiez bonjour à quelqu'un que vous aimez bien.
-(서른두 살쯤, 아주 긴 검은 머리를 연필로 묶은 여자. 웃으며) 거의 다 왔어요, 레아! «살라마트». 끝을 더 부드럽게. 좋아하는 사람한테 인사하듯이.
+(서른두 살, 아주 긴 검은 머리를 연필로 묶은 여자. 웃으며) 거의 다 왔어요, 레아! «살라마트». 끝을 더 부드럽게. 좋아하는 사람한테 인사하듯이.
 Léa: (elle répète) Salamat.
 (따라 하며) 살라마트.
 Mira: Parfait ! (elle écrit au tableau) Aujourd'hui, nous apprenons à dire « Je viens de… ». (elle se tourne vers la classe) Monsieur Duval, vous venez d'où ?
@@ -85,14 +85,14 @@ Mira: (elle reste longtemps immobile ; puis elle met le papier dans sa poche, é
 (오랫동안 꼼짝하지 않는다. 그러고는 종이를 주머니에 넣고 불을 끄고 커튼 틈으로 회색 차를 바라본다) …
 Karim: (dans la rue, à cinquante mètres, il marche à côté de Léa sans la regarder) Alors ?
 (거리에서 50미터 떨어진 곳, 레아를 보지 않고 옆에서 걸으며) 그래서?
-Léa: (à voix basse) Je lui ai donné. Elle ne l'a pas pris devant moi. (un silence) Mais elle a compris. Je l'ai vu dans ses yeux.
+Léa: (à voix basse) Je le lui ai donné. Elle ne l'a pas pris devant moi. (un silence) Mais elle a compris. Je l'ai vu dans ses yeux.
 (작은 목소리로) 줬어요. 제 앞에서는 안 집었어요. (침묵) 하지만 알아들었어요. 눈에서 봤어요.
 Karim: Et la voiture grise ?
 그럼 회색 차는?
 Léa: Toujours là. Deux hommes dedans. Ils n'ont pas bougé pendant une heure.
 아직 있어요. 안에 남자 둘. 한 시간 동안 안 움직였어요.
-Karim: (il note la plaque dans sa tête) Je la connais, cette voiture. (un silence) C'est la même que sous la fenêtre d'Inès, dimanche soir.
-(번호판을 머릿속에 적으며) 저 차 알아. (침묵) 일요일 밤 이네스 창문 아래 있던 거랑 같은 차야.
+Karim: (il note mentalement la plaque) Je la connais, cette voiture. (un silence) C'est la même que sous la fenêtre d'Inès, dimanche soir.
+(번호판을 머릿속에 새기며) 저 차 알아. (침묵) 일요일 밤 이네스 창문 아래 있던 거랑 같은 차야.
 Léa: (elle s'arrête une seconde) La même ?
 (1초 멈추며) 같은 차요?
 Karim: (il la fait avancer doucement par le bras) Ne t'arrête pas. Marche. (un silence) Les mêmes gens surveillent Mira et Camille. (un silence) Argos n'a pas beaucoup de voitures grises.
@@ -110,13 +110,13 @@ Léa: Elle a le papier. (un silence) Et il y a une voiture grise devant son éco
 Camille: (un long silence) Alors on n'a plus beaucoup de temps. Ni pour elle. Ni pour moi.
 (긴 침묵) 그럼 시간이 많지 않네. 그 사람에게도. 나에게도.
 Sophie: (vendredi, neuf heures quarante, à l'accueil de la rédaction ; elle décroche l'interphone) Le Phare, bonjour ?
-(금요일 오전 아홉 시 사십 분, 편집국 안내 데스크. 인터폰을 든다) 르 파르입니다?
+(금요일 오전 아홉 시 사십 분, 편집국 안내 데스크. 인터폰을 든다) 네, 르 파르입니다.
 Mira: (à l'interphone, la voix tendue) Bonjour. Je… je voudrais voir Léa. Léa Morel. (un silence) Elle m'a laissé un papier.
 (인터폰으로, 긴장한 목소리) 안녕하세요. 저… 레아를 만나고 싶어요. 레아 모렐. (침묵) 저한테 종이를 남겼어요.
 Sophie: (elle se tourne vers la rédaction) Léa ! Il y a quelqu'un pour toi !
 (편집국 쪽으로 돌아서며) 레아! 손님 왔어!
 Léa: (elle court jusqu'à la porte ; elle ouvre ; Mira est là, sur le palier, un sac de voyage à la main, les yeux rouges, ses longs cheveux défaits) Mira.
-(문까지 뛰어간다. 문을 연다. 미라가 층계참에 서 있다. 손에 여행 가방, 빨간 눈, 풀어 헤친 긴 머리) 미라.
+(문까지 뛰어간다. 문을 연다. 미라가 층계참에 서 있다. 손에 여행 가방, 충혈된 눈, 풀어 헤친 긴 머리) 미라.
 Mira: (elle regarde derrière elle, dans l'escalier) Je peux entrer ? Vite ?
 (뒤쪽 계단을 돌아보며) 들어가도 돼요? 빨리요?
 Léa: (elle la fait entrer, elle ferme la porte à clé) Entrez. Vous êtes en sécurité ici.
@@ -132,7 +132,7 @@ Hélène: Vous l'êtes toujours. On ne cesse pas d'être journaliste parce qu'on
 Mira: (ses lèvres tremblent ; elle s'assoit enfin sur une chaise, son sac sur les genoux) …
 (입술이 떨린다. 마침내 무릎에 가방을 올린 채 의자에 앉는다) …
 Momo: (il arrive de nulle part, avec une tasse) Thé ? Avec du sucre ? (il la regarde) Beaucoup de sucre. Vous en avez besoin.
-(어디선가 컵을 들고 나타난다) 차? 설탕 넣어서? (그녀를 보며) 설탕 많이. 필요해 보여요.
+(어디선가 컵을 들고 나타난다) 차요? 설탕 넣어서요? (그녀를 보며) 설탕 많이요. 필요해 보여요.
 Mira: (elle prend la tasse avec ses deux mains) Merci. (un petit sourire, malgré tout) Chez nous aussi, on met beaucoup de sucre dans le thé quand quelqu'un a peur.
 (두 손으로 잔을 받는다) 고마워요. (그래도 작게 웃으며) 우리 나라도 누가 무서워하면 차에 설탕을 많이 넣어요.
 Hélène: (doucement) Prenez votre temps. (un silence) Qu'est-ce qui vous amène ici, ce matin ?
@@ -155,9 +155,9 @@ Hélène: (elle échange un regard avec Gilles) Des tableaux achetés à Paris.
 (질과 눈빛을 주고받으며) 파리에서 산 그림들.
 Mira: (elle lève les yeux) Vous savez quelque chose ?
 (눈을 들며) 뭔가 아세요?
-Hélène: (un silence) Nous savons quelques choses. Pas encore assez. (un silence) Mira, depuis quand vous sentez qu'on vous suit ?
+Hélène: (un silence) Nous savons certaines choses. Pas encore assez. (un silence) Mira, depuis quand vous sentez qu'on vous suit ?
 (침묵) 몇 가지는 알아요. 아직 충분하진 않지만. (침묵) 미라, 언제부터 미행당한다고 느꼈어요?
-Mira: Depuis janvier. (un silence) Au début, je me disais que j'étais folle. Une voiture grise ici. Un homme qui lit le même journal deux jours de suite dans mon café. (un silence) Puis Daria m'a appelée.
+Mira: Depuis janvier. (un silence) Au début, je me disais que j'étais folle. Une voiture grise ici. Un homme qui lisait le même journal deux jours de suite dans mon café. (un silence) Puis Daria m'a appelée.
 1월부터요. (침묵) 처음엔 제가 미쳤다고 생각했어요. 여기 회색 차 한 대. 우리 카페에서 이틀 연속 같은 신문을 읽는 남자. (침묵) 그러다 다리아가 전화했어요.
 Léa: (elle se fige) Daria ?
 (얼어붙으며) 다리아요?
@@ -167,8 +167,8 @@ Hélène: (elle se lève lentement ; elle va à son bureau ; elle ouvre le tiroi
 (천천히 일어나 자기 사무실로 간다. 잠긴 서랍을 연다. 서류철을 들고 돌아온다) 이 다리아요? (패션쇼 무대 뒤에서 찍은 사진을 보여 준다)
 Mira: (elle regarde la photo ; elle met une main sur sa bouche) C'est elle. (un silence) Comment vous l'avez ?
 (사진을 본다. 손으로 입을 가린다) 그 애예요. (침묵) 이걸 어떻게 갖고 계세요?
-Léa: (doucement) En novembre, je l'ai rencontrée. Derrière un défilé. Elle m'a dit deux mots. « Aidez-moi. » (un silence) On n'a pas pu l'aider. Pas encore.
-(조용히) 11월에 만났어요. 패션쇼 뒤에서. 두 마디 했어요. «도와주세요.» (침묵) 아직 돕지 못했어요. 아직은.
+Léa: (doucement) En novembre, je l'ai rencontrée. Dans les coulisses d'un défilé. Elle m'a dit deux mots. « Aidez-moi. » (un silence) On n'a pas pu l'aider. Pas encore.
+(조용히) 11월에 만났어요. 패션쇼 무대 뒤에서. 두 마디 했어요. «도와주세요.» (침묵) 아직 돕지 못했어요. 아직은.
 Mira: (elle pleure, sans bruit) …
 (소리 없이 운다) …
 Gilles: (il s'assoit en face d'elle) Mira. Où est-ce que vous allez dormir ce soir ?
@@ -181,18 +181,18 @@ Mira: L'Association culturelle de Kharzan. Dans le 13e. Rue de Tolbiac. (un rire
 하르잔 문화협회. 13구. 톨비악 거리. (씁쓸하게 웃으며) 춤 수업, 전통 축제, 일요일 식사. 그리고 누가 무슨 얘기를 하는지 듣는 사람들. 그리고 그걸 대사관에 전하는 사람들.
 Hélène: (elle regarde Léa, puis Karim, puis Gilles) On va vous aider, Mira.
 (레아를, 카림을, 질을 차례로 바라보며) 저희가 도울게요, 미라.
-Mira: (elle la regarde) Comment ? Vous êtes un journal. Pas une police.
+Mira: (elle la regarde) Comment ? Vous êtes un journal. Pas la police.
 (그녀를 바라보며) 어떻게요? 여러분은 신문사예요. 경찰이 아니라.
 Hélène: Nous sommes un journal. Et un journal a des amis. (un silence) Notre avocat connaît une avocate spécialiste du droit d'asile. Elle viendra cet après-midi. Et ce soir, vous dormirez dans un endroit que personne ne connaît.
 신문사죠. 그리고 신문사엔 친구들이 있어요. (침묵) 우리 변호사가 망명법 전문 변호사를 알아요. 오늘 오후에 올 거예요. 그리고 오늘 밤엔 아무도 모르는 곳에서 자게 될 거예요.
 Mira: Où ?
 어디요?
 Léa: (elle sort son téléphone) Je vais appeler quelqu'un. Une vieille dame. Elle a quatre-vingt-trois ans. Elle s'ennuie terriblement. Et elle a une chambre de bonne vide, au septième étage, dans le 8e.
-(휴대폰을 꺼내며) 누구한테 전화할게요. 할머니 한 분이요. 여든세 살이에요. 끔찍하게 지루해하세요. 그리고 8구 7층에 빈 하녀 방이 있어요.
+(휴대폰을 꺼내며) 누구한테 전화할게요. 할머니 한 분이요. 여든세 살이에요. 심심해서 못 견뎌 하세요. 그리고 8구 7층에 빈 하녀 방이 있어요.
 Gilles: (il rit doucement) Madame Bonnefoy.
 (조용히 웃으며) 보네푸아 부인.
 Léa: (au téléphone) Madame Bonnefoy ? C'est Léa, du Phare. (un silence) Est-ce que vous vous ennuyez toujours ? … Oui ? … Alors j'ai quelqu'un à vous présenter.
-(전화로) 보네푸아 부인? 르 파르의 레아예요. (침묵) 아직도 지루하세요? … 네? … 그럼 소개해 드릴 분이 있어요.
+(전화로) 보네푸아 부인? 르 파르의 레아예요. (침묵) 아직도 심심하세요? … 네? … 그럼 소개해 드릴 분이 있어요.
 Mme Bonnefoy: (au haut-parleur, la voix forte) Une jeune femme en danger ? Dans ma chambre de bonne ? (un silence) Envoyez-la-moi. Tout de suite. J'ai du thé, des gâteaux, et un concierge portugais qui ne laisse entrer personne. (un silence) Même pas mes neveux.
 (스피커로, 힘찬 목소리) 위험에 처한 젊은 여자? 내 하녀 방에? (침묵) 보내요. 당장. 차도 있고, 과자도 있고, 아무도 안 들여보내는 포르투갈인 관리인도 있어요. (침묵) 내 조카들도 못 들어와요.
 Mira: (elle regarde le téléphone, puis Léa ; elle ne comprend pas tout ; elle rit à travers ses larmes) Qui est cette dame ?
@@ -244,7 +244,7 @@ Me Koffi: (elle s'assoit à côté de Mira) Madame Askarova. Votre titre de séj
 Mira: (un silence) Le trente avril. J'ai demandé le renouvellement en janvier. (un silence) La préfecture ne m'a jamais répondu.
 (침묵) 4월 30일이요. 1월에 갱신 신청했어요. (침묵) 도청에서 답이 없어요.
 Me Koffi: (elle échange un regard avec Aubry) Jamais répondu. Depuis janvier.
-(오브리와 눈빛을 주고받으며) 한 번도 답이 없다. 1월부터.
+(오브리와 눈빛을 주고받으며) 한 번도 답이 없었다고요. 1월부터.
 Léa: (très bas, à Karim) « Nos amis à la préfecture. » « Le petit. »
 (카림에게 아주 작게) «경찰청의 친구들.» «꼬마.»
 Me Koffi: (elle ouvre son dossier) Alors nous allons déposer une demande d'asile. Officielle. Avec votre dossier de journaliste, vos articles, l'arrestation de votre frère. (un silence) Et tant que la demande est en cours, personne ne peut vous renvoyer à Kharzan. C'est la loi.
@@ -264,7 +264,7 @@ Mme Bonnefoy: (dix-neuf heures, rue de Courcelles, elle ouvre la porte de son gr
 Mira: (elle sourit, intimidée) Bonsoir, madame. Merci de m'accueillir.
 (주눅 든 채 웃으며) 안녕하세요. 받아 주셔서 감사해요.
 Mme Bonnefoy: Ne me remerciez pas. Je m'ennuyais à mourir. (elle montre un portrait au mur) Lui, c'est mon mari. Il est mort en 1994. Il disait toujours : « Simone, une maison sans invités est un musée. » (un silence) Ma maison est un musée depuis trente ans. Ce soir, ça change.
-고마워하지 마요. 지루해 죽을 뻔했어요. (벽에 걸린 초상화를 가리키며) 이 사람이 우리 남편이에요. 1994년에 죽었어요. 늘 그랬죠. «시몬, 손님 없는 집은 박물관이야.» (침묵) 우리 집은 30년째 박물관이었어요. 오늘 밤 바뀌네요.
+고마워하지 마요. 심심해 죽는 줄 알았어요. (벽에 걸린 초상화를 가리키며) 이 사람이 우리 남편이에요. 1994년에 죽었어요. 늘 그랬죠. «시몬, 손님 없는 집은 박물관이야.» (침묵) 우리 집은 30년째 박물관이었어요. 오늘 밤 바뀌네요.
 Le concierge: (un homme de soixante ans, une moustache grise ; il porte le sac de Mira) La chambre est prête, madame Simone. Au septième. J'ai mis un radiateur et des couvertures.
 (회색 콧수염의 예순 살 남자. 미라의 가방을 들고) 방 준비됐습니다, 시몬 마님. 7층에요. 난로랑 이불 넣어 뒀어요.
 Mme Bonnefoy: Merci, Fernando. (à Mira) Fernando ne laisse entrer personne. Même pas le facteur. Il garde le courrier en bas, et il le monte lui-même.
@@ -280,7 +280,7 @@ Léa: (elle embrasse Mira sur les deux joues, à la porte) Je reviens demain. Av
 Mira: (elle la retient par la main) Léa. (un silence) Lundi, le cours… Vous viendrez quand même ?
 (그녀의 손을 붙잡으며) 레아. (침묵) 월요일 수업… 그래도 올 거예요?
 Léa: (elle sourit) Lundi, c'est moi qui vous donnerai un cours. De français. Ici. (un silence) Le mot du jour : « courage ».
-(웃으며) 월요일엔 제가 수업해 드릴게요. 프랑스어로. 여기서. (침묵) 오늘의 단어: «용기».
+(웃으며) 월요일엔 제가 수업해 드릴게요. 프랑스어 수업이요. 여기서. (침묵) 오늘의 단어: «용기».
 Mira: (elle répète, avec son accent) Courage. (un petit sourire) Chez nous, on dit « jurat ». Ça veut dire la même chose. Mais ça se dit plus doucement.
 (억양을 섞어 따라 하며) 용기. (작게 웃으며) 우리 나라 말로는 «주라트»라고 해요. 같은 뜻이에요. 하지만 더 부드럽게 말하죠.
 Léa: (vingt-deux heures, à la rédaction, presque vide ; le téléphone prépayé sonne) Allô ?
