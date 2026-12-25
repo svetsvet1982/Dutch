@@ -66,7 +66,7 @@ Léa: (elle sort de sous la table, elle prend sa part) Bon appétit, tout le mon
 Momo: (il croise les bras) Alors ? Qui a la fève ?
 (팔짱을 끼며) 자? 누가 페브 찾았어?
 Hélène: (elle coupe sa part en petits morceaux, prudemment) Pas moi. Je cherche.
-(자기 조각을 조심스럽게 작은 조각으로 자르며) 나 아님. 찾는 중.
+(자기 조각을 조심스럽게 작은 조각으로 자르며) 난 아니에요. 찾는 중이에요.
 Momo: Attention aux dents ! L'année dernière, un client de mon café s'est cassé une dent sur une fève.
 이 조심해! 작년에 우리 카페 손님 하나가 페브 깨물다 이가 부러졌어.
 Léa: (elle mâche lentement) Moi non plus, rien. C'est délicieux, quand même.
@@ -91,11 +91,11 @@ Thomas: Que j'ai trouvé ma place. (il sourit à Hélène) Ici. Au Phare.
 제가 제자리를 찾았다는 거죠. (엘렌에게 웃으며) 여기. 르 파르에서.
 Momo: Et maintenant, le roi choisit sa reine ! Ou son roi !
 그럼 이제 왕이 여왕을 고를 차례! 아니면 왕을!
-Thomas: (il regarde autour de lui, il hésite, puis il tend une couronne à Léa) La reine… Léa. Pour s'excuser d'avoir été dans l'ombre, l'autre soir. (il sourit) Je t'ai fait peur, sur les marches, non ?
+Thomas: (il regarde autour de lui, il hésite, puis il tend une couronne à Léa) La reine… Léa. Pour m'excuser d'avoir été dans l'ombre, l'autre soir. (il sourit) Je t'ai fait peur, sur les marches, non ?
 (주위를 둘러보다 망설이고는 레아에게 왕관을 내민다) 여왕은… 레아. 그날 밤 그늘 속에 있었던 걸 사과하는 의미로. (웃으며) 계단에서 내가 겁줬지, 그치?
 Léa: (un très court silence, elle prend la couronne) Un peu.
 (아주 짧은 침묵 후 왕관을 받으며) 조금요.
-Thomas: Pardon. Je téléphonais à ma mère. Elle parle très longtemps. (il lui met la couronne sur la tête) Voilà. Vive la reine !
+Thomas: Pardon. Je téléphonais à ma mère. Elle peut parler pendant des heures. (il lui met la couronne sur la tête) Voilà. Vive la reine !
 미안. 엄마랑 통화 중이었어. 엄마가 말씀이 엄청 길거든. (그녀 머리에 왕관을 씌우며) 자. 여왕 만세!
 Momo: Vive la reine ! Et le roi paie la prochaine galette !
 여왕 만세! 그리고 다음 갈레트는 왕이 사는 거야!
@@ -122,7 +122,7 @@ Julien: (il ferme les yeux) Chypre. Limassol. Quatre millions deux cent mille.
 Hélène: (elle ne bouge pas, pendant longtemps) Information B.
 (한참 동안 움직이지 않는다) 정보 B.
 Karim: Mot pour mot. Le chiffre exact. La ville exacte. Une information qui n'a jamais été publiée nulle part. Qui n'existe pas. Que vous avez inventée lundi sur le toit.
-한 마디도 안 틀리고. 정확한 숫자. 정확한 도시. 어디에도 보도된 적 없는 정보. 존재하지도 않는 정보. 월요일에 옥상에서 지어낸 정보.
+한마디도 안 틀리고. 정확한 숫자. 정확한 도시. 어디에도 보도된 적 없는 정보. 존재하지도 않는 정보. 월요일에 옥상에서 지어낸 정보.
 Hélène: (très bas) Je l'ai dite à une seule personne. Dans ce bureau. Lundi soir. Porte fermée.
 (아주 작게) 단 한 사람한테만 말했어. 이 사무실에서. 월요일 저녁에. 문을 닫고.
 Julien: À Thomas.
@@ -194,7 +194,7 @@ Hélène: (sur le toit, à midi, avec Léa, qui porte encore sa couronne en papi
 Léa: (elle l'enlève, elle la regarde) C'est Thomas qui me l'a donnée.
 (왕관을 벗어 바라보며) 토마가 준 거예요.
 Hélène: Je sais. (elle prend une grande respiration) Léa, je t'avais promis que tu serais la première à savoir. (un silence) Ce n'était pas toi. Ce n'était jamais toi.
-알아. (크게 숨을 쉬며) 레아, 제일 먼저 알려 주겠다고 약속했지. (침묵) 너가 아니었어. 한 번도 너가 아니었어.
+알아. (크게 숨을 쉬며) 레아, 제일 먼저 알려 주겠다고 약속했지. (침묵) 네가 아니었어. 한 번도 네가 아니었어.
 Léa: (elle se fige) Vous… vous avez trouvé ?
 (얼어붙으며) 찾으… 찾으셨어요?
 Hélène: Ce matin, une information est sortie. Une information que je n'avais dite qu'à une seule personne. Pas à toi. Pas à Camille. À lui seul.
@@ -238,7 +238,7 @@ Léa: Tu te souviens, les missiles ? Ce que je t'ai dit sur les marches ?
 Nicolas: (un silence) Léa, je te jure, je ne l'ai répété à personne.
 (침묵) 레아, 맹세하는데, 아무한테도 말 안 했어.
 Léa: Je sais. Maintenant, je le sais. Ce n'était pas toi. Et ce n'était pas moi non plus.
-알아. 이제는 알아. 너가 아니었어. 그리고 나도 아니었고.
+알아. 이제는 알아. 네가 아니었어. 그리고 나도 아니었고.
 Nicolas: (il souffle) Ah. Merci. J'ai mal dormi toute la semaine. Alors c'était qui ?
 (숨을 내쉬며) 아. 고마워. 일주일 내내 잠을 못 잤어. 그럼 누구였는데?
 Léa: Je ne peux pas te le dire. Pas encore. (un silence) Mais un jour, je te raconterai tout. Promis.
@@ -250,7 +250,7 @@ Léa: (elle sourit) Des crêpes. Oui. Et cette fois, on parle de tout, sauf du t
 Camille: (au même moment, au coin de la rue, Julien vient de tout lui raconter ; elle allume une cigarette, ses mains tremblent) Abou Dhabi n'est jamais sorti.
 (같은 시각, 길모퉁이. 쥘리앵이 방금 다 얘기해 줬다. 담배에 불을 붙이는데 손이 떨린다) 아부다비는 한 번도 안 나왔네.
 Julien: Jamais. Pas un mot. Ni chez Orsenne, ni chez Delacroix-Ferrand, ni nulle part.
-한 번도. 한 마디도. 오르센에서도, 들라크루아페랑에서도, 어디서도.
+한 번도. 한마디도. 오르센에서도, 들라크루아페랑에서도, 어디서도.
 Camille: (elle souffle la fumée, longtemps) Je te l'avais dit. Sur la tête de ma sœur.
 (오랫동안 연기를 내뿜으며) 내가 말했잖아. 우리 언니를 걸고.
 Julien: (il la regarde) Pardon, Camille. Pour la liste. Pour Abou Dhabi. Pour tout.
@@ -266,7 +266,7 @@ Julien: Maintenant, toi et moi, on le suit. Hélène veut savoir qui il rencontr
 Camille: (un sourire froid) Enfin un travail que j'aime.
 (차가운 미소를 지으며) 드디어 내가 좋아하는 일이네.
 Camille: (à quinze heures, elle s'arrête devant le bureau de Léa ; elle pose une tasse de thé à côté de son clavier) Pour toi. Thé à la menthe. Comme tu aimes.
-(오후 세 시, 레아 책상 앞에 멈춰 서서 키보드 옆에 차 한 잔을 놓는다) 너 거야. 민트차. 너 좋아하는 거.
+(오후 세 시, 레아 책상 앞에 멈춰 서서 키보드 옆에 차 한 잔을 놓는다) 네 거야. 민트차. 네가 좋아하는 거.
 Léa: (elle lève les yeux, surprise) Merci, Camille.
 (놀라서 고개를 들며) 고마워요, 카미유.
 Camille: (à voix très basse) Julien m'a tout dit. (un silence) Lundi, je t'ai regardée comme une suspecte. Pardon.
@@ -282,14 +282,14 @@ Thomas: (à dix-sept heures, à la rédaction, sa couronne en papier posée sur 
 Hélène: (à travers la vitre, elle le regarde, elle sourit, comme si de rien n'était)
 (유리창 너머로 그를 바라보며 아무 일 없다는 듯 웃는다) …
 Thomas: (il sourit aussi, il prend sa couronne, il la remet sur sa tête en riant) Vive le roi !
-(그도 웃으며 왕관을 집어 웃으며 다시 머리에 쓴다) 국왕 만세!
+(그도 미소 짓고는 왕관을 집어 웃으며 다시 머리에 쓴다) 국왕 만세!
 Karim: (à voix basse, à Léa, sans lever les yeux) Il a lu la dépêche.
 (눈도 들지 않고 레아에게 작게) 속보 읽었어.
 Léa: (à voix basse, en souriant vers Thomas) Il sait qu'on sait ?
 (토마 쪽을 향해 웃으며 작게) 우리가 안다는 걸 알까요?
 Karim: Il se demande si on sait. (un silence) Et c'est ce qui le rend dangereux, maintenant.
 우리가 아는지 궁금해하겠지. (침묵) 그리고 그게 지금 그를 위험하게 만드는 거야.
-Thomas: (à dix-huit heures trente, il met son manteau, il plie sa couronne dans sa poche) Bonne soirée, tout le monde ! Je file, j'ai un dîner.
+Thomas: (à dix-huit heures trente, il met son manteau, il plie sa couronne et la met dans sa poche) Bonne soirée, tout le monde ! Je file, j'ai un dîner.
 (저녁 여섯 시 반, 외투를 입고 왕관을 접어 주머니에 넣으며) 다들 좋은 저녁! 먼저 갈게, 저녁 약속이 있어.
 Hélène: (depuis son bureau) Bonne soirée, Thomas. Un dîner avec qui ?
 (사무실에서) 좋은 저녁, 토마. 누구랑 저녁 먹어?
@@ -331,7 +331,7 @@ la poubelle | 라 뿌벨 | 쓰레기통 (A2)
 **Vive le roi ! (A2):** "왕 만세!" vivre의 접속법 vive. 고정 표현. Vive la France ! / Vive la reine ! 복수여도 vive가 원칙(구어에선 vivent도 씀).
 **대명동사 복합과거 (B2):** Ils se sont trahis.(그들은 스스로 정체를 드러냈다) se trahir → être 조동사 + 주어와 과거분사 일치.
 **avant que + 접속법 (B1):** avant que nous publiions(우리가 보도하기 전에) publier → publiions.
-**ne… jamais… ni… ni… (B2):** Aucune société n'a jamais détenu de compte à Chypre, ni reçu la somme…
+**aucun(e)… ne… jamais…, ni… (B2):** Aucune société n'a jamais détenu de compte à Chypre, ni reçu la somme…
 **avoir dû + 동사원형 (B1):** 과거 추측. Il a dû transmettre l'information lundi soir.(월요일 밤에 정보를 넘겼겠지)
 **C'est + 사람 + qui (B1):** C'est Thomas qui me l'a donnée. 강조 구문.
 **ne… que (B1):** Je ne l'avais dite qu'à une seule personne.(단 한 사람에게만 말했었다) 대과거 + 과거분사 일치(dite = l'information).

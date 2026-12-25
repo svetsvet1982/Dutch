@@ -28,9 +28,9 @@ Camille: Ou on vit de ce qu'on fait croire aux autres. Un homme qui parle beauco
 Hélène: Camille, tu y vas ce soir.
 카미유, 오늘 밤 가.
 Camille: En tant que qui ?
-누구로서요?
+누구로 위장해서요?
 Hélène: Tu trouveras. Mais il a vu Julien, Léa et Thomas au salon. Toi, jamais.
-그건 네가 찾아. 그런데 그 사람은 전시회에서 쥘리앵, 레아, 토마를 봤어. 너는 한 번도 안 봤고.
+그건 네가 알아서 정해. 그런데 그 사람은 전시회에서 쥘리앵, 레아, 토마를 봤어. 너는 한 번도 안 봤고.
 Camille: (elle réfléchit) Une consultante. Pour un fonds d'investissement. Qui s'intéresse aux mines d'or du Kandara. Et qui cherche quelqu'un qui connaît « les bonnes portes ».
 (생각하며) 컨설턴트. 투자 펀드 소속. 칸다라 금광에 관심이 있고. «제대로 된 문»을 아는 사람을 찾는.
 Aubry: (en visioconférence, sur l'écran) Attention. Vous pouvez dire que vous cherchez des contacts. Vous ne pouvez pas proposer d'argent pour obtenir un avantage. Ni lui demander de corrompre qui que ce soit. Ce serait de la provocation à l'infraction. Et votre témoignage ne vaudrait plus rien.
@@ -75,8 +75,8 @@ Léa: Tu as tout appris en une journée ?
 하루 만에 다 배웠어요?
 Camille: En une nuit. Karim m'a envoyé trois rapports de l'industrie minière à deux heures du matin. (elle rit) Il ne dort vraiment jamais.
 하룻밤 만에. 카림이 새벽 두 시에 광업 보고서 세 개를 보내 줬어. (웃으며) 진짜 잠을 안 자.
-Léa: Et si Malaurie te pose une question que tu ne sais pas ?
-그럼 말로리가 모르는 걸 물어보면요?
+Léa: Et si Malaurie te pose une question à laquelle tu ne sais pas répondre ?
+그럼 말로리가 대답 못 하는 걸 물어보면요?
 Camille: Je dirai : « Ce sont nos géologues qui s'occupent de ça. Moi, je m'occupe des gens. » (elle met ses lunettes) C'est vrai, en plus. Je m'occupe des gens.
 이렇게 말할 거야. «그건 저희 지질학자들이 담당해요. 저는 사람을 담당하고요.» (안경을 쓰며) 게다가 사실이잖아. 난 사람을 담당하니까.
 Léa: (elle la regarde dans le miroir) Fais attention, Camille.
@@ -87,7 +87,7 @@ Camille: (à dix-neuf heures dix, elle entre dans le bar du Marigny : boiseries 
 (저녁 일곱 시 십 분, 마리니 바에 들어선다. 어두운 목재 장식, 가죽 안락의자, 피아니스트가 조용히 연주하고 있다) …
 Barman: Bonsoir, madame. Vous attendez quelqu'un ?
 안녕하세요, 손님. 누구 기다리세요?
-Camille: Non. Une longue journée. Un verre de vin blanc. Un chablis, si vous avez.
+Camille: Non. Une longue journée. Un verre de vin blanc. Un chablis, si vous en avez.
 아니요. 긴 하루였어요. 화이트 와인 한 잔이요. 샤블리 있으면요.
 Barman: Bien sûr. (il sert) Installez-vous où vous voulez.
 물론이죠. (따르며) 원하시는 자리에 앉으세요.
@@ -108,7 +108,7 @@ Barman: Le prix de notre silence. (il sourit) Et de notre mémoire courte.
 Camille: (elle lève son verre vers lui) À votre mémoire courte.
 (그를 향해 잔을 들며) 당신의 짧은 기억력을 위하여.
 Malaurie: (après dix minutes, il se penche vers elle, souriant) Pardonnez ma curiosité, madame. Ce sont des cartes du Kandara ?
-(10분 뒤 웃으며 그녀 쪽으로 몸을 기울이며) 호기심을 용서하세요, 부인. 그거 칸다라 지도인가요?
+(10분 뒤, 웃으며 그녀 쪽으로 몸을 기울인다) 호기심을 용서하세요, 부인. 그거 칸다라 지도인가요?
 Camille: (elle lève les yeux, surprise) Vous connaissez ?
 (놀란 듯 눈을 들며) 아세요?
 Malaurie: Si je connais le Kandara ! J'y vais depuis trente ans. (il montre la carte) La région de Kéniéba. Des mines d'or. Vous êtes géologue ?
@@ -116,11 +116,11 @@ Malaurie: Si je connais le Kandara ! J'y vais depuis trente ans. (il montre la c
 Camille: Consultante. Pour un fonds d'investissement. On s'intéresse à une concession. Mais je dois avouer que je ne sais pas par où commencer. Le pays est… compliqué.
 컨설턴트예요. 투자 펀드 소속. 채굴권 하나에 관심이 있어서요. 그런데 솔직히 어디서부터 시작해야 할지 모르겠어요. 나라가… 복잡하잖아요.
 Malaurie: (il rit) Compliqué ! Le mot est faible. (il lève son verre) Serge. Serge Malaurie. Je peux vous offrir un verre ? Je déteste boire seul.
-(웃으며) 복잡하다니! 그 말은 약하죠. (잔을 들며) 세르주. 세르주 말로리예요. 한 잔 사도 될까요? 혼자 마시는 건 질색이라서요.
+(웃으며) 복잡하다니! 그 말로는 한참 부족하죠. (잔을 들며) 세르주. 세르주 말로리예요. 한 잔 사도 될까요? 혼자 마시는 건 질색이라서요.
 Camille: Sarah. (elle sourit) Avec plaisir.
 사라예요. (웃으며) 좋아요.
 Malaurie: (il fait signe au barman) Un autre chablis pour madame. (il se tourne vers elle) Alors, Sarah. Votre fonds veut une concession à Kéniéba. Et vous ne savez pas par où commencer.
-(바텐더에게 손짓하며) 이 부인께 샤블리 한 잔 더. (그녀 쪽으로 돌아서며) 그래서, 사라. 당신 펀드가 케니에바의 채굴권을 원하는데 어디서 시작할지 모른다.
+(바텐더에게 손짓하며) 이 부인께 샤블리 한 잔 더. (그녀 쪽으로 돌아서며) 그래서, 사라. 당신 펀드가 케니에바의 채굴권을 원하는데 어디서부터 시작할지 모르시고요.
 Camille: Les autorités, les ministères, les militaires… Tout le monde nous dit qu'il faut connaître « les bonnes personnes ». Mais personne ne nous dit qui elles sont.
 당국, 부처, 군부… 다들 «적절한 사람들»을 알아야 한다고 해요. 그런데 그게 누군지는 아무도 말해 주지 않아요.
 Malaurie: (il sourit, satisfait) Parce que ceux qui le savent ne le disent pas gratuitement. (il boit) Moi, voyez-vous, je ne vends rien. Je n'achète rien. Je ne fais que rendre service. Je présente des gens qui doivent se rencontrer. C'est tout.
@@ -162,17 +162,17 @@ Malaurie: (il secoue la tête, il se penche, comme pour confier un secret) Non. 
 Camille: Des moyens ?
 수단이요?
 Malaurie: (il regarde son verre) Des moyens de se défendre. Contre les hélicoptères, par exemple. (il rit, comme s'il avait fait une blague) Vous voyez l'ironie ? On vend des hélicoptères d'un côté. Et de l'autre, on cherche comment… équilibrer.
-(자기 잔을 바라보며) 자기를 지킬 수단. 예를 들면 헬기에 맞설. (농담이라도 한 듯 웃으며) 아이러니가 보이세요? 한쪽엔 헬기를 팔고. 다른 쪽에선 어떻게… 균형을 맞출지 고민하는.
+(자기 잔을 바라보며) 자기를 지킬 수단. 예를 들면 헬기에 맞설. (농담이라도 한 듯 웃으며) 아이러니가 보이세요? 한쪽에선 헬기를 팔고. 다른 쪽에선 어떻게… 균형을 맞출지 고민하는.
 Camille: (elle sourit, mais sa main serre son verre) C'est un monde fascinant.
 (웃지만 잔을 쥔 손에 힘이 들어간다) 매혹적인 세계네요.
 Malaurie: Fascinant et discret. Pour peu qu'on sache se taire, on y fait fortune. (il regarde autour de lui) Le problème, ce sont les journalistes. Ils posent des questions. Ils publient des photos.
-매혹적이고 은밀하죠. 입을 다물 줄만 알면 거기서 큰돈을 벌어요. (주위를 둘러보며) 문제는 기자들이에요. 질문을 하죠. 사진을 보도하고.
+매혹적이고 은밀하죠. 입을 다물 줄만 알면 거기서 큰돈을 벌어요. (주위를 둘러보며) 문제는 기자들이에요. 질문을 하죠. 사진을 싣고요.
 Camille: Les journalistes ?
 기자들이요?
 Malaurie: Un petit journal, en ce moment. Le Phare. Vous connaissez ? Ils fouillent partout. Le vin, les musées, les sacs à main… et maintenant le Kandara. (il fait un geste de la main) Mais ils sont inoffensifs.
 요즘 작은 신문사 하나요. 르 파르. 아세요? 여기저기 뒤지고 다녀요. 와인, 박물관, 핸드백… 그리고 이제 칸다라까지. (손을 휘저으며) 하지만 무해해요.
 Camille: (très calme) Inoffensifs ? Ils ont fait tomber un adjoint au maire, il paraît.
-(아주 침착하게) 무해하다고요? 부시장 하나를 쓰러뜨렸다던데요.
+(아주 침착하게) 무해하다고요? 부시장 하나를 끌어내렸다던데요.
 Malaurie: (il sourit, très sûr de lui) Un adjoint au maire. Pas un général. (il baisse la voix) Et puis, je sais tout ce qu'ils savent. Avant eux, parfois.
 (아주 자신만만하게 웃으며) 부시장이죠. 장군이 아니라. (목소리를 낮추며) 게다가 난 그들이 아는 건 다 알아요. 가끔은 그들보다 먼저.
 Camille: (elle ne bouge pas, elle boit une gorgée de vin) Comment c'est possible ?
@@ -198,8 +198,8 @@ Julien: (vingt minutes plus tard, dans la rue, au coin de l'avenue Matignon, sou
 Camille: (elle sort un carnet, elle écrit très vite, la main tremblante de froid) Attends. Je dois tout écrire. Maintenant. Avant d'oublier un seul mot.
 (수첩을 꺼내 추위에 떨리는 손으로 아주 빠르게 적는다) 잠깐. 다 적어야 해. 지금. 한 마디라도 잊기 전에.
 Julien: (il attend, il la protège de la neige avec son journal)
-(신문으로 그녀를 눈으로부터 가려 주며 기다린다) …
-Camille: (dix minutes plus tard, elle referme le carnet) Il a dit : « Je ne fais que rendre service. » Il a dit qu'il a « présenté les bonnes personnes » pour le contrat des hélicoptères. Il a dit qu'il rend service « aux deux côtés » dans l'enlèvement.
+(신문으로 그녀에게 내리는 눈을 막아 주며 기다린다) …
+Camille: (dix minutes plus tard, elle referme le carnet) Il a dit : « Je ne fais que rendre service. » Il a dit qu'il avait « présenté les bonnes personnes » pour le contrat des hélicoptères. Il a dit qu'il rendait service « des deux côtés » dans l'enlèvement.
 (10분 뒤 수첩을 덮으며) «그저 도움을 드릴 뿐»이라고 했어. 헬기 계약 때 «적절한 사람들을 소개했다»고 했고. 납치 사건에선 «양쪽 모두에게» 도움을 준다고 했어.
 Julien: Les deux côtés.
 양쪽 모두.
@@ -216,7 +216,7 @@ Camille: Il a parlé du Phare. Il a dit qu'on était « inoffensifs ». Et il a 
 Julien: (un long silence)
 (긴 침묵) …
 Camille: Et à la fin, un ami l'a appelé. Il a répondu : « Mardi, comme prévu. Midi et demi. Le même endroit. » Et : « Non, ils ne savent rien de nouveau. Ils ont une photo, c'est tout. »
-그리고 마지막에 친구한테서 전화가 왔어. 이렇게 대답했어. «화요일, 예정대로. 열두 시 반. 같은 장소.» 그리고: «아니, 새로 아는 건 없어. 사진 한 장 갖고 있을 뿐이야.»
+그리고 마지막에 친구한테서 전화가 왔어. 이렇게 대답했어. «화요일, 예정대로. 열두 시 반. 같은 장소.» 그리고 «아니, 새로 아는 건 없어. 사진 한 장 갖고 있을 뿐이야.»라고도 했어.
 Julien: (très bas) Mardi. Midi et demi. (il ferme les yeux) Thomas déjeune avec Malaurie mardi.
 (아주 작게) 화요일. 열두 시 반. (눈을 감으며) 토마가 화요일에 말로리랑 점심을 먹지.
 Camille: Je sais. (elle le regarde) Julien, la photo. La photo de l'enveloppe, au salon. Qui sait que Léa a pris cette photo ?
@@ -235,7 +235,7 @@ Camille: (elle frissonne) Rentrons. Hélène nous attend. Et Léa doit en avoir 
 (몸을 떨며) 돌아가자. 엘렌이 기다려. 그리고 레아는 치과 예약을 지어내는 데 질렸을 거야.
 Léa: (à vingt et une heures, à la rédaction, quand ils entrent) Enfin ! Thomas est rentré à dix-huit heures. Il a demandé où vous étiez. J'ai dit « chez le dentiste ». Il a souri. Il a dit : « Tous les deux ? Le même jour ? »
 (밤 아홉 시, 편집국에 그들이 들어서자) 드디어! 토마가 여섯 시에 돌아왔어요. 두 분 어디 갔냐고 물었어요. «치과요»라고 했죠. 웃더라고요. «둘 다? 같은 날?»이라고 했어요.
-Camille: (elle soupire) Il n'a pas cru.
+Camille: (elle soupire) Il n'y a pas cru.
 (한숨 쉬며) 안 믿었네.
 Léa: Il a dit : « Le Phare doit avoir une très bonne assurance dentaire. » Et il est parti.
 «르 파르는 치과 보험이 아주 좋은가 봐»라고 하고 가 버렸어요.
@@ -290,7 +290,7 @@ Juliette: (au téléphone, la voix endormie) Tu m'appelles à minuit pour me dir
 Camille: (elle rit doucement) Oui. Et pour entendre une voix normale. Une voix qui ne ment pas.
 (조용히 웃으며) 응. 그리고 평범한 목소리를 듣고 싶어서. 거짓말 안 하는 목소리.
 Juliette: (un silence, plus doucement) Ça va, Camille ? Tu as l'air fatiguée.
-(침묵 후 더 부드럽게) 괜찮아, 카미유? 피곤해 보이는데.
+(침묵 후 더 부드럽게) 괜찮아, 카미유? 목소리가 피곤하게 들리는데.
 Camille: Ça va. Juste… tu sais, parfois, on se demande à qui on peut faire confiance.
 괜찮아. 그냥… 있잖아, 가끔은 누구를 믿어야 할지 모르겠어서.
 Juliette: À moi. Toujours. Même si tu salis mes manteaux.
@@ -332,7 +332,7 @@ la provocation à l'infraction | 라 프로보까시옹 아 랭프락시옹 | �
 **pour peu que + 접속법 (C1):** "~하기만 하면". Pour peu qu'on sache se taire, on y fait fortune.(입을 다물 줄만 알면 거기서 큰돈을 번다) savoir → sache.
 **ni… ni… (B2):** Ni dans les journaux, ni dans les écoles de commerce.(신문에서도 경영 대학원에서도 아닌)
 **Ce fut un plaisir (C1):** être의 단순과거 fut. 격식 있는 작별 인사. 일상 구어: C'était un plaisir.
-**Je n'y manquerai pas (C1):** "꼭 그러겠습니다". manquer à qch(~을 빠뜨리다) → y manquer. 공손한 약속.
+**Je n'y manquerai pas (C1):** "꼭 그러겠습니다". manquer à qch(~을 어기다, 소홀히 하다) → y manquer. 공손한 약속.
 **qui que ce soit (C1):** "누구든". corrompre qui que ce soit(누구든 매수하다)
 **valoir mieux que (B2):** "~보다 낫다". La mémoire d'une bonne journaliste vaut mieux qu'un enregistrement illégal.
 **On en est là (B2):** "이 지경까지 왔다". 상황의 악화를 한탄하는 표현.
