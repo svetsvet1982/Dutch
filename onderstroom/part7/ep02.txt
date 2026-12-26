@@ -54,7 +54,7 @@ Ambtenaar: (loopt naar binnen; vanuit de deuropening, zonder om te kijken) Wob-v
 Bram: (wacht bij de deur; als ze er na twee minuten weer uitkomt, zacht) Waarom vertelt u ons dit?
 (문 옆에서 기다린다; 2분 뒤 그녀가 나오자 작게) 왜 저희한테 이걸 알려 주세요?
 Ambtenaar: (wast haar handen niet, ze heeft ze al afgedroogd; ze kijkt in de spiegel aan de muur, niet naar hem) Omdat mijn opa bij de marine zat. Hij zei: een schip dat te snel gebouwd wordt, zinkt bij de eerste storm. (stil) En omdat ik mijn naam niet onder iets wil zetten wat ik niet heb kunnen lezen.
-(손은 이미 말렸다; 그를 보지 않고 벽 거울을 본다) 할아버지가 해군이었어요. 그러셨어요. 너무 빨리 지은 배는 첫 폭풍에 가라앉는다고. (침묵) 그리고 제가 읽어 볼 수 없었던 것 밑에 제 이름을 쓰고 싶지 않아서요.
+(손은 이미 말렸다; 그를 보지 않고 벽 거울을 본다) 할아버지가 해군이셨거든요. 그러셨어요. 너무 빨리 지은 배는 첫 폭풍에 가라앉는다고. (침묵) 그리고 제가 읽어 볼 수 없었던 것 밑에 제 이름을 쓰고 싶지 않아서요.
 Noor: (zacht) Net als Wendy.
 (작게) 벤디처럼.
 Ambtenaar: Ik ken geen Wendy. (stil) Maar als zij dat ook zei, dan mag ze me een keer bellen. Via jullie.
@@ -71,7 +71,7 @@ Lucas: (glimlacht terug, voor het eerst sinds maart echt) Ik weet het. Ik ben we
 (3월 이후 처음으로 진짜로 미소 짓는다) 알아요. 집에 돌아온 기분이에요.
 Noor: Je moeder? Hoe gaat het met haar?
 어머니는요? 어떻게 지내세요?
-Lucas: (een korte stilte) Beter. Ze kent me weer, meestal. De tweede telefoon gaat minder vaak 's nachts. (stil) Ze belt alleen dat nummer. Het enige nummer dat ze nog onthoudt. Als iemand anders het zou bellen, raakt ze in paniek. Daarom gaf ik het nooit aan iemand.
+Lucas: (een korte stilte) Beter. Ze kent me weer, meestal. De tweede telefoon gaat minder vaak 's nachts. (stil) Ze belt alleen dat nummer. Het enige nummer dat ze nog onthoudt. Als iemand anders het belt, raakt ze in paniek. Daarom gaf ik het nooit aan iemand.
 (짧은 침묵) 나아요. 대개는 다시 절 알아봐요. 두 번째 폰이 밤에 덜 울려요. (침묵) 그 번호로만 전화해요. 아직 기억하는 유일한 번호예요. 다른 누가 거기 전화하면 공황에 빠져요. 그래서 아무한테도 그 번호를 안 줬어요.
 Bram: (heel stil) Daarom zei je in maart niks. Over de tweede telefoon.
 (아주 조용히) 그래서 3월에 아무 말도 안 했구나. 두 번째 폰에 대해.
@@ -118,7 +118,7 @@ Thijs: Twee jaar, voor bewindspersonen. Hij wachtte twee jaar en één dag. (dro
 Pieter Hamming: (ziet hen, komt met uitgestoken hand naar hen toe) Pers! Prachtig. Thijs, ouwe rakker. En u bent...? (leest Brams badge) De Lantaarn. Ah. De kabels. Uitstekend werk. Echt. U hebt het land wakker geschud.
 (그들을 보고 손을 내밀며 다가온다) 언론! 멋지네요. 테이스, 이 능구렁이. 그리고 당신은...? (브람의 명찰을 읽는다) 드 란타른. 아. 케이블. 훌륭한 일이었어요. 정말로. 나라를 깨우셨죠.
 Bram: (geeft een hand) Bram Hoekstra. Mogen we u een paar vragen stellen? On the record?
-(악수한다) 브람 훅스트라입니다. 몇 가지 여쭤봐도 될까요? 보도용으로?
+(악수한다) 브람 후크스트라입니다. 몇 가지 여쭤봐도 될까요? 보도용으로?
 Pieter Hamming: Altijd. Ik heb niks te verbergen. Koffie? (wenkt een barista) Vier koffie voor de pers.
 언제든지요. 숨길 게 없어요. 커피? (바리스타에게 손짓한다) 언론분들께 커피 넷.
 Bram: (neemt de koffie aan; zet hem naast het model zonder te drinken) Dank u.
@@ -144,7 +144,7 @@ Pieter Hamming: (een fractie te snel) Nee. Welke nota?
 Noor: Van de directie Materieel. Juni.
 군수 국 거요. 6월.
 Pieter Hamming: Ik werk niet meer op het ministerie, mevrouw. Ik lees hun nota's niet.
-전 이제 국방부에서 일 안 해요, 부인. 그쪽 문서는 안 읽어요.
+전 이제 국방부에서 일 안 해요. 그쪽 문서는 안 읽어요.
 Femke: (zacht, tegen Bram) "Welke nota?" Te snel. Iemand die een nota niet kent, vraagt eerst waarover die gaat.
 (브람에게 작게) "무슨 문서요?" 너무 빨라. 문서를 모르는 사람은 먼저 그게 뭐에 관한 건지 물어.
 Bram: U heeft ze zelf opgeleid. En nu belt u ze. Namens Scheldewerf.
@@ -175,8 +175,8 @@ Noor: Wie controleert dit? Als een oud-staatssecretaris zijn oude ambtenaren bel
 이건 누가 견제하죠? 전직 차관이 합의 전력 있는 회사를 위해, 경쟁 없는 계약을 위해, 옛 공무원들한테 전화하면요? 누가 같이 보죠?
 Pieter Hamming: (een lange pauze) De Kamer. Die heeft de spoedwet aangenomen. Met een ruime... (corrigeert zich) ...met een meerderheid.
 (긴 멈춤) 하원이요. 긴급법을 통과시켰잖아요. 넉넉한... (스스로 정정한다) ...과반으로.
-Thijs: Met één stem verschil. En twee afwezigen.
-한 표 차이로요. 그리고 불참 둘.
+Thijs: Met twee stemmen verschil. En twee afwezigen.
+두 표 차이로요. 그리고 불참 둘.
 Pieter Hamming: (een korte stilte; dan, joviaal) Thijs, jij bent altijd zo precies.
 (짧은 침묵; 그런 뒤 호탕하게) 테이스, 넌 늘 그렇게 정확하지.
 Thijs: Dat is mijn vak, Pieter. Jij was vroeger ook precies. Toen je nog voor ons werkte. De belastingbetalers, bedoel ik.
@@ -235,8 +235,8 @@ Jip: (via de telefoon, nog aan de lijn) Ik zie het ook. Versie twee van het prog
 (전화로, 아직 연결된 채) 저도 보여요. 지난주 프로그램 버전 2: "사회자: 미정." 버전 3: 그 사람 이름.
 Bram: Hoe laat vertelde ik het haar?
 내가 그 사람한테 몇 시에 말했지?
-Jip: Je stuurde haar om tien voor half tien de planning. Zoals altijd. Met de beurs erin.
-9시 20분에 일정표를 보냈어요. 늘 하던 대로. 박람회 포함해서.
+Jip: Je stuurde haar om half tien de planning. Zoals altijd. Met de beurs erin.
+9시 반에 일정표를 보냈어요. 늘 하던 대로. 박람회 포함해서.
 Femke: (zacht) Anderhalf uur. Van "Bram gaat naar de beurs" tot "Margreet modereert het panel."
 (작게) 한 시간 반. "브람이 박람회에 간다"에서 "마르흐레이트가 토론회 사회를 본다"까지.
 Lucas: (zacht) Misschien wil ze ons beschermen. Zorgen dat Hamming niet tegen ons uitvalt in het openbaar.
@@ -265,10 +265,10 @@ Bram: (heel stil) "Wie controleert dit." Een student vroeg het. En zij gaf geen 
 (아주 조용히) "누가 이걸 견제하나." 학생이 물었어. 그런데 그 사람은 시간을 안 줬어.
 Lucas: Ik heb het gefilmd. Het gezicht van de student. Hij keek alsof hij net iets had geleerd over journalisten.
 찍었어요. 학생 얼굴. 기자에 대해 방금 뭔가를 배운 것 같은 표정이었어요.
-Lucas: Ik weet het. (stil) Bram? Na afloop gaf ze hem een hand. Voor de fotograaf. Twee keer, omdat de eerste foto mislukte.
-알아요. (침묵) 브람? 끝나고 그 사람한테 악수했어요. 사진사를 위해. 두 번, 첫 사진이 잘못 나와서.
+Lucas: (stil) Nog iets. Bram? Na afloop gaf ze hem een hand. Voor de fotograaf. Twee keer, omdat de eerste foto mislukte.
+(침묵) 하나 더요. 브람? 끝나고 그 사람한테 악수했어요. 사진사를 위해. 두 번, 첫 사진이 잘못 나와서.
 Bram: (op de redactie, 's avonds laat; de muur met het laken erover; Noor, Femke, Lucas en Jip om de tafel; hij schrijft op een vel papier, niet op het bord) Vandaag. Een nota met "snelheid boven zorgvuldigheid." Een oud-staatssecretaris die het hardop zegt. Een stichting met een model, opgericht door de notaris. En onze hoofdredacteur die hem een compliment geeft en twee keer een hand.
-(밤늦게 편집국; 천을 덮은 벽; 탁자에 노르·펨커·뤼카스·집; 보드가 아니라 종이에 적는다) 오늘. "신중함보다 속도"가 적힌 문서. 그걸 소리 내 말하는 전직 차관. 공증인이 세운, 모형을 후원한 재단. 그리고 그 사람한테 칭찬하고 두 번 악수한 우리 편집장.
+(밤늦게 편집국; 천을 덮은 벽; 탁자에 노르·펨커·뤼카스·입; 보드가 아니라 종이에 적는다) 오늘. "신중함보다 속도"가 적힌 문서. 그걸 소리 내 말하는 전직 차관. 공증인이 세운, 모형을 후원한 재단. 그리고 그 사람한테 칭찬하고 두 번 악수한 우리 편집장.
 Jip: Het Woo-verzoek voor de nota is verstuurd. Vier weken, zeggen ze. Zes, waarschijnlijk.
 그 문서 정보공개 청구는 보냈어요. 4주 걸린대요. 아마 6주.
 Noor: Ik heb Annelies Vos gebeld. Ze wist het niet, van haar krant. Ze huilde. Ze zei: "Ik dacht dat nee zeggen het enige was dat ik nog kon geven."

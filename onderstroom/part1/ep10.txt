@@ -160,7 +160,7 @@ Lucas: Ze zijn op de redactie. Jip zoekt in alle Telegramkanalen. Noor belt met 
 Bram: En Femke?
 펨커는?
 Lucas: Femke is naar jouw huis gegaan. Ze zei: "Iemand moet daar nu zijn."
-펨커는 형 집에 갔어요. "지금 누군가는 거기 있어야 해"라고 했어요.
+펨커는 브람 집에 갔어요. "지금 누군가는 거기 있어야 해"라고 했어요.
 Bram: (knikt) Goed van haar.
 (고개를 끄덕이며) 잘했네.
 Margreet: (komt binnen, haar jas half open, haar gezicht wit) Bram. Hoe is het met hem?
@@ -321,7 +321,7 @@ de arts | 더 아르츠 | 의사
 de kogel | 더 코헐 | 총알
 het ziekenhuis | 헷 지컨하위스 | 병원
 afschuwelijk | 아프스휘벌럭 | 끔찍한
-het gehaald hebben | 헷 허할트 헤번 | (위기를) 넘기다, 살아남다
+het halen → het gehaald | 헷 할런 → 헷 허할트 | (위기를) 넘기다, 살아남다
 gecondoleerd | 허콘돌레이르트 | 삼가 조의를 표합니다
 missen → gemist | 미선 → 허미스트 | 그리워하다; 놓치다
 

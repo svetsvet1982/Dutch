@@ -31,8 +31,8 @@ Bram: (kijkt naar zijn handen) Twee jaar, Femke. Ik heb die telefoon twee jaar g
 (자기 손을 본다) 2년이야, 펨커. 그 폰을 2년 썼어. 전부에. 취재원. 리커. 엄마 주치의.
 Femke: Misschien vindt ze niets.
 아무것도 못 찾을지도 몰라.
-Bram: (een lange stilte) Dan heb ik een bankje in het Vondelpark dat ik niet kan verklaren.
-(긴 침묵) 그럼 설명할 수 없는 폰델파크 벤치가 남지.
+Bram: (een lange stilte) Dan heb ik een bankje aan het IJ dat ik niet kan verklaren.
+(긴 침묵) 그럼 설명할 수 없는 이에 강가 벤치가 남지.
 Femke: Weet je nog wie die telefoons uitdeelde? Die dag?
 그날 누가 그 폰들을 나눠 줬는지 기억나?
 Bram: Margreet. Op de redactievergadering. Ze zei: "Na wat er met Bram is gebeurd, gaan we niet meer gokken. Een fonds betaalt. Gratis. Versleuteld." Ze klapte. Iedereen klapte.
@@ -46,9 +46,9 @@ Femke: Ik vertrouw geen cadeaus die ik niet heb gevraagd. Dat heb ik van mijn mo
 Bram: (bijna een glimlach) Luiheid als beveiliging.
 (거의 미소) 게으름이 보안이네.
 Femke: Onderschat het niet. (stil) Noor heeft de hare wel gebruikt. Jip niet, die heeft zijn eigen spullen. Lucas kreeg er geen. Die kwam later.
-얕보지 마. (침묵) 노르는 썼어. 집은 아니고, 자기 장비가 있으니까. 루카스는 못 받았어. 나중에 왔으니까.
+얕보지 마. (침묵) 노르는 썼어. 입은 아니고, 자기 장비가 있으니까. 뤼카스는 못 받았어. 나중에 왔으니까.
 Bram: Lucas kreeg er geen. (stil) En toch dachten we dat Lucas lekte.
-루카스는 못 받았지. (침묵) 그런데도 우린 루카스가 흘린다고 생각했지.
+뤼카스는 못 받았지. (침묵) 그런데도 우린 뤼카스가 흘린다고 생각했지.
 Femke: Ja. Dat gaan we ook nog opschrijven.
 응. 그것도 적을 거야.
 Yara: (opent de deur van het lab, na twee uur; haar gezicht is rustig maar ernstig) Komt u binnen. Ga zitten.
@@ -71,8 +71,8 @@ Femke: Waarom niet voor de krant?
 왜 신문용은 아니에요?
 Yara: Omdat elke uitleg over hoe het werkt een handleiding is voor de volgende. Jullie schrijven dát het gebeurde. Wie. En wat het betekent. Dat is genoeg.
 작동 방식에 대한 설명은 하나하나가 다음 사람을 위한 설명서가 되니까요. 여러분은 그런 일이 있었다는 것, 누가, 그리고 그게 무슨 의미인지 쓰면 돼요. 그걸로 충분해요.
-Bram: (zacht) De bank. In het Vondelpark. Ik had er een notitie over in mijn telefoon. "Erik, oude plek." Van jaren geleden.
-(작게) 그 벤치. 폰델파크의. 폰에 메모가 있었어요. "에릭, 옛날 장소." 몇 년 전 거.
+Bram: (zacht) Het bankje. Aan het IJ. Ik had er een notitie over in mijn telefoon. "Erik, oude plek." Van jaren geleden.
+(작게) 그 벤치. 이에 강가의. 폰에 메모가 있었어요. "에릭, 옛날 장소." 몇 년 전 거.
 Yara: Dan stond het daar. En dan kon iemand het lezen.
 그럼 거기 있었던 거네요. 그럼 누군가 읽을 수 있었고요.
 Femke: (heel stil) Zo vond ze hem.
@@ -114,9 +114,9 @@ Yara: U heeft twee keuzes. Uitzetten en bewaren als bewijs. Of aanlaten, en wete
 Femke: (kijkt naar Bram) Daar praten we niet hier over.
 (브람을 본다) 그건 여기서 얘기하지 말자.
 Yara: (knikt) Goed. Ik hoef het ook niet te weten. (stil) Nog één ding, meneer Hoekstra. Dit is geen schuld van u. Iedereen die ik hier zie, denkt dat het zijn schuld is.
-(고개를 끄덕인다) 좋아요. 저도 알 필요 없어요. (침묵) 하나만 더요, 훅스트라 씨. 이건 당신 잘못이 아니에요. 여기 오는 사람은 다 자기 잘못인 줄 알아요.
+(고개를 끄덕인다) 좋아요. 저도 알 필요 없어요. (침묵) 하나만 더요, 후크스트라 씨. 이건 당신 잘못이 아니에요. 여기 오는 사람은 다 자기 잘못인 줄 알아요.
 Bram: (kijkt naar de doos) Ik heb Erik eruit gegooid. Om dat bankje. En Lucas. Om een naam op een scherm.
-(상자를 본다) 에릭을 쫓아냈어요. 그 벤치 때문에. 그리고 루카스도. 화면 속 이름 때문에.
+(상자를 본다) 에릭을 쫓아냈어요. 그 벤치 때문에. 그리고 뤼카스도. 화면 속 이름 때문에.
 Yara: Dan heeft iemand gezorgd dat u dat dacht. Dat is wat dit soort software doet. Niet alleen meelezen. Wantrouwen zaaien.
 그럼 누군가 당신이 그렇게 생각하게 만든 거예요. 이런 소프트웨어가 하는 일이 그거예요. 엿보는 것만이 아니라. 불신을 심는 거.
 Femke: (op de gang, buiten het lab, zacht, met haar eigen telefoon die ze in de winkel kocht) Noor? Met Femke. Doe me een plezier. Pak de telefoon van het veiligheidsprogramma. Zet hem uit. Leg hem in een la. Zeg niets.
@@ -125,8 +125,8 @@ Noor: (door de telefoon) Uitzetten? Waarom? (stil) O. (lange stilte) Ik heb op d
 (전화기 너머로) 끄라고요? 왜요? (침묵) 아. (긴 침묵) 그걸로 CMS 로그 분석 전부 했는데.
 Femke: (heel stil) Wanneer?
 (아주 조용히) 언제?
-Noor: Vorige week. Donderdag. Die avond dat we zeiden: Erik is onschuldig.
-지난주요. 목요일. 에릭이 무죄라고 했던 그 밤요.
+Noor: Vorige week. Woensdag. Die avond dat we zeiden: Erik is onschuldig.
+지난주요. 수요일. 에릭이 무죄라고 했던 그 밤요.
 Femke: (sluit haar ogen) Zet hem uit, Noor.
 (눈을 감는다) 꺼, 노르.
 Bram: (komt de gang op) Wat?
@@ -149,18 +149,18 @@ Noor: (leest) Piek één. Een woensdag in november 2026. Tien over tien 's avond
 (읽는다) 정점 하나. 2026년 11월의 한 수요일. 밤 열 시 십 분. (침묵) 케이스가 죽은 밤이에요.
 Hanneke: (schrijft niet) Was Bram toen met Kees in contact?
 (적지 않는다) 그때 브람이 케이스와 연락했어?
-Bram: (zacht) Hij stuurde me die avond een bericht. "Gesprek gehad. Kom om elf uur naar Het Anker. Het kan niet wachten." Om tien uur. Ik las het meteen.
-(작게) 그날 밤 문자를 보냈어. "얘기 나눴다. 열한 시에 «Het Anker»로 와. 기다릴 수 없는 일이야." 열 시에. 바로 읽었고.
+Bram: (zacht) Hij stuurde me die avond een bericht. "Gesprek gehad. Kom om elf uur naar Het Anker. Het kan niet wachten." Om tien uur. Ik las het een paar minuten later.
+(작게) 그날 밤 문자를 보냈어. "얘기 나눴다. 열한 시에 «Het Anker»로 와. 기다릴 수 없는 일이야." 열 시에. 몇 분 뒤에 읽었고.
 Hanneke: (een lange stilte) Dan wist iemand anders om tien over tien waar Kees om elf uur zou zijn.
 (긴 침묵) 그럼 다른 누군가도 열 시 십 분에 케이스가 열한 시에 어디 있을지 알았던 거네.
 Femke: (heel stil) Tegelijk met jou.
 (아주 조용히) 너랑 동시에.
 Noor: (leest verder, haar stem zachter) Piek twee. De avond van de garage in Rotterdam. Piek drie. De avond voor de huiszoeking bij Lucas. Piek vier. Het bankje.
-(이어 읽는다, 목소리가 작아진다) 정점 둘. 로테르담 차고의 밤. 정점 셋. 루카스 압수수색 전날 밤. 정점 넷. 그 벤치.
+(이어 읽는다, 목소리가 작아진다) 정점 둘. 로테르담 차고의 밤. 정점 셋. 뤼카스 압수수색 전날 밤. 정점 넷. 그 벤치.
 Hanneke: Regel twintig. (schrijft) "Telefoon B.H., uitgereikt via Open Venster op initiatief van M.Z., twee jaar geïnfecteerd. Eerste activiteit dagen na uitreiking. Pieken op data van lekken."
 스무 번째 줄. (적는다) "B.H.의 폰, M.Z. 주도로 열린 창을 통해 지급, 2년간 감염. 지급 며칠 뒤 첫 활동. 유출 날짜에 정점."
 Bram: Dus het is de telefoon. Alles. Het was nooit Lucas, nooit Erik. Het was dit ding in mijn zak.
-그럼 폰이네. 전부. 루카스도, 에릭도 아니었어. 내 주머니 속 이거였어.
+그럼 폰이네. 전부. 뤼카스도, 에릭도 아니었어. 내 주머니 속 이거였어.
 Noor: (kijkt naar haar scherm, langzaam) Nee. (stil) Dat verklaart niet alles.
 (화면을 보며 천천히) 아뇨. (침묵) 그걸로 다 설명되진 않아요.
 Bram: Wat bedoel je?
@@ -195,14 +195,14 @@ Hanneke: (schrijft heel langzaam) Regel eenentwintig. "Leveringsbon toestellen: 
 (아주 천천히 적는다) 스물한 번째 줄. "기기 납품서: 공급자 등대불 홀딩. 수령 서명 M.Z."
 Bram: (zacht) Ze tekende voor de telefoons die ons afluisterden. Bij het bedrijf dat haar betaalt.
 (작게) 우리를 엿들은 폰들을 그 사람이 서명하고 받았어. 자기한테 돈 주는 회사한테서.
-Hanneke: Bij het bedrijf dat Stichting Baken betaalt. (stil) Of Baken haar betaalt, weten we nog niet. Dat het O.V. terugbetaalt, wel. Houd de lijn tussen wat we weten en wat we denken. Juist nu.
-바컨 재단에 돈 주는 회사한테서. (침묵) 바컨이 그 사람한테 돈을 주는지는 아직 몰라. O.V.로 돈이 돌아가는 건 알지. 아는 것과 생각하는 것 사이 선을 지켜. 지금이야말로.
+Hanneke: Bij het bedrijf dat Stichting Baken betaalt. (stil) Of Baken haar betaalt, weten we nog niet. Dat het geld via Baken naar O.V. gaat, wel. Houd de lijn tussen wat we weten en wat we denken. Juist nu.
+바컨 재단에 돈 주는 회사한테서. (침묵) 바컨이 그 사람한테 돈을 주는지는 아직 몰라. 바컨을 거쳐 O.V.로 돈이 가는 건 알지. 아는 것과 생각하는 것 사이 선을 지켜. 지금이야말로.
 Femke: Dat verklaart niet alles. Maar het verklaart wel waarom ze zo graag wilde dat Bram de telefoon hield.
 그걸로 다 설명되진 않아. 그래도 왜 그 사람이 브람이 그 폰을 계속 쓰길 그렇게 바랐는지는 설명돼.
 Bram: (verbaasd) Wilde ze dat?
 (놀라서) 그랬어?
 Femke: In maart stelde Jip voor om alle toestellen te vervangen. Na de huiszoeking. Weet je wat Margreet zei? "Niet nu. Te duur. En het programma loopt nog. We kunnen het fonds niet beledigen."
-3월에 집이 압수수색 뒤에 기기를 전부 바꾸자고 했잖아. 마르흐레이트가 뭐라 했는지 기억나? "지금은 안 돼. 너무 비싸. 그리고 프로그램이 아직 진행 중이야. 기금 기분을 상하게 할 순 없어."
+3월에 입이 압수수색 뒤에 기기를 전부 바꾸자고 했잖아. 마르흐레이트가 뭐라 했는지 기억나? "지금은 안 돼. 너무 비싸. 그리고 프로그램이 아직 진행 중이야. 기금 기분을 상하게 할 순 없어."
 Jip: (zacht) Ik heb dat gezegd. Ik dacht dat ik paranoïde was.
 (작게) 제가 그랬어요. 제가 편집증인 줄 알았어요.
 Hanneke: Regel tweeëntwintig. (schrijft) "Maart: voorstel J. om toestellen te vervangen; M.Z. weigert."
@@ -234,7 +234,7 @@ Bram: (een lange stilte) Bij de politie. In het dossier. Al bijna twee jaar. (st
 Jip: (zacht) Erik kan dat vragen.
 (작게) 에릭이 물어볼 수 있어요.
 Bram: (kijkt naar Jip; heel lang) Erik.
-(집을 본다; 아주 오래) 에릭.
+(입을 본다; 아주 오래) 에릭.
 Hanneke: Niet nu. Niet zo. (stil) Eerst bel je hem om sorry te zeggen. Dan pas om hulp te vragen. In die volgorde, Bram.
 지금은 아냐. 이렇게는 아냐. (침묵) 먼저 미안하다고 전화해. 그다음에야 도움을 청해. 그 순서로, 브람.
 Femke: En niet op die telefoon.
@@ -345,8 +345,8 @@ Laat is beter dan nooit — 비교 관용 표현
 ## 취재 노트
 🗞️ 이 화는 **기자를 겨냥한 스파이웨어**를 다룬다. 실제로 유럽에서도 언론인 휴대전화 감염이 디지털 포렌식 연구소(시민단체·대학 연구실)를 통해 확인된 사례들이 보고돼 왔다. 작품 속 연구자 야라는 원칙을 분명히 한다: 기기 분석은 **당사자의 서면 동의**로, 메시지 내용은 읽지 않고 흔적만 본다; 기술적 세부는 **법원과 연구자용 보고서**에만 — "작동 방식 설명은 다음 사람을 위한 설명서가 된다". 그래서 대본에도 감염 방식의 기술적 내용은 없다. 기자가 쓸 것은 "그런 일이 있었다는 것, 누가, 그리고 의미"다.
 
-🗞️ 실천적 교훈: "**선물은 보안이 아니다(Een cadeau is geen beveiliging)**". 진짜 언론인 안전 프로그램은 대개 기기를 지급하지 않고 **조언**을 주며, 일반 매장에서 직접 기기를 사게 한다 — 남이 골라 준 기기는 남이 내용을 아는 기기이기 때문이다. 펨커가 '게으름' 덕에 미개봉으로 둔 폰은 "누가 켜기 전에 상자 안에 뭐가 있었는지" 말해 줄 **핵심 증거물**이 된다. 또 이런 소프트웨어의 진짜 피해는 엿보기만이 아니라 "**불신을 심는 것**"(루카스·에릭 누명)이라는 점을 짚는다.
+🗞️ 실천적 교훈: "**선물은 보안이 아니다(Een cadeau is geen beveiliging)**". 진짜 언론인 안전 프로그램은 대개 기기를 지급하지 않고 **조언**을 주며, 일반 매장에서 직접 기기를 사게 한다 — 남이 골라 준 기기는 남이 내용을 아는 기기이기 때문이다. 펨커가 '게으름' 덕에 미개봉으로 둔 폰은 "누가 켜기 전에 상자 안에 뭐가 있었는지" 말해 줄 **핵심 증거물**이 된다. 또 이런 소프트웨어의 진짜 피해는 엿보기만이 아니라 "**불신을 심는 것**"(뤼카스·에릭 누명)이라는 점을 짚는다.
 
-🗞️ PLAN의 결정적 장면 — "**Dat verklaart niet alles**": 감염 정점은 하네커 목록 17건 중 **11건**과 겹친다(케이스가 죽은 2026년 11월 수요일 22:10 — "열한 시에 Het Anker로"를 브람과 동시에 읽은 누군가, 로테르담 차고, 루카스 압수수색 전날, 벤치). 그러나 **6건**(로니 재판 날짜, 자위다스 증인 이름, 6월 입찰 금액)은 브람의 폰이 몰랐던 정보 — 시스템의 승인 단계나 문 닫힌 편집장실에서만 다뤄진 것. 하네커: "**새는 곳이 둘 — 폰 하나, 사람 하나.**" 집이 찾은 연차보고서 청구서: 기기 12대 "**등대불 홀딩을 통한 납품**", 납품서 수령 서명 "**M. 즈바르트**". 하네커 목록 **20~22줄**. 그래도 하네커는 선을 지킨다: "문자를 읽는 것과 사람을 죽이는 것 사이엔 아직 결정한 사람이 하나 있다."
+🗞️ PLAN의 결정적 장면 — "**Dat verklaart niet alles**": 감염 정점은 하네커 목록 17건 중 **11건**과 겹친다(케이스가 죽은 2026년 11월 수요일 22:10 — "열한 시에 Het Anker로"를 브람과 동시에 읽은 누군가, 로테르담 차고, 뤼카스 압수수색 전날, 벤치). 그러나 **6건**(로니 재판 날짜, 자위다스 증인 이름, 6월 입찰 금액)은 브람의 폰이 몰랐던 정보 — 시스템의 승인 단계나 문 닫힌 편집장실에서만 다뤄진 것. 하네커: "**새는 곳이 둘 — 폰 하나, 사람 하나.**" 입이 찾은 연차보고서 청구서: 기기 12대 "**등대불 홀딩을 통한 납품**", 납품서 수령 서명 "**M. 즈바르트**". 하네커 목록 **20~22줄**. 그래도 하네커는 선을 지킨다: "문자를 읽는 것과 사람을 죽이는 것 사이엔 아직 결정한 사람이 하나 있다."
 
-🗞️ 연속성: 은퇴한 케이스는 모임에서 마르흐레이트가 권한 프로그램 폰을 거절하고("기금이 주는 선물? 언제부터?") **2009년산 노키아**를 썼다(거절자는 케이스와 펨커뿐) → 그 노키아는 2년째 경찰 증거물; 아무도 마지막 통화 상대를 묻지 않았다(스쿠터 두 명은 잡혔으나 의뢰인은 미상, 수사 정지) → 7화 «M. bellen»으로. 리커의 기억: 열세 살 크리스마스에 마르흐레이트 "이모"가 "아빠가 그 폰을 밤에도 갖고 다니냐"고 물었다. 브람은 하네커가 정한 순서("먼저 사과, 그다음 도움")대로 리커 앞에서 에릭에게 사과 음성 메시지를 남긴다. 클리프행어: 모르는 번호 "**폰을 찾았군요. 이제 돈. 목요일 다섯 시, 우리 아버지 카페. — K.**" → 7화 «Kraai».
+🗞️ 연속성: 은퇴한 케이스는 모임에서 마르흐레이트가 권한 프로그램 폰을 거절하고("기금이 주는 선물? 언제부터?") **2009년산 노키아**를 썼다(거절자는 케이스와 펨커뿐) → 그 노키아는 2년째 경찰 증거물; 아무도 마지막 통화 상대를 묻지 않았다(스쿠터 두 명은 잡혔으나 의뢰인은 미상, 수사 정지) → 7화로 이어진다. 리커의 기억: 열세 살 크리스마스에 마르흐레이트 "이모"가 "아빠가 그 폰을 밤에도 갖고 다니냐"고 물었다. 브람은 하네커가 정한 순서("먼저 사과, 그다음 도움")대로 리커 앞에서 에릭에게 사과 음성 메시지를 남긴다. 클리프행어: 모르는 번호 "**폰을 찾았군요. 이제 돈. 목요일 다섯 시, 우리 아버지 카페. — K.**" → 7화 «Kraai».

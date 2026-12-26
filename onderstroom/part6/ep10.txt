@@ -8,7 +8,7 @@ Noor: (donderdagochtend, in een smalle lobby; een hele wand van kleine metalen b
 Bram: (kijkt omhoog langs de wand) Drieduizend bedrijven. In een gebouw van vier verdiepingen.
 (벽을 따라 위를 올려다본다) 회사 삼천 개. 4층짜리 건물에.
 Noor: Ik heb ze geteld. Nou ja — Jip heeft ze laten tellen. Drieduizend tweehonderdzeven. Vorige maand drieduizend honderdtachtig. Het groeit.
-세어 봤어요. 아니 — 집이 세게 했어요. 삼천이백일곱. 지난달엔 삼천백팔십. 늘어나요.
+세어 봤어요. 아니 — 입이 세게 했어요. 삼천이백일곱. 지난달엔 삼천백팔십. 늘어나요.
 Femke: Een gebouw dat groeit zonder dat er een steen bij komt.
 벽돌 하나 안 늘었는데 자라는 건물.
 Jip: Op papier. Hier zitten 3.000 bedrijven. Fysiek zit hier een trustkantoor met tweeëntwintig medewerkers en een koffieautomaat. De rest is een brievenbus.
@@ -125,10 +125,10 @@ Jip: Toen geen rekening. Nu wel. In het openbare deel staat waarvandaan de betal
 그땐 계좌가 없었죠. 지금은 있어요. 공개된 부분에 지급이 어디서 나왔는지 적혀 있어요. 중간 회사에서요. (화면을 돌린다) 리흐트바컨 홀딩. 베토벤스트라트 400번지.
 Femke: Hoe lang staat dat er al?
 그게 거기 언제부터 있었어?
-Jip: Sinds dinsdag. Ik lees het openbare dossier elke ochtend. Zoals Mevrouw Bakker haar schrift bijhield. Elke ochtend één bladzijde. (stil) Dinsdag stond er een nieuwe bijlage. Niemand anders heeft het opgemerkt. Geen enkele krant.
+Jip: Sinds dinsdag. Ik lees het openbare dossier elke ochtend. Zoals mevrouw Bakker haar schrift bijhield. Elke ochtend één bladzijde. (stil) Dinsdag stond er een nieuwe bijlage. Niemand anders heeft het opgemerkt. Geen enkele krant.
 화요일부터요. 매일 아침 공개 기록을 읽어요. 바커르 부인이 공책을 쓰듯이. 매일 아침 한 쪽씩. (침묵) 화요일에 새 첨부 문서가 올라왔어요. 아무도 못 알아챘어요. 어떤 신문도.
 Femke: (bijna trots) Je bent saaier geworden, Jip. Dat is een compliment.
-(거의 자랑스러워하며) 지루해졌네, 집. 칭찬이야.
+(거의 자랑스러워하며) 지루해졌네, 입. 칭찬이야.
 Bram: (gaat langzaam zitten) Lichtbaken. Een baken van licht. Een vuurtoren.
 (천천히 앉는다) 리흐트바컨. 빛의 표지. 등대.
 Jip: En De Lantaarn. Een lantaarn, een vuurtoren, een lichtbaken. Allemaal licht dat de weg wijst.
@@ -191,7 +191,7 @@ Femke: De FIU wel. Justitie wel, met een bevel. Wij niet. (stil) Daarom moeten w
 FIU는 돼. 검찰도 영장 있으면. 우린 안 돼. (침묵) 그래서 언젠가 그걸 볼 수 있는 누군가한테 넘겨야 해. 우리가 믿는 누군가한테.
 Bram: (een stilte) Normaal zou ik zeggen: Erik. (stil) Ik weet niet meer of ik dat nog kan zeggen.
 (침묵) 보통이면 에릭이라고 하겠지. (침묵) 이젠 그 말을 해도 되는지 모르겠어.
-Femke: Eriks auto-verhaal staat ook nog open. Hij regelde de doorzoeking. Hij had het dossier voor justitie. Hij wist van de map voordat de dozen buiten waren.
+Femke: Het verhaal rond Erik staat ook nog open. Hij regelde de doorzoeking. Hij had het dossier voor justitie. Hij wist van de map voordat de dozen buiten waren.
 에릭 건도 아직 열려 있어. 압수수색을 성사시켰고. 검찰보다 먼저 기록을 갖고 있었고. 상자가 나오기도 전에 폴더를 알았어.
 Bram: Twee mensen die ik dertig jaar vertrouw. En allebei staan ze op een lijst die ik niet wil schrijven.
 삼십 년을 믿은 두 사람. 그리고 둘 다 내가 쓰고 싶지 않은 목록에 올라 있어.
@@ -202,7 +202,7 @@ Jip: (zacht) Hij beloofde je dat hij eerst naar jou zou komen.
 Bram: (luistert, de telefoon gaat over, voicemail) "Met Lucas. Ik ben aan het filmen. Spreek iets in." (zacht) Lucas. Met Bram. We weten van Lichtbaken. Bel me. Niet de redactie. Mij.
 (듣는다, 신호가 가다가 음성 사서함) "뤼카스예요. 촬영 중이에요. 메시지 남겨 주세요." (작게) 뤼카스. 브람이야. 리흐트바컨 알아. 전화해. 편집국 말고. 나한테.
 Femke: (kijkt Jip aan) Wie weet hiervan, Jip? Van de afschriften, van Stichting Baken?
-(집을 본다) 이거 누가 알아, 집? 거래 내역이랑 바컨 재단?
+(입을 본다) 이거 누가 알아, 입? 거래 내역이랑 바컨 재단?
 Jip: Jullie drie. En ik. Ik heb het nergens opgeslagen behalve op deze laptop. Niet op de server. Niet in de gedeelde map.
 세 분이요. 그리고 저. 이 노트북 말곤 어디에도 저장 안 했어요. 서버에도. 공유 폴더에도.
 Bram: Hou het zo. (stil) En schrijf het op voor Hanneke. Met datum. Regel vier.
@@ -214,7 +214,7 @@ Bram: Zeg het.
 Jip: In maart zei iedereen: "Alleen Lucas wist dit." Margreet zei het het hardst. Ze zei: "Het is helder." Maar het geld zegt iets anders. Het geld is ouder dan Lucas. (stil) Wie wist het in maart echt allemaal? Wie wist het al in 2024?
 3월에 다들 "이건 뤼카스만 알았다"고 했어요. 마르흐레이트가 제일 크게 말했죠. "명백하다"고. 그런데 돈은 다른 걸 말해요. 돈이 뤼카스보다 오래됐어요. (침묵) 3월에 진짜로 다 알던 사람은 누구예요? 2024년에 이미 알던 사람은?
 Noor: (fluistert) Jip.
-(속삭인다) 집.
+(속삭인다) 입.
 Jip: (kijkt eindelijk op, zijn ogen nat) Ik zeg geen naam. Ik ben de jongste. Ik weet hoe het is om de verkeerde aan te wijzen. Ik deed het in maart bijna. Ik las Lucas' naam hardop voor alsof het een vonnis was. (stil) Maar ik kan niet meer doen alsof ik het geld niet heb gezien.
 (마침내 고개를 든다, 눈이 젖어 있다) 이름은 안 대요. 전 제일 어려요. 엉뚱한 사람을 지목하는 게 뭔지 알아요. 3월에 거의 그랬어요. 뤼카스 이름을 판결문처럼 소리 내 읽었죠. (침묵) 그런데 이젠 돈을 못 본 척할 수 없어요.
 Femke: (legt een hand op zijn schouder) Je hoeft niet te doen alsof. Je hoeft alleen te blijven tellen. Met datum. Dat is genoeg voor vandaag.
@@ -228,7 +228,7 @@ Bram: Lichtbaken.
 Lucas: (een stilte) Je weet het al.
 (침묵) 벌써 아네요.
 Bram: Jip vond het. In het strafdossier. En in jouw afschriften staat niks. Hij heeft drie jaar nagekeken.
-집이 찾았어. 형사 기록에서. 그리고 네 거래 내역엔 아무것도 없어. 3년 치를 다 확인했어.
+입이 찾았어. 형사 기록에서. 그리고 네 거래 내역엔 아무것도 없어. 3년 치를 다 확인했어.
 Lucas: (zijn stem breekt een beetje) Dat... dat wist ik. Dat het er niet in stond. Maar het is iets anders als iemand anders het zegt.
 (목소리가 조금 갈라진다) 그건... 알았어요. 거기 없다는 거. 그런데 다른 사람이 말해 주는 건 달라요.
 Bram: Waarom was je bij het trustkantoor?
@@ -319,7 +319,7 @@ het UBO-register — 실소유주 등기부
 de instantie — 기관
 inzien — 열람하다
 het strafdossier — 형사 기록
-de tussenvennootschap — 중간 회사
+het tussenbedrijf — 중간 회사
 het bankafschrift — 은행 거래 내역서
 het bestuur — 이사회
 het wagenparkregister — 차량 등록부
@@ -349,4 +349,4 @@ Iedereen slaapt tegenwoordig in Liekes kamer — 반복 모티프의 유머(안�
 
 🗞️ 우편집배원 헹크("유령들의 우편집배원")는 이 화의 인간적 관찰자다. "우편을 가장 많이 받는 회사가 가장 빨리 사라지고, 같은 칸에 새 이름이 붙는다"는 그의 관찰은 데이터가 아니라 현장의 눈으로 보는 패턴이다. 노르의 요약 — "사람 없는 장소, 장소 없는 사람" — 은 6부 전체(대기 명단·배·벽돌)의 주제를 압축한다.
 
-🗞️ 연속성(핵심 반전): 브뤼흐바흐터 형사 기록의 공개분에서 **«뷔르토런» 지급의 출처가 «리흐트바컨(빛의 표지=등대) 홀딩»**, 수취 계좌는 룩셈부르크의 **«바컨 재단»(2024년 설립)**으로 확인된다. 뤼카스가 4월에 자진해서 집에게 준 3년 치 거래 내역엔 아무것도 없다(월세·장보기·안 가는 헬스장·엄마에게 매달 300유로). 무엇보다 **재단이 뤼카스 입사(2026)보다 2년 앞선 2024년 — 신문이 파산 위기에서 구해진 해 — 에 세워졌다.** 뤼카스는 혼자서 5부 11화 **즈볼러 리스 차가 델타 트러스트(신탁 사무소) 명의**임을 밝혀냈다: 함정을 확인하러 온 남자를 뷔르토런에게 돈을 주는 쪽이 보냈다 → "**그들은 함정이 있다는 것 자체를 알았다**" → 3월에 함정을 안 사람은 펨커·브람, 그리고 "**내가 규정대로 보고한 사람**". 뤼카스는 이름을 대지 않는다("그러지 말라고 당신이 가르쳐 줬다"). 하네커 목록 **네 번째 줄**. 뤼카스도 리커 방으로(“요즘 다들 리커 방에서 잔다”). 6부 14화의 "에릭에 대해 할 말이 있다"와 15화의 오답(에릭)으로 가기 전, 진실에 가장 가까이 다가가는 화다.
+🗞️ 연속성(핵심 반전): 브뤼흐바흐터 형사 기록의 공개분에서 **«뷔르토런» 지급의 출처가 «리흐트바컨(빛의 표지=등대) 홀딩»**, 수취 계좌는 룩셈부르크의 **«바컨 재단»(2024년 설립)**으로 확인된다. 뤼카스가 4월에 자진해서 입에게 준 3년 치 거래 내역엔 아무것도 없다(월세·장보기·안 가는 헬스장·엄마에게 매달 300유로). 무엇보다 **재단이 뤼카스 입사(2026)보다 2년 앞선 2024년 — 신문이 파산 위기에서 구해진 해 — 에 세워졌다.** 뤼카스는 혼자서 5부 11화 **즈볼러 리스 차가 델타 트러스트(신탁 사무소) 명의**임을 밝혀냈다: 함정을 확인하러 온 남자를 뷔르토런에게 돈을 주는 쪽이 보냈다 → "**그들은 함정이 있다는 것 자체를 알았다**" → 3월에 함정을 안 사람은 펨커·브람, 그리고 "**내가 규정대로 보고한 사람**". 뤼카스는 이름을 대지 않는다("그러지 말라고 당신이 가르쳐 줬다"). 하네커 목록 **네 번째 줄**. 뤼카스도 리커 방으로(“요즘 다들 리커 방에서 잔다”). 6부 14화의 "에릭에 대해 할 말이 있다"와 15화의 오답(에릭)으로 가기 전, 진실에 가장 가까이 다가가는 화다.

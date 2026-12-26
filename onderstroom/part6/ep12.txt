@@ -130,7 +130,7 @@ Wendy Kok: (kijkt naar de bouwtekeningen) Een notaris regelt de grond. De koopak
 Femke: Dat is precies hoe Ingrid het zei. Wie in de zomer weet wat de gemeente in de herfst nodig heeft.
 잉그리드가 딱 그렇게 말했어요. 시청이 가을에 뭐가 필요할지 여름에 아는 사람.
 Bram: (in de hal van het stadhuis van Rotterdam, 's middags; een man in een lichtgrijs pak komt uit een vergaderzaal, telefoon aan zijn oor) Meneer Verbeek? Bram Hoekstra, De Lantaarn. Heeft u vijf minuten?
-(오후, 로테르담 시청 로비; 연회색 정장의 남자가 회의실에서 전화하며 나온다) 페르베이크 씨? 브람 훅스트라, 드 란타른입니다. 5분 괜찮으세요?
+(오후, 로테르담 시청 로비; 연회색 정장의 남자가 회의실에서 전화하며 나온다) 페르베이크 씨? 브람 후크스트라, 드 란타른입니다. 5분 괜찮으세요?
 Noor: (zacht, achter Bram) Hij is hier elke woensdag. Dat stond op zijn eigen LinkedIn. "Wekelijks overleg op het stadhuis." Een oud-wethouder met een eigen kamertje in het gebouw dat hij niet meer bestuurt.
 (브람 뒤에서 작게) 매주 수요일 여기 와요. 본인 링크드인에 있어요. "매주 시청 협의." 더는 운영하지 않는 건물에 자기 방이 있는 전직 시의원.
 Hans Verbeek: (legt zijn hand over de telefoon, glimlacht) Journalisten in het stadhuis. Ouderwets. (in de telefoon) Ik bel je terug. (tegen Bram) Vijf minuten. Ik heb een afspraak met de burgemeester. Daarna niet meer.
@@ -158,7 +158,7 @@ Hans Verbeek: Omdat hij veel cliënten in Rotterdam heeft. Projectontwikkelaars,
 Bram: Waar de stad naartoe gaat. Voordat de stad het zelf weet?
 도시가 어디로 가는지. 도시가 스스로 알기 전에요?
 Hans Verbeek: (een korte lach) U bent cynisch, meneer Hoekstra.
-(짧게 웃는다) 냉소적이시네요, 훅스트라 씨.
+(짧게 웃는다) 냉소적이시네요, 후크스트라 씨.
 Bram: Ik ben precies. Net als u. Een jaar en twee dagen.
 정확한 거예요. 선생님처럼요. 1년 이틀.
 Femke: Een chirurg neemt de patiëntendossiers van zijn oude ziekenhuis niet mee.
@@ -168,11 +168,11 @@ Hans Verbeek: (kijkt haar langer aan) Ik neem niks mee. Ik heb niks meegenomen. 
 Bram: Twee ambtenaren zeggen dat Kustlijn Bouw tijdens de aanbesteding een conceptversie van de criteria had. Met een typefout die alleen in het interne concept stond. U was een van de vier mensen die dat concept hadden.
 공무원 두 명이 쿠스틀레인 건설이 입찰 중에 기준 초안을 갖고 있었다고 해요. 내부 초안에만 있던 오타까지. 선생님은 그 초안을 가진 네 명 중 한 명이었고요.
 Hans Verbeek: (een lange stilte; hij kijkt naar de deur van de burgemeesterskamer) Twee ontslagen ambtenaren. Met een rancune. Die zelf ontslagen zijn wegens lekken. (stil) Denk na over je bronnen, meneer Hoekstra.
-(긴 침묵; 시장실 문을 본다) 해고된 공무원 두 명. 원한을 품은. 본인들이 유출로 해고된. (침묵) 취재원을 잘 생각해 보세요, 훅스트라 씨.
+(긴 침묵; 시장실 문을 본다) 해고된 공무원 두 명. 원한을 품은. 본인들이 유출로 해고된. (침묵) 취재원을 잘 생각해 보세요, 후크스트라 씨.
 Bram: Dat doe ik elke dag. Daarom vraag ik het u. Had u contact met Kustlijn tijdens de aanbesteding?
 매일 그래요. 그래서 묻는 거예요. 입찰 기간에 쿠스틀레인과 접촉하셨어요?
 Hans Verbeek: Ik heb met iedereen contact. Altijd. Met bouwers, met corporaties, met bewoners, met notarissen. Dat heet besturen. (stil) Kijk, ik zal het u uitleggen, want u bent van Amsterdam en daar doen ze moeilijk. Dat is geen omkoping, dat is netwerken. Rotterdam is gebouwd door mensen die elkaar kenden. Zonder netwerken staat er hier geen huis.
-전 다들이랑 접촉해요. 늘. 건설사, 주택조합, 주민, 공증인. 그걸 행정이라고 해요. (침묵) 보세요, 설명해 드릴게요, 암스테르담 분이고 거긴 까다롭게 구니까. 그건 뇌물이 아니라 네트워킹이에요. 로테르담은 서로 아는 사람들이 지었어요. 네트워킹 없인 여기 집 한 채도 없어요.
+전 모두와 접촉해요. 늘. 건설사, 주택조합, 주민, 공증인. 그걸 행정이라고 해요. (침묵) 보세요, 설명해 드릴게요, 암스테르담 분이고 거긴 까다롭게 구니까. 그건 뇌물이 아니라 네트워킹이에요. 로테르담은 서로 아는 사람들이 지었어요. 네트워킹 없인 여기 집 한 채도 없어요.
 Noor: (zacht) Hier staat er al twee jaar geen huis. Op Maaskade.
 (작게) 여기 마스카더엔 2년째 집 한 채도 없어요.
 Hans Verbeek: (een seconde stil; dan, met een glimlach die niet meer werkt) Bouwprojecten lopen vertraging op. Stikstof, rente, materiaalkosten. Dat ligt niet aan mij.
@@ -209,8 +209,8 @@ Bram: Daarom is het moeilijk om hem te ontmaskeren. Een leugenaar weet dat hij l
 그래서 정체를 밝히기 어려운 거야. 거짓말쟁이는 자기가 거짓말하는 걸 알아. 자기 말을 믿는 사람은 의심의 흔적을 안 남기지.
 Noor: Maar hij keek naar de klok.
 그런데 시계를 봤잖아요.
-Bram: Dat was het enige spoor. Eén blik op een horloge, toen ik "zes keer" zei.
-그게 유일한 흔적이었어. 내가 "여섯 번"이라고 했을 때 시계를 한 번 본 거.
+Bram: Dat was het enige spoor. Eén blik op een horloge, toen ik over de voorschotten begon.
+그게 유일한 흔적이었어. 내가 선급금 얘기를 꺼냈을 때 시계를 한 번 본 거.
 Femke: Dat is meestal zo. Mensen die het kwaadst doen, hebben het mooiste woord ervoor. Netwerken. Strategisch advies. Marktconforme tarieven. Relatiebeheer.
 대개 그래. 제일 나쁜 짓을 하는 사람들이 제일 예쁜 단어를 갖고 있지. 네트워킹. 전략 자문. 시장 기준 요금. 관계 관리.
 Noor: (kijkt naar het bruidspaar) En de mensen die het slachtoffer zijn, hebben de lelijkste. Katvanger. Ontslagen. Doorstromer. Antikraak.

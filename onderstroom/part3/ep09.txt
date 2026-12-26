@@ -5,8 +5,8 @@
 ## 대화
 Bart: (om half vier 's nachts, in de cabine van een groene trekker op de oprit van de A12; de radio staat zacht aan) Meneer Hoekstra. Ge zijt er echt.
 (새벽 세 시 반, A12 진입로의 초록색 트랙터 운전석에서; 라디오가 작게 켜져 있다) 후크스트라 씨. 정말 오셨네요.
-Bram: (klimt de cabine in, met Lucas achter zich) Jij belde. Om middernacht. "Ze willen onteigenen. Morgen rijden we." Dan kom ik.
-(뒤따르는 뤼카스와 함께 운전석으로 올라타며) 네가 전화했잖아. 자정에. "수용하겠대요. 내일 몰고 가요." 그럼 와야지.
+Bram: (klimt de cabine in, met Lucas achter zich) U belde. Om middernacht. "Ze willen onteigenen. Morgen rijden we." Dan kom ik.
+(뒤따르는 뤼카스와 함께 운전석으로 올라타며) 전화했잖아요. 자정에. "수용하겠대요. 내일 몰고 가요." 그럼 와야죠.
 Bart: De provincie heeft gisteren een brief gestuurd. Aan alle twaalf. "Als er op 1 oktober geen akkoord is, start de onteigeningsprocedure."
 도청이 어제 편지를 보냈어요. 열두 명 전부한테요. "10월 1일까지 합의가 없으면 수용 절차를 시작합니다."
 Lucas: (wringt zich op het kleine bijrijdersstoeltje) Wie rijdt er allemaal?
@@ -26,7 +26,7 @@ Toon: (via de portofoon; zijn stem kraakt) Bart. Hier pap. Ge rijdt achter mij. 
 Bart: (in de portofoon) Begrepen, pap. (tegen Bram) Hij is bang dat het weer misgaat. Zoals vorige keer.
 (무전기에 대고) 알겠어요, 아빠. (브람에게) 또 엉망이 될까 봐 무서워하세요. 지난번처럼요.
 Bram: Wat ging er vorige keer mis?
-지난번엔 뭐가 잘못됐는데?
+지난번엔 뭐가 잘못됐는데요?
 Bart: Iemand stak hooibalen in brand. Op de snelweg. Iemand gooide stenen naar de politie. En de volgende dag stond er in alle kranten: "Boeren zijn criminelen." (stilte) Pap was die dag thuis. Hij moest melken.
 누가 고속도로에서 건초 더미에 불을 질렀어요. 누가 경찰한테 돌을 던졌고요. 그리고 다음 날 모든 신문에 이렇게 나왔죠: "농부들은 범죄자다." (침묵) 아빠는 그날 집에 계셨어요. 젖을 짜야 했거든요.
 Lucas: Wie waren die mensen dan?
@@ -51,7 +51,7 @@ Bram: Dank u. (drinkt) Wat hoopt u vandaag?
 감사합니다. (마시며) 오늘 뭘 바라세요?
 Toon: Dat ze ons zien. Meer nie. Dat ze zien dat wij gewone mensen zijn. (kijkt over de snelweg) En dat niemand iets doms doet.
 우리를 봐 주는 거. 그뿐이오. 우리가 평범한 사람이라는 걸 봐 주는 거. (고속도로를 바라보며) 그리고 아무도 바보짓 안 하는 거.
-Pieter: (een man in een verpleegstersuniform, die vanaf de andere rijbaan over de vangrail roept; hij staat naast zijn auto in de file) Hé! Jullie daar! Ik moet om zeven uur in het ziekenhuis zijn! Op de IC!
+Pieter: (een man in een verplegersuniform, die vanaf de andere rijbaan over de vangrail roept; hij staat naast zijn auto in de file) Hé! Jullie daar! Ik moet om zeven uur in het ziekenhuis zijn! Op de IC!
 (반대편 차선에서 가드레일 너머로 외치는 간호복 차림의 남자; 정체된 차 옆에 서 있다) 이봐요! 거기 당신들! 나 일곱 시까지 병원에 가야 해요! 중환자실이요!
 Toon: (loopt naar de vangrail) Waar moet ge heen, jongen?
 (가드레일 쪽으로 걸어가며) 어디 가야 하오, 젊은이?
@@ -74,7 +74,7 @@ Politicus: (een man in een geruit overhemd stapt van een glimmende trekker en ro
 Bart: (rolt met zijn ogen) Kamerlid. Hij heeft die trekker vanochtend geleend. Van een loonwerker.
 (눈을 굴리며) 국회의원이에요. 저 트랙터 오늘 아침에 빌린 거예요. 농작업 대행업자한테서요.
 Bram: Iedereen wil vandaag op jullie trekker staan.
-오늘은 다들 너희 트랙터 위에 서고 싶어 하네.
+오늘은 다들 여러분 트랙터 위에 서고 싶어 하네요.
 Bart: Iedereen. Behalve als het regent. Of als de koeien ziek zijn.
 다들요. 비 오거나 소가 아플 때만 빼고요.
 Lucas: (komt terug, buiten adem) Bram. Achteraan. Bij afrit Zoetermeer. Er staan vier trekkers die niet bij de rest horen.
@@ -155,7 +155,7 @@ Toon: (heel zacht) Laat ons met rust. (stilte) Dat is alles wat ik wil. Laat ons
 (아주 조용히) 우리를 내버려 둬라. (침묵) 내가 바라는 건 그게 다요. 우리를 내버려 둬라.
 Ambulancebroeder: (in een witte tent naast de snelweg, terwijl hij Lucas' wenkbrauw hecht) Drie hechtingen. En een lichte hersenschudding, denk ik. Vandaag niet rijden. Vannacht iemand bij u laten slapen.
 (고속도로 옆 하얀 텐트에서 뤼카스의 눈썹을 꿰매며) 세 바늘이요. 그리고 가벼운 뇌진탕 같아요. 오늘은 운전하지 마세요. 오늘 밤엔 누가 옆에서 같이 자게 하세요.
-Erik: (Bram's telefoon gaat; op het scherm "E.") Bram. Ik hoor dat een cameraman van De Lantaarn gewond is. Op de A12.
+Erik: (Brams telefoon gaat; op het scherm "E.") Bram. Ik hoor dat een cameraman van De Lantaarn gewond is. Op de A12.
 (브람의 휴대폰이 울린다; 화면에 "E.") 브람. «더 란타른» 촬영기자가 다쳤다면서. A12에서.
 Bram: (loopt de tent uit) Hoe weet jij dat? Je zit in Amsterdam.
 (텐트 밖으로 걸어 나가며) 네가 그걸 어떻게 알아? 넌 암스테르담에 있잖아.
@@ -165,14 +165,14 @@ Bram: Je houdt ons in de gaten.
 우릴 감시하는구나.
 Erik: Ik houd jullie in leven. Dat is een verschil. (stilte) Hoe is het met hem?
 살려 두는 거지. 그건 달라. (침묵) 그 친구는 어때?
-Bram: Drie hechtingen. Hij wordt beter. (stilte) Erik. Robbie Snijders. Zegt die naam je iets?
-세 바늘 꿰맸어. 괜찮아질 거야. (침묵) 에릭. 로비 스네이더르스. 그 이름 짚이는 거 있어?
-Erik: (lange stilte) Waar heb je die naam vandaan?
-(긴 침묵) 그 이름 어디서 났어?
-Bram: Dat zeg ik niet. Zegt hij je iets?
-그건 말 못 해. 아는 이름이야?
-Erik: Hij is een "regelaar". Hij regelt dingen voor mensen die hun handen schoon willen houden. Beveiliging, intimidatie, schoonmaak. Hij werkt nooit voor één baas. (stilte) Bram. Als je die naam opschrijft, ga je een andere wereld in.
-"해결사"야. 손을 깨끗하게 유지하고 싶은 사람들을 위해 일을 처리해 주지. 경호, 협박, 뒤처리. 절대 한 주인만 섬기지 않아. (침묵) 브람. 그 이름을 기사에 쓰면 넌 다른 세계로 들어가는 거야.
+Bram: Drie hechtingen. Hij wordt beter. (stilte) Erik. Een man met een anker in zijn nek. Eronder de letters R en S. Zegt dat je iets?
+세 바늘 꿰맸어. 괜찮아질 거야. (침묵) 에릭. 목에 닻 문신이 있는 남자. 그 아래에 R이랑 S라는 글자. 짚이는 거 있어?
+Erik: (lange stilte) Waar heb je die man gezien?
+(긴 침묵) 그 남자 어디서 봤어?
+Bram: Dat zeg ik niet. Ken je hem?
+그건 말 못 해. 아는 사람이야?
+Erik: Als het is wie ik denk: Robbie Snijders. Een "regelaar". Hij regelt dingen voor mensen die hun handen schoon willen houden. Beveiliging, intimidatie, schoonmaak. Hij werkt nooit voor één baas. (stilte) Bram. Als je die naam opschrijft, ga je een andere wereld in.
+내가 생각하는 그 사람이면 로비 스네이더르스야. "해결사"지. 손을 깨끗하게 유지하고 싶은 사람들을 위해 일을 처리해 주지. 경호, 협박, 뒤처리. 절대 한 주인만 섬기지 않아. (침묵) 브람. 그 이름을 기사에 쓰면 넌 다른 세계로 들어가는 거야.
 Bram: Ik ben al in die wereld. Sinds Kees.
 난 이미 그 세계에 있어. 케이스 이후로.
 Erik: (zucht) Ik kijk wat ik kan vinden. Niet via de telefoon. Zaterdag. Het gewone adres.
@@ -261,7 +261,7 @@ Noor: Hetzelfde gebouw. Andere verdieping.
 같은 건물이요. 다른 층.
 Bram: (staat op en loopt naar het raam) Wie betaalt deze trekkers? (stilte) Nu weten we het bijna.
 (일어서서 창가로 걸어가며) 누가 이 트랙터 값을 내는가. (침묵) 이제 거의 알겠네.
-Lucas: (die nacht, op de bank in Bram's flat, met een pleister op zijn wenkbrauw; zijn telefoon gaat om negen uur) Ze belt. (hij geeft de telefoon aan Bram)
+Lucas: (die nacht, op de bank in Brams flat, met een pleister op zijn wenkbrauw; zijn telefoon gaat om negen uur) Ze belt. (hij geeft de telefoon aan Bram)
 (그날 밤, 눈썹에 반창고를 붙이고 브람의 아파트 소파에서; 아홉 시에 휴대폰이 울린다) 엄마예요. (휴대폰을 브람에게 건넨다)
 Bram: (neemt op, zacht) Goedenavond, mevrouw Brink. (stilte) Ja. Ja, met mij. (hij kijkt naar Lucas) Lucas staat onder de douche. Hij is moe. Hij heeft hard gewerkt vandaag.
 (받으며, 조용히) 안녕하세요, 브링크 부인. (침묵) 네. 네, 저예요. (뤼카스를 보며) 뤼카스는 샤워 중이에요. 피곤해요. 오늘 일을 많이 했어요.
@@ -290,7 +290,7 @@ Bram: (heel stil) De halve redactie leest die planning.
 Lucas: Ik weet het. (stilte) Ik zeg ook niks. Ik denk hardop. Dat heb ik van jou.
 알아요. (침묵) 저도 아무 말 안 했어요. 그냥 혼잣말이에요. 선배한테 배운 거예요.
 Bram: (glimlacht in het donker) Slaap, Lucas. Ik maak je om de twee uur wakker. Voor je hersenschudding.
-(어둠 속에서 미소 지으며) 자, 뤼카스. 두 시간마다 깨울 거야. 뇌진탕 때문에.
+(어둠 속에서 미소 지으며) 어서 자, 뤼카스. 두 시간마다 깨울 거야. 뇌진탕 때문에.
 Lucas: Ja, pap.
 네, 아빠.
 Toon: [SMS] Alle kranten. "Boeren steken A12 in brand." Op de voorpagina. Met een foto van Gerda's trekker. Gerda heeft niks gedaan.

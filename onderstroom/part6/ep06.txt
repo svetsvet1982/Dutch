@@ -61,7 +61,7 @@ Noor: Dezelfde woningmarkt waarop uw holding ook actief is?
 당신 지주 회사도 활동하는 그 주택 시장 말이죠?
 Ruud Verhoef: (een korte stilte) Kustlijn heeft een gespreide portefeuille. Daar ga ik niet over.
 (짧은 침묵) 쿠스틀레인은 포트폴리오가 분산돼 있어요. 그건 제 소관이 아니에요.
-Bram: (zacht, tegen Noor) Vraag één die hij nul keer beantwoordde.
+Bram: (zacht, tegen Noor) Een vraag die hij nul keer beantwoordde.
 (노르에게 작게) 한 번도 안 답한 질문 하나.
 Noor: Over duur gesproken. (schuift een vel papier over tafel) Uw contract met de gemeente. Openbaar. Per bed per nacht ontvangt Havenzorg bijna drie keer zoveel als een reguliere opvanglocatie kost.
 비싼 얘기가 나왔으니. (탁자 위로 종이를 민다) 시청과의 계약서예요. 공개된. 침대 하나에 하룻밤, 하번조르흐는 일반 수용 시설 비용의 거의 세 배를 받아요.
@@ -90,7 +90,7 @@ Ruud Verhoef: Dat zou onprofessioneel zijn. Ambtenaren verdienen bescherming. Ne
 Bram: Onze bronnen worden niet betaald uit het contract dat ze verlengen.
 저희 취재원은 자기가 연장하는 계약에서 돈을 받진 않아요.
 Ruud Verhoef: (glimlacht dun) Die van mij ook niet, meneer Hoekstra. Pas op met wat u impliceert.
-(엷게 미소 짓는다) 제 쪽도 아니에요, 훅스트라 씨. 뭘 암시하시는지 조심하세요.
+(엷게 미소 짓는다) 제 쪽도 아니에요, 후크스트라 씨. 뭘 암시하시는지 조심하세요.
 Bram: Ik impliceer niets. Ik vraag. Als het antwoord nee is, schrijf ik nee.
 아무것도 암시하지 않아요. 묻는 거죠. 답이 아니라면, 아니라고 쓸게요.
 Bram: En met wie onderhandelt u over het tarief? Ook met de afdeling?
@@ -104,7 +104,7 @@ Ruud Verhoef: (glimlacht weer) Wij, uiteraard. Zo werkt een offerte. Een leveran
 Bram: Een klant met drie weken en zevenhonderd mensen zonder bed. Die accepteert altijd.
 3주 시간에 침대 없는 칠백 명을 둔 고객. 그런 고객은 늘 받아들이죠.
 Ruud Verhoef: (spreidt zijn handen) Dat is niet mijn schuld, meneer Hoekstra. Ik heb de crisis niet gemaakt. Ik ben alleen de enige die op tijd kwam.
-(두 손을 편다) 그건 제 잘못이 아니에요, 훅스트라 씨. 전 위기를 만들지 않았어요. 제때 온 유일한 사람일 뿐이죠.
+(두 손을 편다) 그건 제 잘못이 아니에요, 후크스트라 씨. 전 위기를 만들지 않았어요. 제때 온 유일한 사람일 뿐이죠.
 Noor: Laten we teruggaan naar de mensen. U zei: de kinderen zijn de reden dat u dit werk doet. Waarom gaan honderdzeventien kinderen op uw schip niet naar school?
 다시 사람으로 돌아가죠. 아이들이 이 일을 하는 이유라고 하셨죠. 왜 당신 배의 아이 백십칠 명은 학교에 안 다니죠?
 Ruud Verhoef: Onderwijs is niet onze verantwoordelijkheid. Dat is de gemeente. Wij bieden ruimte. Er is een dek beschikbaar voor onderwijsactiviteiten, en daar wordt dankbaar gebruik van gemaakt.
@@ -133,8 +133,8 @@ Noor: En de deuren? Bewoners zeggen dat de beveiliging 's nachts zonder kloppen 
 그럼 문은요? 입주자들 말로는 경비가 밤에 노크 없이 들어온대요. 밖에서 열쇠로.
 Ruud Verhoef: Brandveiligheid. Een schip met zevenhonderd mensen is een risico. Als er brand uitbreekt, moeten wij elke hut in tien seconden kunnen openen. Dat is geen controle. Dat is zorg.
 화재 안전이에요. 칠백 명이 탄 배는 위험해요. 불이 나면 모든 선실을 10초 안에 열 수 있어야 해요. 그건 통제가 아니라 보살핌이에요.
-Bram: (zacht, tegen Noor) "Dat is geen controle, dat is zorg." (tegen Ruud) Die zin heb ik deze maand al eens gehoord. Van iemand anders.
-(노르에게 작게) "그건 통제가 아니라 보살핌." (뤼트에게) 그 문장, 이번 달에 이미 한 번 들었어요. 다른 사람한테서.
+Bram: (zacht, tegen Noor) "Dat is geen controle, dat is zorg." (tegen Ruud) Die zin heb ik dit jaar al eens gehoord. Van iemand anders.
+(노르에게 작게) "그건 통제가 아니라 보살핌." (뤼트에게) 그 문장, 올해 이미 한 번 들었어요. 다른 사람한테서.
 Ruud Verhoef: (onbewogen) Dan is het een goede zin.
 (동요 없이) 그럼 좋은 문장이네요.
 Noor: Hoe vaak komt er een arts aan boord?
@@ -176,7 +176,7 @@ Ruud Verhoef: Ik weet het. Ik ben niet bevoegd om het te zeggen. Dat is een vers
 Bram: Wie heeft u die bevoegdheid onthouden?
 누가 그 권한을 안 줬죠?
 Ruud Verhoef: (glimlacht) Mijn contract. Ik ben ook maar een werknemer, meneer Hoekstra. Een goedbetaalde. Maar een werknemer.
-(미소 짓는다) 제 계약서요. 저도 피고용인일 뿐이에요, 훅스트라 씨. 보수가 좋은 피고용인. 그래도 피고용인이죠.
+(미소 짓는다) 제 계약서요. 저도 피고용인일 뿐이에요, 후크스트라 씨. 보수가 좋은 피고용인. 그래도 피고용인이죠.
 Noor: (zacht, tegen Bram) Net als Ronnie. "Ik werk voor mensen die ik nooit gezien heb."
 (브람에게 작게) 로니랑 같네요. "한 번도 본 적 없는 사람들을 위해 일한다."
 Bram: (zacht) Alleen heeft hij ze wél gezien.
@@ -242,7 +242,7 @@ Noor: Het is niet jouw schuld, Bram. Jij zei het in onze eigen kamer. Daar hoort
 Noor: (kijkt naar de dalende cijfers boven de deur) Wie zat er in die vergadering?
 (문 위의 내려가는 숫자를 본다) 그 회의엔 누가 있었어요?
 Bram: Jip. Femke. Hanneke, aan de telefoon. Margreet. Ik.
-집. 펨커. 하네커는 전화로. 마르흐레이트. 나.
+입. 펨커. 하네커는 전화로. 마르흐레이트. 나.
 Noor: Vijf mensen. (stil) Hij zei "zestien vierkante meter." Heb jij in de vergadering "zestien vierkante meter" gezegd?
 다섯 명. (침묵) 그 사람이 "16제곱미터"라고 했어요. 회의에서 "16제곱미터"라고 말했어요?
 Bram: (denkt; dan heel zacht) Nee. Ik zei "een kamertje in Oost." Ik noemde geen maat.
@@ -267,7 +267,7 @@ Noor: (knikt) Zacht. Zoals soep. Niet kleiner, maar draaglijker.
 (끄덕인다) 부드럽게. 수프처럼. 작게가 아니라 견딜 만하게.
 Noor: Met datum. (stil) Mag ik vannacht bij jou op de bank slapen? Niet omdat ik bang ben. Omdat iemand weet hoe groot mijn kamer is, en ik wil vannacht niet in iets slapen wat iemand anders kan opmeten.
 날짜와 함께. (침묵) 오늘 밤 당신 집 소파에서 자도 돼요? 무서워서가 아니라. 누군가 제 방 크기를 알고 있고, 오늘 밤은 다른 누가 잴 수 있는 데서 자고 싶지 않아서요.
-Bram: (zonder aarzelen) Natuurlijk. Lieke's kamer is leeg doordeweeks. Daar is een deur die van binnen op slot kan.
+Bram: (zonder aarzelen) Natuurlijk. Liekes kamer is leeg doordeweeks. Daar is een deur die van binnen op slot kan.
 (망설임 없이) 당연하지. 리커 방은 주중엔 비어 있어. 거기 안에서 잠글 수 있는 문이 있어.
 Noor: (een klein, nat lachje) Van binnen. Abel zou het goedkeuren.
 (작고 젖은 웃음) 안에서. 아벨이 허락하겠네요.
@@ -298,7 +298,7 @@ Jip: Misschien. (stil) Ze zei "reageerde." Niet "hoe ging het." Ik weet het niet
 Bram: Het is geen ziekte. Het is het vak. Het wordt alleen een ziekte als je stopt met twijfelen aan jezelf.
 병이 아냐. 그게 직업이지. 너 자신을 의심하는 걸 멈출 때만 병이 돼.
 Bram: (heel lang stil; dan, bijna onhoorbaar) Schrijf het op, Jip. Met datum. En vertel het niemand. Nog niet.
-(아주 오래 침묵; 그런 뒤 거의 들리지 않게) 적어 둬, 집. 날짜와 함께. 그리고 아무한테도 말하지 마. 아직은.
+(아주 오래 침묵; 그런 뒤 거의 들리지 않게) 적어 둬, 입. 날짜와 함께. 그리고 아무한테도 말하지 마. 아직은.
 Jip: (zacht) Nog niet. Hoe lang is "nog niet," Bram?
 (작게) 아직은. "아직은"이 얼마나 길어요, 브람?
 Bram: (kijkt naar de slapende Noor, de deur van Liekes kamer, de donkere ramen) Tot de lijst met data zo lang is dat hij zichzelf voorleest.
@@ -349,4 +349,4 @@ Tot de lijst zo lang is dat hij zichzelf voorleest — zo…dat(너무 ~해서 ~
 
 🗞️ «Marktconforme tarieven(시장 기준 요금)»의 역설 — "경쟁이 없으면 시장은 우리가 부르는 값" — 은 이 화의 핵심 대사다. 페르후프의 방어는 "모든 서명은 합법"이라는 말로 귀결되는데, 브람은 바로 그 점이 문제라고 답한다. 합법적 서명만으로 1~6부의 모든 구조(항구·알고리즘·독·반도체·정보회사·배)를 엮어 온 공증인 모티프가 여기서 처음으로 상대에게 직접 던져진다.
 
-🗞️ 연속성: 페르후프가 노르의 **16제곱미터 안티크라크**를 알고 있다 — 노르는 그 크기를 브람에게만 말했고, 브람은 지난주 편집 회의(집·펨커·하네커·마르흐레이트·브람)에서 "오스트의 작은 방"이라고만 했다. 페르후프는 "누가 칭찬으로 말해 줬다"고 한다 — 노르는 그것이 에릭의 "작은 새", 마르흐레이트의 화법과 같다고 짚는다. 같은 날 저녁 마르흐레이트가 편집국에 와서 노르가 대화에 "잘 반응했냐"고 묻는다(반응할 일이 있었다는 걸 어떻게 알았나). 집이 찾은 «Stichting Haven en Zorg»의 설립 증서도 판 오스터하우트 사무소 — **대기 명단(1화)·배(5화)·딥페이크(5부)가 한 사무소로 모인다.** 브람의 "아직은"은 "날짜 목록이 저절로 읽힐 만큼 길어질 때까지"로 정의된다.
+🗞️ 연속성: 페르후프가 노르의 **16제곱미터 안티크라크**를 알고 있다 — 노르는 그 크기를 브람과 사미라 어머니에게만 말했고, 브람은 지난주 편집 회의(입·펨커·하네커·마르흐레이트·브람)에서 "오스트의 작은 방"이라고만 했다. 페르후프는 "누가 칭찬으로 말해 줬다"고 한다 — 노르는 그것이 에릭의 "작은 새", 마르흐레이트의 화법과 같다고 짚는다. 같은 날 저녁 마르흐레이트가 편집국에 와서 노르가 대화에 "잘 반응했냐"고 묻는다(반응할 일이 있었다는 걸 어떻게 알았나). 입이 찾은 «Stichting Haven en Zorg»의 설립 증서도 판 오스터하우트 사무소 — **대기 명단(1화)·배(5화)·딥페이크(5부)가 한 사무소로 모인다.** 브람의 "아직은"은 "날짜 목록이 저절로 읽힐 만큼 길어질 때까지"로 정의된다.

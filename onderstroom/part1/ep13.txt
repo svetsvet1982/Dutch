@@ -69,8 +69,8 @@ Bram: Hij heeft gelijk. Wij zijn botter.
 그 말이 맞아. 우리가 더 무뚝뚝하지.
 Wout: Gij zijt eerlijker. Wij zijn beleefder. Samen zijn we één goed land. (knipoogt) Maar dat zeggen we nooit hardop.
 너희가 더 솔직하고. 우리가 더 예의 바르지. 합치면 괜찮은 나라 하나가 돼. (윙크하며) 근데 그건 절대 소리 내서 말하지 않아.
-Bram: Wout, ik heb niet veel tijd. Ik moet morgen terug.
-바우트, 시간이 별로 없어. 내일 돌아가야 해.
+Bram: Wout, ik heb niet veel tijd. Ik moet vanavond terug.
+바우트, 시간이 별로 없어. 오늘 밤에 돌아가야 해.
 Wout: Ik weet het. Ge hebt het gezegd aan de telefoon. Allee, vertel. Wat zoekt ge in Antwerpen?
 알아. 전화로 말했잖아. 자, 얘기해 봐. 앤트워프에서 뭘 찾는데?
 Bram: Geld. Het geld waarmee de moord op Kees Molenaar is betaald.
@@ -113,8 +113,8 @@ Bram: En de criminelen?
 범죄자들은?
 Wout: Die hebben maar één systeem. Dat werkt beter.
 그놈들한텐 시스템이 하나뿐이야. 그게 더 잘 돌아가.
-Wout: Precies. (wijst) Hebt gij dat gezien? Die man bij die container, met de oranje helm?
-바로 그거야. (가리키며) 저거 봤어? 컨테이너 옆에 주황색 헬멧 쓴 남자?
+Wout: (wijst) Hebt gij dat gezien? Die man bij die container, met de oranje helm?
+(가리키며) 저거 봤어? 컨테이너 옆에 주황색 헬멧 쓴 남자?
 Lucas: Ja. Wat is er met hem?
 네. 저 사람이 왜요?
 Wout: Niets. Hij is een havenarbeider. Een dokwerker, zeggen wij. Maar zijn collega's krijgen elke week voorstellen. Vijfduizend, tienduizend, vijftigduizend. Voor een code, voor een pasje, voor één keer niet kijken.
@@ -139,7 +139,7 @@ Bram: Waarom blijf je het doen? Met je kinderen onder een andere naam?
 왜 계속해? 애들은 다른 성을 쓰는데?
 Wout: Omdat iemand het moet doen. En omdat mijn grootvader dokwerker was. Hier, op deze kade. Hij zou zich omdraaien in zijn graf als hij wist wat er nu door zijn haven gaat.
 누군가는 해야 하니까. 그리고 우리 할아버지가 독베르커르였거든. 여기, 바로 이 부두에서. 지금 할아버지 항구로 뭐가 지나가는지 아시면 무덤 속에서 돌아누우실 거야.
-Bram: (zacht) Kees zijn vader was ook havenarbeider.
+Bram: (zacht) De vader van Kees was ook havenarbeider.
 (조용히) 케이스 아버지도 항만 노동자였어.
 Wout: (kijkt hem aan) Dan is het een familiezaak, Bram. Voor ons allemaal.
 (그를 쳐다보며) 그럼 집안일이네, 브람. 우리 모두한테.
@@ -264,7 +264,7 @@ Lucas: (in de trein terug, kijkt naar de donkere velden) Hij keek naar Wout. Hij
 Bram: Iedereen in Antwerpen kent Wout. Daarom woont hij op een geheim adres.
 앤트워프에선 다들 바우트를 알아. 그래서 비밀 주소에 사는 거고.
 Lucas: En jou? Kent iedereen jou ook?
-그럼 형은요? 다들 형도 알아요?
+그럼 브람은요? 다들 브람도 알아요?
 Bram: (stilte) Dat gaan we maandag zien.
 (침묵) 그건 월요일에 알게 되겠지.
 Lucas: (pakt een tweede telefoon uit zijn tas en kijkt erop) Sorry. Even kijken.

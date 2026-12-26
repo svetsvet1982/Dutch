@@ -29,8 +29,8 @@ Bram: Afgesproken. Met één voorwaarde. Als u liegt, vervalt het embargo.
 좋습니다. 조건 하나만요. 거짓말을 하시면 엠바고는 무효예요.
 Ruys: (een korte, vermoeide lach) Ik heb geen tijd om te liegen.
 (짧고 지친 웃음) 거짓말할 시간도 없어요.
-Lucas: (filmt de poort; operators komen binnen voor de dienst van zes uur en blijven staan voor een scherm in de hal dat alleen een foutmelding laat zien) Kijk. Iedereen kijkt naar dat scherm.
-(정문을 촬영한다; 여섯 시 근무조 오퍼레이터들이 들어오다가 오류 메시지만 뜬 홀의 화면 앞에 멈춰 선다) 봐요. 다들 저 화면을 보고 있어요.
+Lucas: (filmt de poort; operators van de vroege dienst staan nog in de hal voor een scherm dat alleen een foutmelding laat zien) Kijk. Iedereen kijkt naar dat scherm.
+(정문을 촬영한다; 아침 근무조 오퍼레이터들이 오류 메시지만 뜬 홀의 화면 앞에 아직 서 있다) 봐요. 다들 저 화면을 보고 있어요.
 Dirk: (tegen de groep, met zijn armen over elkaar) Gewoon naar je lijn. De machines doen het. Wij doen het. Alleen de computer doet het niet.
 (팔짱을 끼고 무리에게) 그냥 자기 라인으로 가. 기계는 돌아가. 우리도 돌아가고. 컴퓨터만 안 돌아가는 거야.
 Werknemer: En wie zegt ons wat we moeten maken?
@@ -38,7 +38,7 @@ Werknemer: En wie zegt ons wat we moeten maken?
 Dirk: (stilte) Ik. Voor vandaag. (hij kijkt naar Ruys) Klopt dat, baas?
 (침묵) 내가. 오늘은. (라위스를 보며) 맞죠, 사장님?
 Ruys: (een seconde verrast door het woord "baas") Dat klopt, Dirk.
-(“사장님”이라는 말에 잠깐 놀라며) 맞아요, 디르크.
+("사장님"이라는 말에 잠깐 놀라며) 맞아요, 디르크.
 Dirk: (zacht tegen Bram) Hij is de vierde baas in mijn leven die ik "baas" noem. De anderen zeiden het nooit terug.
 (브람에게 조용히) 내 인생에서 "사장님"이라고 부른 네 번째 사람이에요. 다른 사람들은 한 번도 대답을 안 해 줬죠.
 Ravi: (in de IT-ruimte, tegen Bram, terwijl hij door logbestanden scrolt) Kijk. Om 04:03 werden onze accounts op "inactief" gezet. Om 04:04 kwam er een bericht van het hoofdkantoor in Shanghai. In het Chinees en in het Engels.
@@ -69,12 +69,12 @@ Ruys: (neemt het schrift aan met twee handen) Vandaag ben ik de baas. (stilte) M
 (두 손으로 공책을 받으며) 오늘은 제가 사장입니다. (침묵) 내일은 모르겠어요.
 Ravi: (opent een leeg Excel-bestand op zijn scherm) Oké. Dan bouwen we het opnieuw. Met de hand. Fatma leest voor, ik typ.
 (화면에 빈 엑셀 파일을 연다) 좋아요. 그럼 다시 만들죠. 손으로요. 파트마가 읽어 주면, 제가 입력할게요.
-Fatma: (gaat naast hem zitten en zet haar bril op) Maandag twaalf september. Lijn twee. Order 4471. Klant: "B. in Stuttgart". Achthonderd wafers.
-(그의 옆에 앉아 안경을 쓰며) 9월 12일 월요일. 2번 라인. 주문 4471. 고객: "슈투트가르트의 B." 웨이퍼 팔백 장.
+Fatma: (gaat naast hem zitten en zet haar bril op) Maandag dertien september. Lijn twee. Order 4471. Klant: "B. in Stuttgart". Achthonderd wafers.
+(그의 옆에 앉아 안경을 쓰며) 9월 13일 월요일. 2번 라인. 주문 4471. 고객: "슈투트가르트의 B." 웨이퍼 팔백 장.
 Ravi: (typt) Achthonderd. Volgende.
 (입력하며) 팔백. 다음.
-Fatma: Dinsdag dertien september…
-9월 13일 화요일…
+Fatma: Dinsdag veertien september…
+9월 14일 화요일…
 Noor: (zacht tegen Bram) Twintig jaar aantekeningen. Een hele fabriek in één schrift.
 (브람에게 조용히) 20년 치 기록. 공장 하나가 공책 한 권에 들어 있네요.
 Bram: Computers vergeten.
@@ -93,12 +93,12 @@ Zhang: Tachtig procent. Wij maken de wafers. Zij maken er chips van die je in ee
 80%요. 우리는 웨이퍼를 만들고. 거기서 차에 넣을 수 있는 칩으로 만들죠. (침묵) 그쪽이 없으면 우리 웨이퍼는 그냥 반짝이는 원판일 뿐이에요.
 Huang: (op het scherm; een man van vijftig in een wit overhemd, met een rode vlag op de achtergrond; hij spreekt Engels, langzaam en formeel) Good morning. I am Huang Wei, general manager of Kempen Dongguan. I have an announcement.
 (화면 속; 흰 셔츠 차림의 쉰 살 남자, 뒤에 붉은 깃발; 천천히 격식 있게 영어로 말한다) 좋은 아침입니다. 켐펀 둥관 총경리 황웨이입니다. 발표할 것이 있습니다.
-Ruys: (in het Engels) Good morning, mr. Huang. I am Jan-Willem Ruys, the interim director…
+Ruys: (in het Engels) Good morning, Mr. Huang. I am Jan-Willem Ruys, the interim director…
 (영어로) 좋은 아침입니다, 황 총경리님. 임시 경영자 얀빌럼 라위스입니다…
 Huang: (onderbreekt hem, zonder naar hem te kijken; hij kijkt naar Zhang) Mr. Zhang. As of today, Kempen Dongguan is an independent company. We no longer accept instructions from Nijmegen. We do not recognize the so-called interim director.
 (그를 쳐다보지도 않고 말을 끊으며; 장을 바라본다) 장 사장님. 오늘부로 켐펀 둥관은 독립 회사입니다. 더 이상 네이메헌의 지시를 받지 않습니다. 이른바 임시 경영자를 인정하지 않습니다.
-Zhang: (zacht, in het Engels) Huang. We hebben vijftien jaar samengewerkt.
-(조용히, 영어로) 황. 우리 15년을 같이 일했잖아.
+Zhang: (zacht, in het Chinees) Huang. We hebben vijftien jaar samengewerkt.
+(조용히, 중국어로) 황. 우리 15년을 같이 일했잖아.
 Huang: (een seconde stilte; zijn stem blijft vlak) That was a different company. (stilte) Deliveries of chips to European customers are suspended. Until further notice. Thank you. (het scherm wordt zwart)
 (1초간 침묵; 목소리는 여전히 밋밋하다) 그건 다른 회사였죠. (침묵) 유럽 고객에 대한 칩 납품은 중단됩니다. 추가 공지가 있을 때까지. 감사합니다. (화면이 꺼진다)
 Ruys: (staart naar het zwarte scherm) Zij erkennen ons niet.
@@ -129,8 +129,8 @@ Bram: (later, in de gang, tegen Noor) Dit is een breuk. Niet tussen Nederland en
 (나중에, 복도에서 노르에게) 이건 결별이야. 네덜란드와 중국 사이가 아니라. 한 공장과 그 자신 사이의.
 Noor: (kijkt door het raam naar de productiehal, waar de machines nog draaien) En de mensen in Dongguan? Zestienhonderd. Zij hebben het ook uit het nieuws.
 (창 너머 기계가 아직 돌아가는 생산 홀을 보며) 그럼 둥관 사람들은요? 1,600명이요. 그 사람들도 뉴스로 들었겠죠.
-Zhang: (op het parkeerterrein, bij zijn auto, als hij om zeven uur naar huis gaat; Bram loopt met hem mee) U was er vanochtend. U zag het.
-(일곱 시, 퇴근하려는 장이 주차장 자기 차 옆에 있다; 브람이 함께 걷는다) 오늘 아침에 계셨죠. 보셨죠.
+Zhang: (op het parkeerterrein, bij zijn auto, als hij om half zeven naar huis gaat; Bram loopt met hem mee) U was er vanochtend. U zag het.
+(여섯 시 반, 퇴근하려는 장이 주차장 자기 차 옆에 있다; 브람이 함께 걷는다) 오늘 아침에 계셨죠. 보셨죠.
 Bram: Ravi zegt dat u om vier uur al wakker was.
 라비가 그러던데요, 네 시에 이미 깨어 계셨다고요.
 Zhang: (blijft staan) Ik slaap al twee weken niet. Sinds dat rapport in mijn brievenbus lag. (stilte) Ik wist niet dat Shanghai het zou doen. Maar ik wist dat iemand iets zou doen. Iedereen wachtte op iemand.
@@ -151,7 +151,7 @@ Kacper: (kijkt door de microscoop) "Nee. We zijn operators." (stilte) Hij stuurd
 (현미경을 들여다보며) "아니. 우린 오퍼레이터야." (침묵) 엄지 이모티콘을 보내더라고요. 그다음엔 아무것도요. 계정이 사라졌어요.
 Lucas: (laat de camera zakken) Weg? Zomaar?
 (카메라를 내리며) 사라졌다고? 그냥?
-Kacper: Misschien heeft hij hem zelf weggehaald. Misschien iemand anders. (stilte) Ik hoop dat hij hem zelf weghaalde.
+Kacper: Misschien heeft hij het zelf weggehaald. Misschien iemand anders. (stilte) Ik hoop dat hij het zelf weghaalde.
 본인이 지웠을 수도 있고. 다른 누가 지웠을 수도 있고요. (침묵) 본인이 지웠기를 바라요.
 Lin: (in de kantine, alleen aan een tafel met een kom noedels die ze niet aanraakt) Mijn moeder belde uit Wuhan. Ze zag het op het Chinese nieuws. Daar zeggen ze dat Nederland "Chinese bedrijven steelt". (stilte) Ze vroeg of ik naar huis kom.
 (구내식당, 손대지 않은 국수 한 그릇을 앞에 두고 혼자 앉아) 우한에 계신 엄마가 전화했어요. 중국 뉴스에서 봤대요. 거기선 네덜란드가 "중국 기업을 훔친다"고 한대요. (침묵) 집에 오냐고 물으셨어요.
@@ -165,34 +165,8 @@ Lin: En nu?
 그럼 지금은요?
 Noor: Nu denk ik dat het betekent dat je twee keer thuis bent. Als de anderen je laten. (ze schuift de noedels naar Lin) Eet. Ze worden koud.
 지금은 두 번 집이 있다는 뜻이라고 생각해요. 다른 사람들이 허락해 준다면요. (국수를 린 쪽으로 밀며) 드세요. 식어요.
-Margreet: (donderdagochtend, in de oorlogskamer, met een kop koffie; ze kijkt naar de foto's van Fatma's schrift op het scherm) Een operator met een schrift. Dat is prachtig, Bram. Dat is de foto voor de voorpagina.
-(목요일 아침, 커피잔을 들고 전쟁실에서 화면 속 파트마의 공책 사진을 본다) 공책 든 오퍼레이터라. 멋지다, 브람. 그게 1면 사진이야.
-Bram: Embargo tot vrijdag.
-금요일까지 엠바고예요.
-Margreet: Natuurlijk. (stilte) En wat is de rode draad?
-당연하지. (침묵) 그럼 핵심 줄기는 뭐야?
-Bram: Een rapport. Dat bij iedereen lag. Bij het ministerie, bij de Kamer, bij Zhang. Met een logo van een bureau dat Brugwachter heet.
-보고서 하나요. 모두한테 있었던. 경제부에도, 국회에도, 장한테도요. 브뤼흐바흐터라는 회사 로고가 달린.
-Margreet: (een korte stilte; ze blaast in haar koffie) Brugwachter. Nooit van gehoord. (stilte) Weet je zeker dat het niet gewoon een rapport van de AIVD is, met een raar logo? Diensten doen soms vreemde dingen.
-(짧은 침묵; 커피를 후 분다) 브뤼흐바흐터. 처음 들어 보는데. (침묵) 그냥 로고가 이상한 정보기관 보고서가 아닌 거 확실해? 정보기관은 가끔 이상한 짓을 하잖아.
-Bram: Diensten sturen geen rapporten per post naar de man over wie het rapport gaat.
-정보기관은 보고서 당사자한테 우편으로 보고서를 보내지 않아요.
-Margreet: (knikt langzaam) Dat is waar. (stilte) Kijk naar de Amerikanen. Ze hebben dit al jaren gewild. Een Amerikaans fonds zit in het consortium dat Twentech kocht, toch? Daar ligt je verhaal.
-(천천히 고개를 끄덕이며) 그건 맞네. (침묵) 미국 쪽을 봐. 몇 년째 이걸 원했잖아. 트벤테크를 산 컨소시엄에 미국 펀드가 있지? 거기 네 기사가 있어.
-Bram: (heel stil) Hoe weet je van Twentech?
-(아주 조용히) 트벤테크는 어떻게 아세요?
-Margreet: (glimlacht) Noor heeft het gisteravond in het redactiesysteem gezet. Onder "achtergrond". Ik lees alles, Bram. Dat is mijn werk. (ze loopt weg)
-(미소 지으며) 노르가 어젯밤 편집 시스템에 올렸잖아. "배경" 항목에. 난 다 읽어, 브람. 그게 내 일이야. (걸어간다)
-Noor: (wordt rood) Ik… ik heb het in het systeem gezet. Zonder Van Rossem. Alleen "consortium met Amerikaans fonds".
-(얼굴이 빨개지며) 제가… 시스템에 올렸어요. 판 로설은 빼고요. "미국 펀드가 낀 컨소시엄"이라고만요.
-Femke: (zacht) Dan stuurt ze ons naar het Amerikaanse fonds. Weg van het Nederlandse deel.
-(조용히) 그럼 그녀는 우리를 미국 펀드 쪽으로 보내는 거네. 네덜란드 쪽에서 멀어지게.
-Bram: Of ze leest gewoon wat er staat.
-아니면 그냥 적힌 걸 읽은 거거나.
-Femke: Of dat.
-아니면 그거거나.
-Bram: (donderdag, in de oorlogskamer; op het scherm een kaart van Europa met rode stippen) Hoeveel?
-(목요일, 전쟁실; 화면에 빨간 점이 찍힌 유럽 지도) 몇 군데야?
+Bram: (donderdagmiddag, in de oorlogskamer; op het scherm een kaart van Europa met rode stippen) Hoeveel?
+(목요일 오후, 전쟁실; 화면에 빨간 점이 찍힌 유럽 지도) 몇 군데야?
 Jip: Zeven autofabrieken die chips van Kempen gebruiken. Twee in Duitsland melden al een tekort. Eén in Wolfsburg gaat maandag een lijn stilleggen. Vierduizend mensen thuis.
 켐펀 칩을 쓰는 자동차 공장 일곱 곳이요. 독일 두 곳은 벌써 부족하다고 알렸어요. 볼프스부르크 한 곳은 월요일에 라인 하나를 세운대요. 4천 명이 집에 가요.
 Lucas: Voor een chip van twintig cent.
@@ -241,6 +215,32 @@ Noor: Ik zeg niks. (stilte) Het is een raad van toezicht met twaalf mensen. Het 
 전 아무 말도 안 해요. (침묵) 열두 명짜리 감독 이사회예요. 언론 박물관이 비밀 결사는 아니잖아요.
 Femke: Nee. (stilte) Het is een plek waar mensen koffie drinken. Zei iemand.
 아니지. (침묵) 사람들이 커피 마시는 곳이지. 누가 그러더라.
+Margreet: (donderdagavond, in de oorlogskamer, met een kop koffie; ze kijkt naar de foto's van Fatma's schrift op het scherm) Een operator met een schrift. Dat is prachtig, Bram. Dat is de foto voor de voorpagina.
+(목요일 저녁, 커피잔을 들고 전쟁실에서 화면 속 파트마의 공책 사진을 본다) 공책 든 오퍼레이터라. 멋지다, 브람. 그게 1면 사진이야.
+Bram: Embargo tot vrijdag.
+금요일까지 엠바고예요.
+Margreet: Natuurlijk. (stilte) En wat is de rode draad?
+당연하지. (침묵) 그럼 핵심 줄기는 뭐야?
+Bram: Een rapport. Dat bij iedereen lag. Bij het ministerie, bij de Kamer, bij Zhang. Met een logo van een bureau dat Brugwachter heet.
+보고서 하나요. 모두한테 있었던. 경제부에도, 국회에도, 장한테도요. 브뤼흐바흐터라는 회사 로고가 달린.
+Margreet: (een korte stilte; ze blaast in haar koffie) Brugwachter. Nooit van gehoord. (stilte) Weet je zeker dat het niet gewoon een rapport van de AIVD is, met een raar logo? Diensten doen soms vreemde dingen.
+(짧은 침묵; 커피를 후 분다) 브뤼흐바흐터. 처음 들어 보는데. (침묵) 그냥 로고가 이상한 정보기관 보고서가 아닌 거 확실해? 정보기관은 가끔 이상한 짓을 하잖아.
+Bram: Diensten sturen geen rapporten per post naar de man over wie het rapport gaat.
+정보기관은 보고서 당사자한테 우편으로 보고서를 보내지 않아요.
+Margreet: (knikt langzaam) Dat is waar. (stilte) Kijk naar de Amerikanen. Ze hebben dit al jaren gewild. Een Amerikaans fonds zit in het consortium dat Twentech kocht, toch? Daar ligt je verhaal.
+(천천히 고개를 끄덕이며) 그건 맞네. (침묵) 미국 쪽을 봐. 몇 년째 이걸 원했잖아. 트벤테크를 산 컨소시엄에 미국 펀드가 있지? 거기 네 기사가 있어.
+Bram: (heel stil) Hoe weet je van Twentech?
+(아주 조용히) 트벤테크는 어떻게 아세요?
+Margreet: (glimlacht) Noor heeft het vanmiddag in het redactiesysteem gezet. Onder "achtergrond". Ik lees alles, Bram. Dat is mijn werk. (ze loopt weg)
+(미소 지으며) 노르가 오늘 오후에 편집 시스템에 올렸잖아. "배경" 항목에. 난 다 읽어, 브람. 그게 내 일이야. (걸어간다)
+Noor: (wordt rood) Ik… ik heb het in het systeem gezet. Zonder Van Rossem. Alleen "consortium met Amerikaans fonds".
+(얼굴이 빨개지며) 제가… 시스템에 올렸어요. 판 로설은 빼고요. "미국 펀드가 낀 컨소시엄"이라고만요.
+Femke: (zacht) Dan stuurt ze ons naar het Amerikaanse fonds. Weg van het Nederlandse deel.
+(조용히) 그럼 그녀는 우리를 미국 펀드 쪽으로 보내는 거네. 네덜란드 쪽에서 멀어지게.
+Bram: Of ze leest gewoon wat er staat.
+아니면 그냥 적힌 걸 읽은 거거나.
+Femke: Of dat.
+아니면 그거거나.
 Ruys: (vrijdagochtend, aan de telefoon) Meneer Hoekstra. Het embargo is opgeheven. U mag publiceren. (stilte) De minister heeft gisteravond met Peking gebeld. Er komen "gesprekken". Ondertussen leveren wij aan niemand.
 (금요일 아침, 전화로) 후크스트라 씨. 엠바고 해제합니다. 보도하셔도 됩니다. (침묵) 장관이 어젯밤 베이징이랑 통화했어요. "대화"가 있을 거래요. 그동안 저흰 아무 데도 납품을 못 하고요.
 Bram: Hoe gaat het met mevrouw Yilmaz' schrift?
@@ -271,11 +271,11 @@ Bram: [Signal] Ook al is dat waar, het bewijst niks.
 [시그널] 설령 그게 사실이라도, 아무것도 증명하지 못해.
 Femke: [Signal] Ook al bewijst het niks, het is waar.
 [시그널] 설령 아무것도 증명하지 못해도, 그건 사실이야.
-Lucas: (vrijdagmiddag, bij Bram's bureau, zacht) Bram. Mijn bron. Die ik niet mocht bellen. (stilte) Hij zegt dat Brugwachter al een jaar "in beeld" is. Bij de politie. Bij de FIOD. Maar niemand durft het aan. Te veel oud-collega's.
+Lucas: (vrijdagmiddag, bij Brams bureau, zacht) Bram. Mijn bron. Die ik niet mocht bellen. (stilte) Hij zegt dat Brugwachter al een jaar "in beeld" is. Bij de politie. Bij de FIOD. Maar niemand durft het aan. Te veel oud-collega's.
 (금요일 오후, 브람 책상 옆에서 조용히) 브람. 제 취재원이요. 전화하면 안 되는 사람. (침묵) 브뤼흐바흐터가 1년째 "주시 대상"이래요. 경찰에서도. FIOD에서도. 그런데 아무도 손을 못 댄대요. 옛 동료가 너무 많아서요.
 Bram: (kijkt op) Oud-collega's. Je bron is politie.
 (고개를 들며) 옛 동료라. 네 취재원은 경찰이구나.
-Lucas: (stilte) Ik zei het al. Iemand die jij niet zou willen dat ik bel.
+Lucas: (stilte) Ik zei het al. Iemand van wie jij niet zou willen dat ik hem bel.
 (침묵) 말씀드렸잖아요. 선배가 제가 전화하길 원하지 않을 사람이라고요.
 Bram: (heel stil) Lucas. Is het Erik?
 (아주 조용히) 뤼카스. 에릭이야?

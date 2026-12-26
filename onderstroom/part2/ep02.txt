@@ -29,7 +29,7 @@ Bram: En jij stapt van die ladder af?
 그럼 넌 그 사다리에서 내려오는 거니?
 Dylan: (kijkt naar zijn enkelband) Ik heb geen keus. Ik mag niet eens naar de supermarkt. (een klein lachje) Maar ja. Ik wil eraf.
 (발목 장치를 보며) 선택권이 없어요. 슈퍼마켓에도 못 가요. (작게 웃으며) 그래도요. 내려오고 싶어요.
-Sharon: (vanuit de keuken) Hij gaat in september naar de mbo. Techniek. Mo heeft een plek voor hem geregeld.
+Sharon: (vanuit de keuken) Hij gaat in september naar het mbo. Techniek. Mo heeft een plek voor hem geregeld.
 (부엌에서) 9월에 직업학교에 가요. 기술 과정이요. 모가 자리를 마련해 줬어요.
 Bram: Dat is goed nieuws, Dylan. Echt.
 좋은 소식이다, 딜런. 진짜로.
@@ -40,7 +40,7 @@ Bram: Een goed vak. Er is altijd werk voor elektriciens.
 Dylan: Dat zegt Mo ook. En je hoeft niemand pijn te doen.
 모 선생님도 그렇게 말해요. 그리고 아무도 다치게 안 해도 되잖아요.
 Dylan: Wilt u… wil jij iets voor me doen?
-아저씨… 저 대신 뭐 하나 해 주실래요?
+아저씨… 저를 위해 뭐 하나 해 주실래요?
 Bram: Als ik kan.
 할 수 있으면.
 Dylan: Schrijf over die mensen bovenaan. Niet over jongens zoals ik. Over hen. Iedereen schrijft altijd over ons.
@@ -93,8 +93,8 @@ Priscilla: Niemand weet wat dat betekent, schat. Zelfs zij niet.
 아무도 그게 무슨 뜻인지 몰라, 얘야. 그 사람들조차도.
 Noor: Hoe lang wacht u al, mevrouw…?
 얼마나 기다리셨어요, 부인…?
-Priscilla: Zeg Priscilla. Sinds 2019 wacht ik op mijn herstel. Acht jaar. Mijn zoon was negen toen het begon. Nu is hij zeventien.
-프리실라라고 불러. 2019년부터 보상을 기다리고 있어. 8년째. 아들이 아홉 살 때 시작됐지. 지금은 열일곱이야.
+Priscilla: Zeg Priscilla. Sinds 2019 wacht ik op mijn herstel. Acht jaar. Mijn zoon was zes toen het begon. Nu is hij zeventien.
+프리실라라고 불러. 2019년부터 보상을 기다리고 있어. 8년째. 아들이 여섯 살 때 시작됐지. 지금은 열일곱이야.
 Noor: Woont hij bij u?
 아드님은 같이 살아요?
 Priscilla: (stilte) Nee. Hij woont in een pleeggezin in Almere. Sinds 2017.
@@ -105,16 +105,16 @@ Priscilla: Ik moest achtendertigduizend euro terugbetalen. Mijn loon werd in bes
 3만 8천 유로를 돌려내야 했어. 월급이 압류됐지. 월세를 낼 수 없었어. 집에서 쫓겨났고. 그러자 아동 보호 기관이 왔어.
 Noor: Ze hebben hem meegenomen.
 아드님을 데려갔군요.
-Priscilla: Ze hebben mijn kinderen meegenomen. Hem en zijn zusje. Omdat ik "geen stabiele woonsituatie" had. (lacht bitter) Mijn woonsituatie was niet stabiel omdat de overheid mijn geld had afgepakt.
-내 아이들을 데려갔어. 그 애랑 여동생을. 내가 "안정적인 거주 상황"이 아니라서. (씁쓸하게 웃으며) 내 거주 상황이 불안정했던 건 정부가 내 돈을 빼앗아 갔기 때문인데.
-Lucas: (stil) En zijn zusje?
-(조용히) 그럼 여동생은요?
+Priscilla: Ze hebben mijn kinderen meegenomen. Hem en zijn zus. Omdat ik "geen stabiele woonsituatie" had. (lacht bitter) Mijn woonsituatie was niet stabiel omdat de overheid mijn geld had afgepakt.
+내 아이들을 데려갔어. 그 애랑 누나를. 내가 "안정적인 거주 상황"이 아니라서. (씁쓸하게 웃으며) 내 거주 상황이 불안정했던 건 정부가 내 돈을 빼앗아 갔기 때문인데.
+Lucas: (stil) En zijn zus?
+(조용히) 그럼 누나는요?
 Priscilla: Zij is na twee jaar teruggekomen. Hij niet. Hij wil me niet meer zien. Hij zegt dat ik hem heb opgegeven.
 그 애는 2년 뒤에 돌아왔어. 아들은 아니고. 이제 나를 보려고도 안 해. 내가 자기를 포기했다고 하더라.
 Noor: Dat is niet waar.
 그건 사실이 아니잖아요.
-Priscilla: Natuurlijk is het niet waar. Maar hij was negen. Wat moet een kind van negen anders denken?
-당연히 사실이 아니지. 근데 그 앤 아홉 살이었어. 아홉 살짜리가 달리 뭘 생각하겠어?
+Priscilla: Natuurlijk is het niet waar. Maar hij was zeven. Wat moet een kind van zeven anders denken?
+당연히 사실이 아니지. 근데 그 앤 일곱 살이었어. 일곱 살짜리가 달리 뭘 생각하겠어?
 Mehmet: (gaat zitten met een kop thee) Priscilla vertelt weer over haar zoon. Elke maand. Elke maand huilen we mee.
 (찻잔을 들고 앉으며) 프리실라가 또 아들 얘기를 하네. 매달. 매달 우리도 같이 울어.
 Priscilla: Mehmet. Hij had een bakkerij.
@@ -255,7 +255,7 @@ Femke: (glimlacht) Ik wel.
 (미소 지으며) 나는 알아.
 Margreet: (kijkt van Femke naar Noor) Geen undercover zonder mijn toestemming. Na de haven doe ik dat niet zomaar opnieuw.
 (펨커와 노르를 번갈아 보며) 내 허락 없이 잠입 취재는 안 돼요. 항구 일 뒤로 그렇게 쉽게 다시 하진 않아요.
-Femke: Natuurlijk niet. U krijgt een plan. Met alle data.
+Femke: Natuurlijk niet. Je krijgt een plan. Met alle data.
 물론이죠. 계획을 드릴게요. 날짜까지 전부요.
 Margreet: Goed. (tegen Noor) En je theorie? Over de terugvorderingen?
 좋아요. (노르에게) 그럼 당신 가설은요? 환수 기록에 관한 거요?
@@ -271,8 +271,8 @@ Margreet: (kijkt even weg) Begin eerst bij de gemeenten. Het geld komt later. E�
 (잠시 시선을 돌리며) 먼저 지자체부터 시작해요. 돈은 나중에. 한 번에 하나씩.
 Noor: Eén ding tegelijk.
 한 번에 하나씩.
-Noor: Het zou een enorme schande zijn.
-엄청난 수치이기도 하고요.
+Noor: (na een stilte, half tegen zichzelf) Het zou ook een enorme schande zijn.
+(잠시 침묵 후, 반쯤 혼잣말로) 엄청난 수치이기도 하고요.
 Priscilla: (aan de telefoon, laat in de avond) Noor? Sorry dat ik zo laat bel.
 (밤늦게 전화로) 노르? 늦게 전화해서 미안해.
 Noor: Geeft niks, Priscilla. Is er iets?
@@ -299,10 +299,10 @@ Noor: (legt de telefoon neer, pakt haar agenda en schrijft) Dinsdag. Handhaving.
 (전화를 내려놓고, 다이어리를 꺼내 적는다) 화요일. 단속과. 프리실라. (침묵) 그리고 마르흐레이트한테 메시지. 다 알고 싶어 하니까.
 Noor: (typt) "Dinsdag ga ik mee met een gedupeerde naar Handhaving. Gemeente Amsterdam, 10 uur."
 (입력하며) "화요일에 피해자 한 분과 단속과에 동행합니다. 암스테르담 시청, 10시."
-Priscilla: Als journalist?
-기자로?
-Noor: Als iemand die luistert.
-들어 주는 사람으로요.
+Margreet: [Bericht] Als journalist?
+[메시지] 기자로서요?
+Noor: [Bericht] Als iemand die luistert.
+[메시지] 들어 주는 사람으로서요.
 
 ## 주요 단어
 het herstel | 헷 헤르스텔 | 회복, 보상(배상)
@@ -336,7 +336,7 @@ de Wet open overheid (Woo) | 더 벳 오펀 오버르헤이트 | 공공 개방�
 **Steek maar je hand op — 분리동사 명령 + maar:** opsteken → Steek je hand op.(손을 들어) maar가 부드러운 권유를 더합니다.
 **terwijl(~인데도, ~하는 반면):** Terwijl ze toegaven dat het niet waar was?(그게 사실이 아니라고 인정했으면서도?) 대조·양보를 나타냅니다.
 **iemand iets overkomen(~에게 일어나다):** Mij overkwam het ook.(나한테도 일어났다) · Wat is je overkomen?(무슨 일을 당했어?)
-**zoiets als / als iemand die…:** Als journalist?(기자로서?) — Als iemand die luistert.(들어 주는 사람으로서) als + 명사 = ~로서.
+**als + 명사 / als iemand die…:** Als journalist?(기자로서?) — Als iemand die luistert.(들어 주는 사람으로서) als + 명사 = ~로서.
 **Geeft niks(괜찮아요):** 사과에 대한 가벼운 대답. Geeft niks. · Maakt niet uit.(상관없어) · Geen probleem.
 **공문서 문체:** Uw dossier is doorgestuurd naar…(귀하의 서류가 ~로 넘어갔습니다) · U wordt uitgenodigd voor een gesprek.(면담에 초대됩니다) — 정중하지만 위협적으로 들리는 수동태.
 **recht hebben vs gelijk hebben:** Dan heeft ze gelijk.(그럼 그녀 말이 맞아) — gelijk hebben은 "옳다", recht hebben op는 "권리가 있다". 헷갈리기 쉬운 쌍.

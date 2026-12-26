@@ -78,7 +78,7 @@ Jansen: (stilte; ze kijkt naar haar scherm) Dat zie ik niet. Ik zie alleen de sc
 Priscilla: Zevenenzeventig? Wat betekent dat?
 77점이요? 그게 무슨 뜻이에요?
 Jansen: Boven de zeventig betekent: huisbezoek of gesprek. (zachter) Ik weet niet hoe die score wordt berekend, mevrouw. Ik doe ook maar wat het systeem zegt.
-70점 이상이면: 가정 방문이나 면담이요. (목소리를 낮추며) 그 점수가 어떻게 계산되는지 저도 몰라요, 부인. 저도 그냥 시스템이 시키는 대로 할 뿐이에요.
+70점이 넘으면: 가정 방문이나 면담이에요. (목소리를 낮추며) 그 점수가 어떻게 계산되는지 저도 몰라요, 부인. 저도 그냥 시스템이 시키는 대로 할 뿐이에요.
 Noor: (zacht) Dat zeiden de ambtenaren bij de Belastingdienst ook.
 (조용히) 국세청 공무원들도 그렇게 말했어요.
 Jansen: (kijkt haar aan; een lange stilte) Ik weet het.
@@ -274,7 +274,7 @@ Margreet: Goed. Zeg het tegen niemand buiten dit team.
 Bram: (in de gang, zacht tegen Noor) Je zei "nog niet".
 (복도에서, 노르에게 조용히) 너 "아직요"라고 했지.
 Noor: (kijkt hem aan) Jij zei in de eerste week tegen me: "Een bron die je nog niet hebt, bestaat nog niet. Ook niet voor je hoofdredacteur."
-(그를 쳐다보며) 첫 주에 형이 저한테 그랬잖아요: "아직 확보하지 않은 취재원은 아직 존재하지 않는 거다. 편집장한테도."
+(그를 쳐다보며) 첫 주에 브람이 저한테 그랬잖아요: "아직 확보하지 않은 취재원은 아직 존재하지 않는 거다. 편집장한테도."
 Bram: (een klein glimlachje) Dat heb ik gezegd, ja.
 (작게 미소 지으며) 내가 그랬지.
 Noor: (thuis, 's avonds laat; een sms van een onbekend nummer) "Met Anouk. Kunnen we praten? Niet via de telefoon. Zaterdag, Vondelpark, bij de theetuin. 11 uur."

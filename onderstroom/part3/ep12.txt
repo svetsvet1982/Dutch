@@ -1,5 +1,5 @@
 # 3부 12화. Het lab in de schuur (헛간의 제조실)
-수준: 중상급~고급 (B2~C1) | 장소: 펠 지역 헨드릭스네 헛간 → 고속도로 휴게소 → 편집국 Margreet 사무실 → 헛간(경찰 급습) → 베이헌 근처 가짜 약속 장소 | 시간: 2027년 8월 첫째 주, 일요일 새벽 → 화요일
+수준: 중상급~고급 (B2~C1) | 장소: 펠 지역 헨드릭스네 헛간 → 고속도로 휴게소 → 편집국 Margreet 사무실 → 헛간(경찰 급습) → 베이헌 근처 가짜 약속 장소 | 시간: 2027년 8월 첫째 주, 토요일 밤 → 수요일 오후
 핵심 표현: Dit is geen schuur meer · Ik bel zelf de hoofdofficier · Ze waren ons voor · Het ruikt nog naar anijs
 
 ## 대화
@@ -43,8 +43,8 @@ Hendriks: (haalt een sleutel uit zijn zak; zijn hand trilt) Omdat mijn kleinzoon
 (주머니에서 열쇠를 꺼낸다; 손이 떨린다) 지난주가 손자 생일이었소. 여섯 살. 그런데 딸이 그러더군: "아빠, 왜 이제 안 와요? 왜 늘 그렇게 겁먹어 있어요?" (침묵) 대답을 못 했소. 내 자식한테.
 Bram: En gisteren?
 그리고 어제는요?
-Hendriks: Gisteren zag ik op Facebook dat er in de Peel een journalist met zijn dochter is bedreigd. (kijkt Bram aan) Was dat u?
-어제 페이스북에서 봤소. 펠 지역 기자가 딸이랑 같이 협박당했다고. (브람을 보며) 당신이오?
+Hendriks: Gisteren zag ik op Facebook dat een journalist die over de Peel schrijft, via zijn dochter is bedreigd. (kijkt Bram aan) Was dat u?
+어제 페이스북에서 봤소. 펠 얘기를 쓰는 기자가 딸을 통해 협박당했다고. (브람을 보며) 당신이오?
 Bram: (stilte) Dat was ik.
 (침묵) 접니다.
 Hendriks: Dan zijn we allebei vaders. (hij steekt de sleutel in het slot) Ze komen pas vanavond terug. Ge hebt een uur. Nie langer. En raak niks aan.
@@ -123,7 +123,7 @@ Bram: Vandaag nog? Het is zondag.
 오늘 안에요? 일요일인데요.
 Hanneke: Op zondag ligt het OM stil. Behalve voor spoed. En een brief van de krant is geen spoed. (stilte) Morgenochtend, Bram. Om negen uur bij Margreet. Ik bel haar vanavond.
 일요일엔 검찰도 멈춰 있어. 긴급 건만 빼고. 그리고 신문사 서한은 긴급이 아니야. (침묵) 내일 아침이야, 브람. 아홉 시에 마르흐레이트한테 가. 오늘 밤에 내가 그녀한테 전화할게.
-Margreet: (maandagochtend, in haar kantoor; ze kijkt naar de beelden op Jip's laptop, zonder geluid; haar hand ligt voor haar mond) Mijn god. In een koeienstal.
+Margreet: (maandagochtend, in haar kantoor; ze kijkt naar de beelden op Jips laptop, zonder geluid; haar hand ligt voor haar mond) Mijn god. In een koeienstal.
 (월요일 아침, 자기 사무실에서 입의 노트북으로 영상을 소리 없이 본다; 손으로 입을 가리고 있다) 세상에. 외양간에서.
 Bram: Drie ketels. Grondstoffen uit China. Een planning op het whiteboard. "Ma: afval Dordt." Dat is vandaag.
 솥 세 개. 중국산 원료. 화이트보드 위의 일정표. "월: 폐기물 도르트." 오늘이에요.
@@ -230,7 +230,7 @@ Rechercheur: Ik geloof u. Er zitten nog sporen in de afvoer. En het ruikt nog na
 Bram: Wanneer?
 언제요?
 Rechercheur: De buren hoorden gisteravond vrachtwagens. Tussen tien en twee. (ze kijkt Bram lang aan) Ze waren ons voor. Een paar uur. Meer niet.
-이웃들이 어젯밤에 트럭 소리를 들었대요. 열 시에서 두 시 사이에. (브람을 오래 바라보며) 우리보다 먼저 왔던 거예요. 몇 시간 차이로요. 그 이상은 아니고요.
+이웃들이 어젯밤에 트럭 소리를 들었대요. 열 시에서 두 시 사이에. (브람을 오래 바라보며) 우리보다 한발 빨랐던 거예요. 몇 시간 차이로요. 그 이상은 아니고요.
 Bram: (heel stil) Gisteravond. De melding was gisterochtend om tien uur twintig.
 (아주 조용히) 어젯밤이라. 신고는 어제 아침 10시 20분이었는데.
 Rechercheur: (zachter) Ik weet het. Ik heb de tijdlijn ook gezien. (stilte) Ik heb dit niet gezegd. Maar tussen de melding en de inval weten bij ons ook veel mensen ervan. Te veel.
@@ -282,7 +282,7 @@ Erik: [SMS] Dan heb jij één, en ik veertien. Kijk eerst bij mij. Dat is eerlij
 Bram: [SMS] Waarom zeg je dat?
 [SMS] 왜 그런 말을 해?
 Erik: [SMS] Omdat ik weet hoe het voelt als iedereen naar jou kijkt. (stilte) Slaap, Bram.
-[SMS] 모두가 너만 쳐다볼 때 어떤 기분인지 알거든. (침묵) 자, 브람.
+[SMS] 모두가 너만 쳐다볼 때 어떤 기분인지 알거든. (침묵) 이제 자, 브람.
 Noor: (woensdagmiddag om kwart over twee, in een geparkeerde auto bij een lege kruising in de polder bij Wijchen; ze kijkt door een verrekijker, aan de telefoon) Bram. Niemand.
 (수요일 오후 두 시 십오 분, 베이헌 근처 간척지의 텅 빈 교차로에 세운 차 안에서 쌍안경으로 보며 전화한다) 브람. 아무도 없어요.
 Bram: (in de redactie, bij het raam) Niemand?
@@ -293,8 +293,8 @@ Femke: (naast Bram, met haar zwarte boekje) Nummer 37: negatief. De nep-planning
 (브람 옆에서 검은 수첩을 들고) 37번: 음성. 가짜 일정표는 안 샜어. 아니면 베이헌 인터뷰가 신경 쓸 만큼 중요하다고 생각한 사람이 없었거나.
 Bram: En nummer 38?
 그럼 38번은?
-Femke: (schrijft) "Lab leeg. Tussen melding en inval: ongeveer twaalf uur. Kring: M., hoofdofficier, OM, recherche, arrestatieteam." (stilte) Positief. Maar niet te herleiden.
-(적으며) "제조실 비어 있음. 신고부터 급습까지 약 12시간. 범위: M., 지검장, 검찰, 수사과, 체포팀." (침묵) 양성. 하지만 추적 불가.
+Femke: (schrijft) "Lab leeg. Tussen melding en ontruiming: ongeveer twaalf uur. Kring: M., hoofdofficier, OM, recherche, arrestatieteam." (stilte) Positief. Maar niet te herleiden.
+(적으며) "제조실 비어 있음. 신고부터 철수까지 약 12시간. 범위: M., 지검장, 검찰, 수사과, 체포팀." (침묵) 양성. 하지만 추적 불가.
 Bram: (zacht) Ze waren ons voor. Weer.
 (조용히) 또 우리보다 먼저였어.
 Femke: (sluit het boekje) Bram. Iemand die een nep-planning laat liggen, maar een lab laat ontruimen… die weet wat belangrijk is. En wat niet.

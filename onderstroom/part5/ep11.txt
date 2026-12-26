@@ -11,7 +11,7 @@ Femke: In Zwolle. Bij de bibliotheek. Op het exacte tijdstip van de niet-bestaan
 즈볼러에서. 도서관 옆. 존재하지 않는 약속의 정확한 시각에. 마흔 초반 남자가 나타났어. 20분을 기다렸어. 자꾸 휴대폰을 봤어, 안 울리는 비공개 번호를 기다리는 것처럼.
 Bram: (heel stil) De kooi van Lucas.
 (아주 조용히) 뤼카스의 새장.
-Femke: De kooi van Lucas. De enige kooi die opengegaan had moeten blijven, als hij onschuldig was.
+Femke: De kooi van Lucas. De enige kooi die dicht had moeten blijven, als hij onschuldig was.
 뤼카스의 새장. 그가 결백하다면 열리지 말았어야 할 유일한 새장.
 Bram: Of de kooi die iemand het makkelijkst open kon zetten om hem te laten zingen.
 아니면 그를 울게 하려고 누가 제일 쉽게 열 수 있던 새장이거나.
@@ -95,8 +95,8 @@ Noor: (zacht) Nee… niet hij.
 (작게) 아니… 그는 아냐.
 Jip: Waarom niet hij? Geef me een reden die geen gevoel is.
 왜 그는 아냐? 느낌이 아닌 이유를 줘.
-Noor: Omdat hij vorige week in die vergaderkamer stond en zei: "als mijn verhaal reist, laten jullie me vallen." Wie dat vooraf zegt, plant geen lek. Je kondigt je eigen val niet aan.
-지난주 그 회의실에 서서 "내 이야기가 여행하면 너흰 날 버린다"고 했으니까. 그걸 미리 말하는 사람은 유출을 안 심어. 자기 몰락을 예고하진 않잖아.
+Noor: Omdat hij gisteren in die vergaderkamer stond en zei: "als mijn verhaal reist, laten jullie me vallen." Wie dat vooraf zegt, plant geen lek. Je kondigt je eigen val niet aan.
+어제 그 회의실에 서서 "내 이야기가 여행하면 너흰 날 버린다"고 했으니까. 그걸 미리 말하는 사람은 유출을 안 심어. 자기 몰락을 예고하진 않잖아.
 Jip: Of hij is slim en zei het juist daarom. Om ons precies dit te laten denken.
 아니면 영리해서 바로 그래서 말한 거고. 우리가 딱 이렇게 생각하게 하려고.
 Noor: Zie je wat je doet? Elk bewijs van onschuld draai je om tot bewijs van schuld. Zo is niemand ooit onschuldig. Zo werkt een heksenjacht.
@@ -122,7 +122,7 @@ Noor: (huivert) Een touw.
 Bram: Zo voelt een overhaast oordeel voor degene die het ondergaat. Ik heb het één keer van dichtbij gezien, bij een andere krant. Een man, onschuldig, eruit gewerkt in een middag. Hij is nooit meer de oude geworden. Dat doe ik Lucas niet aan op basis van "het lijkt duidelijk".
 성급한 판결은 당하는 사람한텐 그렇게 느껴져. 다른 신문사에서 한 번 가까이서 봤어. 결백한 남자, 오후 한나절에 쫓겨났지. 다신 예전으로 못 돌아갔어. "명백해 보인다"는 걸로 뤼카스한테 그 짓은 안 해.
 Noor: Dank je. (tegen Jip) Hoor je dat? Eerst de vraag.
-고마워요. (집에게) 들었지? 질문 먼저.
+고마워요. (입에게) 들었지? 질문 먼저.
 Jip: (gefrustreerd) Ik hóór het. Maar jullie vragen mij om een eenvoudige verklaring te negeren omdat hij pijnlijk is. De eenvoudigste verklaring is meestal de juiste.
 (답답해하며) 듣고 있어. 그런데 너희는 단순한 설명이 아프다고 그걸 무시하라는 거잖아. 제일 단순한 설명이 대개 맞아.
 Femke: In de natuurkunde wel. Niet bij mensen, en al helemaal niet bij spionage. Daar is de eenvoudigste verklaring vaak precies degene die iemand voor je heeft klaargelegd.
@@ -137,8 +137,8 @@ Femke: Dat is Lucas' versie. Als ik een mol was en jullie allemaal verdenkingen 
 그게 뤼카스 버전이야. 내가 첩자고 하나만 빼고 다들 혐의를 면하게 하고 싶다면 — 어느 새장을 열지 한순간도 안 망설였을 거야.
 Jip: Wat bedoel je?
 무슨 뜻이에요?
-Femke: Denk terug aan wat ik gisteren zei. Een echte mol zou Lucas' versie juist vermijden. Waarom? Omdat die te hard naar Lucas wijst. Een slimme verrader kiest een versie die naar niemand in het bijzonder leidt — niet een die als een pijl recht op het zwakste teamlid staat.
-어제 내가 한 말 떠올려 봐. 진짜 첩자라면 오히려 뤼카스 버전을 피해. 왜? 뤼카스를 너무 세게 가리키니까. 영리한 배신자는 특별히 누구도 안 가리키는 버전을 골라 — 제일 약한 팀원한테 화살처럼 꽂히는 게 아니라.
+Femke: Denk terug aan wat ik gisteren tegen Bram zei. Een echte mol zou Lucas' versie juist vermijden. Waarom? Omdat die te hard naar Lucas wijst. Een slimme verrader kiest een versie die naar niemand in het bijzonder leidt — niet een die als een pijl recht op het zwakste teamlid staat.
+어제 내가 브람한테 한 말 떠올려 봐. 진짜 첩자라면 오히려 뤼카스 버전을 피해. 왜? 뤼카스를 너무 세게 가리키니까. 영리한 배신자는 특별히 누구도 안 가리키는 버전을 골라 — 제일 약한 팀원한테 화살처럼 꽂히는 게 아니라.
 Noor: Dus dat uitgerekend Lucas' versie lekt...
 그럼 하필 뤼카스 버전이 샌 게...
 Femke: ...is ofwel heel dom, ofwel heel slim. Dom: Lucas deed het en dacht niet na. Slim: iemand anders deed het, juist omdat het op Lucas zou wijzen. Ik weet niet welke van de twee. En wie zegt dat hij het zeker weet, liegt — tegen zichzelf of tegen jullie.
@@ -224,7 +224,7 @@ Noor: Ik zeg geen naam. Ik teken alleen de vorm van de persoon die in het gat zo
 Bram: En die vorm is griezelig precies. Dat weet ik. Dat voel ik in mijn maag. (dwingt zichzelf) Maar een vorm is geen persoon, en een maag is geen bewijs. We tekenen de vorm, we schrijven hem op, en we leggen hem weg tot we hem kunnen vullen met feiten.
 그 윤곽이 소름 끼치게 정확하고. 알아. 속으로 느껴져. (스스로를 다잡으며) 그런데 윤곽은 사람이 아니고, 속은 증거가 아냐. 윤곽을 그리고, 적어 두고, 사실로 채울 수 있을 때까지 치워 둬.
 Femke: En we vullen hem langs beide kanten. We proberen net zo hard te bewijzen dat die persoon het níét was als dat zij het wel was. Anders doen we weer precies wat we Jip net verweten over Lucas.
-그리고 양쪽에서 채워. 그 사람이 아니라는 걸 그 사람이 맞다는 것만큼 열심히 증명해 봐. 안 그럼 방금 집이 뤼카스한테 한 걸 우리가 똑같이 하는 거야.
+그리고 양쪽에서 채워. 그 사람이 아니라는 걸 그 사람이 맞다는 것만큼 열심히 증명해 봐. 안 그럼 방금 입이 뤼카스한테 한 걸 우리가 똑같이 하는 거야.
 Femke: (heel zacht) Dat is een goede vraag, Noor. Misschien de beste van vanavond. En precies daarom zeggen we hem vanavond niet hardop buiten deze kamer.
 (아주 작게) 좋은 질문이야, 노르. 어쩌면 오늘 밤 최고의. 그리고 바로 그래서 오늘 밤 이 방 밖에선 소리 내서 말하지 않아.
 Jip: Waarom niet? Als er een andere mogelijkheid is dan Lucas, wil ik die juist hóren.
@@ -248,7 +248,7 @@ Noor: (zacht) Dat is het volwassenste en vermoeiendste wat iemand ooit tegen me 
 Femke: Welkom in mijn oude vak. Het was allebei, elke dag.
 내 옛 직업에 온 걸 환영해. 매일, 둘 다였어.
 Bram: Je deed niks verkeerd, Jip. Je zei hardop wat waar is: alleen Lucas wist dit, met wat we nu weten. Dat is geen verraad aan Lucas. Dat is het eerlijk benoemen van het probleem. De fout zou zijn om daar te stóppen en te denken dat de zin af is.
-넌 잘못한 거 없어, 집. 넌 사실인 걸 소리 내서 말한 거야. 우리가 지금 아는 걸로는 뤼카스만 알았다. 그건 뤼카스에 대한 배신이 아냐. 문제를 정직하게 이름 부른 거지. 잘못은 거기서 멈추고 문장이 끝났다고 여기는 거야.
+넌 잘못한 거 없어, 입. 넌 사실인 걸 소리 내서 말한 거야. 우리가 지금 아는 걸로는 뤼카스만 알았다. 그건 뤼카스에 대한 배신이 아냐. 문제를 정직하게 이름 부른 거지. 잘못은 거기서 멈추고 문장이 끝났다고 여기는 거야.
 Femke: "Alleen Lucas wist dit." Dat is de eerste helft van de zin. De tweede helft is: "...voor zover wij nu kunnen zien." Wie de eerste helft hardop zegt en de tweede inslikt, heeft al geoordeeld.
 "이건 뤼카스만 알았다." 그게 문장의 전반부야. 후반부는: "...지금 우리가 볼 수 있는 한에선." 전반부를 소리 내 말하고 후반부를 삼키는 사람은 이미 판결을 내린 거야.
 Noor: (knikt langzaam) De tweede helft inslikken. Dat is precies wat ze willen dat we doen.
@@ -256,7 +256,7 @@ Noor: (knikt langzaam) De tweede helft inslikken. Dat is precies wat ze willen d
 Margreet: (verschijnt plots in de deuropening, jas aan, alsof ze net binnenkwam) Het is middernacht. Waarom brandt hier nog licht? (ziet het scherm) Is er nieuws uit Zwolle?
 (갑자기 문가에 나타난다, 외투를 입은 채, 방금 들어온 것처럼) 자정이야. 왜 여기 아직 불이 켜져 있어? (화면을 본다) 즈볼러에서 소식 있어?
 Bram: (sluit rustig de laptop, zonder haast, zonder paniek) Er is iemand komen opdagen. We zijn aan het uitzoeken wat het betekent.
-(차분히, 서두르지 않고, 당황 없이 노트북을 닫는다) 누가 나타났어. 그게 뭘 뜻하는지 알아보는 중이야.
+(차분히, 서두르지 않고, 당황 없이 노트북을 닫는다) 누가 나타났어요. 그게 뭘 뜻하는지 알아보는 중이에요.
 Margreet: Iemand? Op Lucas' plek, Lucas' dag? (kijkt rond) Dan hebben we onze kanarie, lijkt me. Ik zag het aankomen. Twee telefoons, een geschiedenis van leugens. Het is pijnlijk, maar het is helder.
 누가? 뤼카스 자리에, 뤼카스 날에? (둘러본다) 그럼 우리 카나리아를 찾은 것 같네. 난 올 줄 알았어. 폰 두 대, 거짓말의 이력. 아프지만, 명백해.
 Noor: (voor Bram kan antwoorden) Het is niet helder. We weten niet eens hoe de informatie buiten kwam. Twee mensen wisten het, allebei hielden het in hun hoofd.
@@ -264,13 +264,13 @@ Noor: (voor Bram kan antwoorden) Het is niet helder. We weten niet eens hoe de i
 Margreet: (glimlacht vriendelijk) Noor, lieverd, dat is precies wat mensen die iets doorgeven altijd zeggen achteraf: "ik hield het in mijn hoofd." Het hoofd lekt ook. Een borrel, een geliefde, een moment van opschepperij.
 (다정하게 미소 지으며) 노르, 얘야, 그게 바로 뭔가를 흘린 사람들이 나중에 늘 하는 말이야. "난 머릿속에 담아 뒀다." 머리도 새. 술 한잔, 애인, 으스대는 한순간.
 Bram: Dat kan. Het kan ook anders. En tot ik weet welke van de twee, behandel ik het als een open vraag, niet als een gesloten zaak.
-그럴 수 있어. 다를 수도 있고. 둘 중 뭔지 알기 전까진, 난 이걸 닫힌 사건이 아니라 열린 질문으로 다뤄.
+그럴 수 있죠. 다를 수도 있고요. 둘 중 뭔지 알기 전까진, 전 이걸 닫힌 사건이 아니라 열린 질문으로 다룰 거예요.
 Margreet: (iets koeler) Je bent loyaal. Dat waardeer ik. Maar loyaliteit aan een persoon mag geen loyaliteit tegen de krant worden. Onthoud aan welke kant je brood gebakken wordt, Bram — en het is niet de kant van één videojournalist.
 (약간 차갑게) 넌 의리가 있어. 그건 높이 사. 그런데 사람에 대한 의리가 신문에 대한 배신이 되면 안 돼. 네 빵이 어느 쪽에서 구워지는지 기억해, 브람 — 그건 영상 기자 한 명 쪽이 아냐.
 Bram: Mijn loyaliteit is aan de waarheid. Als die Lucas vrijpleit, pleit ze hem vrij. Als die hem veroordeelt, veroordeelt ze hem. Ik laat niet de krant kiezen wie schuldig is voordat de feiten dat doen.
-내 의리는 진실한테 있어. 진실이 뤼카스를 무죄로 하면 무죄고. 유죄로 하면 유죄고. 사실이 정하기 전에 신문이 누가 유죄인지 고르게 두진 않아.
+제 의리는 진실한테 있어요. 진실이 뤼카스를 무죄로 하면 무죄고요. 유죄로 하면 유죄고요. 사실이 정하기 전에 신문이 누가 유죄인지 고르게 두진 않을 거예요.
 Bram: (heel rustig) Het is niet helder, Margreet. Het is pas het begin van een vraag. Ik ga niets concluderen vannacht, en niemand in dit team ook niet.
-(아주 차분히) 명백하지 않아, 마르흐레이트. 아직 질문의 시작일 뿐이야. 난 오늘 밤 아무 결론도 안 내리고, 이 팀의 누구도 안 내려.
+(아주 차분히) 명백하지 않아요, 마르흐레이트. 아직 질문의 시작일 뿐이에요. 전 오늘 밤 아무 결론도 안 내리고, 이 팀의 누구도 안 내려요.
 Margreet: (een korte stilte; iets in haar verstrakt, dan ontspant het weer) Natuurlijk. Zorgvuldigheid eerst. Dat is je goed recht. (bij de deur) Maar Bram — sleep het niet te lang. Een krant kan niet functioneren met een open wond in het midden. Op een gegeven moment moet er iemand snijden.
 (짧은 침묵; 뭔가가 그녀 안에서 굳었다가 다시 풀린다) 당연하지. 신중함이 먼저. 그건 네 정당한 권리야. (문가에서) 그런데 브람 — 너무 끌지 마. 신문은 한가운데 벌어진 상처를 안고는 못 굴러가. 어느 순간엔 누가 칼을 대야 해.
 Bram: (als ze weg is, heel zacht, tegen Femke) "Op een gegeven moment moet er iemand snijden." Zij was hier binnen één minuut nadat jij de laptop had neergezet. Om middernacht. Met haar jas aan.
@@ -308,14 +308,14 @@ Bram: (zacht, bij het licht dat hij uitdoet) In het gat. Welterusten, Femke. En 
 opdagen — (약속 장소에) 나타나다
 het tijdstip — 시각, 시점
 het kenteken — 차량 번호판
-de leasebedrijf — 리스 회사
+het leasebedrijf — 리스 회사
 de operator — (첩보) 요원, 공작원
 amateuristisch — 아마추어 같은, 서툰
 de verklaring — 설명, 해명
 de tegenverklaring — 반대 설명, 반박
 concluderen — 결론을 내리다
 veroordelen — 단죄하다, 유죄로 판단하다
-de aanwijzing — 단서, 징후
+de heksenjacht — 마녀사냥
 inslikken — 삼키다, (말을) 삼키다
 de route — 경로, 길
 de reisdeclaratie — 출장비 정산

@@ -93,7 +93,7 @@ Tomasz: (lacht kort) Een matras. Een plank voor je tas. Eén douche voor iederee
 (짧게 웃는다) 매트리스 하나. 가방 올려 둘 선반 하나. 다 같이 쓰는 샤워 하나. 새벽 다섯 시면 줄이 서요. 늦으면 씻지도 못하고 일하러 가요.
 Bram: Heb je een contract? Voor de kamer?
 계약서 있어요? 방에 대한?
-Tomasz: (haalt een vel uit zijn tas) Dit. In het Nederlands. Ik heb het getekend op de eerste dag, op het busje. Ze zeiden: "Gewoon tekenen, het is standaard."
+Tomasz: (haalt een vel uit zijn tas) Dit. In het Nederlands. Ik heb het getekend op de eerste dag, in het busje. Ze zeiden: "Gewoon tekenen, het is standaard."
 (가방에서 종이 한 장을 꺼낸다) 이거요. 네덜란드어로. 첫날 승합차에서 서명했어요. "그냥 서명해, 표준이야"라고 했어요.
 Femke: (leest snel) "Bij beëindiging van het dienstverband vervalt het recht op huisvesting binnen drie dagen." (kijkt op) Drie dagen. Als je werk stopt, sta je na drie dagen op straat.
 (빠르게 읽는다) "고용 관계 종료 시 숙소 권리는 사흘 이내에 소멸한다." (고개를 든다) 사흘. 일이 끊기면 사흘 뒤 길바닥이야.
@@ -143,8 +143,8 @@ Ionel: (trekt zijn hand terug) Na het werk. Zaterdag.
 (손을 뺀다) 일 끝나고요. 토요일에.
 Femke: Hoe lang geleden is het gebeurd?
 언제 그랬어요?
-Ionel: Maandag. Vier dagen. Het doet pijn als ik dozen til. Maar ik til toch. Er is een teller. Honderdtwintig dozen per uur. Als je onder de honderd zit, krijg je een gele kaart.
-월요일이요. 나흘 됐어요. 상자 들 때 아파요. 그래도 들어요. 계수기가 있어요. 시간당 상자 120개. 100개 밑이면 옐로카드를 받아요.
+Ionel: Maandag. Drie dagen. Het doet pijn als ik dozen til. Maar ik til toch. Er is een teller. Honderdtwintig dozen per uur. Als je onder de honderd zit, krijg je een gele kaart.
+월요일이요. 사흘 됐어요. 상자 들 때 아파요. 그래도 들어요. 계수기가 있어요. 시간당 상자 120개. 100개 밑이면 옐로카드를 받아요.
 Bram: Een gele kaart. Zoals bij voetbal.
 옐로카드. 축구처럼.
 Ionel: Drie gele kaarten, en je bent weg. Werk weg, bed weg. Ik heb er al één.
@@ -196,7 +196,7 @@ Bram: Ik vraag niks over het huis. Ik vraag niks over de mannen. Ik vraag één 
 Femke: (staat ook op) Dan ga ik mee. Twee is een gesprek. Eén is een bedreiging.
 (같이 일어선다) 그럼 나도 가. 둘이면 대화야. 하나면 위협이고.
 Bram: (op straat, bij de zilveren auto, Ronnie met een sigaret) Goedenavond. Bram Hoekstra, De Lantaarn. Dit is mijn collega. We doen onderzoek naar huisvesting van arbeidsmigranten in Schiedam.
-(거리, 은색 차 옆, 담배를 문 로니) 안녕하세요. 브람 훅스트라, 드 란타른입니다. 이쪽은 제 동료고요. 스히담 이주 노동자 주거를 취재하고 있습니다.
+(거리, 은색 차 옆, 담배를 문 로니) 안녕하세요. 브람 후크스트라, 드 란타른입니다. 이쪽은 제 동료고요. 스히담 이주 노동자 주거를 취재하고 있습니다.
 Ronnie: (laat de envelop in zijn jaszak glijden, glimlacht breed) Journalisten. Leuk. Ik ben gewoon de beheerder. Ik kijk of het huis netjes blijft. Daar is niks mis mee.
 (봉투를 재킷 주머니에 미끄러뜨리며 활짝 웃는다) 기자들. 반갑네요. 전 그냥 관리인이에요. 집이 깔끔한지 보는 거죠. 문제 될 거 없어요.
 Bram: Eén vraag maar. Wie is de eigenaar?
@@ -214,7 +214,7 @@ Ronnie: (opent het portier) Zoveel als de vergunning toestaat. Goedenavond. (sto
 Bram: Dat zeiden ze ook. Dezelfde woorden. Daarom weet ik dat iemand ze die woorden geleerd heeft.
 그 사람들도 그렇게 말하더군요. 같은 말로. 그래서 누가 그 말을 가르쳤다는 걸 알죠.
 Ronnie: (stapt in, start de motor, zegt door het open raam) U durft wel, meneer Hoekstra. Maar in Schiedam zijn moedige mannen snel moe.
-(타서 시동을 걸고, 열린 창으로 말한다) 배짱 있으시네요, 훅스트라 씨. 그런데 스히담에선 용감한 사람들이 금방 지쳐요.
+(타서 시동을 걸고, 열린 창으로 말한다) 배짱 있으시네요, 후크스트라 씨. 그런데 스히담에선 용감한 사람들이 금방 지쳐요.
 Femke: (als de auto wegrijdt, noteert het kenteken) Dat was een dreigement verpakt als compliment.
 (차가 떠나자 번호판을 적는다) 칭찬으로 포장한 협박이었어.
 Bram: "Ik krijg een mail, ik doe wat er staat." Dat is de zin die ik wil onthouden. Niemand in deze keten heeft ooit iemand gezien.
@@ -276,15 +276,15 @@ Bram: Westland. Kassen en distributiecentra.
 Jip: En raad eens wie de hoofdklant van FlexWest is. Een distributiecentrum in Westland. Voor een grote webwinkel. Ik noem de naam nog niet. Eerst checken.
 그리고 플렉스베스트 주 고객이 누군지 맞혀 봐요. 베스틀란트의 한 물류 센터. 큰 온라인 쇼핑몰용. 이름은 아직 안 댈게요. 먼저 확인.
 Bram: (glimlacht ondanks alles) Eerst checken. Je leert het, Jip.
-(그럼에도 미소 짓는다) 먼저 확인. 배우는구나, 집.
+(그럼에도 미소 짓는다) 먼저 확인. 배우는구나, 입.
 Femke: (een stilte; dan langzaam) Poolse taal een pré.
 (침묵; 그런 뒤 천천히) 폴란드어 우대.
 Bram: (kijkt haar aan) Nee, Femke.
 (그녀를 본다) 안 돼, 펨커.
 Femke: Je weet niet eens wat ik ga zeggen.
 내가 뭐라고 할지도 모르잖아.
-Bram: Ik weet precies wat je gaat zeggen. Je moeder komt uit Gdańsk. Je spreekt Pools. Je was negen jaar undercover. En je hebt vanavond Ionels hand gezien.
-네가 뭐라고 할지 정확히 알아. 어머니가 그단스크 출신이고. 폴란드어를 하고. 9년 동안 잠입했었고. 그리고 오늘 밤 이오넬의 손을 봤지.
+Bram: Ik weet precies wat je gaat zeggen. Je moeder komt uit Gdańsk. Je spreekt Pools. Je was acht jaar undercover. En je hebt vanavond Ionels hand gezien.
+네가 뭐라고 할지 정확히 알아. 어머니가 그단스크 출신이고. 폴란드어를 하고. 8년 동안 잠입했었고. 그리고 오늘 밤 이오넬의 손을 봤지.
 Femke: (kijkt naar nummer zeventien, waar het licht boven nog brandt) Die mannen kunnen niet praten. Als ze praten, verliezen ze alles. Iemand moet het van binnen zien zonder iets te verliezen wat niet van hem is.
 (위층 불이 아직 켜진 17번지를 본다) 저 사람들은 말할 수 없어. 말하면 전부를 잃어. 누군가는 자기 것이 아닌 걸 잃지 않으면서 안에서 봐야 해.
 Bram: Je zei in maart dat je nooit meer een tweede gezicht wilde. Dat je op een ochtend niet meer wist welk het echte was.
@@ -311,7 +311,7 @@ het uitzendbureau — 파견 업체, 인력 회사
 de huisvesting — 주거, 숙소
 het rijtjeshuis — 연립주택
 de matras — 매트리스
-inhouden (op het loon) — (월급에서) 공제하다
+eraf gaan (van het loon) — (월급에서) 빠지다, 공제되다
 het loon — 임금, 급여
 de beheerder — 관리인
 de tussenpersoon — 중개인, 중간 사람
@@ -349,4 +349,4 @@ zonder het ooit hardop gezegd te hebben — zonder + 완료 부정사(~한 적 �
 
 🗞️ 명의 대여자(**katvanger**) — 부동산 회사 17곳의 이사로 등록된 23세 청년 — 는 6부 7화(벽돌로 하는 세탁)로 이어지는 단서다. 작품은 그 구조를 "누군가 다른 사람을 위해 이름을 빌려준다"는 수준에서만 다루고, 구체적 수법은 묘사하지 않는다. «바커르 부인», «토마시», «마렉», «이오넬», «로니», «FlexWest», «Maaskant Wonen bv»는 모두 가상이다.
 
-🗞️ 연속성: 펨커의 폴란드계 어머니(그단스크)와 9년 잠입 경력이 6부 3화(«Agnieszka»로 잠입)의 근거가 된다. 펨커가 "두 번째 얼굴"을 다시 쓰는 이유 — "그땐 사람을 잡아가려는 상관을 위해, 지금은 마렉을 위해" — 는 5부 10화의 고백과 짝을 이룬다. 그리고 1화의 노르("나한테 먼저")에 이어 펨커도 "이번엔 들어간 다음에야 마르흐레이트에게 보고하자"고 말한다 — 팀이 한 번도 소리 내 말하지 않은 채 같은 문 앞에서 조심스러워지는 장면으로, 5-1장의 진실을 향한 느린 접근이다.
+🗞️ 연속성: 펨커의 폴란드계 어머니(그단스크)와 8년 잠입 경력이 6부 3화(«Agnieszka»로 잠입)의 근거가 된다. 펨커가 "두 번째 얼굴"을 다시 쓰는 이유 — "그땐 사람을 잡아가려는 상관을 위해, 지금은 마렉을 위해" — 는 5부 10화의 고백과 짝을 이룬다. 그리고 1화의 노르("나한테 먼저")에 이어 펨커도 "이번엔 들어간 다음에야 마르흐레이트에게 보고하자"고 말한다 — 팀이 한 번도 소리 내 말하지 않은 채 같은 문 앞에서 조심스러워지는 장면으로, 5부 이후 남은 의심의 진실을 향한 느린 접근이다.

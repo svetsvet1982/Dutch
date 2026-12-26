@@ -3,8 +3,8 @@
 핵심 표현: Wil je wat bijverdienen? · Niemand hoeft het te weten · Ik denk erover na · Je hebt tot vrijdag · Hoe laat is je pauze?
 
 ## 대화
-Femke: (in de auto) Johan heeft gisteren nog teruggebeld?
-(차 안에서) 요한이 어제 다시 전화했지?
+Femke: (in de auto) Johan heeft zaterdag nog teruggebeld?
+(차 안에서) 요한이 토요일에 다시 전화했지?
 Bram: Om middernacht. Zijn telefoon stond uit. Er reed een politieauto door de straat en toen was die zwarte auto weg.
 자정에. 휴대전화가 꺼져 있었대. 경찰차가 거리를 지나가니까 그 검은 차가 사라졌대.
 Femke: Gelukkig. Maar ze komen terug. Dat doen ze altijd.
@@ -99,7 +99,7 @@ Bram: Heerenveen. Ik kom uit Friesland.
 헤이렌베인이요. 프리슬란트 출신이거든요.
 Dennis: Heerenveen! Arme jongen. Hier ben je voor Feyenoord, anders overleef je de eerste week niet.
 헤이렌베인! 불쌍한 녀석. 여기선 페예노르트 응원해야 돼, 안 그러면 첫 주를 못 버텨.
-Bram: Dan word ik vanaf vandaag voor Feyenoord.
+Bram: Dan ben ik vanaf vandaag voor Feyenoord.
 그럼 오늘부터 페예노르트 팬 할게요.
 Dennis: Goed zo. Kijk, daar staan de scanners. Elke container die verdacht is, gaat daar doorheen.
 잘했어. 봐, 저기 스캐너가 있어. 의심스러운 컨테이너는 전부 저기를 통과해.
@@ -287,7 +287,7 @@ Margreet: (neemt meteen op) Bram! Gaat het? Ik heb niet geslapen.
 (바로 받으며) 브람! 괜찮아요? 나 한숨도 못 잤어요.
 Bram: Het gaat. Ze hebben me een aanbod gedaan. Vrijdagnacht, poort zeven.
 괜찮아요. 제안을 받았어요. 금요일 밤, 7번 문이요.
-Margreet: Vrijdagnacht. (stilte) Ik schrijf het op. Kom eerst slapen, dan praten we vanmiddag. Iedereen samen.
+Margreet: Vrijdagnacht. (stilte) Ik schrijf het op. Ga eerst slapen, dan praten we vanmiddag. Iedereen samen.
 금요일 밤이라. (침묵) 적어 둘게요. 먼저 자고 와요, 오후에 얘기해요. 다 같이요.
 Bram: Goed. Tot vanmiddag.
 알겠어요. 오후에 봐요.
@@ -299,8 +299,8 @@ Femke: Iedereen heeft kinderen, Bram. Dat zei die havenwerker toch ook?
 다들 애가 있어, 브람. 그 항만 노동자도 그렇게 말했잖아?
 Bram: (slaapt bijna) Ja… iedereen…
 (거의 잠들며) 응… 다들…
-Femke: (de tweede telefoon trilt; ze leest het scherm, stil) Een bericht. Onbekend nummer.
-(두 번째 휴대전화가 진동한다; 화면을 읽고 조용히) 메시지야. 모르는 번호.
+Femke: (Brams tweede telefoon trilt; ze leest het scherm, stil) Een bericht. Onbekend nummer.
+(브람의 두 번째 휴대전화가 진동한다; 화면을 읽고 조용히) 메시지야. 모르는 번호.
 Femke: (leest zachtjes voor terwijl Bram slaapt) "Welkom bij WCT, Bert. Slaap lekker."
 (브람이 자는 동안 조용히 읽으며) "WCT에 온 걸 환영해, 버르트. 잘 자."
 
@@ -317,7 +317,7 @@ bijverdienen → bijverdiend | 베이버르디넌 → 베이버르딘트 | 부�
 contant | 콘탄트 | 현금으로
 het aanbod | 헷 안보트 | 제안
 gepakt worden | 허팍트 보르던 | 붙잡히다, 걸리다
-beslissen → besloten | 버슬리선 → 버슬로턴 | 결정하다
+beslissen → beslist | 버슬리선 → 버슬리스트 | 결정하다
 de portofoon | 더 포르토폰 | 무전기
 de bestelbus | 더 버스텔뷔스 | 승합차, 소형 화물차
 het kenteken | 헷 켄테이컨 | 번호판

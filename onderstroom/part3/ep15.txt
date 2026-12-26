@@ -126,15 +126,15 @@ Lucas: (springt op) De termijn vervalt! Bram! Toon!
 Bram: (zijn telefoon trilt al; op het scherm: "Toon van Gils") Hij belt al.
 (휴대폰이 벌써 진동한다; 화면에 "톤 판 힐스") 벌써 전화 왔어.
 Toon: (aan de telefoon; op de achtergrond schreeuwt iemand van vreugde, en een koe loeit) Bram! Riet huilt. Bart huilt. Ik huil nie. (stilte) Het is de ui.
-(전화로; 뒤에서 누군가 기뻐 소리치고 소가 운다) 브람! 리트가 울어. 바르트도 울어. 난 안 울어. (침묵) 양파 때문이지.
+(전화로; 뒤에서 누군가 기뻐 소리치고 소가 운다) 브람! 리트가 울고 있소. 바르트도 울고. 난 안 우오. (침묵) 양파 때문이지.
 Bram: (lacht, met tranen in zijn ogen) Er is geen ui, Toon.
 (눈물을 글썽이며 웃는다) 양파 없잖아요, 톤.
 Toon: Er is altijd een ui. (stilte) Kom morgen. Riet bakt.
 양파는 늘 있소. (침묵) 내일 오시오. 리트가 구울 거요.
 Riet: (dinsdag, in de grote keuken van de boerderij; op tafel staat een berg worstenbroodjes, groter dan ooit) Ge zijt nog steeds te mager. Allebei. (ze schuift het bord naar Bram en Lucas)
 (화요일, 농가의 넓은 부엌; 식탁 위엔 그 어느 때보다 높이 쌓인 소시지빵) 아직도 너무 말랐어. 둘 다. (접시를 브람과 뤼카스 쪽으로 민다)
-Lucas: (neemt er twee) Ik heb hier drie kilo gegeten in twee maanden.
-(두 개를 집으며) 두 달 동안 여기서 3킬로그램은 먹었어요.
+Lucas: (neemt er twee) Ik ben hier in twee maanden drie kilo aangekomen.
+(두 개를 집으며) 두 달 동안 여기서 3킬로그램은 쪘어요.
 Riet: Dan nog twee kilo. Dan zijt ge een echte Brabander.
 그럼 2킬로그램 더. 그럼 진짜 브라반트 사람이 되는 거야.
 Daan: (de kleinzoon van vier, onder de tafel vandaan, met een tekening in zijn hand) Meneer! Kijk! (op de tekening: een koe, een trekker, en een man met een notitieboekje)
@@ -267,7 +267,7 @@ Margreet: (beneden, in haar kantoor, als Bram binnenkomt om zijn tas te halen; z
 (아래층 자기 사무실, 브람이 가방을 가지러 들어오자; 불을 벌써 반쯤 꺼 두었다) 브람. 잠깐 앉아 봐.
 Bram: (blijft staan) Ik moet naar de pont.
 (선 채로) 페리 타러 가야 해요.
-Margreet: Twee minuten. (ze glimlacht moe) Drie verhalen dit jaar. Een haven. Een algoritme. Gif en grond. Er zijn hoofdredacteuren die in hun hele carrière geen één zo'n verhaal hebben.
+Margreet: Twee minuten. (ze glimlacht moe) Drie verhalen dit jaar. Een haven. Een algoritme. Gif en grond. Er zijn hoofdredacteuren die in hun hele carrière niet één zo'n verhaal hebben.
 2분만. (지친 미소를 지으며) 올해 기사 세 개야. 항구. 알고리즘. 독극물과 땅. 평생 이런 기사 하나도 못 해 보는 편집국장들도 있어.
 Bram: Ze zijn van het team.
 팀의 기사예요.
@@ -310,7 +310,7 @@ de dagvaarding | 더 다흐파르딩 | 소장, 소환장
 intrekken | 인트레컨 | 철회하다, 취하하다
 het verbod | 헷 페르보트 | 금지(명령)
 voornemens zijn | 포르네이먼스 제인 | ~할 예정이다(공문서체)
-het spreekgestoelte | 헷 스프레이크헤스툴터 | 연단
+het spreekgestoelte | 헷 스프레이크허스툴터 | 연단
 de commissaris van de Koning | 더 코미사리스 판 더 코닝 | 국왕 판무관(주지사)
 zijn functie neerleggen | 제인 퓡크시 네이를레헌 | 직을 내려놓다, 사임하다
 aftreden | 아프트레이던 | 사임하다

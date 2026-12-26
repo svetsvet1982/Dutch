@@ -37,7 +37,7 @@ Bram: (glimlacht zuur) U had gezegd: alleen.
 (씁쓸하게 웃으며) 혼자 오라고 하셨잖아요.
 Gerard: Ik had het ook gedaan. In uw plaats. (hij opent het portier van de Volvo) Stap in. Hier is het koud. En de muren hebben hier geen oren. Alleen de auto's.
 저라도 그렇게 했을 겁니다. 당신 입장이었다면요. (볼보 문을 열며) 타세요. 여긴 추워요. 그리고 여기 벽엔 귀가 없어요. 차들한테만 있죠.
-Gerard: (in de auto, met de motor uit en de ramen beslagen; hij haalt een dunne map uit het handschoenenkastje) Ik werk achtentwintig jaar in beveiliging. Twintig bij de politie, acht bij Lumion. (stilte) Er lekt iets bij ons. Al een jaar. Ik weet het zeker. Ik kon het alleen nooit bewijzen.
+Gerard: (in de auto, met de motor uit en de ramen beslagen; hij haalt een dunne map uit het handschoenenkastje) Ik werk al achtentwintig jaar in de beveiliging. Twintig bij de politie, acht bij Lumion. (stilte) Er lekt iets bij ons. Al een jaar. Ik weet het zeker. Ik kon het alleen nooit bewijzen.
 (시동을 끈 채 김 서린 차 안; 글러브 박스에서 얇은 서류철을 꺼낸다) 보안 일을 28년 했어요. 경찰에서 20년, 루미온에서 8년. (침묵) 우리 회사에서 뭔가 새고 있어요. 1년째요. 확실해요. 그냥 증명을 못 했을 뿐이죠.
 Bram: Wat lekt er?
 뭐가 새는데요?
@@ -123,8 +123,6 @@ Bram: (heel zacht) Weer dezelfde mensen.
 (아주 조용히) 또 같은 사람들이네.
 Femke: (in het oortje, na een lange stilte) Bram. Vraag hem of hij de uitdraaien aan ons wil geven.
 (이어폰 너머로, 긴 침묵 뒤) 브람. 출력물을 우리한테 줄 수 있는지 물어봐.
-Bram: Mag ik deze houden?
-이거 가져가도 될까요?
 Bram: Northgate. Wat weet u over Northgate?
 노스게이트요. 노스게이트에 대해 뭘 아세요?
 Gerard: Een website. Een kantoor in Londen dat je per uur huurt. Een bankrekening bij een kleine bank op Cyprus. (stilte) En een recruiter die nooit zijn gezicht laat zien. Zijn profielfoto komt van een fotobank. Ik heb hem teruggevonden. Hij heet in het echt "Business Man Smiling 4".
@@ -137,6 +135,8 @@ Bram: (stil) Hij oefende bij u.
 (조용히) 당신 밑에서 연습한 거네요.
 Gerard: Hij oefende bij mij. En nu doet hij het voor het echt. (stilte) Met alles wat ik hem leerde.
 제 밑에서 연습했죠. 그리고 이제 실전으로 하고요. (침묵) 제가 가르친 걸 전부 써서요.
+Bram: Mag ik deze houden?
+이거 가져가도 될까요?
 Gerard: (schuift de map naar hem toe) Ze zijn van u. Ik heb ze nooit gegeven. (stilte) Eén ding nog. Sander heeft twee kinderen. En een vrouw die kanker heeft gehad. Hij is geen slecht mens. Hij is een mens met schulden en een recruiter die hem precies op het goede moment belde.
 (서류철을 그에게 밀며) 당신 거예요. 전 준 적이 없어요. (침묵) 하나만 더요. 산더르는 아이가 둘이에요. 그리고 암을 앓았던 아내가 있고요. 나쁜 사람이 아니에요. 빚이 있는 사람이고, 리크루터가 딱 맞는 때에 전화했을 뿐이죠.
 Bram: Zoals bij Li Wei.
@@ -241,7 +241,7 @@ Bram: Jij. Ik. Gerard. (stilte) Hanna, vanaf elf uur. Li Wei, vanaf vanochtend.
 너. 나. 헤라르트. (침묵) 하나는 열한 시부터. 리웨이는 오늘 아침부터.
 Noor: Niemand hier. Niemand in de planning. (stilte) Dus het lek zit niet bij ons.
 여기선 아무도. 일정표에도 없고요. (침묵) 그럼 누설은 우리 쪽이 아니네요.
-Femke: Of Sander is gewoon ziek. Of Gerard heeft het iemand bij Lumion verteld. Of Bas Kroon houdt zijn oude baas in de gaten. (stilte) Drie mogelijkheden. Geen van allen van ons.
+Femke: Of Sander is gewoon ziek. Of Gerard heeft het iemand bij Lumion verteld. Of Bas Kroon houdt zijn oude baas in de gaten. (stilte) Drie mogelijkheden. Geen enkele bij ons.
 아니면 산더르가 그냥 아픈 거거나. 아니면 헤라르트가 루미온의 누군가한테 말했거나. 아니면 바스 크론이 옛 상사를 지켜보고 있거나. (침묵) 가능성 셋. 전부 우리 쪽은 아니야.
 Jip: Waar is Lucas?
 뤼카스는 어디 있어요?
@@ -281,7 +281,7 @@ Femke: (als de deur dicht is; heel zacht) Nummer 46. (stilte) Ze vroeg: "Via wie
 (문이 닫히자 아주 조용히) 46번. (침묵) 그녀가 물었어: "그럼 누구를 통해서?"
 Noor: Iedere hoofdredacteur zou dat vragen.
 어느 편집국장이라도 그렇게 물었을 거예요.
-Femke: Ja. (stilte) En nu is Sander's naam in deze kamer de enige die zij niet heeft. Als hij morgen verdwijnt, of als Brugwachter morgen een nieuw rapport stuurt… dan weten we het.
+Femke: Ja. (stilte) En nu is Sanders naam in deze kamer de enige die zij niet heeft. Als hij morgen verdwijnt, of als Brugwachter morgen een nieuw rapport stuurt… dan weten we het.
 그래. (침묵) 그리고 지금 이 방에서 그녀가 모르는 유일한 이름이 산더르야. 그가 내일 사라지거나, 브뤼흐바흐터가 내일 새 보고서를 보내면… 그럼 알게 되겠지.
 Jip: En als er niks gebeurt?
 아무 일도 안 일어나면요?

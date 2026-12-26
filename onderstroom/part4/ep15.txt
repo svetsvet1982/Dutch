@@ -23,7 +23,7 @@ Margreet: (in haar kantoor, met de deur dicht; ze leest de brief voor) "Hierbij 
 (문을 닫은 사무실에서 편지를 읽는다) "이에 보도에 더 이상 이의가 없음을 알려 드립니다. 수사가 공개되더라도 더는 지장을 주지 않는 단계에 이르렀습니다." (고개를 들며) 약속보다 2주 빠르네.
 Bram: Waarom?
 왜요?
-Margreet: (legt de brief neer) Dat staat er niet. (stilte) Maar ik hoorde vanochtend dat Claire Bennett gisteren via Schiphol naar Dubai is vertrokken. Eenrichtingsticket.
+Margreet: (legt de brief neer) Dat staat er niet. (stilte) Maar ik hoorde vanochtend dat Claire Bennett gisteren via Schiphol naar Dubai is vertrokken. Enkele reis.
 (편지를 내려놓으며) 그건 안 적혀 있어. (침묵) 그런데 오늘 아침에 들었어. 클레어 베넷이 어제 스히폴에서 두바이로 떠났대. 편도로.
 Bram: (heel stil) Van wie hoorde je dat?
 (아주 조용히) 그건 누구한테서 들으셨어요?
@@ -65,7 +65,7 @@ Lieke: Omdat je oude jas vreselijk is. Dat zei je vriend Kees ook. Dat zei je ze
 아빠 옛날 외투가 끔찍하니까. 아빠 친구 케이스 아저씨도 그랬다며. 아빠가 직접 그랬잖아.
 Bram: (houdt de jas lang vast; zijn stem is even weg) Dank je, Lieke.
 (외투를 오래 들고 있다; 목소리가 잠깐 안 나온다) 고마워, 리커.
-Oma: (Sanne's moeder, een vrouw van zeventig met een rood vest; ze schenkt Bram koffie in) Bram. Lieke vertelde dat je bij een vrouw in het ziekenhuis was. Die je haar man noemde.
+Oma: (de moeder van Sanne, een vrouw van zeventig met een rood vest; ze schenkt Bram koffie in) Bram. Lieke vertelde dat je bij een vrouw in het ziekenhuis was. Die je haar man noemde.
 (산너의 어머니, 빨간 조끼를 입은 일흔 살 여자; 브람에게 커피를 따라 주며) 브람. 리커가 그러는데 병원에서 어떤 부인 곁에 있었다며. 자네를 남편이라고 불렀다던.
 Bram: Ze heeft dementie. Ze is de moeder van een collega.
 치매가 있으세요. 동료 어머니세요.
@@ -111,7 +111,7 @@ Margreet: Ik slaap slecht de laatste tijd. (stilte) Ouderdom. Publiceer het.
 요즘 잠을 잘 못 자. (침묵) 나이 탓이지. 내보내.
 Noor: (drukt op de knop) Online.
 (버튼을 누르며) 올라갔어요.
-Jip: (om acht uur, met zijn laptop; de redactie stroomt vol) Northgate Talent is offline. De website. Het LinkedIn-profiel van "Business Man Smiling 4" is weg. Claire Bennett's profiel ook. (stilte) Om 06:14. Veertien minuten na publicatie.
+Jip: (om acht uur, met zijn laptop; de redactie stroomt vol) Northgate Talent is offline. De website. Het LinkedIn-profiel van "Business Man Smiling 4" is weg. Het profiel van Claire Bennett ook. (stilte) Om 06:14. Veertien minuten na publicatie.
 (여덟 시, 노트북을 들고; 편집국이 사람들로 붐비기 시작한다) 노스게이트 탤런트가 오프라인이에요. 웹사이트요. "웃는 사업가 4"의 링크드인 프로필도 사라졌어요. 클레어 베넷 프로필도요. (침묵) 06시 14분에요. 보도 14분 뒤에요.
 Noor: (leest een e-mail voor) En Brugwachter heeft gereageerd. Via hun advocaten. "Cliënt herkent zich niet in het geschetste beeld en beraadt zich op juridische stappen."
 (이메일을 소리 내어 읽으며) 그리고 브뤼흐바흐터가 반응했어요. 변호사들을 통해서요. "의뢰인은 묘사된 모습에 동의하지 않으며 법적 조치를 검토하고 있습니다."
@@ -141,7 +141,7 @@ Margreet: (zet de fles op tafel) En nu? Rust? Kerst?
 (병을 탁자에 내려놓으며) 그럼 이제? 휴식? 크리스마스?
 Bram: Nu de klanten van Brugwachter.
 이제 브뤼흐바흐터 고객들이요.
-Margreet: (een fractie van een seconde stilte) Eén verhaal tegelijk, Bram. (stilte) Neem eerst kerst. Lieke wil je zien.
+Margreet: (een fractie van een seconde stilte) Eén verhaal tegelijk, Bram. (stilte) Vier eerst kerst. Lieke wil je zien.
 (아주 짧은 침묵) 한 번에 한 기사씩, 브람. (침묵) 크리스마스부터 보내. 리커가 널 보고 싶어 하잖아.
 Bram: (raakt de fles niet aan) Na kerst, Margreet. (stilte) Dan openen we hem.
 (병에 손대지 않는다) 크리스마스 지나고요, 마르흐레이트. (침묵) 그때 따요.
@@ -157,13 +157,13 @@ Bram: [Bericht] Zeg uw moeder dat ik het aanneem. (stilte) U vroeg me in oktober
 [메시지] 어머니께 받겠다고 전해 주세요. (침묵) 10월에 누가 처음 당신 이름을 퍼뜨렸냐고 물으셨죠. 제일 먼저 말해 드리겠다고 약속했고요.
 Li Wei: [Bericht] En?
 [메시지] 그래서요?
-Bram: [Bericht] Brugwachter. Via een nep-profiel. Op opdracht van een klant. (stilte) Wie die klant is, weet ik nog niet. Maar ik ga het uitzoeken. Dan hoort u het als eerste. Weer.
+Bram: [Bericht] Brugwachter. Via een nep-profiel. In opdracht van een klant. (stilte) Wie die klant is, weet ik nog niet. Maar ik ga het uitzoeken. Dan hoort u het als eerste. Weer.
 [메시지] 브뤼흐바흐터요. 가짜 프로필로요. 한 고객의 의뢰로요. (침묵) 그 고객이 누군지는 아직 몰라요. 그래도 알아낼 거예요. 그럼 또 제일 먼저 듣게 되실 거예요.
 Li Wei: [Bericht] Zoals bij hockey de tweede keer. 🐈🧀
 [메시지] 하키 두 번째 때처럼요. 🐈🧀
 Lucas: [SMS] (om zes uur 's avonds) Vanavond? De rustige plek? Ik heb een kroeg in de Pijp gevonden waar niemand van de krant komt.
 [SMS] (저녁 여섯 시) 오늘 밤요? 조용한 데서요? 페이프에 신문사 사람 아무도 안 오는 술집 찾았어요.
-Bram: (kijkt lang naar het bericht; dan typt hij) [SMS] Morgen. Vanavond moet ik naar Lieke bellen.
+Bram: (kijkt lang naar het bericht; dan typt hij) [SMS] Morgen. Vanavond moet ik Lieke bellen.
 (메시지를 오래 바라보다가 입력한다) [SMS] 내일. 오늘 밤엔 리커한테 전화해야 해.
 Lucas: [SMS] (een minuut later) Morgen. (stilte) Je zegt altijd morgen.
 [SMS] (1분 뒤) 내일요. (침묵) 선배는 늘 내일이라고 하시네요.
@@ -187,7 +187,7 @@ Bas: (een man van vijfendertig in een dure jas die nat is van de regen; hij houd
 (비에 젖은 비싼 외투를 입은 서른다섯 살 남자; 손가락 두 개 사이에 USB 스틱을 들고 있다) 당신 동료는 파란 컨테이너 뒤에 있지. 헤라르트 말로는 주차를 잘한다던데. 서 있는 것도 잘하네.
 Bram: Wat is dat?
 그게 뭐야?
-Bas: Jullie. (stilte) Het dossier "De Lantaarn". Alles wat wij over jullie verzamelden. Foto's. Adressen. Routines. Wie wanneer naar huis gaat. Welke school je dochter heeft. Welk verpleeghuis Brink's moeder heeft. Wat Dijkstra vroeger deed.
+Bas: Jullie. (stilte) Het dossier "De Lantaarn". Alles wat wij over jullie verzamelden. Foto's. Adressen. Routines. Wie wanneer naar huis gaat. Welke school je dochter heeft. In welk verpleeghuis de moeder van Brink ligt. Wat Dijkstra vroeger deed.
 너희. (침묵) "더 란타른" 파일. 우리가 너희에 대해 모은 전부. 사진. 주소. 일과. 누가 언제 퇴근하는지. 네 딸이 어느 학교 다니는지. 브링크 어머니가 어느 요양원에 있는지. 데이크스트라가 예전에 뭘 했는지.
 Bram: (zijn stem is heel rustig; zijn handen niet) Ze houden óns in de gaten.
 (목소리는 아주 차분하다; 손은 그렇지 않다) 그놈들이 우리를 지켜보고 있었구나.
@@ -309,7 +309,7 @@ nuchter | 뉘흐터르 | 술 깬
 hierbij delen wij u mede | 히르베이 델런 베이 위 메이더 | 이에 알려 드립니다(공문 정형구)
 het bezwaar | 헷 버즈바르 | 이의, 반대
 de openbaarheid | 더 오펀바르헤이트 | 공개성
-het eenrichtingsticket | 헷 에인리흐팅스티켓 | 편도 항공권
+de enkele reis | 더 엥컬러 레이스 | 편도(표)
 de pakjesavond | 더 팍여사폰트 | (신터클라스) 선물 나누는 밤
 het gedichtje | 헷 허디흐처 | (선물에 붙이는) 짧은 시
 rijmen | 레이먼 | 운이 맞다

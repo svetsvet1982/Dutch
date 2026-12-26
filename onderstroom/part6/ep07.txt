@@ -96,7 +96,7 @@ Bram: (scherp) Dat zeggen we niet. Nog niet. Een kantoor kan ook populair zijn b
 Noor: (fluistert) Weer dezelfde notaris.
 (속삭인다) 또 같은 공증인.
 Femke: (kijkt lang naar de kaart) Jip, wat je hier gemaakt hebt, is precies het soort patroon waar de FIU naar zoekt. Maar wij zijn de FIU niet. Wij weten niet waar het geld vandaan komt. Wij zien alleen hoe het beweegt.
-(지도를 오래 본다) 집, 네가 만든 이건 딱 FIU가 찾는 그런 패턴이야. 그런데 우린 FIU가 아냐. 돈이 어디서 왔는지 몰라. 어떻게 움직이는지만 보지.
+(지도를 오래 본다) 입, 네가 만든 이건 딱 FIU가 찾는 그런 패턴이야. 그런데 우린 FIU가 아냐. 돈이 어디서 왔는지 몰라. 어떻게 움직이는지만 보지.
 Bram: Dan schrijven we wat we zien. Patronen. Data. Namen van bv's. Geen beschuldiging van een misdrijf zonder bewijs. (stil) En we beginnen bij een mens. Altijd bij een mens.
 그럼 보이는 걸 쓰자. 패턴. 데이터. 회사 이름. 증거 없이 범죄를 단정하진 않고. (침묵) 그리고 사람에서 시작해. 늘 사람에서.
 Noor: Welke mens? Er staat nergens een mens. Alleen bv's.
@@ -122,7 +122,7 @@ Femke: (staat op) Een week vrij, en ik ben meteen terug op een trap in Zuid. (gl
 Dylan: (woensdagavond, in de deuropening van een flat op de elfde verdieping; een jongen in een trainingspak, een PlayStation-controller in zijn hand) Ja? Als jullie van de woningcorporatie zijn, ik heb de huur betaald.
 (수요일 저녁, 11층 아파트 문간에서; 트레이닝복 차림의 청년, 손에 플레이스테이션 컨트롤러) 네? 주택조합에서 왔으면, 월세 냈어요.
 Bram: Nee. We zijn journalisten. Bram Hoekstra, De Lantaarn. Dit is Femke Dijkstra. We willen het hebben over een paar bedrijven waarvan jij bestuurder bent.
-아뇨. 기자예요. 브람 훅스트라, 드 란타른. 이쪽은 펨커 데이크스트라고요. 네가 이사로 있는 회사 몇 곳에 대해 얘기하고 싶어서.
+아뇨. 기자예요. 브람 후크스트라, 드 란타른. 이쪽은 펨커 데이크스트라고요. 네가 이사로 있는 회사 몇 곳에 대해 얘기하고 싶어서.
 Dylan: (verstijft) Bedrijven? Ik heb geen bedrijven. Ik werk bij een fietsenwinkel.
 (굳는다) 회사요? 저 회사 없어요. 자전거 가게에서 일해요.
 Femke: Volgens de Kamer van Koophandel ben je bestuurder van zeventien bv's. Allemaal in vastgoed. Samen bezitten ze meer dan vijftig woningen.
@@ -135,8 +135,8 @@ Dylan: Mijn hele leven. Mijn moeder staat al tweeëntwintig jaar ingeschreven vo
 평생이요. 엄마는 엘리베이터가 제대로 되는 아파트를 받으려고 스물두 해째 대기 명단에 있어요. (계단을 가리킨다) 저건 한 달에 일주일만 돼요.
 Bram: (zacht) Tweeëntwintig jaar ingeschreven. En jouw naam staat op vijftig huizen.
 (작게) 스물두 해째 대기. 그리고 네 이름은 집 오십 채에 올라 있고.
-Bram: Dat zien we. Daarom zijn we hier. Mogen we vijf minuten binnenkomen? Of hier op de galerij praten?
-보여. 그래서 온 거야. 5분만 들어가도 될까? 아니면 여기 복도에서 얘기할래?
+Bram: Daarom zijn we hier. Mogen we vijf minuten binnenkomen? Of hier op de galerij praten?
+그래서 온 거야. 5분만 들어가도 될까? 아니면 여기 복도에서 얘기할래?
 Dylan: (kijkt naar binnen, waar een televisie aanstaat en een vrouw op de bank zit) Niet binnen. Mijn moeder... (zachter) Beneden. Bij de speeltuin. Over tien minuten.
 (TV가 켜져 있고 여자가 소파에 앉은 안을 본다) 안은 안 돼요. 우리 엄마... (더 작게) 아래요. 놀이터에서. 10분 뒤에.
 Dylan: (tien minuten later, op een bankje bij een lege schommel, zijn capuchon op) Wat staat er precies? Op papier?
@@ -167,7 +167,7 @@ Dylan: Mijn vader ging weg. Mijn moeder werd ziek. Iemand moest geld verdienen. 
 아빠가 떠났어요. 엄마가 아팠고요. 누군가는 돈을 벌어야 했죠. (어깨를 으쓱한다) 전 자전거 잘 고쳐요. 바퀴를 10분 만에 맞출 수 있어요. 그런데 아무도 바퀴엔 서명만큼 돈을 안 줘요.
 Bram: (een stilte) Vijfhonderd per maand voor een handtekening.
 (침묵) 서명 하나에 한 달 5백.
-Dylan: Meer dan ik in de winkel verdien in een week. Wat zou jij doen?
+Dylan: Meer dan ik in een week in de winkel verdien. Wat zou jij doen?
 가게에서 일주일 버는 것보다 많아요. 당신이라면 어쩔래요?
 Bram: (eerlijk) Op jouw leeftijd, met die schulden? Ik weet het niet. Ik denk dat ik ook had getekend.
 (솔직하게) 네 나이에, 그 빚을 지고? 모르겠어. 나도 서명했을 것 같아.
@@ -213,7 +213,7 @@ Dylan: (aarzelt; dan stuurt hij hem) Alleen voor jullie.
 (망설이다가 보낸다) 두 분만이요.
 Bram: (zacht) Het is de eerste keer dat iemand ons een foto geeft van binnen dat kantoor.
 (작게) 누가 우리한테 그 사무소 안에서 찍은 사진을 준 건 처음이야.
-Dylan: Wie was daar? Bij het tekenen?
+Dylan: Wie er was? Bij het tekenen?
 그때 누가 있었냐고요? 서명할 때?
 Femke: Ja. Wie?
 응. 누가?
@@ -256,7 +256,7 @@ Bram: (kijkt naar het verlichte raam op de elfde verdieping) Een moeder die twee
 Femke: Dat is het verhaal, Bram. Niet het geld. Die twee, onder één dak.
 그게 기사야, 브람. 돈이 아니라. 그 두 사람, 한 지붕 아래.
 Bram: (die nacht op de redactie, met Femke, Noor en Jip, de deur van de oorlogskamer dicht; Margreets kantoor is donker) We hebben een foto. Van de drieëntwintigste verdieping. Met een naambord in de reflectie.
-(그날 밤 편집국, 펨커·노르·집과 함께, 전쟁실 문을 닫고; 마르흐레이트의 사무실은 어둡다) 사진이 있어. 23층에서 찍은. 반사된 명패와 함께.
+(그날 밤 편집국, 펨커·노르·입과 함께, 전쟁실 문을 닫고; 마르흐레이트의 사무실은 어둡다) 사진이 있어. 23층에서 찍은. 반사된 명패와 함께.
 Jip: En een jongen die zegt dat hij er heeft getekend. Bij een man met grijs haar die naar de klok keek.
 그리고 거기서 서명했다는 청년. 시계만 보던 회색 머리 남자 앞에서.
 Noor: Is dat genoeg om de notaris te noemen?
@@ -289,7 +289,7 @@ Jip: (schrijft iets in zijn notitieboek; dan, aarzelend) Bram — dat ding over 
 (수첩에 뭔가를 적는다; 그런 뒤 망설이며) 브람 — 3월에 말했던 뤼카스 관련 그거요. 아직 다 못 했어요. 그런데 돈이랑 관련 있어요. 누가 뷔르토런한테 돈을 줬는지. 맞으면 말할게요.
 Bram: Als het klopt. Eerst aan mij.
 맞으면. 나한테 먼저.
-Jip: (knikt) Eerst aan jou. (kijkt naar de kaart op zijn scherm, de honderden stippen) Weet je wat raar is? Al deze huizen. Tweehonderdvierenveertig. En in geen één woont degene op wiens naam het staat.
+Jip: (knikt) Eerst aan jou. (kijkt naar de kaart op zijn scherm, de honderden stippen) Weet je wat raar is? Al deze huizen. Tweehonderdvierenveertig. En in geen enkel ervan woont degene op wiens naam het staat.
 (끄덕인다) 당신한테 먼저. (화면의 수백 개 점을 본다) 이상한 게 뭔지 알아요? 이 집들 전부. 244채. 그런데 이름이 올라 있는 사람이 사는 집은 하나도 없어요.
 Noor: (zacht) Huizen zonder bewoners op papier. En bewoners zonder huizen in het echt. Samira. Senait. Ik.
 (작게) 서류상 거주자 없는 집들. 그리고 현실에선 집 없는 거주자들. 사미라. 세나이트. 나.
@@ -349,4 +349,4 @@ Dat is iets anders dan alles aan iedereen vertellen — iets anders dan + 부정
 
 🗞️ **명의 대여자(katvanger)**는 빚이나 생활고에 처한 젊은이가 소액을 받고 회사 이사로 이름을 빌려주는 구조로, 나중에 세금·채무·형사 책임을 떠안는 피해자가 되기도 한다. 작품은 딜런을 "가해자가 아니라 우리가 찾은 첫 번째 피해자"로 그리고, 이름·거주지를 밝히지 않으며, 무료 법률 지원으로 안내한다. 딜런의 대사 "그 젊은이가 자기 이름을 돌려받고 싶어 한다고 전해 달라"는 이 화의 감정적 중심이다. «딜런», «마스칸트 보넨»은 가상이다.
 
-🗞️ 연속성: 딜런이 1년 전 서명한 곳 — **자위다스 유리 타워 23층**, 전망 사진 창에 비친 금색 명패 «…OOSTERHOUT & PARTNERS», 그리고 "펜을 내려놓고 '여기, 젊은이'라며 시계만 보던 회색 머리 남자" — 는 9화(23층, 전 직원의 증언)와 13화(공증인 첫 대면)로 이어지는 결정적 단서다. 브람은 처음으로 펨커가 묻기 전에 스스로 "마르흐레이트에겐 데이터 기사만, 딜런과 사진은 아직"이라고 말한다("부끄러워하지 않고 그렇게 생각하는 것도 처음"). 집은 "뤼카스 건이 돈, 누가 뷔르토런에게 돈을 줬는지와 관련 있다"고 다시 꺼낸다(10화 복선).
+🗞️ 연속성: 딜런이 1년 전 서명한 곳 — **자위다스 유리 타워 23층**, 전망 사진 창에 비친 금색 명패 «…OOSTERHOUT & PARTNERS», 그리고 "펜을 내려놓고 '여기, 젊은이'라며 시계만 보던 회색 머리 남자" — 는 9화(23층, 전 직원의 증언)와 13화(공증인 첫 대면)로 이어지는 결정적 단서다. 브람은 처음으로 펨커가 묻기 전에 스스로 "마르흐레이트에겐 데이터 기사만, 딜런과 사진은 아직"이라고 말한다("부끄러워하지 않고 그렇게 생각하는 것도 처음"). 입은 "뤼카스 건이 돈, 누가 뷔르토런에게 돈을 줬는지와 관련 있다"고 다시 꺼낸다(10화 복선).

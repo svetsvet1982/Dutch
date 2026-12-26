@@ -101,8 +101,8 @@ Jip: En hier wordt het eng. In alle negentien dossiers met "nationaliteit anders
 그리고 여기서 무서워져요. "국적 기타" 서류 19건 전부 점수가 70을 넘어요. 19건 전부요.
 Noor: En de dossiers zonder?
 그게 없는 서류들은?
-Jip: Gemiddeld vierenvijftig. Zestien punten lager.
-평균 54점이요. 16점 낮아요.
+Jip: Gemiddeld vierenvijftig. Zestien punten onder de grens.
+평균 54점이요. 기준선보다 16점 낮아요.
 Noor: En de postcodes?
 우편번호는?
 Jip: (opent een kaart op zijn scherm) Kijk. Elke rode stip is een dossier met een score boven de zeventig. Nieuw-West, Zuidoost, Noord. Bijna niets in Oud-Zuid of de grachtengordel.
@@ -166,7 +166,7 @@ Noor: "Een oude kolom." Dat zei de teamleider van mijn bron ook.
 Ilse: Dan heb je bewijs nodig dat de kolom meetelt. Dat hij de score verhoogt. Niet alleen dat hij bestaat.
 그럼 그 칸이 점수에 반영된다는 증거가 필요해. 점수를 올린다는 거. 그냥 존재한다는 것만으론 안 돼.
 Noor: Negentien van de negentien boven de zeventig.
-19건 중 19건이 70점 이상이에요.
+19건 중 19건이 70점을 넘어요.
 Ilse: Dat is een aanwijzing. Geen bewijs. Je hebt de code nodig. Of iemand die de code heeft geschreven.
 그건 단서야. 증거는 아니고. 코드가 필요해. 아니면 그 코드를 쓴 사람이.
 Noor: Iemand die de code heeft geschreven.
@@ -188,17 +188,17 @@ Noor: (stilte) Dat wil ik liever niet zeggen. De bron wil volledig anoniem blijv
 Margreet: Noor, ik ben je hoofdredacteur. Ik moet weten wie je bron is. Dat is de regel. Als het misgaat, sta ik voor de rechter, niet jij.
 노르, 난 당신 편집장이에요. 당신 취재원이 누군지 알아야 해요. 그게 규칙이에요. 일이 잘못되면 법정에 서는 건 당신이 아니라 나예요.
 Bram: (vanaf zijn bureau) Margreet. Ik ken de bron. Ik sta ervoor in.
-(자기 책상에서) 마르흐레이트. 나는 그 취재원을 알아요. 내가 보증할게요.
+(자기 책상에서) 마르흐레이트. 저는 그 취재원을 알아요. 제가 보증할게요.
 Margreet: (kijkt naar Bram) Jij kent de bron?
 (브람을 보며) 당신은 그 취재원을 알아요?
 Bram: Noor heeft het me verteld. Op mijn verzoek. Twee mensen weten het. Dat is genoeg voor nu.
-노르가 나한테 말했어요. 내가 부탁해서요. 두 사람이 알아요. 지금은 그걸로 충분해요.
+노르가 저한테 말했어요. 제가 부탁해서요. 두 사람이 알아요. 지금은 그걸로 충분해요.
 Margreet: (lange stilte) Goed. Voor nu. Maar voor publicatie wil ik het weten. Dat is niet onderhandelbaar.
 (긴 침묵) 좋아요. 지금은요. 하지만 발행 전에는 알아야 해요. 그건 협상할 수 없어요.
 Noor: Begrepen.
 알겠어요.
 Margreet: (bekijkt de cijfers) Negentien van de veertig met "nationaliteit anders", allemaal boven de zeventig. (zacht) Mijn god.
-(숫자를 들여다보며) 40건 중 19건이 "국적 기타", 전부 70점 이상이라. (조용히) 세상에.
+(숫자를 들여다보며) 40건 중 19건이 "국적 기타", 전부 70점 초과라. (조용히) 세상에.
 Hanneke: Dit is juridisch dynamiet. Als dit klopt, overtreedt de gemeente de wet. De AVG, de Grondwet, artikel één.
 이건 법적으로 다이너마이트예요. 이게 맞다면 지자체가 법을 어기고 있는 거예요. 일반 개인정보보호법, 그리고 헌법 제1조요.
 Lucas: Artikel één?

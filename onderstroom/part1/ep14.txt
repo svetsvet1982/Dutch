@@ -174,7 +174,7 @@ Bram: Hoe dan, Dennis? "Hoi, ik ben journalist, mag ik je dochters ook in de kra
 Henk: (rustig) Genoeg. (tegen Bram) Ik ga je één keer iets vragen, meneer Hoekstra. Wat weet je?
 (차분하게) 그만. (브람에게) 딱 한 번만 묻겠어요, 후크스트라 씨. 뭘 알고 있죠?
 Bram: Niets wat u niet al weet.
-당신이 이미 모르는 건 아무것도요.
+당신이 이미 아는 것 말고는 아무것도요.
 Henk: Dat is een journalistenantwoord. (komt dichterbij) Ik geef je een ander antwoord. Je schrijft niets over deze haven. Niets over Dennis. Niets over mij.
 기자다운 대답이네요. (가까이 다가오며) 내가 다른 대답을 줄게요. 당신은 이 항구에 대해 아무것도 쓰지 않아요. 데니스에 대해서도. 나에 대해서도.
 Bram: En als ik dat wel doe?
@@ -239,7 +239,7 @@ Femke: Die foto had iedereen kunnen vinden. Maar ze wisten dat ze moesten zoeken
 그 사진은 누구든 찾을 수 있었어. 근데 그놈들은 찾아야 한다는 걸 알았던 거야. 누군가 버르트가 버르트가 아니라고 말해 준 거지.
 Bram: Wie wist dat ik vannacht een uur eerder zou komen?
 내가 오늘 밤 한 시간 일찍 온다는 걸 누가 알았지?
-Femke: Jij. Ik. Lucas. Margreet. (stilte) En de man die je om negen uur een berichtje stuurde.
+Femke: Jij. Ik. Lucas. Margreet. (stilte) En de man aan wie je om negen uur een berichtje stuurde.
 너. 나. 뤼카스. 마르흐레이트. (침묵) 그리고 네가 아홉 시에 문자 보낸 그 사람.
 Bram: (kijkt naar zijn telefoon, naar het bericht aan Erik) "Ontvangen. Wees voorzichtig."
 (휴대전화 속 에릭에게 보낸 메시지를 보며) "받았어. 조심해."
@@ -291,7 +291,7 @@ Lucas: (komt aanfietsen, buiten adem, met zijn camera) Bram! Alles goed?
 (숨을 헐떡이며, 카메라를 들고 자전거를 타고 온다) 브람! 괜찮아요?
 Femke: Heb je het echt allemaal?
 정말 다 찍었어?
-Lucas: (laat zijn scherm zien) De zwarte auto. Het kenteken. Henk zijn gezicht, half. Drie mannen om Bram heen. En Dennis bij de poort.
+Lucas: (laat zijn scherm zien) De zwarte auto. Het kenteken. Het gezicht van Henk, half. Drie mannen om Bram heen. En Dennis bij de poort.
 (화면을 보여 주며) 검은 차. 번호판. 헹크 얼굴 반쯤. 브람을 둘러싼 남자 셋. 그리고 문 옆의 데니스.
 Femke: (kijkt) Het kenteken is scherp. Lucas, dit is goud.
 (보며) 번호판이 선명하네. 뤼카스, 이건 금이야.
@@ -338,7 +338,7 @@ ademhalen → ademgehaald | 아덤할런 | 숨 쉬다
 **had kunnen + 부정사:** Die foto had iedereen kunnen vinden.(그 사진은 누구든 찾을 수 있었을 것이다)
 **bevallen(마음에 들다) — 주어가 바뀌는 동사:** Dat bevalt me niet.(그게 내 마음에 안 들어) 마음에 드는 대상이 주어, 사람은 목적어(me)입니다.
 **zo blij dat…(~해서 정말 기쁘다):** Ik ben zo blij dat je leeft.(살아 있어서 정말 다행이에요)
-**위협의 완곡어법:** Ik heb het alleen over kleuren.(그냥 색깔 얘기를 한 것뿐) · Rood is een mooie kleur.(빨강은 예쁜 색이에요) — 직접 말하지 않는 협박. 7화 "빨강 = 감시 대상"과도 겹칩니다.
+**위협의 완곡어법:** Ik heb het alleen over kleuren.(그냥 색깔 얘기를 한 것뿐) · Rood is een mooie kleur.(빨강은 예쁜 색이에요) — 직접 말하지 않는 협박. 12화 "빨강 = 검사 대상"과도 겹칩니다.
 **Wat een slechte avond! — wat een + 명사 감탄:** Wat een station!(대단한 역이네!) · Wat een slechte avond.(정말 형편없는 밤이네)
 
 ## 취재 노트

@@ -1,5 +1,5 @@
 # 5부 7화. Deepfake (딥페이크)
-수준: B2~C1 | 장소: 편집국 팩트체크 책상 → 대학 미디어 포렌식 연구실(화상) → 장관 대변인 전화 → 편집국 전쟁실 → 브람의 발코니 | 시간: 2028년 2월 넷째 주, 수요일 → 금요일
+수준: B2~C1 | 장소: 편집국 팩트체크 책상 → 대학 미디어 포렌식 연구실(화상) → 장관 대변인 전화 → 편집국 전쟁실 → 브람의 발코니 | 시간: 2028년 2월 넷째 주, 수요일 → 목요일
 핵심 표현: Dit is gemanipuleerd · Kijk naar de schaduw · Binnen een uur een miljoen views · Het is niet de minister die…
 
 ## 대화
@@ -50,11 +50,11 @@ Femke: En het dementi van het ministerie?
 Noor: (scrolt) Tweeduizend keer gedeeld. (stilte) De waarheid is weer honderd keer trager dan de leugen.
 (스크롤하며) 이천 번 공유됐어요. (침묵) 진실이 또 거짓말보다 백 배 느리네요.
 Jip: (woensdagmiddag, voor het videogesprek begint) Ik ben zenuwachtig. Dit is dé expert. Ze schreef het boek over mediaforensiek.
-(화상 통화가 시작되기 전) 저 떨려요. 이 분야 최고 전문가예요. 미디어 포렌식 교과서를 쓴 분이에요.
+(화상 통화가 시작되기 전) 나 떨려. 이 분야 최고 전문가야. 미디어 포렌식 교과서를 쓴 분이야.
 Noor: Jij vond de schaduw. Zij zal het bevestigen. Niet andersom.
 그림자는 네가 찾았잖아. 그분은 확인해 주는 거야. 그 반대가 아니라.
 Jip: (haalt diep adem) Oké. (stilte) Sem was zeventien. Jip is weer zesentwintig. En nu moet Jip slim klinken voor een hoogleraar.
-(깊이 숨을 쉬며) 좋아요. (침묵) 셈은 열일곱이었죠. 입은 다시 스물여섯이고요. 그리고 이제 입은 교수 앞에서 똑똑하게 들려야 하네요.
+(깊이 숨을 쉬며) 좋아. (침묵) 셈은 열일곱이었지. 입은 다시 스물여섯이고. 그리고 이제 입은 교수 앞에서 똑똑하게 들려야 하네.
 Prakash: (woensdagmiddag, via een videoverbinding; een vrouw van veertig in een universiteitslab, met een scherm vol golfvormen achter haar) Uw collega heeft gelijk. De schaduw is de eerste fout. Maar er zijn er meer. (stilte) Luister naar de "s". Als de minister "steun" zegt.
 (수요일 오후, 화상 연결; 뒤에 파형으로 가득한 화면이 있는 대학 연구실의 마흔 살 여자) 동료분 말이 맞아요. 그림자가 첫 번째 오류예요. 그런데 더 있어요. (침묵) "s" 소리를 들어 보세요. 장관이 "지원(steun)"이라고 할 때요.
 Bram: Wat is er met de "s"?
@@ -103,8 +103,12 @@ Bram: Gaat de minister aangifte doen?
 장관은 고발하실 건가요?
 Woordvoerder: Tegen wie? (stilte) Dat vraag ik tegenwoordig elke week aan iemand. (hij lacht moe) Het antwoord is altijd hetzelfde. "Onbekend."
 누구를요? (침묵) 요즘 매주 누군가한테 그걸 물어요. (지친 웃음) 답은 늘 같아요. "신원 불상."
-Bram: Nog één vraag. De site waar de video als eerste stond. "Vrij Nieuws NL." Kent u die?
-하나만 더요. 영상이 처음 올라온 사이트요. "자유 뉴스 NL." 아세요?
+Bram: Weet u wie het gemaakt heeft?
+누가 만들었는지 아세요?
+Woordvoerder: Dat onderzoekt de AIVD. (stilte) Ik mag alleen zeggen: het is "geavanceerd". En het is "niet amateuristisch". (stilte) Dat is het nieuwe "wij doen geen uitspraken".
+그건 AIVD가 조사해요. (침묵) 제가 말할 수 있는 건: "정교하다"는 거예요. 그리고 "아마추어가 아니다"요. (침묵) 그게 새로운 "언급하지 않습니다"죠.
+Bram: Nog één vraag. Volgens mijn collega stond de video als eerste op een site. "Vrij Nieuws NL." Kent u die?
+하나만 더요. 제 동료 말로는 영상이 어느 사이트에 처음 올라왔대요. "자유 뉴스 NL." 아세요?
 Woordvoerder: (een lange stilte) Officieel: wij volgen geen individuele websites. (stilte) Onofficieel: die naam staat op een lijst. Niet bij ons. Bij een dienst die ik niet mag noemen. (stilte) En hij staat er niet alleen op.
 (긴 침묵) 공식적으로는: 저흰 개별 웹사이트를 추적하지 않습니다. (침묵) 비공식적으로는: 그 이름이 명단에 있어요. 저희 쪽이 아니라. 제가 말할 수 없는 기관의. (침묵) 그리고 거기 혼자 있는 게 아니에요.
 Bram: Met wie staat hij erop?
@@ -115,10 +119,6 @@ Bram: (langzaam) Een adviesbureau dat rapporten schrijft over dreigingen.
 (천천히) 위협에 관한 보고서를 쓰는 컨설팅 회사라.
 Femke: (die meeluisterde) En dat op dezelfde lijst staat als de nepsite. (stilte) Brugwachter schrijft de waarschuwing. En host de dreiging.
 (같이 듣고 있다가) 그리고 가짜 사이트랑 같은 명단에 있는. (침묵) 브뤼흐바흐터가 경고문을 쓰고. 위협을 호스팅하고.
-Bram: Weet u wie het gemaakt heeft?
-누가 만들었는지 아세요?
-Woordvoerder: Dat onderzoekt de AIVD. (stilte) Ik mag alleen zeggen: het is "geavanceerd". En het is "niet amateuristisch". (stilte) Dat is het nieuwe "wij doen geen uitspraken".
-그건 AIVD가 조사해요. (침묵) 제가 말할 수 있는 건: "정교하다"는 거예요. 그리고 "아마추어가 아니다"요. (침묵) 그게 새로운 "언급하지 않습니다"죠.
 Jip: (woensdagavond, in de kelder; op drie schermen verschillende versies van de video) Ik heb de video gevolgd. Waar hij als eerste verscheen. (stilte) Niet op een Russische site. Niet op een anoniem account. (stilte) Op een Nederlandse nieuwsaggregator. "Vrij Nieuws NL."
 (수요일 저녁, 지하; 모니터 세 대에 영상의 여러 판본) 영상을 따라가 봤어요. 어디서 처음 나타났는지요. (침묵) 러시아 사이트가 아니에요. 익명 계정도 아니고요. (침묵) 네덜란드 뉴스 수집 사이트에서요. "자유 뉴스 NL."
 Bram: Een nieuwssite?
@@ -157,8 +157,8 @@ Femke: (heel stil) Weer dezelfde notaris.
 (아주 조용히) 또 같은 공증인이네.
 Noor: Een nepnieuwssite. Opgericht bij de notaris van de Zuidas. (stilte) Dezelfde die de haven deed. Het algoritme. Het gif. De grond. Kempen.
 가짜 뉴스 사이트. 자위다스의 그 공증인이 세운. (침묵) 항구를 맡았던 그 사람. 알고리즘. 독극물. 땅. 켐펀.
-Bram: (staat op en loopt naar het raam) Kees schreef het in 1998. "N. = ?" (stilte) Dertig jaar. Van een parkeergarage tot een deepfake. (stilte) Eén handtekening.
-(일어나 창가로 걸어가며) 케이스가 1998년에 적었어. "N. = ?" (침묵) 30년. 주차장에서 딥페이크까지. (침묵) 서명 하나.
+Bram: (staat op en loopt naar het raam) Kees schreef al in 1998 over die notaris. En later: "N. = ?" (stilte) Dertig jaar. Van een parkeergarage tot een deepfake. (stilte) Eén handtekening.
+(일어나 창가로 걸어가며) 케이스는 1998년에 벌써 그 공증인에 대해 썼어. 그리고 나중에: "N. = ?" (침묵) 30년. 주차장에서 딥페이크까지. (침묵) 서명 하나.
 Hanneke: (zacht) En dat mogen we niet schrijven.
 (조용히) 그리고 그걸 우린 못 쓰지.
 Bram: Nog niet.
@@ -170,7 +170,7 @@ Hanneke: (donderdagochtend, in de oorlogskamer; ze heeft de opzet voor zich) Jur
 Bram: We hebben Dr. Prakash. Het rapport. De schaduw. De "s". De ogen.
 프라카시 박사가 있잖아요. 보고서. 그림자. "s". 눈.
 Hanneke: (knikt) Dat is sterk. (stilte) Maar weet je wat sterker is? Niet schrijven "de video is nep". Schrijven: "zo zie je zelf dat de video nep is". (stilte) Geef de lezer de schaduw. Laat hem het zelf zien.
-(고개를 끄덕이며) 그건 강해. (침묵) 그런데 뭐가 더 강한지 알아? "영상은 가짜다"라고 쓰는 게 아니라. "**영상이 가짜라는 걸 당신이 직접 이렇게 알 수 있다**"라고 쓰는 거야. (침묵) 독자한테 그림자를 줘. 직접 보게 해.
+(고개를 끄덕이며) 그건 강해. (침묵) 그런데 뭐가 더 강한지 알아? "영상은 가짜다"라고 쓰는 게 아니라. "영상이 가짜라는 걸 당신이 직접 이렇게 알 수 있다"라고 쓰는 거야. (침묵) 독자한테 그림자를 줘. 직접 보게 해.
 Noor: Een handleiding. "Hoe herken je een deepfake."
 설명서네요. "딥페이크를 알아보는 법."
 Hanneke: Precies. (stilte) Want de volgende video komt. En de volgende. En wij kunnen niet elke keer een hoogleraar bellen. (stilte) Maar als mensen zelf naar de schaduw leren kijken…
@@ -265,8 +265,8 @@ Bram: (kijkt naar het water) Ik vertrouw Lucas. (stilte) Ik vertrouw Margreet. (
 (물을 바라보며) 난 뤼카스를 믿어. (침묵) 마르흐레이트를 믿어. (침묵) 널 믿고. (침묵) 그런데 셋을 동시에는 못 믿어.
 Femke: (heel zacht) Nee. (stilte) Dat kan niemand. Dat is het hele punt.
 (아주 조용히) 응. (침묵) 그건 아무도 못 해. 그게 핵심이야.
-Bram: (kijkt naar de overkant, naar de lichten van de redactie) Prakash zei vandaag iets. (stilte) "Techniek kan een gezicht namaken. Een motief kan het niet." (stilte) Over een jaar is de schaduw perfect. Dan blijft alleen de vraag: wie, en waarom nu.
-(건너편, 편집국 불빛을 바라보며) 프라카시가 오늘 이런 말을 했어. (침묵) "기술은 얼굴을 흉내 낼 수 있지만 동기는 못 한다." (침묵) 1년 뒤면 그림자도 완벽해져. 그럼 질문만 남아: 누가, 왜 하필 지금인가.
+Bram: (kijkt naar de overkant, naar de lichten van de redactie) Prakash zei gisteren iets. (stilte) "Techniek kan een gezicht namaken. Een motief kan het niet." (stilte) Over een jaar is de schaduw perfect. Dan blijft alleen de vraag: wie, en waarom nu.
+(건너편, 편집국 불빛을 바라보며) 프라카시가 어제 이런 말을 했어. (침묵) "기술은 얼굴을 흉내 낼 수 있지만 동기는 못 한다." (침묵) 1년 뒤면 그림자도 완벽해져. 그럼 질문만 남아: 누가, 왜 하필 지금인가.
 Femke: Wie, en waarom nu. (stilte) Dat is geen techniek. Dat is journalistiek. (stilte) En dat is precies wat zij "een technisch detail" noemt.
 누가, 왜 지금. (침묵) 그건 기술이 아니야. 저널리즘이지. (침묵) 그리고 그게 바로 그녀가 "기술적 세부"라고 부르는 거야.
 Bram: (lange stilte) Of ze beschermt ons. Een server in Den Haag aanwijzen zonder bewijs… dat is een rechtszaak die een kleine krant niet overleeft.
@@ -312,7 +312,7 @@ de knipperfrequentie | 더 크니퍼르프레크벤시 | 깜빡임 빈도
 de milliseconde | 더 밀리세콘더 | 밀리초
 het dementi | 헷 데멘티 | (공식) 부인, 반박 성명
 de nieuwsaggregator | 더 니우스아흐레하토르 | 뉴스 수집 사이트
-de knipperen | 크니퍼런 | 깜빡이다
+knipperen | 크니퍼런 | 깜빡이다
 de views | 더 뷰스 | 조회수
 de handleiding | 더 한틀레이딩 | 설명서, 안내서
 de opheldering | 더 옵헬더링 | 해명, 규명

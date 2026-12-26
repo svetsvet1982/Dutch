@@ -31,15 +31,15 @@ Bram: (zacht) Waarom?
 (작게) 왜?
 Noor: Omdat ze haar huis verloor toen ik zestien was. Door de toeslagen. Ze moet niet ook nog weten dat haar dochter er nooit een vond. Dat zou ze zichzelf kwalijk nemen.
 제가 열여섯일 때 엄마가 집을 잃었으니까요. 수당 문제로. 딸도 집을 못 찾았다는 것까지 알면 안 돼요. 엄마는 그걸 자기 탓으로 여길 거예요.
-Noor: Waarom zou ik? Het is normaal. Iedereen van mijn leeftijd in deze stad heeft zo'n verhaal. Het is geen nieuws. Het is het weer.
-왜 말해요? 평범한 건데. 이 도시에서 제 나이 또래는 다 이런 얘기 하나씩 있어요. 뉴스가 아니라 날씨예요.
+Noor: En op de redactie — waarom zou ik? Het is normaal. Iedereen van mijn leeftijd in deze stad heeft zo'n verhaal. Het is geen nieuws. Het is het weer.
+편집국에서요? 왜 말하겠어요? 평범한 건데. 이 도시에서 제 나이 또래는 다 이런 얘기 하나씩 있어요. 뉴스가 아니라 날씨예요.
 Bram: (glimlacht flauw) Ingrid zou zeggen dat het weer soms het grootste verhaal is.
 (희미하게 미소 짓는다) 잉그리드라면 날씨가 가끔 제일 큰 기사라고 했겠지.
 Noor: Daarom heb ik je gevraagd. (pakt een map van het bureau) Ik wil het schrijven. Maar niet over mij. Over hen. Over de wachtlijst.
 그래서 부른 거예요. (책상에서 서류철을 집는다) 쓰고 싶어요. 그런데 저에 대해서가 아니라. 그들에 대해. 대기 명단에 대해.
 Bram: Laat zien.
 보여 줘.
-Noor: (opent de map) Sociale huur in Amsterdam. Gemiddelde wachttijd voor een gewone woning: meer dan tien jaar. In sommige buurten veel langer. Wie op zijn achttiende inschrijft, krijgt misschien op zijn dertigste een sleutel.
+Noor: (opent de map) Sociale huur in Amsterdam. Gemiddelde wachttijd voor een gewone woning: meer dan tien jaar. In sommige buurten veel langer. Wie zich op zijn achttiende inschrijft, krijgt misschien op zijn dertigste een sleutel.
 (서류철을 연다) 암스테르담의 사회주택. 일반 주택 평균 대기 시간: 10년 이상. 어떤 동네는 훨씬 길고요. 열여덟에 등록하면 서른쯤에나 열쇠를 받을지도 몰라요.
 Bram: Ben jij ingeschreven?
 넌 등록돼 있어?
@@ -59,7 +59,7 @@ Noor: (voorzichtig) Heb je hem nog gesproken?
 (조심스럽게) 그 사람이랑 아직 얘기해요?
 Bram: Elke maandag. Zoals beloofd. Zijn contract is niet verlengd. Hij zegt dat hij "aan iets werkt". Meer zegt hij niet.
 매주 월요일마다. 약속대로. 계약은 연장 안 됐어. "뭔가 하고 있다"고 해. 그 이상은 말 안 하고.
-Noor: Dat klinkt als Lucas. (pakt haar jas) Kom. Het is tien minuten lopen. Samira's moeder heeft gezegd dat ze pas binnen mag als je honger hebt.
+Noor: Dat klinkt als Lucas. (pakt haar jas) Kom. Het is tien minuten lopen. Samira's moeder heeft gezegd dat je pas binnen mag als je honger hebt.
 뤼카스답네요. (외투를 집는다) 가요. 걸어서 10분이에요. 사미라 어머니가 배고픈 사람만 들어올 수 있다고 하셨대요.
 Moeder: (in de deuropening van een flat op de derde verdieping, een kind op haar heup) Kom binnen, kom binnen. Schoenen mogen aan, de vloer is toch al oud. Jij bent de journalist? Je bent te mager. Ga zitten, ik heb soep.
 (4층 아파트 문간에서, 아이를 허리에 안고) 들어와요, 들어와. 신발은 신어도 돼요, 어차피 바닥이 낡았어요. 당신이 기자예요? 너무 말랐네. 앉아요, 수프 있어요.
@@ -99,7 +99,7 @@ Joost: Mijn schoonmoeder vindt dat elk probleem kleiner wordt met soep.
 장모님은 모든 문제가 수프로 작아진다고 생각하세요.
 Moeder: Niet kleiner. Draaglijker. Dat is wat anders.
 작아지는 게 아니라. 견딜 만해지는 거지. 그건 다른 거야.
-Bram: (neemt een lepel) Heerlijk. (tegen Samira) Sta je ingeschreven voor sociale huur?
+Bram: (neemt een lepel) Heerlijk. (tegen Samira) Staat u ingeschreven voor sociale huur?
 (한 숟가락 뜬다) 맛있네요. (사미라에게) 사회주택에 등록돼 있어요?
 Samira: Ik sta al vijftien jaar ingeschreven. Sinds mijn achttiende. Mijn moeder schreef me in op mijn verjaardag. Ze zei: "Dit is het beste cadeau dat ik je kan geven." Ze had gelijk. Het was het enige cadeau dat elk jaar meer waard werd en nooit uitgepakt kon worden.
 열다섯 해째 등록돼 있어요. 열여덟 살부터. 엄마가 제 생일에 등록해 줬어요. "이게 내가 줄 수 있는 제일 좋은 선물이야"라면서요. 엄마 말이 맞았어요. 매년 가치는 오르는데 절대 풀어 볼 수는 없는 유일한 선물이었죠.
@@ -129,7 +129,7 @@ Bram: (tegen Samira) Hoe gaat het toewijzen eigenlijk? Wie bepaalt wie de sleute
 (사미라에게) 배정은 실제로 어떻게 돼요? 누가 열쇠를 받을지 누가 정해요?
 Samira: Meestal je inschrijfduur. Wie het langst wacht, staat bovenaan. Maar voor sommige woningen is het loten. Dan maakt het niks uit hoe lang je wacht. Een computer kiest.
 대개 등록 기간이요. 제일 오래 기다린 사람이 맨 위에 서요. 그런데 어떤 집은 추첨이에요. 그럼 얼마나 기다렸는지 상관없어요. 컴퓨터가 골라요.
-Joost: Het is een loterij. Echt. Je hebt vijftien jaar gewacht, en dan wint een student van negentien die vorige week inschreef. Niet omdat hij oneerlijk is. Omdat het systeem zo werkt. Het is een loterij met ons leven als inzet.
+Joost: Het is een loterij. Echt. Je hebt vijftien jaar gewacht, en dan wint een student van negentien die zich vorige week inschreef. Niet omdat hij oneerlijk is. Omdat het systeem zo werkt. Het is een loterij met ons leven als inzet.
 추첨이에요. 진짜로요. 열다섯 해를 기다렸는데, 지난주에 등록한 열아홉 살 학생이 당첨돼요. 그 애가 부정해서가 아니라. 시스템이 그렇게 돌아가서요. 우리 삶을 판돈으로 건 추첨이에요.
 Noor: (zacht) Het is een loterij. Dat zeg ik ook altijd. Tegen mezelf, om drie uur 's nachts.
 (작게) 추첨이죠. 저도 늘 그렇게 말해요. 새벽 세 시에 저 자신한테.
@@ -149,7 +149,7 @@ Noor: (knikt, haar ogen nat) Ik wilde het niet zeggen. Ik wilde jullie verhaal v
 (끄덕인다, 눈이 젖는다) 말 안 하려고 했어요. 제 얘기가 아니라 두 분 얘기를 하고 싶었어요.
 Bram: (zacht) Misschien is het hetzelfde verhaal, Noor. Dan is het geen zwakte als jij erin staat. Dan is het een bewijs dat het overal is.
 (작게) 어쩌면 같은 이야기일지도 몰라, 노르. 그럼 네가 거기 들어가는 건 약점이 아니야. 그게 어디에나 있다는 증거지.
-Vader: (komt binnen met een plastic tas boodschappen, ziet het bezoek) Ah, de krant. (zet de tas neer) Schrijf maar op dat ik in 1987 in dit huis kwam met mijn vrouw en één koffer. Toen was het makkelijk. Je schreef je in, je wachtte een jaar, je kreeg een sleutel. Nu wachten mijn kinderen vijftien jaar en krijgen ze een loterij.
+Vader: (komt binnen met een plastic tas boodschappen, ziet het bezoek) Ah, de krant. (zet de tas neer) Schrijf maar op dat ik in 1987 in dit huis kwam wonen met mijn vrouw en één koffer. Toen was het makkelijk. Je schreef je in, je wachtte een jaar, je kreeg een sleutel. Nu wachten mijn kinderen vijftien jaar en krijgen ze een loterij.
 (장 본 비닐봉지를 들고 들어와 손님을 본다) 아, 신문사. (봉지를 내려놓는다) 이렇게 써요. 1987년에 아내랑 가방 하나 들고 이 집에 왔다고. 그땐 쉬웠어요. 등록하고, 1년 기다리면, 열쇠를 받았지. 지금 우리 애들은 열다섯 해 기다리고 추첨을 받아요.
 Bram: Wat is er veranderd, volgens u?
 뭐가 바뀌었다고 보세요?
@@ -245,8 +245,8 @@ Noor: Ik ook niet. Hij stuurde me een berichtje, vorige week. Alleen: "Dank je d
 저도 안 믿어요. 지난주에 저한테 메시지를 보냈어요. 그냥 "카메라를 똑바로 들어 줘서 고마워." 그게 다예요.
 Bram: Ik had het je doorgegeven. Hij deed het toch nog zelf. Dat is Lucas.
 내가 전했는데. 그래도 그가 직접 또 했네. 그게 뤼카스야.
-Bram: Omdat we in maart bijna van de trap zijn gevallen. (stil) Noor — als dit verhaal groter blijkt dan Samira en Joost, dan schrijf je het met Jip, niet alleen. En je vertelt het mij als eerste.
-3월에 우리가 계단에서 거의 굴러떨어졌으니까. (침묵) 노르 — 이 기사가 사미라랑 요스트보다 커지면, 혼자가 아니라 집이랑 써. 그리고 나한테 제일 먼저 말해.
+Bram: In maart zijn we bijna van de trap gevallen. (stil) Noor — als dit verhaal groter blijkt dan Samira en Joost, dan schrijf je het met Jip, niet alleen. En je vertelt het mij als eerste.
+3월에 우리, 계단에서 거의 굴러떨어질 뻔했어. (침묵) 노르 — 이 기사가 사미라랑 요스트보다 커지면, 혼자가 아니라 입이랑 써. 그리고 나한테 제일 먼저 말해.
 Noor: Als eerste. Niet Margreet?
 제일 먼저요. 마르흐레이트 말고요?
 Bram: (een korte stilte) Mij als eerste. Daarna doen we het zoals het hoort.
@@ -254,7 +254,7 @@ Bram: (een korte stilte) Mij als eerste. Daarna doen we het zoals het hoort.
 Noor: (kijkt hem aan, zegt niets, knikt)
 (그를 바라본다, 아무 말 없이 끄덕인다)
 Noor: (maandagochtend op de redactie, achter haar scherm, Jip naast haar) Jip. Kom eens kijken. Het kadaster. Die woning in Oost.
-(월요일 아침 편집국, 화면 앞, 옆에 집) 집. 이리 와 봐. 등기부. 오스트의 그 집.
+(월요일 아침 편집국, 화면 앞, 옆에 입) 입. 이리 와 봐. 등기부. 오스트의 그 집.
 Jip: (leest mee) Verkocht door de corporatie, vorig jaar april. Niet los. Als deel van een pakket. Tweehonderdtwaalf woningen in één keer.
 (같이 읽는다) 작년 4월에 조합이 팔았네. 단독이 아니라. 묶음으로. 한 번에 212채.
 Noor: Tweehonderdtwaalf. Aan wie?
@@ -290,7 +290,7 @@ Jip: Ze gaan zeggen dat alles volgens de regels ging.
 Bram: Misschien is dat ook zo. Dan schrijven we dat. Een legale verkoop kan nog steeds een verhaal zijn, als vijftien jaar wachten erdoor verdwijnt.
 그게 사실일 수도 있지. 그럼 그렇게 쓰자. 합법적인 매각도, 그걸로 열다섯 해의 기다림이 사라진다면 여전히 기사가 될 수 있어.
 Noor: Ik heb elf adressen in negen jaar gehad. Tweehonderdtwaalf in een week red ik wel.
-전 9년에 주소 열한 개를 거쳤어. 일주일에 212개쯤은 해내.
+전 9년에 주소 열한 개를 거쳤어요. 일주일에 212개쯤은 해낼 수 있어요.
 Femke: (komt aanlopen met haar jas nog aan, leest het scherm over hun schouders) Van Oosterhout. (stil) Ik zei het in maart. Een zaak over huizen. Over stenen.
 (외투를 입은 채 걸어와 어깨 너머로 화면을 읽는다) 판 오스터하우트. (침묵) 3월에 말했잖아. 집에 관한 사건. 벽돌에 관한.
 Jip: (zacht) Moeten we het Margreet vertellen? Vandaag?
@@ -324,7 +324,7 @@ de schoonouders — 장인·장모, 시부모
 het kadaster — 토지·건물 등기소, 등기부
 de aandeelhouder — 주주
 de oprichtingsakte — 설립 증서
-de vastgoed — 부동산
+het vastgoed — 부동산
 
 ## 문법·표현 정리
 Ik sta al vijftien jaar ingeschreven — al + 기간 + 현재형으로 "~째 ~하고 있다"(지속)

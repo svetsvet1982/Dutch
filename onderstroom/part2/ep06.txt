@@ -21,8 +21,8 @@ Noor: De directieverdieping?
 임원 층이요?
 Mirjam: De derde. Daar zitten Floris en de investeerders als ze er zijn. Daar kom je alleen met een uitnodiging.
 3층이요. 플로리스랑, 투자자들이 오면 거기 있어요. 초대받아야만 갈 수 있어요.
-Noor: Wat is het?
-뭔데요?
+Noor: En wat moet ik tekenen?
+그럼 뭘 서명해야 해요?
 Mirjam: Een geheimhoudingsverklaring. Standaard. Iedereen tekent hem. Je mag niets vertellen over klanten, modellen of code. Ook niet na je contract.
 비밀 유지 서약서요. 표준 양식이에요. 다들 서명해요. 고객, 모델, 코드에 대해 아무것도 말하면 안 돼요. 계약이 끝난 뒤에도요.
 Noor: (leest) "Bij overtreding is de werknemer een boete verschuldigd van vijftigduizend euro per overtreding."
@@ -273,14 +273,14 @@ Femke: Over jullie Woo-verzoek misschien. Dat kennen ze. Dat is geen bewijs dat 
 아마 너희 정보공개 청구 얘기일 거야. 그건 그쪽도 알잖아. 그게 너를 안다는 증거는 아니야.
 Noor: Nog niet.
 아직은요.
-Noor: Ik weet het niet. Floris heeft mijn scriptie gelezen. Hij zei: "Ik lees alles over de mensen die ik aanneem."
-모르겠어요. 플로리스가 제 논문을 읽었어요. "난 내가 뽑는 사람에 대해선 전부 읽는다"고 했어요.
+Noor: (stilte) En nog iets. Floris heeft mijn scriptie gelezen. Hij zei: "Ik lees alles over de mensen die ik aanneem."
+(침묵) 그리고 또 있어요. 플로리스가 제 논문을 읽었어요. "난 내가 뽑는 사람에 대해선 전부 읽는다"고 했어요.
 Femke: Alles over Nour Amrani. Of alles over Noor el Amrani?
 누르 암라니에 대해서 전부? 아니면 노르 엘 암라니에 대해서 전부?
 Noor: (blijft staan op de brug over de gracht) Dat is de vraag.
 (운하 위 다리에서 멈춰 서며) 그게 문제죠.
-Noor: (in de trein, typt aan Margreet) "Eerste dag goed. Morgen weer 9 uur. Woensdag teamuitje naar een klant in Rotterdam."
-(기차 안에서, 마르흐레이트에게 입력하며) "첫날 괜찮았어요. 내일도 9시. 수요일엔 팀 단체로 로테르담 고객사 방문."
+Noor: (in de trein, typt aan Margreet) "Eerste dag goed. Morgen weer 9 uur. Woensdag met het team naar een klant in Rotterdam."
+(기차 안에서, 마르흐레이트에게 입력하며) "첫날 괜찮았어요. 내일도 9시. 수요일엔 팀이랑 로테르담 고객사 방문."
 Margreet: [Bericht] Fijn, lieverd. Welke klant in Rotterdam?
 [메시지] 다행이에요, 우리 아가. 로테르담 어느 고객사요?
 Noor: (typt) "De gemeente. Afdeling Werk en Inkomen."

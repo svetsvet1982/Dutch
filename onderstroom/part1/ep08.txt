@@ -35,8 +35,8 @@ Femke: Dat is goed. Het betekent dat je nog geen Bert bent geworden.
 그거 좋은 거야. 아직 네가 버르트가 되지 않았다는 뜻이니까.
 Bram: Hoe lang duurde het bij jou? Voordat je je niet meer vies voelde?
 너는 얼마나 걸렸어? 더러운 기분이 안 들 때까지?
-Femke: (stilte) Drie jaar. En toen ben ik gestopt. Want dat was het moment waarop ik bang werd voor mezelf.
-(침묵) 3년. 그리고 그때 그만뒀어. 그때가 내가 나 자신을 무서워하기 시작한 순간이었거든.
+Femke: (stilte) Drie jaar. Toen voelde ik niets meer. En dat was het moment waarop ik bang werd voor mezelf.
+(침묵) 3년. 그때부터 아무 느낌이 없었어. 그리고 그때가 내가 나 자신을 무서워하기 시작한 순간이었어.
 Margreet: (maandagochtend, briefing) Goed nieuws. Johan heeft gisteren gebeld. Zijn week is voorbij. We mogen zijn verhaal gebruiken.
 (월요일 아침, 브리핑) 좋은 소식이에요. 요한이 어제 전화했어요. 일주일이 지났어요. 그의 이야기를 써도 된대요.
 Noor: Met zijn naam?
@@ -293,7 +293,7 @@ Femke: [Bericht] Dan zeg je: "Tot de laatste cent." Mannen met schulden tellen a
 [메시지] 그럼 이렇게 말해: "마지막 1센트까지요." 빚 있는 남자들은 늘 세거든.
 Bram: [Bericht] En woensdag?
 [메시지] 그럼 수요일은?
-Femke: [Bericht] Daar praten we morgen over. Met iedereen. Slaap niet in je dienst, jongen.
+Femke: [Bericht] Daar praten we morgen over. Met iedereen. Niet in slaap vallen tijdens je dienst, jongen.
 [메시지] 그건 내일 다 같이 얘기하자. 근무 중에 자지 마, 얘야.
 Bram: (stopt de envelop in zijn binnenzak, tegen zichzelf) Tot de laatste cent.
 (봉투를 안주머니에 넣으며, 혼잣말로) 마지막 1센트까지.
@@ -313,7 +313,7 @@ de woordvoerder | 더 보르트부르더르 | 대변인
 de uitspraak | 더 아위트스프라크 | 발언, 입장 표명; 판결
 benaderen → benaderd | 버나더런 → 버나더르트 | 접근하다
 de schatting | 더 스하팅 | 추정, 어림
-aanzienlijk | 안진레이크 | 상당한
+aanzienlijk | 안진럭 | 상당한
 zorgvuldig | 조르흐뷜더흐 | 신중한, 꼼꼼한
 de maatregel | 더 마트레이헐 | 조치
 mondeling | 몬덜링 | 말로, 구두로

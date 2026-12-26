@@ -161,8 +161,8 @@ Noor: En als ik het model niet eerlijk vind?
 그럼 제가 그 모델이 공정하지 않다고 생각하면요?
 Floris: Dan maak je het eerlijk. Je krijgt vanaf maandag toegang tot de productieomgeving. Alles. Je mag alles zien. Alle logs, alle data. Zoek maar. Als je iets vindt, verbeter je het. Voor de persconferentie.
 그럼 공정하게 만들면 돼요. 월요일부터 운영 환경 접근 권한을 줄게요. 전부요. 다 볼 수 있어요. 모든 로그, 모든 데이터. 찾아봐요. 뭔가 찾으면 고쳐요. 기자회견 전에요.
-Noor: (stilte) Na twee weken? De proeftijd duurt toch twee maanden?
-(침묵) 2주 만에요? 수습 기간은 두 달이잖아요?
+Noor: (stilte) Na drie weken? De proeftijd duurt toch twee maanden?
+(침묵) 3주 만에요? 수습 기간은 두 달이잖아요?
 Floris: Regels zijn er voor gewone mensen. (staat op, kijkt uit het raam naar de parkeerplaats) Weet je, ik heb gisteravond een journalist ontmoet. In Den Haag. Bram Hoekstra. Ken je hem?
 규칙은 평범한 사람들을 위한 거예요. (일어서서 창밖의 주차장을 본다) 그거 알아요? 어젯밤에 헤이그에서 기자 한 명을 만났어요. 브람 후크스트라. 알아요?
 Noor: (haar stem blijft gelijk) Van naam. Van dat stuk over de haven.
@@ -219,7 +219,7 @@ Noor: Dan is het nog slimmer. Dan staat een journalist van De Lantaarn op een po
 그럼 더 영리한 거죠. 데 란타른 기자가 무대에 서서 베리타스를 변호하는 거니까요. 그 뒤로는 아무도 우리를 못 믿겠죠.
 Femke: (zacht) Precies.
 (조용히) 바로 그거야.
-Bram: (komt erbij in het gesprek) Noor, ik hoor alles. Hanneke ook. We zitten in de redactie. Margreet ook.
+Bram: (komt erbij in het gesprek) Noor, ik hoor alles. Hanneke ook. We zitten op de redactie. Margreet ook.
 (통화에 들어오며) 노르, 다 듣고 있어. 하네커도. 편집국에 다 같이 있어. 마르흐레이트도.
 Margreet: (via de luidspreker) Noor, lieverd. Gaat het?
 (스피커로) 노르, 우리 아가. 괜찮아요?
@@ -271,8 +271,8 @@ Noor: (leest; haar adem stokt) Eerdere terugvordering: nul komma vierentwintig. 
 (읽는다; 숨이 막힌다) 과거 환수: 0.24. 수급 기간: 0.22. 한부모: 0.15. 언어 면제: 0.13.
 Noor: (scrolt; scrolt nog eens) Geen NAT_CAT. Nergens.
 (스크롤한다; 또 스크롤한다) NAT_CAT이 없어. 어디에도.
-Noor: (pakt haar schrift, slaat de pagina open van vorige week: "0,18 — NAT_CAT") Vorige week stond hij erop. Derde plaats. Nul komma achttien. In de auto van Sven.
-(공책을 집어 지난주 페이지를 편다: "0.18 — NAT_CAT") 지난주엔 있었어. 3위. 0.18. 스벤의 차 안에서.
+Noor: (pakt haar schrift, slaat de pagina open van twee weken geleden: "0,18 — NAT_CAT") Twee weken geleden stond hij erop. Derde plaats. Nul komma achttien. In de auto van Sven.
+(공책을 집어 2주 전 페이지를 편다: "0.18 — NAT_CAT") 2주 전엔 있었어. 3위. 0.18. 스벤의 차 안에서.
 Noor: (kijkt naar de datum onderaan het logbestand) "Laatst gewijzigd: gisteren, 23.47 uur."
 (로그 파일 맨 아래 날짜를 본다) "마지막 수정: 어제 23시 47분."
 Noor: (heel zacht) Gisteravond. Toen Floris met de mannen van beveiliging naar de serverruimte liep.

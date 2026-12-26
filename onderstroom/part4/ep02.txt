@@ -1,5 +1,5 @@
 # 4부 2화. Exportcontrole (수출 통제)
-수준: 중상급 (B2) | 장소: 헤이그 경제부 기자 브리핑실 → 정부 청사 앞 카페 → 국회 «Tweede Kamer» 복도 → 흐로닝언행 기차·전화 → 아인트호번 토요 시장 | 시간: 2027년 9월 셋째 주, 수요일 → 토요일
+수준: 중상급 (B2) | 장소: 헤이그 경제부 기자 브리핑실 → 정부 청사 앞 카페 → 국회 «Tweede Kamer» 복도 → 암스테르담 편집국·노르트 발코니 → 아인트호번 토요 시장 | 시간: 2027년 9월 셋째 주, 수요일 → 토요일
 핵심 표현: Wij treden niet in details · In nauw overleg met bondgenoten · Het lijkt erop dat… · Daar ga ik niet over
 
 ## 대화
@@ -90,7 +90,7 @@ Noor: Hoe vaak besliste Den Haag anders dan u adviseerde?
 Ambtenaar: (lacht kort) Vroeger: bijna nooit. De laatste jaren: vaker. (stilte) Er kwam soms iemand van de Amerikaanse ambassade op bezoek. Niet bij ons. Bij het ministerie. En de week erna veranderde een advies.
 (짧게 웃으며) 예전엔 거의 없었어요. 최근 몇 년은 더 자주요. (침묵) 가끔 미국 대사관에서 누가 방문했어요. 우리 쪽 말고. 경제부에요. 그러면 그다음 주에 권고가 바뀌었죠.
 Bram: Veranderde, of werd veranderd?
-바뀐 거예요, 아니면 바꿔진 거예요?
+저절로 바뀐 거예요, 아니면 누가 바꾼 거예요?
 Ambtenaar: (kijkt hem lang aan) U bent precies zo lastig als ze zeggen.
 (그를 오래 바라보며) 소문만큼 까다로우시네요.
 Bram: Mag ik uw naam gebruiken?
@@ -177,7 +177,7 @@ Lucas: Tweehonderdvijftigduizend. Voor een koffie.
 25만이라. 커피 한 잔에.
 Jip: En alle drie werken op dezelfde afdeling. Spiegels. EUV-optiek.
 그리고 세 명 다 같은 부서에서 일해요. 거울이요. EUV 광학.
-Noor: Dezelfde afdeling als waar Li Wei onderzoek over doet.
+Noor: Precies het onderwerp waar Li Wei onderzoek naar doet.
 리웨이가 연구하는 분야랑 같은 부서네.
 Jip: Precies. (stilte) Iedereen kijkt naar de student met de kat. En ondertussen biedt iemand de engineers zelf een kwart miljoen.
 바로 그거예요. (침묵) 다들 고양이 키우는 학생만 쳐다보고. 그동안 누군가는 엔지니어들한테 직접 25만 유로를 제안하고 있어요.
@@ -189,8 +189,8 @@ Bram: (zonder op te kijken) Zijn moeder.
 (고개를 들지 않은 채) 엄마겠지.
 Noor: Om drie uur 's middags.
 오후 세 시인데요.
-Femke: (woensdagavond, op Bram's balkon in Noord; ze kijkt naar de tekening op het servetje) Een brug met een wachttoren.
-(수요일 저녁, 노르트의 브람 집 발코니; 냅킨의 그림을 바라보며) 망루가 달린 다리라.
+Femke: (donderdagavond, op Brams balkon in Noord; ze kijkt naar de tekening op het servetje) Een brug met een wachttoren.
+(목요일 저녁, 노르트의 브람 집 발코니; 냅킨의 그림을 바라보며) 망루가 달린 다리라.
 Bram: Zegt het je iets?
 뭐 짚이는 거 있어?
 Femke: (lange stilte) Vroeger, bij de politie, hoorde ik weleens over een bureau. Opgericht door oud-medewerkers van de diensten. Militaire inlichtingen, AIVD, politie. Ze doen "bedrijfsonderzoek". (stilte) Ik weet de naam niet meer. Iets met "wacht".
@@ -225,8 +225,8 @@ Bram: Omdat jij ze op je balkon voert. Niet op de gang.
 넌 그런 전화를 복도가 아니라 발코니에서 하니까.
 Femke: (lacht, voor het eerst die avond) Touché.
 (그날 저녁 처음으로 웃으며) 한 방 먹었네.
-Margreet: (donderdagochtend, bij de koffieautomaat; ze heeft de Kamervragen van Haak uitgeprint) Willemijn Haak. Ik ken haar. Ze is ambitieus, maar niet dom. (stilte) Wil je dat ik haar bel? Misschien vertelt ze mij meer dan jou.
-(목요일 아침, 커피 자판기 옆; 하크의 국회 질의를 출력해 들고 있다) 빌레마인 하크. 나 그 사람 알아. 야심은 있지만 멍청하진 않아. (침묵) 내가 전화해 줄까? 너보다는 나한테 더 말해 줄지도 몰라.
+Margreet: (vrijdagochtend, bij de koffieautomaat; ze heeft de Kamervragen van Haak uitgeprint) Willemijn Haak. Ik ken haar. Ze is ambitieus, maar niet dom. (stilte) Wil je dat ik haar bel? Misschien vertelt ze mij meer dan jou.
+(금요일 아침, 커피 자판기 옆; 하크의 국회 질의를 출력해 들고 있다) 빌레마인 하크. 나 그 사람 알아. 야심은 있지만 멍청하진 않아. (침묵) 내가 전화해 줄까? 너보다는 나한테 더 말해 줄지도 몰라.
 Bram: (vult zijn beker) Nee, dank je. Ze heeft het van een dossier zonder afzender. Dat weten we al.
 (컵을 채우며) 아니요, 괜찮아요. 보낸 사람 없는 서류에서 받은 거예요. 그건 이미 알아요.
 Margreet: Een dossier zonder afzender. (ze knikt langzaam) Dat is jammer. Dan kan ik je niet helpen.

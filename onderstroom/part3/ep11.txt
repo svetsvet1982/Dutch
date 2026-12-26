@@ -11,7 +11,7 @@ Heit: (op het dek van een oude houten zeilboot; een man van vijfenzeventig met e
 (낡은 나무 요트 갑판 위; 너무 파란 새 모자를 쓴 일흔다섯 살 남자) 좋은 아침이다, 얘야. 늦었구나. 바람은 기다려 주지 않아.
 Bram: (lacht) Goeiemoarn, heit. Mooie pet.
 (웃으며) 좋은 아침이에요, 아버지. 모자 멋지네요.
-Heit: (trekt de pet dieper over zijn ogen) Dy famke hat him kocht. Ik moat him drage. Oars wurdt se lilk.
+Heit: (trekt de pet dieper over zijn ogen) Dat famke hat him kocht. Ik moat him drage. Oars wurdt se lilk.
 (모자를 눈 위로 더 깊이 눌러 쓰며) 저 아이가 사 왔다. 써야지. 안 그러면 화낸다.
 Lieke: Opa zegt dat ik boos word als hij hem niet draagt. Dat is niet waar. Ik word alleen een beetje teleurgesteld.
 할아버지가 모자 안 쓰면 내가 화낸대. 그건 사실이 아니야. 그냥 조금 실망할 뿐이지.
@@ -35,7 +35,7 @@ Bram: Iedereen zegt dat ik er moe uitzie.
 다들 제가 피곤해 보인대요.
 Heit: Dan sil it wol wier wêze. (stilte) Moandei wie der in auto by de doarpstsjerke. Swart. Mei in Brabânsk kenteken. Twa oeren lang.
 그럼 사실이겠지. (침묵) 월요일에 마을 교회 옆에 차가 한 대 있었다. 검은색. 브라반트 번호판이었어. 두 시간 동안.
-Bram: (opent zijn ogen) Heeft u het kenteken?
+Bram: (opent zijn ogen) Heb je het kenteken?
 (눈을 뜨며) 번호판 적으셨어요?
 Heit: Ik bin boer. Ik skriuw alles op. (hij geeft Bram een papiertje uit zijn borstzak)
 난 농부다. 다 적어 두지. (가슴 주머니에서 쪽지를 꺼내 브람에게 건넨다)
@@ -181,7 +181,7 @@ Lieke: Nee, luister. (ze trekt haar knieën op) Als je nu stopt, dan weten ze da
 아니, 들어 봐. (무릎을 끌어안으며) 지금 그만두면, 그 사람들은 이게 통한다는 걸 알게 되잖아. 그럼 또 할 거야. 다른 사람한테. 다른 애한테.
 Bram: Waar heb je dat geleerd?
 그런 건 어디서 배웠어?
-Lieke: Van jou. (stilte) En van oma. Oma zegt dat je opa in 1999 bijna zijn land kwijtraakte. En dat er toen een vrouw van de krant kwam. En dat zij niet stopte. Ook niet toen de wethouder haar belde.
+Lieke: Van jou. (stilte) En van oma. Oma zegt dat opa in 1999 bijna zijn land kwijtraakte. En dat er toen een vrouw van de krant kwam. En dat zij niet stopte. Ook niet toen de wethouder haar belde.
 아빠한테서. (침묵) 그리고 할머니한테서. 할머니가 그러는데, 1999년에 할아버지가 땅을 거의 잃을 뻔했대. 그때 신문사에서 어떤 아줌마가 왔대. 그리고 그 아줌마는 안 그만뒀대. 시의원이 전화했을 때도.
 Bram: (zijn ogen worden nat) Oma vertelt te veel.
 (눈시울이 젖으며) 할머니는 말이 너무 많으셔.
@@ -263,12 +263,12 @@ Femke: Ze wilde dat je stopte.
 그녀는 네가 그만두길 바랐지.
 Bram: Ze wilde dat ik vrij nam. Dat is wat anders. (stilte) Iedere hoofdredacteur zou dat zeggen. Iedere vriend ook.
 쉬길 바란 거야. 그건 다른 거지. (침묵) 어느 편집국장이라도 그렇게 말했을 거야. 어느 친구라도.
-Femke: Ja. (stilte) En ze stelde voor om met het gif te beginnen. En de grond tot na 1 oktober te laten liggen. Net als in juni. "Eén verhaal tegelijk."
-그래. (침묵) 그리고 독극물부터 하고 땅은 10월 1일 이후로 미루자고 했어. 6월처럼. "한 번에 한 기사씩."
-Bram: (zit doodstil) Net als in juni.
-(꼼짝 않고 앉아) 6월처럼.
-Femke: Ik zeg niks. Ik leg alleen twee dingen naast elkaar. (ze legt twee briefjes op tafel) Juni: "Het gif eerst. Het land komt later." Gisteren: "Het gif afmaken. De grond kan later."
-난 아무 말도 안 해. 두 가지를 나란히 놓을 뿐이야. (탁자 위에 쪽지 두 장을 놓으며) 6월: "독극물이 먼저. 땅은 나중." 어제: "독극물 마무리. 땅은 나중에."
+Femke: Ja. (stilte) En ze stelde voor om met het gif te beginnen. En de grond tot na 1 oktober te laten liggen. Net als begin juli. "Eén verhaal tegelijk."
+그래. (침묵) 그리고 독극물부터 하고 땅은 10월 1일 이후로 미루자고 했어. 7월 초처럼. "한 번에 한 기사씩."
+Bram: (zit doodstil) Net als begin juli.
+(꼼짝 않고 앉아) 7월 초처럼.
+Femke: Ik zeg niks. Ik leg alleen twee dingen naast elkaar. (ze legt twee briefjes op tafel) Begin juli: "Het gif eerst. Het land komt later." Gisteren: "Het gif afmaken. De grond kan later."
+난 아무 말도 안 해. 두 가지를 나란히 놓을 뿐이야. (탁자 위에 쪽지 두 장을 놓으며) 7월 초: "독극물이 먼저. 땅은 나중." 어제: "독극물 마무리. 땅은 나중에."
 Bram: (kijkt lang naar de briefjes) Ze is voorzichtig. Ze is altijd voorzichtig geweest.
 (쪽지를 오래 바라보며) 그녀는 신중한 거야. 늘 신중했어.
 Femke: Misschien. (stilte) Wat doe je, Bram?

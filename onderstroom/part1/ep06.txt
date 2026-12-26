@@ -91,7 +91,7 @@ Margreet: Goed. Vraag hem naar Kadezicht, naar Dennis Kok, en naar die zwarte au
 좋아요. 카더지흐트랑 데니스 콕, 그리고 그 검은 차에 대해 물어봐요. 그다음에 곧장 이리로 와요.
 Lucas: Wie is Erik?
 에릭이 누구예요?
-Noor: Bram zijn beste bron. Rechercheur. Ze kennen elkaar al twintig jaar.
+Noor: Brams beste bron. Rechercheur. Ze kennen elkaar al twintig jaar.
 브람의 최고 취재원이요. 형사예요. 둘이 20년째 알고 지내요.
 Femke: (zachtjes) Erik Veenstra. Ik heb hem gekend bij de politie. Hij weet veel. Misschien iets te veel.
 (조용히) 에릭 페인스트라. 경찰에 있을 때 알았어. 아는 게 많아. 어쩌면 좀 너무 많이.
@@ -103,7 +103,7 @@ Erik: (in het café, met een biertje) Bram Hoekstra. Je ziet er tien jaar jonger
 (카페에서, 맥주를 들고) 브람 후크스트라. 열 살은 젊어 보이네. 수염은 어떻게 한 거야?
 Bram: Een vriendin met een schaar.
 가위 든 친구 하나.
-Erik: (lacht) Een vriendin. Eindelijk. Na Sanne dacht ik dat je in een klooster zou gaan.
+Erik: (lacht) Een vriendin. Eindelijk. Na Sanne dacht ik dat je het klooster in zou gaan.
 (웃으며) 친구라. 드디어. 산너 이후론 수도원에 들어갈 줄 알았지.
 Bram: Niet dat soort vriendin, Erik.
 그런 친구 아니야, 에릭.
@@ -127,10 +127,10 @@ Erik: Of ik dat nog weet. Jij schreef het verhaal, ik kreeg een berisping.
 기억나냐고. 넌 기사를 썼고, 난 징계를 받았지.
 Bram: En de boekhouder kwam terug. Levend.
 그리고 회계사는 돌아왔지. 살아서.
-Erik: Dankzij jouw verhaal, ja. Daarom zit ik hier nog. (drinkt) Kees zei toen al: "Die Hoekstra wordt goed, of hij wordt dood."
+Erik: Dankzij jouw verhaal, ja. Daarom zit ik hier nog. (drinkt) Kees zei toen al: "Die Hoekstra wordt heel goed, of hij gaat dood."
 네 기사 덕분이지. 그래서 내가 아직 여기 앉아 있는 거고. (마시며) 케이스가 그때 벌써 그랬어: "저 후크스트라는 대단한 기자가 되든가, 죽든가 할 거다."
 Bram: Kees zegt veel.
-케이스는 말이 많아요.
+케이스는 말이 많지.
 Erik: Kees heeft meestal gelijk. Hoe gaat het met de oude man?
 케이스는 대개 맞는 말을 하지. 그 영감님은 어떻게 지내?
 Bram: Kadezicht Logistiek. Zegt die naam je iets?
@@ -141,7 +141,7 @@ Bram: Ze betalen mensen in de haven. Elke maand. Vijfduizend euro per persoon.
 항구 사람들한테 돈을 줘. 매달. 한 사람당 5천 유로씩.
 Erik: Waar heb je dat vandaan?
 그거 어디서 알았어?
-Bram: Dat weet je dat ik dat niet zeg.
+Bram: Je weet dat ik dat niet zeg.
 내가 그건 말 안 하는 거 알잖아.
 Erik: (glimlacht) Bronbescherming. Natuurlijk. (kijkt rond) Dit blijft tussen ons?
 (미소 지으며) 취재원 보호. 당연하지. (주위를 둘러보며) 이건 우리끼리만이야?
@@ -275,8 +275,8 @@ Margreet: (glimlacht vermoeid) Je zegt dat elke keer. En je doet het nooit.
 (피곤하게 미소 지으며) 맨날 그 말 하죠. 그리고 한 번도 안 하고.
 Bram: En jij? Jij slaapt ook nooit.
 그럼 당신은요? 당신도 절대 안 자잖아요.
-Margreet: Ik ben hoofdredacteur. Ik slaap als de krant betaald is. (kijkt naar de foto met de cheque) Dat is al lang niet meer gebeurd.
-난 편집장이에요. 매체 돈 문제가 해결되면 잘 거예요. (수표 사진을 보며) 그런 일은 벌써 오래전부터 없었네요.
+Margreet: Ik ben hoofdredacteur. Ik slaap als alle rekeningen betaald zijn. (kijkt naar de foto met de cheque) Dat is al lang niet meer gebeurd.
+난 편집장이에요. 청구서가 다 해결되면 잘 거예요. (수표 사진을 보며) 그런 일은 벌써 오래전부터 없었네요.
 Bram: Gaat het slecht? Met het geld?
 안 좋아요? 돈 사정이요?
 Margreet: Het gaat zoals altijd. Maak jij je maar zorgen om de haven. Om het geld maak ik me zorgen.
@@ -321,7 +321,7 @@ de bronbescherming | 더 브론버스헤르밍 | 취재원 보호
 het signaal (mv. signalen) | 헷 시냘 | 신호; (수사) 첩보
 het spoor | 헷 스포르 | 흔적, 단서
 het rooster | 헷 로스터르 | 근무표, 일정표
-het lopend onderzoek | 헷 로펀트 온더르주크 | 진행 중인 수사
+het lopende onderzoek | 헷 로펀더 온더르주크 | 진행 중인 수사
 de beheerder | 더 버헤이르더르 | 관리자
 zich ziek melden | 지흐 지크 멜던 | 병가를 내다
 

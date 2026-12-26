@@ -3,7 +3,7 @@
 핵심 표현: Dit schaadt de bilaterale betrekkingen · Wij betreuren… · Het gesprek was constructief · Ten aanzien van…
 
 ## 대화
-Noor: (donderdagochtend om half acht, in de redactie; op het grote scherm een livestream uit Beijing; twee vlaggen, twee lessenaars) Hij begint. De minister.
+Noor: (donderdagochtend om half acht, in de redactie; op het grote scherm een livestream uit Peking; twee vlaggen, twee lessenaars) Hij begint. De minister.
 (목요일 아침 일곱 시 반, 편집국; 대형 화면에 베이징 생중계; 깃발 두 개, 연단 두 개) 시작해요. 장관이요.
 Minister: (op het scherm, in een donkerblauw pak, naast een Chinese collega; hij leest van een papier) Ik heb vandaag een open en constructief gesprek gevoerd met mijn Chinese ambtgenoot. Ten aanzien van de situatie bij Kempen Semiconductors hebben wij afgesproken de dialoog voort te zetten.
 (화면 속, 짙은 남색 정장 차림으로 중국 측 상대 옆에 서서 종이를 읽는다) 오늘 중국 측 상대와 개방적이고 건설적인 대화를 나눴습니다. 켐펀 세미컨덕터스 상황과 관련해 대화를 계속하기로 합의했습니다.
@@ -23,8 +23,8 @@ Journalist: (op het scherm) En Kempen Dongguan? Worden de leveringen hervat?
 (화면 속) 켐펀 둥관은요? 납품이 재개됩니까?
 Minister: Ik kan bevestigen dat er vanaf volgende week een beperkt aantal leveringen wordt hervat. Voor de Europese auto-industrie. (stilte) Als teken van goede wil. Van beide kanten.
 다음 주부터 제한된 양의 납품이 재개된다는 점은 확인해 드릴 수 있습니다. 유럽 자동차 업계를 위해서요. (침묵) 선의의 표시로서. 양측 모두의.
-Noor: (typt al) Ik bel Ruys.
-(벌써 입력하며) 라위스한테 전화할게요.
+Bram: (schrijft iets op) Noor. Bel straks Ruys.
+(뭔가 적으며) 노르. 이따 라위스한테 전화해 봐.
 Noor: Twee keer "constructief" in tien minuten.
 10분 동안 "건설적" 두 번이네요.
 Femke: (vanuit de hoek, met een kop thee) Bij drie keer is het oorlog.
@@ -177,7 +177,7 @@ Bram: Dank je. Voor daarboven.
 고마워요. 위층에서의 일.
 Margreet: (glimlacht, en voor het eerst in weken lijkt het oprecht moe) Ik ben de hoofdredacteur, Bram. Dat is mijn werk. (ze loopt weg)
 (미소 짓는다; 몇 주 만에 처음으로 진심으로 지쳐 보인다) 난 편집국장이야, 브람. 그게 내 일이지. (걸어간다)
-Ruys: (donderdagmiddag, aan de telefoon met Noor, op de speaker) Ja. Vanaf maandag. Tien procent van de normale hoeveelheid. Uit Dongguan. (stilte) Ik hoorde het om half acht. Uit Beijing. Op de radio.
+Ruys: (donderdagmiddag, aan de telefoon met Noor, op de speaker) Ja. Vanaf maandag. Tien procent van de normale hoeveelheid. Uit Dongguan. (stilte) Ik hoorde het om half acht. Uit Peking. Op de radio.
 (목요일 오후, 노르와 스피커폰 통화) 네. 월요일부터요. 평소 물량의 10%요. 둥관에서요. (침묵) 일곱 시 반에 들었어요. 베이징 소식으로. 라디오로요.
 Noor: Ook u? Uit het nieuws?
 라위스 씨도요? 뉴스로요?
@@ -223,7 +223,7 @@ Hanneke: (haar stem trilt) Anouk zei dat Hugo op vrijdag al belde. Vóór maanda
 (목소리가 떨린다) 아나우크는 휘호가 금요일에 이미 전화했다고 했어. 월요일 전에. (침묵) 그런데 서류는 일요일에야 열람됐어. 그건 안 맞아, 브람. 금요일이 일요일보다 먼저잖아.
 Femke: (na een stilte) Dan had ze het formulier niet nodig om de naam te kennen. Ze had de naam al op donderdag. In de vergadering. Met haar eigen pen. (stilte) Op zondag keek ze alleen of het formulier nog iets anders zei. Of wie er nog meer op stond.
 (침묵 뒤) 그럼 그녀는 이름을 알기 위해 서류가 필요 없었던 거야. 목요일 회의 때 이미 이름을 알았으니까. 자기 펜으로. (침묵) 일요일엔 그 서류에 다른 내용이 있는지 확인한 것뿐이지. 아니면 누가 또 적혀 있는지.
-Hanneke: (fluistert) Of iemand anders gebruikte Ellen's account. Iemand van IT. Iemand die wist dat Ellen weg was.
+Hanneke: (fluistert) Of iemand anders gebruikte Ellens account. Iemand van IT. Iemand die wist dat Ellen weg was.
 (속삭이며) 아니면 다른 누가 엘런 계정을 썼거나. IT 쪽 누군가. 엘런이 없다는 걸 아는 누군가.
 Femke: (kijkt haar lang aan) Ja. (stilte) Dat kan ook. Daarom zeggen we het niet hardop. Nog niet.
 (그녀를 오래 바라보며) 그래. (침묵) 그럴 수도 있지. 그래서 아직 소리 내서 말하지 않는 거야. 아직은.
@@ -257,7 +257,7 @@ Hanna: [SMS] Hij zegt: "Dat is het verkeerde antwoord." (stilte) Hij zegt: "Als 
 [SMS] 그 애가 그러네요: "틀린 대답이에요." (침묵) "안 오시면 그 사람들이 이기는 거예요. 토요일에 시장으로 오세요. 저랑 하나 교수님이랑. 치즈 가게로요."
 Bram: [SMS] (na een lange stilte) Niet deze zaterdag. Ik heb hockey. Volgende.
 [SMS] (긴 침묵 뒤) 이번 토요일은 말고요. 하키가 있어요. 다음 주에요.
-Toon: (vrijdagmiddag, aan de telefoon; op de achtergrond het geluid van een melkrobot) Bram. Ik heb een brief gekregen. Van de coöperatie. (stilte) Onze melk gaat voor een deel naar China. Poeder voor babies. Ze schrijven dat "door politieke spanningen" de prijs volgende maand misschien daalt.
+Toon: (vrijdagmiddag, aan de telefoon; op de achtergrond het geluid van een melkrobot) Bram. Ik heb een brief gekregen. Van de coöperatie. (stilte) Onze melk gaat voor een deel naar China. Poeder voor baby's. Ze schrijven dat "door politieke spanningen" de prijs volgende maand misschien daalt.
 (금요일 오후, 전화로; 뒤에서 착유 로봇 소리) 브람. 편지를 받았소. 협동조합에서. (침묵) 우리 우유 일부가 중국으로 가오. 아기들 분유로. "정치적 긴장 때문에" 다음 달 가격이 떨어질 수도 있다고 적혀 있더군.
 Bram: (sluit zijn ogen) Het spijt me, Toon.
 (눈을 감으며) 죄송해요, 톤.
@@ -293,11 +293,11 @@ Femke: [Signal] Niets. (stilte) Dat is de enige vraag waar mijn boekje geen antw
 [시그널] 아무것도. (침묵) 그게 내 수첩이 답을 못 하는 유일한 질문이야. 누가도 아니고. 언제도 아니고. 왜.
 Bram: [Signal] Vandaag zei ze nee tegen de uitgever. Voor ons. (stilte) Zoals ze in 1998 nee zei. Tegen zijn vader. Over de notaris.
 [시그널] 오늘 그녀가 발행인한테 싫다고 했어. 우리를 위해서. (침묵) 1998년에 싫다고 했던 것처럼. 그 아버지한테. 공증인 건으로.
-Femke: [Signal] (een lange pauze) Over de notaris. (stilte) Iemand die in 1998 nee zei tegen het stuk over Van Oosterhout… en in 2027 zijn zoon de naam van Jip gaf? (stilte) Of iemand die in 1998 leerde dat nee zeggen niet werkt. En toen iets anders koos.
+Femke: [Signal] (een lange pauze) Over de notaris. (stilte) Iemand die in 1998 nee zei tegen het tegenhouden van het stuk over Van Oosterhout… en in 2027 zijn zoon de naam van Jip gaf? (stilte) Of iemand die in 1998 leerde dat nee zeggen niet werkt. En toen iets anders koos.
 [시그널] (긴 공백) 공증인 건으로라. (침묵) 1998년에 판 오스터하우트 기사에 대한 거절에 맞섰던 사람이… 2027년에 그 아들한테 입의 이름을 줬다고? (침묵) 아니면 1998년에 거절이 통하지 않는다는 걸 배우고. 그래서 다른 걸 택한 사람이거나.
 Bram: [Signal] Ik weet het niet, Femke.
 [시그널] 모르겠어, 펨커.
-Femke: [Signal] Ik ook niet. (stilte) Slaap. Morgen is het zaterdag. Ga naar Lieke's hockey. Kijk naar iets dat waar is.
+Femke: [Signal] Ik ook niet. (stilte) Slaap. Morgen is het zaterdag. Ga naar Liekes hockey. Kijk naar iets dat waar is.
 [시그널] 나도 몰라. (침묵) 자. 내일 토요일이야. 리커 하키 보러 가. 진짜인 걸 좀 봐.
 Bram: [Signal] Femke. De foto bij de flat. De eerste avond. (stilte) Dat was in oktober. Toen stond het in de planning.
 [시그널] 펨커. 기숙사 앞 사진. 첫날 밤. (침묵) 그건 10월이었어. 그땐 일정표에 있었지.
@@ -320,7 +320,7 @@ de gevoelens | 더 허푸런스 | 감정
 de uitgever | 더 아위트헤페르 | 발행인
 de adverteerder | 더 아드페르테이르더르 | 광고주
 de zuivelcoöperatie | 더 자위펄코오페라시 | 낙농 협동조합
-de baggeraar | 더 바허라르 | 준설 업체
+het baggerbedrijf | 헷 바허르버드레이프 | 준설 회사
 evenwichtig | 에펀비흐티흐 | 균형 잡힌
 de pochet | 더 포셋 | 행커치프(가슴 장식 손수건)
 het logbestand | 헷 로흐버스탄트 | 로그 파일

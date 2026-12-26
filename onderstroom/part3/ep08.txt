@@ -203,7 +203,7 @@ Ruud: (komt erbij, met een bord bitterballen; in hetzelfde pak als op Toons erf)
 (비터발렌 접시를 들고 다가온다; 톤의 마당에서 입었던 그 정장 차림) 바우터! 이쪽이 새로 온 친구? (입과 악수하며) 뤼트 메르턴스야. 브라반트 토지.
 Jip: Jip. Aangenaam.
 입이에요. 반갑습니다.
-Ruud: (tegen Wouter, lacherig) Ik had laatst journalisten bij een boer. Uit Amsterdam. In nieuwe laarzen. (hij lacht) Een boer zei dat ze naar de visser waren gestuurd.
+Ruud: (tegen Wouter, lacherig) Ik had laatst journalisten bij een boer. Uit Amsterdam. In nieuwe laarzen. (hij lacht) Een boer zei dat de visser ze had gestuurd.
 (바우터에게, 낄낄대며) 요전에 어떤 농부네 기자들이 왔더라고. 암스테르담에서. 새 장화 신고. (웃으며) 농부 말로는 그 어부가 보냈다던데.
 Jip: (neemt een bitterbal en verbrandt zijn mond; hij zegt niets)
 (비터발 하나를 집어 먹다 입을 덴다; 아무 말도 하지 않는다)
@@ -247,7 +247,7 @@ Hugo: (kijkt over het gazon) Sommigen geld. Sommigen een verhaal. (stilte) En so
 (잔디밭 너머를 바라보며) 어떤 이는 돈을. 어떤 이는 기사를. (침묵) 그리고 어떤 이는 그냥 누가 잘했다고 말해 주길 바라지.
 Wouter: (lacht) Hugo, je maakt de jongen bang.
 (웃으며) 휘호, 애 겁주지 마세요.
-Hugo: (legt een hand op Jip's schouder; precies op de plek waar Wouter dat ook doet) Ik maak niemand bang. Ik ben de vriendelijkste man van Brabant. Vraag het maar aan de boeren. (hij loopt weg naar andere gasten) Geniet van de avond, Jip. Je hebt het verdiend.
+Hugo: (legt een hand op Jips schouder; precies op de plek waar Wouter dat ook doet) Ik maak niemand bang. Ik ben de vriendelijkste man van Brabant. Vraag het maar aan de boeren. (hij loopt weg naar andere gasten) Geniet van de avond, Jip. Je hebt het verdiend.
 (입의 어깨에 손을 얹는다; 바우터가 손을 얹던 바로 그 자리에) 난 아무도 겁주지 않아. 난 브라반트에서 제일 친절한 사람이야. 농부들한테 물어봐. (다른 손님들 쪽으로 걸어가며) 즐거운 저녁 보내, 입. 넌 그럴 자격이 있어.
 Jip: (die nacht, op het perron van station Boxtel; de laatste trein; hij belt met een trillende stem) Bram. Hij weet het.
 (그날 밤, 박스털역 승강장; 막차; 떨리는 목소리로 전화하며) 브람. 그 사람 알아요.
@@ -281,7 +281,7 @@ Jip: En Mertens was er. Hij lachte om "journalisten in nieuwe laarzen". Die naar
 그리고 메르턴스도 있었어요. "새 장화 신은 기자들"을 비웃었어요. "그 어부"가 보냈다는 기자들이요.
 Femke: [Signal] Nummer 36. Uitkomst?
 [시그널] 36번. 결과는?
-Bram: [Signal] Ze pakten alleen Jip's pen af. Niemand anders. Hugo noemde "iemand bij een kleine krant in Amsterdam".
+Bram: [Signal] Ze pakten alleen Jips pen af. Niemand anders. Hugo noemde "iemand bij een kleine krant in Amsterdam".
 [시그널] 입의 펜만 빼앗았어. 다른 사람은 아무도 안. 휘호가 "암스테르담 작은 신문사의 누군가"를 언급했어.
 Femke: [Signal] Wie wist van de pen?
 [시그널] 펜에 대해선 누가 알았어?
@@ -292,7 +292,7 @@ Femke: [Signal] Wie had het formulier nog meer in handen?
 Bram: [Signal] De secretaresse van de hoofdredactie. Het archief. De scanner. (stilte) Te veel. Weer te veel.
 [시그널] 편집국장 비서. 자료실. 스캐너. (침묵) 너무 많아. 또 너무 많아.
 Femke: [Signal] Ik schrijf: waarschijnlijk. Niet: zeker. Ga slapen, Bram.
-[시그널] "가능성 높음"이라고 적을게. "확실"이 아니라. 자, 브람.
+[시그널] "가능성 높음"이라고 적을게. "확실"이 아니라. 가서 자, 브람.
 Bram: (zet zijn telefoon weg en kijkt naar de donkere gracht) Ze wisten het van tevoren. (stilte) Allemaal. Altijd.
 (휴대폰을 내려놓고 어두운 운하를 바라보며) 그들은 미리 알았어. (침묵) 전부. 언제나.
 Lucas: [SMS] Sorry voor zaterdag. Ik was moe. Mijn moeder had een slechte week.
@@ -314,7 +314,7 @@ het ambtsgeheim | 헷 암츠허헤임 | 공무상 비밀
 schenden | 스헨던 | (의무·비밀을) 위반하다, 침해하다
 vertrouwelijk | 페르트라우얼럭 | 기밀의, 비공개의
 de werkgroep | 더 베르크흐룹 | 실무팀, 작업 그룹
-de gedeputeerde | 더 헤데퓌테이르더 | 도 집행위원(주 정부 각료)
+de gedeputeerde | 더 허데퓌테이르더 | 도 집행위원(주 정부 각료)
 de beleidsadviseur | 더 벌레이츠아드피쇠르 | 정책 보좌관
 inhuren | 인휘런 | (외부 인력을) 고용하다, 쓰다
 de belangenverstrengeling | 더 벌랑언페르스트렝얼링 | 이해 충돌

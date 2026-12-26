@@ -68,7 +68,7 @@ Jip: (zet zijn koptelefoon helemaal af; kijkt naar de deur; een lange seconde) H
 Yasmin: (fluistert) Het is bijna middernacht.
 (속삭인다) 거의 자정이에요.
 Jip: (loopt naar de deur, opent hem; de gang is leeg; een koude wind van het IJ) Raar. Er is niemand.
-(문으로 걸어가 연다; 복도는 비었다; 이에이 강의 찬 바람) 이상하네. 아무도 없어.
+(문으로 걸어가 연다; 복도는 비었다; 이에 강의 찬 바람) 이상하네. 아무도 없어.
 Yasmin: (achter hem) Daar. Op de mat.
 (그의 뒤에서) 저기요. 매트 위에.
 Jip: (bukt; een bruine envelop, zonder postzegel) Wacht… er ligt een envelop op de mat.
@@ -76,7 +76,7 @@ Jip: (bukt; een bruine envelop, zonder postzegel) Wacht… er ligt een envelop o
 Yasmin: Wat staat erop?
 뭐라고 적혀 있어요?
 Jip: (leest, en zijn gezicht verandert) "Voor Bram Hoekstra. Persoonlijk."
-(읽는다, 얼굴이 변한다) "브람 훅스트라에게. 친전."
+(읽는다, 얼굴이 변한다) "브람 후크스트라에게. 친전."
 Yasmin: (heel stil) Zoals in hoofdstuk één.
 (아주 조용히) 1장처럼요.
 Jip: (voelt aan de envelop, zonder hem te openen) Iets kleins en hards. (stil) Een USB-stick, denk ik.
@@ -86,7 +86,7 @@ Yasmin: Moeten we hem openen? In jouw laptop?
 Jip: (bijna een lach) Nee. (stil) Nooit. Eerst bellen. (hij pakt zijn telefoon, een gewone, uit een winkel) Bram? Sorry dat ik zo laat bel.
 (거의 웃음) 아니. (침묵) 절대. 먼저 전화. (매장에서 산 평범한 폰을 꺼낸다) 브람? 늦게 전화해서 미안해요.
 Bram: (door de telefoon, slaperig) Jip? Het is bijna middernacht. Wat is er?
-(전화기 너머로, 졸린 목소리) 집? 거의 자정이야. 무슨 일이야?
+(전화기 너머로, 졸린 목소리) 입? 거의 자정이야. 무슨 일이야?
 Jip: Er is net een envelop bezorgd. Voor jou. "Persoonlijk."
 방금 봉투가 왔어요. 선배 앞으로. "친전."
 Bram: (een lange stilte; hij is wakker nu) Wie heeft hem gebracht?
@@ -102,7 +102,7 @@ Bram: Niet in je laptop stoppen! Hoor je me?
 Jip: (glimlacht naar Yasmin) Ik ben niet gek, Bram. Ik weet hoe het werkt. (stil) Ik heb het je de vorige keer ook gezegd.
 (야스민에게 웃는다) 저 미친 거 아니에요, 브람. 어떻게 하는지 알아요. (침묵) 지난번에도 그렇게 말했잖아요.
 Bram: (een korte stilte; dan, zacht) Dat weet ik nog. (stil) Leg hem in de kluis. Ik kom morgen vroeg. (stil) Jip? Wie is er nog bij je?
-(짧은 침묵; 그런 뒤 작게) 기억나. (침묵) 금고에 넣어. 내일 일찍 갈게. (침묵) 집? 옆에 누가 더 있어?
+(짧은 침묵; 그런 뒤 작게) 기억나. (침묵) 금고에 넣어. 내일 일찍 갈게. (침묵) 입? 옆에 누가 더 있어?
 Jip: De nieuwe stagiaire. Yasmin. Ze las de archieven. (stil) Ze heeft ons op school gehad, Bram. Hoofdstuk zeven.
 새 인턴이요. 야스민. 기록 읽고 있었어요. (침묵) 학교에서 우릴 배웠대요, 브람. 7장.
 Bram: (een lange stilte; dan een lach die hij niet kan tegenhouden) Stuur haar naar huis. Zeg haar dat haar eerste dag geen saaie dag wordt.
@@ -124,7 +124,7 @@ Bram: (kijkt naar de kluis in de hoek) Iemand zei dat eens tegen mij. Op een maa
 Femke: (zacht) Ik weet het. Daarom zei ik het. Zodat het weer van ons is.
 (작게) 알아. 그래서 말한 거야. 다시 우리 말이 되게.
 Bram: (zijn telefoon trilt; een bericht van Erik) Erik. (leest) "Parkeergarage 2025. Vanochtend aanhouding. Twee mannen. Ze werkten voor D. (stil) Krat vijf, Hoekstra. Vanavond."
-(폰이 떤다; 에릭의 메시지) 에릭. (읽는다) "2025년 주차장 사건. 오늘 아침 체포. 두 명. D. 밑에서 일했음. (침묵) 다섯 번째 상자, 훅스트라. 오늘 밤."
+(폰이 떤다; 에릭의 메시지) 에릭. (읽는다) "2025년 주차장 사건. 오늘 아침 체포. 두 명. D. 밑에서 일했음. (침묵) 다섯 번째 상자, 후크스트라. 오늘 밤."
 Femke: (een lange stilte) Hij heeft het opgelost.
 (긴 침묵) 해결했네.
 Bram: (typt terug: "Krat vijf. En zes.") Twee straten. Drie minuten. (stil) Hij heeft zijn schuld betaald.
@@ -133,8 +133,8 @@ Femke: (kijkt naar de kluis) En nu?
 (금고를 본다) 그럼 이제?
 Bram: Nu wachten we op de anderen. (stil) Niemand opent iets alleen. Niet meer.
 이제 다른 사람들을 기다려. (침묵) 아무도 혼자 뭘 열지 않아. 더는.
-Bram: (donderdagochtend, negen uur, op de redactie; de lange tafel; iedereen is er: Femke, Noor, Jip, Lucas, Hanneke aan het hoofd van de tafel met haar thee; en Yasmin, op de stoel waar Lucas drie jaar geleden zat) Goedemorgen allemaal. Voordat we beginnen: dit is Yasmin El Amrani.
-(목요일 아침 아홉 시, 편집국; 긴 탁자; 펨커, 노르, 집, 루카스, 차를 든 채 상석에 앉은 하네커 — 모두 있다; 그리고 3년 전 루카스가 앉았던 의자에 야스민) 좋은 아침입니다, 여러분. 시작하기 전에. 이쪽은 야스민 엘 암라니예요.
+Bram: (donderdagochtend, negen uur, op de redactie; de lange tafel; iedereen is er: Femke, Noor, Jip, Lucas, Hanneke aan het hoofd van de tafel met haar thee; en Yasmin, op de stoel waar Lucas drie jaar geleden zat) Goedemorgen allemaal. Voordat we beginnen: dit is Yasmin Bouzid.
+(목요일 아침 아홉 시, 편집국; 긴 탁자; 펨커, 노르, 입, 뤼카스, 차를 든 채 상석에 앉은 하네커 — 모두 있다; 그리고 3년 전 뤼카스가 앉았던 의자에 야스민) 좋은 아침입니다, 여러분. 시작하기 전에. 이쪽은 야스민 부지드예요.
 Yasmin: (staat op, een beetje te snel) Hoi! Ik ben stagiaire. Van de opleiding journalistiek in Utrecht. Vijf maanden.
 (조금 너무 빨리 일어선다) 안녕하세요! 인턴이에요. 위트레흐트 저널리즘 과정이요. 다섯 달.
 Noor: (glimlacht) Welkom, Yasmin. De koffie staat daar. Hij is slecht, maar gratis.
@@ -158,7 +158,7 @@ Lucas: (kijkt op; een korte stilte; dan, zacht, tegen Femke) Dat zei ik ook. Op 
 Femke: (zacht) Ik weet het. Ik was erbij.
 (작게) 알아. 나 거기 있었잖아.
 Bram: (gaat aan het hoofd van de tafel staan, niet zitten; achter hem de muur met de foto's: het spandoek van 2021 met de y, de foto van Kees voor de rechtbank, en een lege rechthoek op het behang, lichter dan de rest, waar ooit de cheque hing) Goed. Jip, vertel. Je hebt vannacht post gekregen.
-(상석에 서 있다, 앉지 않고; 뒤의 벽엔 사진들 — y가 든 2021년 현수막, 법원 앞의 케이스 사진, 그리고 예전에 수표가 걸려 있던, 다른 데보다 밝은 벽지의 빈 직사각형) 좋아. 집, 말해 봐. 어젯밤에 우편 받았다며.
+(상석에 서 있다, 앉지 않고; 뒤의 벽엔 사진들 — y가 든 2021년 현수막, 법원 앞의 케이스 사진, 그리고 예전에 수표가 걸려 있던, 다른 데보다 밝은 벽지의 빈 직사각형) 좋아. 입, 말해 봐. 어젯밤에 우편 받았다며.
 Jip: Klopt. Een envelop zonder afzender, met een USB-stick erin. Voor Bram. "Persoonlijk."
 맞아요. 발신인 없는 봉투에 USB가 들어 있었어요. 브람 앞으로. "친전."
 Femke: Is er iemand op de camera te zien?
@@ -224,7 +224,7 @@ Noor: (typt; een korte stilte) Het is er. Gisteren. Vijftig euro. (stil) Lid num
 Hanneke: (zacht) Eén lid. Eén stem. Ook als ze hem niet wil.
 (작게) 조합원 하나. 한 표. 본인이 원하지 않아도.
 Bram: (een heel lange stilte; dan, rustig) Goed. (stil) Terug naar de stick. Jip, open hem. Noor, jij helpt. De rest: gewoon aan het werk.
-(아주 긴 침묵; 그런 뒤 차분하게) 좋아. (침묵) USB로 돌아가자. 집, 열어. 노르, 도와. 나머지는 하던 일 계속.
+(아주 긴 침묵; 그런 뒤 차분하게) 좋아. (침묵) USB로 돌아가자. 입, 열어. 노르, 도와. 나머지는 하던 일 계속.
 Yasmin: En ik?
 그럼 저는요?
 Bram: Jij kijkt mee met mij. Zo leer je hoe wij werken. (hij geeft haar het pakje in bruin papier) Maar eerst dit.
@@ -283,8 +283,8 @@ Bram: (kijkt naar de envelop) Ik weet het nog.
 (봉투를 본다) 기억나.
 Femke: Hij is gekomen. (stil) Was het het waard?
 왔어. (침묵) 그만한 가치가 있었어?
-Bram: (een lange stilte; hij kijkt naar Yasmin, die alles opschrijft, naar Lucas, naar Noor, naar Jip, naar Hanneke met haar nieuwe lijst) Ja. (stil) Vraag het me niet nog een keer. Ik weet niet of ik het dan nog weet.
-(긴 침묵; 다 적고 있는 야스민을, 루카스를, 노르를, 집을, 새 목록을 든 하네커를 본다) 응. (침묵) 다시 묻지 마. 그땐 또 모를 수도 있으니까.
+Bram: (een lange stilte; hij kijkt naar Yasmin, die alles opschrijft, naar Lucas, naar Noor, naar Jip, naar Hanneke met haar pen) Ja. (stil) Vraag het me niet nog een keer. Ik weet niet of ik het dan nog weet.
+(긴 침묵; 다 적고 있는 야스민을, 뤼카스를, 노르를, 입을, 펜을 든 하네커를 본다) 응. (침묵) 다시 묻지 마. 그땐 또 모를 수도 있으니까.
 Femke: (bijna een glimlach) Dat is het eerlijkste antwoord dat je ooit gaf.
 (거의 미소) 네가 한 대답 중에 제일 정직하네.
 Bram: (zacht) Het is het enige dat te controleren is. Vandaag.
@@ -298,7 +298,7 @@ Bram: Als we weten wat de rest is. (stil) Eén ding tegelijk.
 Jip: (zacht) En als we de rest weten?
 (작게) 그럼 나머지를 알게 되면요?
 Bram: (pakt de bruine envelop van tafel; draait hem om; leest de blokletters nog eens; dan kijkt hij naar zijn team — Femke, Noor, Jip, Lucas, Hanneke, en Yasmin met haar rode notitieboek — en naar de kraai op de vensterbank) Dan stellen we de eerste vraag.
-(탁자에서 갈색 봉투를 집는다; 뒤집는다; 대문자를 다시 읽는다; 그런 뒤 팀 — 펨커, 노르, 집, 루카스, 하네커, 그리고 빨간 수첩을 든 야스민 — 을 보고, 창턱의 까마귀를 본다) 그럼 첫 번째 질문을 하는 거지.
+(탁자에서 갈색 봉투를 집는다; 뒤집는다; 대문자를 다시 읽는다; 그런 뒤 팀 — 펨커, 노르, 입, 뤼카스, 하네커, 그리고 빨간 수첩을 든 야스민 — 을 보고, 창턱의 까마귀를 본다) 그럼 첫 번째 질문을 하는 거지.
 Yasmin: (houdt haar pen klaar boven de bladzijde) Welke?
 (종이 위에 펜을 준비한다) 어떤 거요?
 Bram: (zacht) De enige die er altijd toe doet. (stil) Wie heeft dit gestuurd?
@@ -343,10 +343,10 @@ Ook als ze hem niet wil — ook als(~하더라도) 양보
 Dan stellen we de eerste vraag — een vraag stellen(질문하다)
 
 ## 취재 노트
-🗞️ 마지막 화는 **1부 1화의 거울**이다. 3년 뒤(2029년 11월) 같은 자정 직전, 같은 초인종, 같은 매트 위의 우표 없는 갈색 봉투 "브람 훅스트라에게. 친전.", 같은 USB와 뒷면의 "**Eerst checken, dan schrijven**", 같은 대사("노트북에 꽂지 마!" — "저 미친 거 아니에요, 브람" — "금고에 넣어, 내일 일찍 갈게"), 같은 아침 회의("맛없는데 공짜예요" — "맛없는 공짜 커피, 바로 집 같네요"). 달라진 것: 회의를 이끄는 사람(편집장 브람, 유리 뒤가 아니라 모두와 함께 — "같이. 유리 뒤의 한 사람이 아니라"), 벽의 **수표 자리는 다른 데보다 밝은 빈 직사각형**, 매 단계 종이로 같이 읽는 하네커, 흰 장갑을 낀 발신인, 그리고 새 인턴 야스민이 이 팀을 **학교 교재 7장**("카나리아 덫과 역 카나리아 덫 — 어떻게 해야 하는지, 그리고 어떻게 하면 안 되는지의 교과서적 사례")으로 배웠다는 것.
+🗞️ 마지막 화는 **1부 1화의 거울**이다. 3년 뒤(2029년 11월) 같은 자정 직전, 같은 초인종, 같은 매트 위의 우표 없는 갈색 봉투 "브람 후크스트라에게. 친전.", 같은 USB와 뒷면의 "**Eerst checken, dan schrijven**", 같은 대사("노트북에 꽂지 마!" — "저 미친 거 아니에요, 브람" — "금고에 넣어, 내일 일찍 갈게"), 같은 아침 회의("맛없는데 공짜예요" — "맛없는 공짜 커피, 바로 집 같네요"). 달라진 것: 회의를 이끄는 사람(편집장 브람, 유리 뒤가 아니라 모두와 함께 — "같이. 유리 뒤의 한 사람이 아니라"), 벽의 **수표 자리는 다른 데보다 밝은 빈 직사각형**, 매 단계 종이로 같이 읽는 하네커, 흰 장갑을 낀 발신인, 그리고 새 인턴 야스민이 이 팀을 **학교 교재 7장**("카나리아 덫과 역 카나리아 덫 — 어떻게 해야 하는지, 그리고 어떻게 하면 안 되는지의 교과서적 사례")으로 배웠다는 것.
 
 🗞️ PLAN의 결정적 대사: 야스민이 빨간 수첩 첫 장에 큰 글씨로 "**먼저 확인, 그다음 쓰기**"를 적자, 브람이 웃으며 덧붙인다 — "**…en check ook wie er meeleest**(그리고 누가 같이 읽고 있는지도 확인해)." 7부 전체(감염된 폰, 서류철 사진, 편집장의 사전 검토)가 이 한 줄로 요약된다. 교재에 "편집국 수뇌부의 한 사람"이라고만 적힌 그 사람은 — "우리한테 최고의 규칙들을 가르쳐 주고, 자기가 그걸 잊어버린 사람."
 
-🗞️ 연속성과 카메오: 오후에 브람은 프린센흐라흐트의 서점 **«De Tweede Pagina»**(서점 로맨스 시리즈의 무대)에 들러, 주인 **로터**에게서 신입에게 줄 『**막스 하벨라르**』(물타툴리, 1860 — 서점 고양이 이름의 유래, "모든 걸 보고 적었지만 아무도 믿지 않았던 공무원" 이야기)와 **빨간 수첩**을 산다; 로터의 스웨덴인 남편(요나스)은 사전을 들고 협동조합 기사를 읽는 조합원. 하네커는 일요일마다 즈볼러 교도소의 마르흐레이트를 면회; 마르흐레이트는 **등대** 그림엽서로 회비 50유로를 보냈다("표는 필요 없어요. 신문만. — M.Z.") → 노르가 확인: **조합원 13,402번** — "한 사람 한 표, 본인이 원하지 않아도."
+🗞️ 연속성과 카메오: 오후에 브람은 프린센흐라흐트의 서점 **«De Tweede Pagina»**(서점 로맨스 시리즈의 무대)에 들러, 주인 **로터**에게서 신입에게 줄 『**막스 하벨라르**』(물타툴리, 1860 — 서점 고양이 이름의 유래, "모든 걸 보고 적었지만 아무도 믿지 않았던 공무원" 이야기)와 **빨간 수첩**을 산다; 로터의 스웨덴인 남편(요나스)은 사전을 들고 협동조합 기사를 읽는 조합원. 하네커는 일요일에 즈볼러 교도소로 마르흐레이트를 면회했고; 마르흐레이트는 **등대** 그림엽서로 회비 50유로를 보냈다("표는 필요 없어요. 신문만. — M.Z.") → 노르가 확인: **조합원 13,402번** — "한 사람 한 표, 본인이 원하지 않아도."
 
-🗞️ 새 제보: 폴더 셋 "직원"·"송금"·그리고 글자 하나 "**V**"(1부 1화의 "N"처럼). "직원" = 국방부에 **새 폰**을 납품하는 회사의 직원 26명(지난달 긴급 계약) — "늘 같은 이야기"(케이스→루카스). 창턱에 까마귀가 내려앉고("네 얼굴을 아나 봐"), 하네커는 새 종이에 날짜와 시간을 적는다: "**첫 번째 줄. 새 목록.**" 시리즈의 마지막 대사는 처음과 같다 — "**Wie heeft dit gestuurd?**" (끝)
+🗞️ 새 제보: 폴더 셋 "직원"·"송금"·그리고 글자 하나 "**V**"(1부 1화의 "N"처럼). "직원" = 국방부에 **새 폰**을 납품하는 회사의 직원 26명(지난달 긴급 계약) — "늘 같은 이야기"(케이스→뤼카스). 창턱에 까마귀가 내려앉고("네 얼굴을 아나 봐"), 하네커는 새 종이에 날짜와 시간을 적는다: "**첫 번째 줄. 새 목록.**" 시리즈의 마지막 대사는 처음과 같다 — "**Wie heeft dit gestuurd?**" (끝)

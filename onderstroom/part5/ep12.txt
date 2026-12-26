@@ -47,10 +47,10 @@ Bram: (rustig, zonder beschuldiging) Ik geloof dat je dat gelooft. Maar ik wil d
 (차분히, 비난 없이) 네가 그렇게 믿는다는 건 믿어. 그런데 목요일을 함께 아주 정확히 되짚고 싶어. 1분씩. 널 덫에 걸려는 게 아니라, 불가능해 보이는 뭔가에 구멍이 있고, 구멍은 늘 네가 더 안 보는 자리에 있으니까.
 Lucas: (ademt diep) Goed. Donderdag. Ik stond op, ik dronk koffie, ik ging niet naar Zwolle want ik had gezegd dat ik niet ging. Ik heb thuis beeldmateriaal zitten monteren van de deepfake-reportage. De hele dag.
 (깊게 숨 쉰다) 좋아요. 목요일. 일어나서, 커피 마시고, 즈볼러 안 갔어요 안 간다고 했으니까. 집에서 딥페이크 보도 영상을 편집했어요. 하루 종일.
-Bram: En woensdag? De dag dat ik je het in de gang vertelde. Wat deed je daarna?
-그럼 수요일은? 내가 복도에서 너한테 말한 그날. 그 뒤에 뭘 했어?
-Lucas: Woensdag was een normale dag. Opnames in de ochtend bij het ministerie, een persconferentie die werd afgeblazen, terug naar de redactie.
-수요일은 평범한 날이었어요. 아침에 부처에서 촬영, 취소된 기자 회견, 편집국으로 복귀.
+Bram: En woensdag? Wat deed je die dag?
+그럼 수요일은? 그날 뭘 했어?
+Lucas: Woensdag? Dat weet je. Opnames in de ochtend bij het ministerie, een persconferentie die werd afgeblazen, en 's middags jouw val.
+수요일요? 아시잖아요. 아침에 부처에서 촬영, 취소된 기자 회견, 그리고 오후엔 당신 함정.
 Bram: En 's avonds? Thuis?
 그럼 저녁엔? 집에?
 Lucas: 's Avonds thuis. Eten, monteren, bellen, slapen.
@@ -71,6 +71,14 @@ Bram: Lucas. "Niks wat ertoe doet" is precies het soort zin waar een gat zich in
 뤼카스. "상관있는 건 아무것도"는 딱 구멍이 숨는 종류의 문장이야. 그냥 말해, 뭐든. 네가 끝낼 때까지 듣겠다고 약속했어. 그건 네가 말하기 싫은 것까지 듣는다는 뜻이야.
 Lucas: (lange stilte; dan, zacht) Woensdagavond heb ik Erik gebeld.
 (오랜 침묵; 그런 뒤 작게) 수요일 저녁에 에릭한테 전화했어요.
+Bram: (heel stil) Erik.
+(아주 조용히) 에릭.
+Lucas: Ja. Erik. Ik weet dat je regel is dat niemand rechtstreeks contact met Erik heeft. Jij belt hem, niemand anders. Maar ik... ik wilde iets checken.
+네. 에릭이요. 아무도 에릭한테 직접 연락 안 한다는 게 당신 규칙인 거 알아요. 당신이 걸지, 다른 누구도 아니고. 근데 전... 뭔가 확인하고 싶었어요.
+Bram: Wat wilde je checken?
+뭘 확인하고 싶었는데?
+Lucas: Niet Zwolle. Niet de bron. Dat zweer ik. Ik belde over iets heel anders — over een beeld in de deepfake-reportage, een locatie die ik wilde bevestigen. Erik kent iedereen. Ik dacht: één telefoontje, dan weet ik het zeker, dan maak ik geen fout in de montage.
+즈볼러는 아니에요. 취재원도 아니고. 맹세해요. 완전히 다른 걸로 전화했어요 — 딥페이크 보도의 어떤 장면, 확인하고 싶은 위치요. 에릭은 다 알아요. 생각했죠. 전화 한 통이면 확실해지고, 편집에서 실수 안 한다고.
 Bram: (zet de telefoon weg, gaat zitten, langzaam) Vertel. Rustig. Hoe laat, hoe lang, en waarom.
 (폰을 치우고, 천천히 앉는다) 말해 봐. 차분히. 몇 시에, 얼마나, 그리고 왜.
 Lucas: Rond negen uur. Een minuut of tien. En waarom — dat zei ik net. Voor de montage. Ik wilde een locatie bevestigen.
@@ -81,14 +89,6 @@ Lucas: (zwak) Praten. Zoals je doet. Hij vroeg hoe het ging. Ik zei dat het druk
 (힘없이) 얘기요. 하던 대로. 그가 어떻게 지내냐 물었고. 전 바쁘다고 했죠.
 Bram: "Het is druk." En toen? Wat maakt het druk, Lucas? Wat zei je dat het druk máákte?
 "바빠요." 그다음엔? 뭐가 바쁘게 만들지, 뤼카스? 뭐가 바쁘게 한다고 말했어?
-Bram: (heel stil) Erik.
-(아주 조용히) 에릭.
-Lucas: Ja. Erik. Ik weet dat je regel is dat niemand rechtstreeks contact met Erik heeft. Jij belt hem, niemand anders. Maar ik... ik wilde iets checken.
-네. 에릭이요. 아무도 에릭한테 직접 연락 안 한다는 게 당신 규칙인 거 알아요. 당신이 걸지, 다른 누구도 아니고. 근데 전... 뭔가 확인하고 싶었어요.
-Bram: Wat wilde je checken?
-뭘 확인하고 싶었는데?
-Lucas: Niet Zwolle. Niet de bron. Dat zweer ik. Ik belde over iets heel anders — over een beeld in de deepfake-reportage, een locatie die ik wilde bevestigen. Erik kent iedereen. Ik dacht: één telefoontje, dan weet ik het zeker, dan maak ik geen fout in de montage.
-즈볼러는 아니에요. 취재원도 아니고. 맹세해요. 완전히 다른 걸로 전화했어요 — 딥페이크 보도의 어떤 장면, 확인하고 싶은 위치요. 에릭은 다 알아요. 생각했죠. 전화 한 통이면 확실해지고, 편집에서 실수 안 한다고.
 Bram: En tijdens dat telefoontje — heb je het over je week gehad? Over wat je aan het doen was? Terloops?
 그 통화 중에 — 네 한 주 얘기를 했어? 뭘 하고 있는지? 지나가듯?
 Lucas: (de paniek stijgt) Ik... misschien. Ik weet het niet. Je praat, je zegt "druk, ik heb donderdag nog iets in Zwolle" — zomaar, als mensen praten. Ik weet niet meer precies wat ik zei.
@@ -101,8 +101,8 @@ Bram: "Een zin tussen twee mensen." Dat is hoe elk lek in de geschiedenis begint
 "두 사람 사이의 한 문장." 그게 역사상 모든 유출이 시작되는 방식이야, 뤼카스. 배신으로가 아니라. 둘 중 하나가 상대 생각보다 잘 들은, 두 사람 사이의 한 문장으로.
 Lucas: Dus nu ben ik schuldig aan een zin. Aan een gesprek dat mensen elke dag voeren.
 그럼 이제 전 한 문장에 유죄네요. 사람들이 매일 하는 대화에.
-Bram: Je bent nergens aan schuldig tot ik weet wat die zin precies deed. Maar je snapt nu waarom ik zei: begin niet met "ik heb het aan niemand doorgegeven." Want het klopt in jouw hoofd, en het klopt niet in de wereld.
-난 그 문장이 정확히 뭘 했는지 알기 전엔 넌 아무것에도 유죄가 아냐. 그런데 내가 왜 "아무한테도 안 넘겼다로 시작하지 마"라고 했는지 이제 알겠지. 그건 네 머릿속에선 맞고, 세상에선 안 맞으니까.
+Bram: Je bent nergens aan schuldig tot ik weet wat die zin precies deed. Maar je snapt nu waarom ik niet bleef staan bij "ik heb het aan niemand doorgegeven." Want het klopt in jouw hoofd, en het klopt niet in de wereld.
+난 그 문장이 정확히 뭘 했는지 알기 전엔 넌 아무것에도 유죄가 아냐. 그런데 내가 왜 "아무한테도 안 넘겼다"에서 멈추지 않았는지 이제 알겠지. 그건 네 머릿속에선 맞고, 세상에선 안 맞으니까.
 Lucas: In mijn hoofd belde ik een collega. In de wereld opende ik een deur. (stil) Dat is een afschuwelijk verschil om op je eentje te ontdekken, 's nachts.
 제 머릿속에선 동료한테 전화했어요. 세상에선 문을 열었고요. (침묵) 그건 밤중에 혼자 발견하기엔 끔찍한 차이네요.
 Bram: Hoor je wat je net deed? Twee minuten geleden zei je: "Ik heb het aan niemand doorgegeven, met geen mens over gepraat." En nu blijkt er een telefoontje te zijn naar precies de persoon met wie je geen contact mocht hebben.
@@ -157,6 +157,10 @@ Bram: Als bewijs niks. Als mens veel. Ik draag ze allebei vanavond mee naar huis
 증거로는 아무것도. 사람으로는 많이. 오늘 밤 그 둘 다 집에 안고 가.
 Bram: (lang stil) Dus je vraagt me om je te geloven over een geheim dat je me niet mag tonen, terwijl alle zichtbare feiten tegen je wijzen.
 (오래 침묵) 그럼 넌 네가 보여 줄 수 없는 비밀에 대해 널 믿어 달라는 거네, 보이는 모든 사실이 널 가리키는데.
+Lucas: Ja. Dat is precies wat ik vraag. Ik weet hoe onmogelijk dat klinkt. Je moet me geloven, Bram. Niet omdat ik het kan bewijzen. Omdat je me kent.
+네. 그게 정확히 제가 청하는 거예요. 얼마나 말이 안 되게 들리는지 알아요. 절 믿어야 해요, 브람. 제가 증명할 수 있어서가 아니라. 당신이 절 아니까요.
+Bram: "Omdat je me kent." Dat is het enige wat je me geeft, en het is tegelijk het zwakste en het zwaarste wat er is. Een rechter accepteert het niet. Een vriend soms wel. En ik moet vanavond allebei zijn.
+"당신이 절 아니까." 그게 네가 나한테 주는 전부고, 그건 동시에 제일 약하고 제일 무거운 거야. 판사는 안 받아 줘. 친구는 가끔 받아 주고. 그런데 난 오늘 밤 둘 다여야 해.
 Lucas: Als je het zo zegt, klinkt het als de pleitrede van een schuldige. Ik hoor het zelf.
 그렇게 말하니 죄지은 사람의 변론 같네요. 저도 들려요.
 Bram: Het klinkt ook als de enige eerlijke zin die een onschuldige met een geheim kán zeggen. Precies dezelfde woorden. Dat is het wrede van jouw positie: onschuld en schuld spreken hier met één mond.
@@ -165,20 +169,16 @@ Lucas: En hoe kies jij dan tussen die twee monden?
 그럼 당신은 그 두 입 사이에서 어떻게 골라요?
 Bram: Niet vanavond, en niet met mijn onderbuik. Met de route. Ik volg hoe de informatie liep, stap voor stap, en de route kiest voor mij — niet mijn gevoel over jouw gezicht.
 오늘 밤은 아니고, 내 직감으로도 아니야. 경로로. 정보가 어떻게 흘렀는지 한 걸음씩 쫓고, 경로가 날 대신해 골라 — 네 얼굴에 대한 내 느낌이 아니라.
-Lucas: Ja. Dat is precies wat ik vraag. Ik weet hoe onmogelijk dat klinkt. Je moet me geloven, Bram. Niet omdat ik het kan bewijzen. Omdat je me kent.
-네. 그게 정확히 제가 청하는 거예요. 얼마나 말이 안 되게 들리는지 알아요. 절 믿어야 해요, 브람. 제가 증명할 수 있어서가 아니라. 당신이 절 아니까요.
-Bram: "Omdat je me kent." Dat is het enige wat je me geeft, en het is tegelijk het zwakste en het zwaarste wat er is. Een rechter accepteert het niet. Een vriend soms wel. En ik moet vanavond allebei zijn.
-"당신이 절 아니까." 그게 네가 나한테 주는 전부고, 그건 동시에 제일 약하고 제일 무거운 거야. 판사는 안 받아 줘. 친구는 가끔 받아 주고. 그런데 난 오늘 밤 둘 다여야 해.
+Lucas: (fluistert) En als vriend?
+(속삭인다) 그럼 친구로서는요?
+Bram: Wacht. Laat me eerst de rechter doen, eerlijk, want als ik hem oversla geloof je de vriend niet.
+기다려. 판사부터 정직하게 할게, 그걸 건너뛰면 넌 친구를 안 믿을 테니.
+Lucas: Doe hem dan. Ik kan het hebben.
+그럼 해요. 견딜 수 있어요.
 Lucas: (gaat eindelijk zitten, op een omgekeerde kist) Vertel me dan wat je ziet, als rechter. Zeg het hardop. Ik wil het horen, hoe erg ook.
 (마침내 뒤집힌 상자에 앉는다) 그럼 판사로서 당신이 뭘 보는지 말해 줘요. 소리 내서요. 듣고 싶어요, 아무리 끔찍해도.
 Bram: Als rechter zie ik dit. Een man die al eerder loog, over telefoons, en niet wil zeggen waarom. Een man die, tegen een duidelijke regel in, belde met precies de persoon via wie het lek kon lopen. Een man wiens versie, en alleen zijn versie, naar buiten kwam. En een man die, als enig verweer, zegt: geloof me, maar ik kan niks laten zien. Als rechter is dat een zware zaak, Lucas. Heel zwaar.
 판사로서 난 이걸 봐. 전에 폰에 대해 거짓말했고 왜인지 말 안 하려는 남자. 명백한 규칙을 어기고 하필 유출이 흐를 수 있던 그 사람한테 전화한 남자. 그의 버전이, 오직 그의 버전만 밖으로 나온 남자. 그리고 유일한 변론으로 "믿어 달라, 그런데 아무것도 못 보여 준다"고 하는 남자. 판사로서 이건 무거운 사건이야, 뤼카스. 아주 무거워.
-Lucas: (fluistert) En als vriend?
-(속삭인다) 그럼 친구로서는요?
-Bram: Wacht. Laat me eerst de rechter afmaken, eerlijk, want als ik hem oversla geloof je de vriend niet.
-기다려. 먼저 판사를 정직하게 끝내게 해 줘, 그걸 건너뛰면 넌 친구를 안 믿을 테니.
-Lucas: Maak hem af. Ik kan het hebben.
-끝내요. 견딜 수 있어요.
 Bram: Als vriend zie ik de man die bij elke demonstratie zijn camera draait zodat niemand ongezien geslagen wordt. Die als eerste "kijk naar de schaduw" zei toen we allemaal bang waren. Die hier zit, kapot, en niet wegrent — terwijl een echte mol allang een advocaat zou hebben gebeld. Als vriend geloof ik je. En ik haat dat die twee mannen in mij niet tot dezelfde conclusie komen.
 친구로서 난 시위마다 아무도 몰래 맞지 않게 카메라를 돌리는 남자를 봐. 우리 다 겁먹었을 때 제일 먼저 "그림자를 봐"라고 한 남자. 지금 여기 부서진 채 앉아 도망치지 않는 남자 — 진짜 첩자라면 벌써 변호사한테 전화했을 텐데. 친구로서 난 널 믿어. 그리고 내 안의 그 두 남자가 같은 결론에 못 이르는 게 싫어.
 Lucas: (met tranen) Dan ben ik verloren. Want jij bent niet de enige die oordeelt, toch? Margreet oordeelt. En voor haar bestaat alleen de rechter. Niet de vriend.
@@ -191,8 +191,8 @@ Bram: (eerlijk) Dat weet ik niet. Ik hoop dat ik niet voor die keuze kom te staa
 (솔직하게) 몰라. 그 선택 앞에 서지 않기를 바라. 그런데 서게 되면, 무서워졌을 때 내가 제일 먼저 도망친 게 아니라고 나중에 말할 수 있었으면 해.
 Bram: (stil) Je kent haar goed.
 (침묵) 그 사람을 잘 아는구나.
-Lucas: Ik ken de blik. Ze keek gisternacht naar me op de gang alsof het al beslist was. "Het is helder," zei ze. Ik hoorde het door de deur. Niks is helder, Bram, behalve dat zij al een besluit had voor jij je beelden liet zien.
-그 눈빛을 알아요. 어젯밤 복도에서 날 보는데 이미 정해진 것 같았어요. "명백하다"고 했죠. 문 너머로 들었어요. 명백한 건 없어요, 브람, 당신이 영상을 보여 주기도 전에 그 사람이 이미 결정을 내렸다는 것 말곤.
+Lucas: Ik ken de blik. Ze keek vanochtend naar me op de gang alsof het al beslist was. "Het is helder," zei ze. Ik hoorde het door haar deur. Niks is helder, Bram, behalve dat zij al een besluit had voor jij je beelden liet zien.
+그 눈빛을 알아요. 오늘 아침 복도에서 날 보는데 이미 정해진 것 같았어요. "명백하다"고 했죠. 그 사람 방문 너머로 들었어요. 명백한 건 없어요, 브람, 당신이 영상을 보여 주기도 전에 그 사람이 이미 결정을 내렸다는 것 말곤.
 Bram: (iets in hem scherpt zich; dit is de tweede keer dat iemand dat opmerkt) Zij was er gisternacht inderdaad snel bij. (herstelt, voorzichtig) Maar dat kan ook gewoon een hoofdredacteur zijn die een krant wil beschermen. Ik mag haar niet verdenken op basis van een blik, net zomin als ik jou mag veroordelen op basis van een camerabeeld.
 (그의 안에서 뭔가가 날카로워진다; 누군가 그걸 짚은 두 번째다) 어젯밤 그 사람이 확실히 빨리 왔지. (추스르며, 조심스럽게) 그런데 그것도 그냥 신문을 지키려는 편집장일 수 있어. 눈빛만으로 그 사람을 의심하면 안 돼, 카메라 영상만으로 널 단죄하면 안 되는 것처럼.
 Lucas: (bitter lachje) Hoor jezelf. Je past je eigen regel eerlijker toe op haar dan iemand ooit op mij zal doen. Weet je waarom? Omdat zij macht heeft en ik niet. De regel "eerst de vraag" is een luxe die alleen de machtigen krijgen.
@@ -253,16 +253,16 @@ Lucas: (huivert) Dat is een donkere gedachte, Bram.
 (몸서리친다) 그건 어두운 생각이네요, 브람.
 Bram: Het is de donkerste van vanavond. En daarom spreek ik hem alleen hier uit, bij het water, tegen jou, en nergens anders. Nog niet.
 오늘 밤 제일 어두운 거야. 그래서 여기서만, 물가에서, 너한테만 말하는 거야, 다른 어디서도 아니고. 아직은.
-Bram: Dat is het eerlijkste wat je vanavond hebt gezegd. En het is precies wat je bij Margreet niet moet zeggen, nog niet, niet voordat ik Erik heb nagelopen. Want zij hoort alleen "ik belde Erik" en voor haar is de zin dan af.
-그게 오늘 밤 네가 한 말 중 제일 정직해. 그리고 그게 마르흐레이트 앞에선 하지 말아야 할 바로 그 말이야, 아직은, 내가 에릭을 짚기 전엔. 그 사람은 "에릭한테 전화했다"만 듣고, 거기서 문장이 끝나거든.
+Bram: Wat je net over die deur zei, is het eerlijkste wat je vanavond hebt gezegd. En het is precies wat je bij Margreet niet moet zeggen, nog niet, niet voordat ik Erik heb nagelopen. Want zij hoort alleen "ik belde Erik" en voor haar is de zin dan af.
+아까 네가 그 문에 대해 한 말이 오늘 밤 네가 한 말 중 제일 정직해. 그리고 그게 마르흐레이트 앞에선 하지 말아야 할 바로 그 말이야, 아직은, 내가 에릭을 짚기 전엔. 그 사람은 "에릭한테 전화했다"만 듣고, 거기서 문장이 끝나거든.
 Lucas: Dus ik moet weer iets verzwijgen. Om mezelf te beschermen. Zie je de grap? Verzwijgen is precies wat me in deze situatie heeft gebracht.
 그럼 또 뭔가를 숨겨야 하네요. 저를 지키려고. 웃기죠? 숨기는 게 바로 절 이 상황에 데려온 건데.
 Bram: Niet verzwijgen. Wachten met vertellen tot het de juiste persoon is, op het juiste moment, met de context erbij. Dat is geen leugen. Dat is het verschil tussen een biecht en een strop. Laat mij de volgorde bepalen. Dat is het enige wat ik je vraag.
 숨기는 게 아냐. 맞는 사람한테, 맞는 때에, 맥락을 붙여서 말할 때까지 기다리는 거야. 그건 거짓말이 아냐. 그건 고백과 교수대의 차이지. 순서는 내가 정하게 둬. 그게 내가 너한테 청하는 전부야.
 Lucas: En als die volgorde betekent dat ik morgen op de redactie moet doen alsof er niks is? Dat ik Jip en Noor in de ogen moet kijken terwijl zij weten wat ze op dat scherm hebben gezien?
-그 순서가 내일 편집국에서 아무 일 없는 척해야 한다는 뜻이면요? 집과 노르가 그 화면에서 본 걸 아는데 그들 눈을 마주쳐야 한다면요?
-Bram: Jip en Noor hebben vannacht iets gedaan wat je zou verbazen. Ze hebben niet "alleen Lucas" geconcludeerd. Ze hebben samen een gat gevonden en dat gat verdedigd. Noor vooral. Ze zei "niet hij" en ze bleef het zeggen.
-집과 노르는 간밤에 널 놀라게 할 일을 했어. "뤼카스만"이라고 결론 안 내렸어. 같이 구멍을 찾아서 그 구멍을 지켰어. 특히 노르가. "그는 아냐"라고 했고 계속 그렇게 말했어.
+그 순서가 내일 편집국에서 아무 일 없는 척해야 한다는 뜻이면요? 입과 노르가 그 화면에서 본 걸 아는데 그들 눈을 마주쳐야 한다면요?
+Bram: Jip en Noor hebben gisternacht iets gedaan wat je zou verbazen. Ze hebben niet "alleen Lucas" geconcludeerd. Ze hebben samen een gat gevonden en dat gat verdedigd. Noor vooral. Ze zei "niet hij" en ze bleef het zeggen.
+입과 노르는 간밤에 널 놀라게 할 일을 했어. "뤼카스만"이라고 결론 안 내렸어. 같이 구멍을 찾아서 그 구멍을 지켰어. 특히 노르가. "그는 아냐"라고 했고 계속 그렇게 말했어.
 Lucas: (zijn stem trilt) Noor zei dat?
 (목소리가 떨린다) 노르가 그랬어요?
 Bram: Woord voor woord. Dus je hoeft morgen niemand in de ogen te kijken alsof je alleen staat. Je staat niet alleen. Dat is geen bewijs van je onschuld, maar het is wel waar, en vanavond heb je iets waars nodig om op te slapen.
@@ -297,8 +297,8 @@ Lucas: (laat los, kijkt nog één keer over het water) Raar. Een uur geleden dac
 (손을 놓고, 물을 한 번 더 본다) 이상해요. 한 시간 전엔 당신이 절 매달러 온 줄 알았어요. 그런데 지금 이게 몇 달 만에 제일 안전한 느낌이에요 — 빈 창고에서, 의심받으면서, 그런데도 편집국에서보다 안전한.
 Bram: Omdat hier niemand doet alsof het al beslist is. Veiligheid is niet de afwezigheid van beschuldiging. Het is de aanwezigheid van iemand die eerlijk met je meekijkt.
 여긴 아무도 이미 정해진 척 안 하니까. 안전은 의심이 없는 게 아냐. 너랑 정직하게 같이 봐 주는 사람이 있는 거지.
-Bram: (een flauwe glimlach) Bewaar het. Als dit voorbij is maken we er samen een stuk van. Jij de beelden, ik de woorden. Zoals altijd.
-(희미한 미소) 아껴 둬. 이게 끝나면 같이 기사 하나 만들자. 넌 영상, 난 글. 늘 하던 대로.
+Bram: (een flauwe glimlach) Bewaar het. Als dit allemaal voorbij is, maken we er samen een stuk van. Jij de beelden, ik de woorden. Zoals altijd.
+(희미한 미소) 아껴 둬. 이게 다 끝나면 같이 기사 하나 만들자. 넌 영상, 난 글. 늘 하던 대로.
 Lucas: (stil, dan) "Als dit allemaal voorbij is." Jij gelooft echt dat er een daarna is waarin ik er nog bij ben.
 (침묵, 그런 뒤) "이게 다 끝나면." 당신은 정말 제가 아직 있는 그다음이 있다고 믿네요.
 Bram: Ik werk ernaartoe. Dat is niet hetzelfde als geloven, maar het is wat ik in plaats van geloven heb op een nacht als deze. Ga naar huis, Lucas. Slaap als je kunt. Ik bel.

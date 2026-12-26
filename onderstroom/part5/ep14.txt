@@ -4,7 +4,7 @@
 
 ## 대화
 Ingrid: (donderdagochtend, in een leeg strandcafé in Scheveningen, de zee grijs achter het raam) U bent Hoekstra. Gaat u zitten. Ik heb een uur, en ik ga u vooral vertellen wat u níét moet schrijven.
-(목요일 아침, 스헤베닝언의 텅 빈 해변 카페, 창밖 회색 바다) 훅스트라 씨군요. 앉으세요. 한 시간 있어요, 그리고 주로 쓰면 안 되는 걸 말씀드릴 거예요.
+(목요일 아침, 스헤베닝언의 텅 빈 해변 카페, 창밖 회색 바다) 후크스트라 씨군요. 앉으세요. 한 시간 있어요, 그리고 주로 쓰면 안 되는 걸 말씀드릴 거예요.
 Bram: (gaat zitten) Dat is een ongebruikelijk begin.
 (앉는다) 특이한 시작이네요.
 Ingrid: Ik was tweeëntwintig jaar analist. Mijn werk was niet ontdekken wie iets deed. Mijn werk was zeggen hoe zeker we het wisten. Dat is een ander vak, en de meeste journalisten verwarren die twee.
@@ -28,7 +28,7 @@ Ingrid: En wie de opdracht gaf?
 Bram: (stil) Dat weten we niet.
 (침묵) 그건 몰라요.
 Ingrid: Dan schrijft u dat. Precies dat. Wat u weet, en daarnaast, even groot, wat u niet weet. Het is niet zwart-wit, meneer Hoekstra. Het is grijs, en uw taak is het grijs nauwkeurig te beschrijven, niet het zwart te maken omdat zwart beter verkoopt.
-그럼 그렇게 쓰세요. 정확히 그렇게요. 아는 것, 그리고 그 옆에 똑같은 크기로, 모르는 것. 흑백이 아니에요, 훅스트라 씨. 회색이에요. 당신 일은 그 회색을 정확히 묘사하는 거지, 검정이 더 잘 팔린다고 검게 칠하는 게 아니에요.
+그럼 그렇게 쓰세요. 정확히 그렇게요. 아는 것, 그리고 그 옆에 똑같은 크기로, 모르는 것. 흑백이 아니에요, 후크스트라 씨. 회색이에요. 당신 일은 그 회색을 정확히 묘사하는 거지, 검정이 더 잘 팔린다고 검게 칠하는 게 아니에요.
 Bram: Het is niet zwart-wit. Dat zeggen mensen vaak als ze iets willen ontwijken.
 흑백이 아니다. 사람들이 뭔가를 피하고 싶을 때 자주 하는 말이죠.
 Ingrid: Klopt. Daarom zeg ik het als een opdracht, niet als een uitvlucht. Grijs beschrijven is moeilijker dan zwart roepen. Het vraagt meer woorden en minder applaus.
@@ -104,7 +104,7 @@ Ingrid: (een lange stilte) Ik zou willen weten waarom hij dat kan. En waarom hij
 Bram: Betrokken. Zodat wat er straks gevonden wordt, ook ons verhaal is.
 연루. 나중에 발견되는 것도 우리 기사가 되도록.
 Ingrid: Ik zeg niks over uw oud-collega. Ik zeg iets over het weer. (staat op) Mijn uur is om. Schrijf grijs, meneer Hoekstra. En als u ooit zeker bent, wacht dan nog een dag. Zekerheid op een donderdag is vaak twijfel op een vrijdag.
-당신 옛 동료에 대해선 아무 말도 안 해요. 날씨 얘기를 하는 거죠. (일어선다) 제 한 시간 끝났어요. 회색으로 쓰세요, 훅스트라 씨. 그리고 언젠가 확신이 들면, 하루만 더 기다리세요. 목요일의 확신은 흔히 금요일의 의심이에요.
+당신 옛 동료에 대해선 아무 말도 안 해요. 날씨 얘기를 하는 거죠. (일어선다) 제 한 시간 끝났어요. 회색으로 쓰세요, 후크스트라 씨. 그리고 언젠가 확신이 들면, 하루만 더 기다리세요. 목요일의 확신은 흔히 금요일의 의심이에요.
 Bram: (op het perron van Den Haag Centraal, wachtend op de trein) "Schrijf grijs." Ik heb twintig jaar zwart en wit geschreven en dacht dat dat moed was.
 (헤이그 중앙역 플랫폼에서 기차를 기다리며) "회색으로 써라." 난 이십 년을 검정과 흰색으로 쓰면서 그게 용기라고 생각했어.
 Femke: Ze was hard voor je.
@@ -196,7 +196,7 @@ Bram: En wat weten we niet?
 Femke: Even wachten. Eerst controleren of wat we "zeker" noemden ook zeker is. Noor — de logbestanden. Wie heeft ze gezien?
 잠깐. 먼저 우리가 "확실"이라 부른 게 정말 확실한지 확인하자. 노르 — 로그 파일. 누가 봤어?
 Noor: Jip en ik. En een onafhankelijke beveiliger die we hebben ingehuurd. Drie paar ogen.
-집이랑 저요. 그리고 우리가 고용한 독립 보안 전문가. 눈 세 쌍.
+입이랑 저요. 그리고 우리가 고용한 독립 보안 전문가. 눈 세 쌍.
 Femke: Goed. En het register?
 좋아. 그럼 등기부는?
 Jip: Openbaar. Iedereen kan het opvragen. Daar is geen twijfel over.
@@ -212,47 +212,47 @@ Noor: (leest het twee keer) Dat is goed. Het is minder spannend dan Moskou, en h
 Jip: Het is ook gevaarlijker, eigenlijk. "Een server in Den Haag" wijst naar binnen. Naar ons eigen land. Naar mensen met een adres hier.
 사실 더 위험하기도 해요. "헤이그의 서버"는 안쪽을 가리켜요. 우리나라를. 여기 주소가 있는 사람들을.
 Femke: Precies. Daarom is het moedig, Jip. Moskou is ver weg en kan ons niet aanklagen. Een stichting in Den Haag kan dat wel.
-정확해. 그래서 용감한 거야, 집. 모스크바는 멀어서 우릴 고소 못 해. 헤이그의 재단은 할 수 있지.
+정확해. 그래서 용감한 거야, 입. 모스크바는 멀어서 우릴 고소 못 해. 헤이그의 재단은 할 수 있지.
 Margreet: (in de deuropening, om acht uur precies) De voorpagina. Laat zien. (leest het bord, dan het geeltje, dan weer het bord) Waar is mijn kop?
 (정확히 여덟 시에 문가에서) 1면. 보여 줘. (보드를 읽고, 포스트잇을 읽고, 다시 보드를 읽는다) 내 헤드라인은 어디 있어?
 Bram: Op het geeltje. Waar hij hoort. Dit is de kop die we kunnen bewijzen.
-포스트잇에. 있어야 할 자리에. 이게 우리가 증명할 수 있는 헤드라인이야.
+포스트잇에요. 있어야 할 자리에. 이게 우리가 증명할 수 있는 헤드라인이에요.
 Margreet: "Wie de rekening betaalt, is nog onbekend." (kijkt hem aan) Bram, dat is geen kop. Dat is een excuus. Lezers willen weten wie de vijand is. Jij geeft ze een server en een vraagteken.
 "누가 비용을 대는지는 아직 알려지지 않았다." (그를 본다) 브람, 그건 헤드라인이 아냐. 변명이지. 독자들은 적이 누군지 알고 싶어 해. 넌 서버 하나랑 물음표를 주는 거야.
 Bram: Ik geef ze wat we weten. En wat we niet weten. Het is niet zwart-wit, Margreet. Als we "Moskou" schrijven en het blijkt deels anders, dan is onze fout morgen het verhaal en niet de server.
-아는 걸 주는 거야. 그리고 모르는 것도. 흑백이 아니야, 마르흐레이트. "모스크바"라고 썼는데 일부라도 다르면, 내일은 서버가 아니라 우리 실수가 기사가 돼.
+아는 걸 주는 거예요. 그리고 모르는 것도요. 흑백이 아니에요, 마르흐레이트. "모스크바"라고 썼는데 일부라도 다르면, 내일은 서버가 아니라 우리 실수가 기사가 돼요.
 Margreet: Het ís deels Moskou. Dat zegt elke dienst.
 일부는 모스크바 맞아. 모든 기관이 그렇게 말해.
 Bram: Noem me één dienst die zegt dat déze server van Moskou is.
-이 서버가 모스크바 거라고 말하는 기관 하나만 대 봐.
+이 서버가 모스크바 거라고 말하는 기관 하나만 대 보세요.
 Margreet: (een korte stilte) Dat zeggen ze niet hardop. Dat weet je. Zulke dingen worden gefluisterd.
 (짧은 침묵) 그런 건 대놓고 말 안 해. 알잖아. 그런 건 속삭여지지.
 Bram: Dan drukken we geen gefluister in vette letters.
-그럼 속삭임을 굵은 글씨로 찍진 말자.
+그럼 속삭임을 굵은 글씨로 찍진 말죠.
 Femke: In het algemeen. Niet over deze server. Wij hebben geen document dat een buitenlandse opdrachtgever aan deze stichting koppelt. Wel een notaris op de Zuidas.
 일반적으로는요. 이 서버에 대해서는 아니고요. 외국 의뢰인을 이 재단과 잇는 문서는 우리한테 없어요. 자위다스의 공증인은 있고요.
 Margreet: (koel) De notaris weer. Jullie hebben een obsessie. Een notaris zet handtekeningen, dat is zijn beroep. Daar maak je geen voorpagina van.
 (차갑게) 또 공증인. 너희는 집착이 있어. 공증인은 서명하는 게 직업이야. 그걸로 1면을 만들진 않아.
 Bram: Daarom staat zijn naam er niet in. Alleen het feit dat de akte bestaat. Dat is grijs, Margreet. Precies zo grijs als het is.
-그래서 그 사람 이름은 안 넣었어. 증서가 존재한다는 사실만. 그게 회색이야, 마르흐레이트. 딱 그만큼 회색.
+그래서 그 사람 이름은 안 넣었어요. 증서가 존재한다는 사실만요. 그게 회색이에요, 마르흐레이트. 딱 그만큼 회색.
 Margreet: (lange stilte; dan zachter, bijna moederlijk) Bram. Ik ken je. Je bent bang om nog een fout te maken, na Lucas. Dat begrijp ik. Maar angst maakt saaie kranten. Laat de server even liggen, geef de lezer zijn vijand, en volgende week gaan we dieper.
 (긴 침묵; 그런 뒤 더 부드럽게, 거의 어머니처럼) 브람. 난 널 알아. 뤼카스 일 뒤로 또 실수할까 봐 겁나는 거지. 이해해. 그런데 두려움은 지루한 신문을 만들어. 서버는 잠깐 놔두고, 독자한테 적을 줘, 그리고 다음 주에 더 깊이 가자.
 Femke: (heel zacht, zodat alleen Bram het hoort) Tien.
 (브람만 들리게 아주 작게) 열.
 Bram: (blijft Margreet aankijken) Dit is niet angst. Dit is maat. Ik heb vandaag geleerd dat een kop op de verkeerde trede het verhaal weggeeft aan wie twijfel wil zaaien. Wij geven het niet weg.
-(마르흐레이트를 계속 바라본다) 이건 두려움이 아냐. 척도야. 오늘 배웠어. 잘못된 계단에 선 헤드라인은 의심을 뿌리려는 쪽한테 기사를 넘겨준다는 걸. 우린 안 넘겨.
+(마르흐레이트를 계속 바라본다) 이건 두려움이 아니에요. 척도예요. 오늘 배웠어요. 잘못된 계단에 선 헤드라인은 의심을 뿌리려는 쪽한테 기사를 넘겨준다는 걸요. 우린 안 넘겨요.
 Margreet: (een korte, harde stilte) Je weigert mijn kop.
 (짧고 단단한 침묵) 내 헤드라인을 거부하는구나.
 Bram: Ik weiger een zin die we niet kunnen bewijzen. Als jij hem toch wilt, dan zet je er je eigen naam onder. Niet de mijne, niet die van dit team.
-증명 못 하는 문장을 거부하는 거야. 그래도 원하면, 네 이름을 그 밑에 달아. 내 것도, 이 팀 것도 말고.
+증명 못 하는 문장을 거부하는 거예요. 그래도 원하시면, 당신 이름을 그 밑에 다세요. 제 것도, 이 팀 것도 말고요.
 Margreet: (kijkt de kamer rond, naar vier gezichten die niet wegkijken) Vier tegen één. (stil) Goed. Jouw kop. Maar als de lezers hem niet begrijpen, is het jouw nederlaag, niet de mijne.
 (방을 둘러본다, 시선을 피하지 않는 네 얼굴) 넷 대 하나. (침묵) 좋아. 네 헤드라인. 그런데 독자들이 이해 못 하면, 그건 내 패배가 아니라 네 패배야.
-Noor: (als Margreet weg is) Vier tegen één. Vorige week zei ze nog "veertien tegen één" over Lucas.
-(마르흐레이트가 떠나자) 넷 대 하나. 지난주엔 뤼카스 두고 "열넷 대 하나"라고 했었는데.
+Noor: (als Margreet weg is) Vier tegen één. Maandag zei ze nog "veertien tegen één" over Lucas.
+(마르흐레이트가 떠나자) 넷 대 하나. 월요일엔 뤼카스 두고 "열넷 대 하나"라고 했었는데.
 Jip: Grappig hoe die rekensom werkt. Als zij de één is, telt het ineens niet meer zo zwaar.
 그 계산법 웃기네요. 그 사람이 하나일 땐 갑자기 덜 무겁게 쳐지잖아요.
 Femke: Niet grappig. Leerzaam. Onthoud het, Jip. Zonder er iets uit te concluderen. Nog niet.
-웃긴 게 아니라. 배울 만한 거지. 기억해, 집. 거기서 아무 결론도 내지 말고. 아직은.
+웃긴 게 아니라. 배울 만한 거지. 기억해, 입. 거기서 아무 결론도 내지 말고. 아직은.
 Bram: (die nacht, alleen aan zijn bureau; zijn telefoon trilt, Erik) Erik. Het is middernacht.
 (그날 밤, 책상에 혼자; 전화기가 울린다, 에릭) 에릭. 자정이야.
 Erik: (door de telefoon, opgewekt) Ik wilde je het als eerste vertellen. Je hoefde niet te beslissen. Ik heb het al geregeld.
@@ -347,4 +347,4 @@ Wie de deur opent, kiest wat er binnen ligt — Wie 주어절의 격언(13화 �
 
 🗞️ 사설 정보회사가 "깃발 없이 가장 많이 내는 쪽을 위해 일한다"는 묘사는 업계에 대한 일반론으로만 다루었으며, 특정 기업·국가를 가리키지 않는다. «잉그리드», «브뤼흐바흐터», «Vrij Nieuws NL», 공증 사무소 «판 오스터하우트»는 모두 가상이다. 작품은 의도적으로 "누가 어떻게 이득을 보는가"의 구체적 수법은 묘사하지 않고, 그 질문을 **"찾으러 나서게 하는 질문이지 쓰러 나서게 하는 답이 아니다"**라는 원칙으로만 다룬다.
 
-🗞️ 연속성: 마르흐레이트의 헤드라인("러시아의 그림자 전쟁…")은 기사를 "먼 곳"으로 치워 헤이그의 재단·자위다스의 공증인에게서 시선을 돌리는 효과를 낸다. 펨커의 셈은 «열»이 되었다. 지난주 뤼카스에게 "열넷 대 하나"를 말했던 그녀가 이번엔 "넷 대 하나"로 물러서는 대비는, 셈법이 상황에 따라 달라진다는 단서로 남는다(해석은 유보). 집이 "뤼카스에 대해 숫자가 안 맞는다"고 말을 꺼내는 장면은 6부 10화(브뤼흐바흐터가 «Vuurtoren»에게 보낸 돈이 뤼카스 계좌와 맞지 않음)의 복선이다. 마지막에 에릭이 브람을 기다리지 않고 압수수색을 "이미 처리"했고, 마르흐레이트가 그날 저녁 이미 알고 있었다는 사실이 드러나며 15화 «Arrestatie(체포)»의 가짜 해결로 이어진다.
+🗞️ 연속성: 마르흐레이트의 헤드라인("러시아의 그림자 전쟁…")은 기사를 "먼 곳"으로 치워 헤이그의 재단·자위다스의 공증인에게서 시선을 돌리는 효과를 낸다. 펨커의 셈은 «열»이 되었다. 월요일 뤼카스를 두고 "열넷 대 하나"를 말했던 그녀가 이번엔 "넷 대 하나"로 물러서는 대비는, 셈법이 상황에 따라 달라진다는 단서로 남는다(해석은 유보). 입이 "뤼카스에 대해 숫자가 안 맞는다"고 말을 꺼내는 장면은 6부 10화(브뤼흐바흐터가 «Vuurtoren»에게 보낸 돈이 뤼카스 계좌와 맞지 않음)의 복선이다. 마지막에 에릭이 브람을 기다리지 않고 압수수색을 "이미 처리"했고, 마르흐레이트가 그날 저녁 이미 알고 있었다는 사실이 드러나며 15화 «Arrestatie(체포)»의 가짜 해결로 이어진다.

@@ -1,5 +1,5 @@
 # 4부 3화. De ingreep (개입)
-수준: 중상급 (B2) | 장소: 편집국 → 네이메헌 «Kempen Semiconductors» 공장 정문·교대 시간 → 구내식당 노조 모임 → 공장장실 → 발 강변 | 시간: 2027년 9월 넷째 주, 월요일 → 화요일
+수준: 중상급 (B2) | 장소: 편집국 → 네이메헌 «Kempen Semiconductors» 공장 정문·교대 시간 → 구내식당 노조 모임 → 공장장실 → 발 강변 → 밤 편집국 | 시간: 2027년 9월 넷째 주, 월요일 → 화요일
 핵심 표현: Wie is nu eigenlijk de baas? · Dat hebben we uit het nieuws · Het is ongekend · Hoewel…
 
 ## 대화
@@ -29,7 +29,7 @@ Margreet: Goed. (stilte) En laat Li Wei even liggen. Eén verhaal tegelijk. Kemp
 좋아. (침묵) 그리고 리웨이는 잠깐 놔둬. 한 번에 한 기사씩. 켐펀이 기사야.
 Bram: (stilte) Twee weken geleden was Li Wei het verhaal. Met jouw geeltje.
 (침묵) 2주 전엔 리웨이가 기사였잖아요. 당신 포스트잇으로.
-Margreet: (glimlacht) Nieuws verandert, Bram. Dat is waarom het nieuws heet. (ze loopt door)
+Margreet: (glimlacht) Nieuws verandert, Bram. Daarom heet het ook nieuws. (ze loopt door)
 (미소 지으며) 뉴스는 바뀌어, 브람. 그래서 뉴스라고 부르는 거지. (걸어간다)
 Jip: (zacht, als ze weg is) Eerst moesten we naar de student kijken. Nu moeten we van de student wegkijken.
 (그녀가 가자 조용히) 처음엔 그 학생을 보라더니. 이제는 그 학생에게서 눈을 돌리라네요.
@@ -128,7 +128,7 @@ Bram: Niemand.
 Erwin: Shanghai. Binnen tien minuten. "Wij garanderen alle banen zolang de Nederlandse regering zich niet met ons bedrijf bemoeit." (stilte) Den Haag heeft nog niks gezegd.
 상하이요. 10분 만에요. "네덜란드 정부가 우리 회사에 간섭하지 않는 한 모든 일자리를 보장합니다." (침묵) 헤이그는 아직 아무 말도 없어요.
 Zhang: (in zijn kantoor op de eerste verdieping, met uitzicht op het parkeerterrein en de rivier; een man van vijfenvijftig in een eenvoudig pak; hij spreekt vloeiend Nederlands met een licht Gelders accent) Meneer Hoekstra. Ga zitten. Ik heb vandaag twintig verzoeken van journalisten gekregen. U bent de enige die ik heb toegelaten.
-(1층 사무실, 주차장과 강이 내다보이는; 수수한 정장을 입은 쉰다섯 살 남자; 약한 헬데를란트 억양의 유창한 네덜란드어) 후크스트라 씨. 앉으세요. 오늘 기자 요청이 스무 건 왔어요. 들여보낸 건 당신뿐이에요.
+(2층 사무실, 주차장과 강이 내다보이는; 수수한 정장을 입은 쉰다섯 살 남자; 약한 헬데를란트 억양의 유창한 네덜란드어) 후크스트라 씨. 앉으세요. 오늘 기자 요청이 스무 건 왔어요. 들여보낸 건 당신뿐이에요.
 Bram: Waarom ik?
 왜 저죠?
 Zhang: Omdat u als enige schreef dat een Chinese student in Eindhoven misschien onschuldig is. (stilte) Dat stond tussen de regels. Maar ik lees goed tussen de regels. Dat moet je, als Chinees in Nederland.
@@ -157,7 +157,7 @@ Zhang: Iemand op school zei dat de regering "alles van de Chinezen afpakt". Ze d
 학교에서 누가 정부가 "중국 사람 것을 다 뺏는다"고 했대요. 우리 집 얘기인 줄 알았나 봐요. (침묵) 열여섯 살이에요. 네이메헌에서 태어났어요. 네이메헌 사람이에요. 그런데 오늘은 "중국인"이 된 거죠.
 Bram: Was er een plan om de productie naar China te verplaatsen?
 생산을 중국으로 옮길 계획이 있었나요?
-Zhang: (lange stilte) Er waren… gesprekken. In Shanghai. Over een tweede fabriek. Daar. (stilte) Hoewel ik er tegen was, werd er over gepraat. Dat is waar.
+Zhang: (lange stilte) Er waren… gesprekken. In Shanghai. Over een tweede fabriek. Daar. (stilte) Hoewel ik ertegen was, werd erover gepraat. Dat is waar.
 (긴 침묵) …논의는 있었어요. 상하이에서요. 두 번째 공장에 대해서요. 거기에. (침묵) 전 반대했지만, 논의는 있었어요. 그건 사실이에요.
 Bram: Wist het ministerie dat?
 경제부는 그걸 알았나요?
@@ -187,8 +187,8 @@ Journalist: Hoe lang blijft u aan?
 얼마나 재임하실 겁니까?
 Ruys: Zo lang als nodig. En zo kort als mogelijk. (stilte) Ik ben zestig. Ik had een volkstuintje en een plan om te gaan zeilen. Dat plan wacht.
 필요한 만큼. 그리고 가능한 한 짧게요. (침묵) 전 예순입니다. 주말농장이 있고 요트 탈 계획도 있었죠. 그 계획은 기다려야겠네요.
-Saskia: (naast Bram, terwijl de camera's worden ingepakt) Hoekstra. Wat hield je daar omhoog?
-(카메라들이 정리되는 동안 브람 옆에서) 후크스트라. 거기서 뭘 들어 올린 거야?
+Saskia: (naast Bram, tussen twee vragen door) Hoekstra. Wat heb je daar in je hand?
+(질문이 오가는 사이 브람 옆에서) 후크스트라. 손에 든 거 뭐야?
 Bram: Een rapport. Hetzelfde als op de kaart van Kalf, denk ik.
 보고서. 칼프의 지도에 있던 거랑 같은 거일걸.
 Saskia: (kijkt hem lang aan) De kaart van Kalf had een logo in de hoek. Ik dacht dat het van het ministerie was. (stilte) Was het dat niet?
@@ -225,7 +225,7 @@ Lucas: (verstijft; dan lacht hij kort) Noor heeft het je verteld.
 (굳었다가 짧게 웃는다) 노르가 말했군요.
 Bram: Noor heeft niets gezegd. Ze keek alleen.
 노르는 아무 말도 안 했어. 쳐다보기만 했지.
-Lucas: (kijkt naar de rivier) Het was een bron. Iemand die ik al lang ken. Die me helpt om dingen te checken. (stilte) Iemand die jij niet zou willen dat ik bel.
+Lucas: (kijkt naar de rivier) Het was een bron. Iemand die ik al lang ken. Die me helpt om dingen te checken. (stilte) Iemand van wie jij niet zou willen dat ik hem bel.
 (강을 바라보며) 취재원이었어요. 오래 알던 사람이요. 제가 뭘 확인할 때 도와주는 사람. (침묵) 선배가 제가 전화하는 걸 원하지 않을 사람이요.
 Bram: (heel stil) Wie?
 (아주 조용히) 누구?
@@ -255,7 +255,7 @@ Noor: Twee verhalen. Eén rapport. Eén zin. (stilte) Een student wordt het bewi
 이야기 두 개. 보고서 하나. 문장 하나. (침묵) 학생은 개입의 증거가 되고. 개입은 그 학생이 위험하다는 증거가 되는 거죠.
 Femke: (zacht) Een cirkel. Zonder begin.
 (조용히) 원이네. 시작점이 없는.
-Jip: En wij zouden de derde punt van de cirkel zijn geweest. Als we de tip van Margreet hadden geschreven.
+Jip: En wij zouden het derde punt van de cirkel zijn geweest. Als we de tip van Margreet hadden geschreven.
 그리고 우리가 그 원의 세 번째 점이 될 뻔했고요. 마르흐레이트의 제보를 기사로 썼다면요.
 Femke: (kijkt naar Bram; ze zegt niets)
 (브람을 바라본다; 아무 말도 하지 않는다)
@@ -279,7 +279,7 @@ Gerard: En meneer Hoekstra? Dit gesprek blijft tussen ons. Niet uw collega's. Ni
 그리고 후크스트라 씨? 이 통화는 우리 둘만 아는 걸로 하죠. 동료들도 말고. 편집국장도 말고요. (침묵) 브뤼흐바흐터는 정보를 팔아요. 사기도 하고요. 뭘 아는 사람이라면 누구한테서든. 신문사 사람들한테서도요.
 Bram: (heel stil) Ook van mensen bij kranten.
 (아주 조용히) 신문사 사람들한테서도라.
-Gerard: Een brugwachter doet de brug open en dicht. Hij bepaalt wie er door mag. (stilte) Goedenacht.
+Gerard: Een brugwachter doet de brug open en dicht. Hij bepaalt wie erdoor mag. (stilte) Goedenacht.
 다리지기는 다리를 열고 닫죠. 누가 지나갈지 정해요. (침묵) 안녕히 주무세요.
 Femke: [Signal] (om 22:14) Brugwachter. Dat was het. Iets met "wacht".
 [시그널] (22시 14분) 브뤼흐바흐터. 그거였어. "wacht"가 들어간.
@@ -329,7 +329,7 @@ de brugwachter | 더 브뤼흐바흐터르 | 다리지기(개폐교 관리인)
 **Wie is nu eigenlijk de baas?(대체 지금 누가 사장이야?):** nu eigenlijk = 도대체, 실은. 혼란 속 질문의 감정을 강조하는 불변사 조합.
 **Dat hebben we uit het nieuws(그건 뉴스로 들었어요):** iets uit het nieuws hebben = 뉴스로 알다. 회사나 정부로부터 직접 듣지 못한 노동자들의 불만.
 **Het is ongekend(전례 없는 일이다):** ongekend = 알려지지 않은 → 전례 없는. een ongekende situatie(전례 없는 상황), ongekend hoog(전례 없이 높은).
-**Hoewel ik er tegen was, werd er over gepraat — hoewel(비록 ~지만):** 4부의 양보절. hoewel절은 종속절 어순(동사 끝), 주절은 도치. ook al도 같은 뜻: Ook al was ik ertegen…
+**Hoewel ik ertegen was, werd erover gepraat — hoewel(비록 ~지만):** 4부의 양보절. hoewel절은 종속절 어순(동사 끝), 주절은 도치. ook al도 같은 뜻: Ook al was ik ertegen…
 **Laat ik duidelijk zijn(분명히 말씀드리죠):** laat ik + 부정사 = 1인칭 제안·선언. Laat ik eerlijk zijn.(솔직히 말할게요)
 **Volgens het ministerie was er "een risico dat … zouden worden verplaatst":** 간접화법 + 수동 과거 미래(zouden worden + 과거분사). 공식 발표를 옮길 때.
 **Op dit moment niet(지금은 아니다):** 미래를 보장하지 않는 신중한 부정. 노조 간부의 정직한 유보.
@@ -339,7 +339,7 @@ de brugwachter | 더 브뤼흐바흐터르 | 다리지기(개폐교 관리인)
 **Ik heb er een week over nagedacht — nadenken over:** 분리동사 + er…over. "그거에 대해 일주일 생각했다."
 **Anders heb ik een regel gebroken voor niks(아니면 아무것도 아닌 일로 규칙만 어긴 거죠):** anders = 그렇지 않으면. een regel breken = 규칙을 어기다.
 **Iemand in paniek brengen(~를 당황하게 만들다):** in paniek raken(당황하다) vs brengen(당황시키다). in de war brengen(혼란스럽게 하다)도 같은 구조.
-**Hij bepaalt wie er door mag(누가 지나갈지 그가 정한다):** er door mogen = 지나가도 되다. 다리지기 = 정보를 통과시키거나 막는 자.
+**Hij bepaalt wie erdoor mag(누가 지나갈지 그가 정한다):** erdoor mogen = 지나가도 되다(er + door는 붙여 씀). 다리지기 = 정보를 통과시키거나 막는 자.
 
 ## 취재 노트
 네덜란드 정부는 2025년 가을 냉전기에 만들어진 물자공급법(Wet beschikbaarheid goederen)을 처음으로 적용해 중국계 소유의 반도체 기업 경영에 개입했고, 이 일은 중국 측 반발과 공급망 혼란, 회사의 사실상 분열로 이어졌다. 자동차용 범용 칩의 공급 차질은 유럽 자동차 업계에 큰 우려를 불러왔다.

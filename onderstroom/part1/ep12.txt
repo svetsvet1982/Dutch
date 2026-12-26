@@ -32,7 +32,7 @@ Noor: Waarom zijn we hier eigenlijk, Bram? Je zou deze week rust nemen.
 Bram: Dit is rust. Geen nachtdienst, geen Dennis. Alleen kijken.
 이게 쉬는 거야. 야간 근무도 없고, 데니스도 없고. 그냥 보기만 하는 거지.
 Noor: Margreet gaat je vermoorden als ze dit hoort.
-마르흐레이트가 알면 형 죽일 거예요.
+마르흐레이트가 알면 브람 죽이려 들 거예요.
 Bram: Margreet weet het al. Ik heb haar vanochtend een berichtje gestuurd. "Schiphol, met Noor, alleen kijken."
 마르흐레이트는 벌써 알아. 오늘 아침에 메시지 보냈어. "스히폴, 노르랑, 보기만 함."
 Noor: En wat zei ze?
@@ -177,9 +177,9 @@ Bram: Is het mogelijk dat er nog meer mensen informatie verkopen? Mensen die nog
 아직 체포되지 않은, 정보를 파는 사람이 더 있을 가능성이 있습니까?
 De Graaf: Ik ga niet speculeren. Wat ik wel kan zeggen: integriteit staat bij de marechaussee voorop.
 추측하지 않겠습니다. 이건 말씀드릴 수 있습니다: 헌병대에서는 청렴이 최우선입니다.
-Bram: Dat zei de douane vorige week ook.
-지난주에 세관도 그렇게 말하던데요.
-De Graaf: (kort stilte) Dan zijn we het met de douane eens. Fijne dag nog.
+Bram: Dat zei de douane een paar weken geleden ook.
+몇 주 전에 세관도 그렇게 말하던데요.
+De Graaf: (korte stilte) Dan zijn we het met de douane eens. Fijne dag nog.
 (짧은 침묵) 그럼 세관과 같은 의견이네요. 좋은 하루 보내세요.
 Bram: (legt de telefoon neer, tegen het team) "Er loopt een onderzoek." Twee aanhoudingen eerder dit jaar. Meer wil hij niet zeggen.
 (전화를 내려놓고, 팀에게) "수사가 진행 중이다." 올해 초에 두 명 체포. 그 이상은 말하지 않으려 해.
@@ -198,7 +198,7 @@ Lucas: Jullie zijn net een team detectives.
 Margreet: (vanuit haar deur) Detectives worden betaald. Wij niet. Doorwerken.
 (자기 방 문간에서) 탐정은 돈을 받죠. 우린 아니고요. 계속 일해요.
 Jip: (op de redactie) Bram, ik heb iets gevonden. Iets wat je niet leuk gaat vinden. Of juist wel.
-(편집국에서) 브람, 뭔가 찾았어요. 형이 싫어할 거예요. 아니면 오히려 좋아하든가요.
+(편집국에서) 브람, 뭔가 찾았어요. 브람이 싫어할 거예요. 아니면 오히려 좋아하든가요.
 Bram: Zeg het.
 말해.
 Jip: Op de screenshots staat onderaan een gebruikersnaam. Heel klein. "SGT-P.VDB." Een sergeant, denk ik.
@@ -321,7 +321,7 @@ de straf uitzitten | 더 스트라프 아위트지턴 | 형기를 마치다
 bevestigen → bevestigd | 버페스터헌 → 버페스터흐트 | 확인하다
 lekken → gelekt | 레컨 → 허렉트 | 유출하다, 새다
 de mededeling | 더 메이더데일링 | 발표, 통지
-speculeren → gespeculeerd | 스페퀼레이런 | 추측하다
+speculeren → gespeculeerd | 스페퀼레이런 → 허스페퀼레이르트 | 추측하다
 het salaris | 헷 살라리스 | 급여
 de opdracht | 더 옵드라흐트 | 의뢰, 지시, 임무
 

@@ -4,7 +4,7 @@
 
 ## 대화
 Noor: (bij het koffieapparaat, tegen Jip, zacht) Mag ik je iets geks vragen? Jouw bron van Bram — die man met de grijze jas. Waar zie je hem?
-(커피 머신 옆에서 집에게 작게) 이상한 거 하나 물어도 돼? 브람이 준 네 취재원 — 회색 외투 남자. 어디서 만나?
+(커피 머신 옆에서 입에게 작게) 이상한 거 하나 물어도 돼? 브람이 준 네 취재원 — 회색 외투 남자. 어디서 만나?
 Jip: (fluistert) Dat mag ik niet zeggen. Strikt geheim, zei hij.
 (속삭이며) 말하면 안 돼. 철저히 비밀이랬어.
 Noor: Bij mij ook. Maar luister — bij mij is het een vróuw. Van rond de vijftig. Dinsdag, Utrecht.
@@ -88,7 +88,7 @@ Bram: Ik heb jullie een test gegeven zonder dat jullie het wisten. Dat is niet h
 Jip: (bijna fluisterend) Een kanarieval. Ik heb erover gelezen. Je laat iedereen een andere versie lekken en kijkt wat terugkomt. (kijkt op) Je bespioneert je eigen team, Bram.
 (거의 속삭이며) 카나리아 트랩. 읽어 본 적 있어요. 다들한테 다른 버전을 흘리게 하고 뭐가 돌아오는지 보는 거죠. (고개를 든다) 당신은 자기 팀을 염탐하는 거예요, 브람.
 Bram: (het woord raakt hem) Ja, Jip. Dat is het lelijke woord ervoor. Spioneren. En ja, dat is wat ik heb gedaan.
-(그 말이 그를 찌른다) 응, 집. 그게 그 추한 말이지. 염탐. 그리고 응, 그게 내가 한 거야.
+(그 말이 그를 찌른다) 응, 입. 그게 그 추한 말이지. 염탐. 그리고 응, 그게 내가 한 거야.
 Lucas: Waarom? Waarom denk je dat iemand van ons...?
 왜요? 왜 우리 중 누가... 그랬다고 생각해요?
 Bram: Omdat telkens als we een stap zetten, de overkant het al lijkt te weten. De camera's, de deepfake, Brugwachter. Elke keer net te vroeg. Iemand of iets loopt op ons vooruit.
@@ -104,51 +104,51 @@ Bram: Nee. Ik praat over ons alsof ik het niet weet. Dat is precies het verschil
 Noor: Wie heeft je dit geleerd? Dit is niet jij, Bram. Jij bent de man die te lang blijft geloven in mensen.
 이거 누가 가르쳤어요? 이건 당신이 아니에요, 브람. 당신은 사람을 너무 오래 믿는 사람이잖아요.
 Femke: (staat in de deuropening, is er net bij komen staan) Ik. Ik heb het hem geleerd.
-(문가에 선다, 방금 와 섰다) 저요. 제가 가르쳤어요.
+(문가에 선다, 방금 와 섰다) 나야. 내가 가르쳤어.
 Jip: (draait zich om) Jij?
 (돌아선다) 당신이요?
 Femke: Ik heb de val ontworpen. Bram wilde het niet. Ik heb hem overtuigd. Dus als jullie boos zijn, wees dan boos op mij, niet op hem.
-제가 함정을 설계했어요. 브람은 하기 싫어했어요. 제가 설득했죠. 그러니 화가 나면, 저한테 내요, 그 사람 말고.
-Noor: Dat is nobel. Maar het verandert de feiten niet. Bram is de hoofdredacteur. Hij had nee kunnen zeggen.
-그건 고귀하네요. 그런데 사실은 안 바뀌어요. 브람이 편집장이에요. 아니라고 할 수 있었어요.
+내가 함정을 설계했어. 브람은 하기 싫어했고. 내가 설득했지. 그러니 화가 나면, 나한테 내, 브람 말고.
+Noor: Dat is nobel. Maar het verandert de feiten niet. Bram leidt dit team. Hij had nee kunnen zeggen.
+그건 고귀하네요. 그런데 사실은 안 바뀌어요. 이 팀 책임자는 브람이에요. 안 된다고 할 수 있었어요.
 Bram: Dat klopt. Femke beschermt me, maar ze heeft gelijk noch ongelijk: ik heb ja gezegd. Het is mijn val. Met haar ontwerp, maar mijn handtekening.
 맞아. 펨커가 날 감싸지만, 맞지도 틀리지도 않아. 내가 그렇다고 했어. 이건 내 함정이야. 그 사람 설계지만, 내 서명이고.
 Jip: Fijn dat jullie zo ruzie maken over wie het meest schuld heeft. Wij staan hier nog steeds als proefkonijnen.
 누가 제일 책임 큰지 그렇게 다퉈 주셔서 고맙네요. 우린 아직도 여기 실험 대상으로 서 있는데요.
 Femke: Je hebt gelijk, Jip. Sorry. Dit is niet het moment voor edelmoedigheid tussen ons twee.
-네 말이 맞아, 집. 미안. 지금은 우리 둘이 고결함을 겨룰 때가 아냐.
+네 말이 맞아, 입. 미안. 지금은 우리 둘이 고결함을 겨룰 때가 아냐.
 Jip: Nee. Dit is het moment waarop jullie ons uitleggen wat er nu gebeurt. Concreet. Niet filosofisch.
 그래요. 지금은 두 분이 이제 무슨 일이 벌어지는지 설명할 때예요. 구체적으로. 철학적으로 말고.
-Bram: Concreet: de test loopt al. Vandaag en morgen vallen de laatste versies. Vrijdag weten we het. Tot dan verandert er voor jullie werk niets, behalve dat jullie het nu weten. Dat is alles.
-구체적으로: 테스트는 이미 돌아가고 있어. 오늘과 내일 마지막 버전들이 떨어져. 금요일에 알게 돼. 그때까진 너희 일에 바뀌는 건 없어, 너희가 이제 안다는 것만 빼고. 그게 다야.
+Bram: Concreet: de test loopt al. Morgen en vrijdag zijn de laatste afspraken. Vrijdag weten we het. Tot dan verandert er voor jullie werk niets, behalve dat jullie het nu weten. Dat is alles.
+구체적으로: 테스트는 이미 돌아가고 있어. 내일과 금요일에 마지막 약속들이 남았어. 금요일에 알게 돼. 그때까진 너희 일에 바뀌는 건 없어, 너희가 이제 안다는 것만 빼고. 그게 다야.
 Lucas: Hoe weet jij zoiets überhaupt? Hoe ontwérp je een val voor je eigen collega's alsof het niks is?
 당신은 대체 이런 걸 어떻게 알아요? 어떻게 자기 동료들한테 아무렇지 않게 함정을 설계해요?
-Femke: (een stilte; dan recht) Omdat ik het vroeger voor mijn werk deed. Ik was infiltrant bij de politie. Negen jaar. Ik ging undercover in groepen, ik won vertrouwen, en dan gaf ik dat vertrouwen door aan mijn chef.
-(침묵; 그런 뒤 똑바로) 예전에 일로 했으니까요. 전 경찰 잠입 요원이었어요. 9년. 집단에 위장 잠입해서 신뢰를 얻고, 그 신뢰를 상관한테 넘겼죠.
-Noor: Negen jaar. Hoe stop je met zoiets?
-9년. 그런 걸 어떻게 그만둬요?
+Femke: (een stilte; dan recht) Omdat ik het vroeger voor mijn werk deed. Ik zat twaalf jaar bij de politie, acht daarvan als infiltrant. Ik ging undercover in groepen, ik won vertrouwen, en dan gaf ik dat vertrouwen door aan mijn chef.
+(침묵; 그런 뒤 똑바로) 예전에 일로 했으니까. 경찰에 12년 있었고, 그중 8년은 잠입 요원이었어. 집단에 위장 잠입해서 신뢰를 얻고, 그 신뢰를 상관한테 넘겼지.
+Noor: Acht jaar. Hoe stop je met zoiets?
+8년. 그런 걸 어떻게 그만둬요?
 Femke: Je stopt niet. Je wordt gestopt. Op een dag stond ik in een keuken van mensen die dachten dat ik hun vriendin was, en ik wist: morgen komt de inval, door mij. Een van hen had een kind van de leeftijd van... (stopt) Ik had geen keus. Ik kreeg een opdracht, ik voerde hem uit. Dat zeiden we toen: ik had geen keus.
-안 그만둬요. 그만둬지는 거죠. 어느 날 저를 친구로 믿는 사람들의 부엌에 서 있었고, 알았어요. 내일 급습이 온다, 나 때문에. 그중 한 명한테 또래 아이가... (멈춘다) 선택의 여지가 없었어요. 명령을 받았고, 수행했죠. 그땐 그렇게 말했어요. 나한텐 선택의 여지가 없었다고.
+안 그만둬. 그만둬지는 거지. 어느 날 날 친구로 믿는 사람들의 부엌에 서 있었고, 알았어. 내일 급습이 온다, 나 때문에. 그중 한 명한테 또래 아이가... (멈춘다) 선택의 여지가 없었어. 명령을 받았고, 수행했지. 그땐 그렇게 말했어. 나한텐 선택의 여지가 없었다고.
 Jip: En nu? Zeg je nu ook "ik had geen keus"?
 그럼 지금은요? 지금도 "선택의 여지가 없었다"고 해요?
 Femke: Nee. Dat is het verschil. Vandaag had ik wel een keus, en ik koos deze val, en ik draag hem. "Geen keus" is wat je zegt als iemand boven je beslist. Ik beslis nu zelf. Dus beschuldig mij, niet een bevel.
-아뇨. 그게 차이예요. 오늘은 선택의 여지가 있었고, 이 함정을 골랐고, 제가 집니다. "선택의 여지가 없었다"는 위에서 누가 결정할 때 하는 말이에요. 지금은 제가 직접 결정해요. 그러니 명령이 아니라 절 비난하세요.
+아니. 그게 차이야. 오늘은 선택의 여지가 있었고, 이 함정을 골랐고, 그 책임은 내가 져. "선택의 여지가 없었다"는 위에서 누가 결정할 때 하는 말이야. 지금은 내가 직접 결정해. 그러니 명령이 아니라 날 비난해.
 Noor: (zacht) Waarom ben je gestopt bij de politie?
 (작게) 왜 경찰을 그만뒀어요?
 Femke: Omdat ik op een ochtend niet meer wist wie van mijn gezichten het echte was. Dat is geen leven. Journalistiek leek me het tegenovergestelde: één gezicht, en de waarheid naar buiten in plaats van naar boven.
-어느 아침, 제 얼굴들 중 어느 게 진짜인지 더는 모르게 돼서요. 그건 삶이 아니에요. 저널리즘은 그 반대 같았어요. 얼굴 하나, 그리고 진실을 위가 아니라 밖으로.
+어느 아침, 내 얼굴들 중 어느 게 진짜인지 더는 모르게 돼서. 그건 삶이 아니야. 저널리즘은 그 반대 같았어. 얼굴 하나, 그리고 진실을 위가 아니라 밖으로.
 Lucas: En toch bouw je hier weer een val. Je oude gezicht zit er nog.
 그런데도 여기서 또 함정을 짓잖아요. 옛 얼굴이 아직 거기 있어요.
 Femke: Ja. Het zit er nog. Ik hoopte dat het sliep. Bram maakte het wakker, en ik liet het toe omdat ik dacht dat het nodig was. Of dat goed of fout was, weten we vrijdag.
-네. 아직 거기 있어요. 자고 있기를 바랐죠. 브람이 그걸 깨웠고, 전 필요하다고 생각해서 허락했어요. 그게 옳았는지 틀렸는지는 금요일에 알아요.
+응. 아직 거기 있어. 자고 있기를 바랐지. 브람이 그걸 깨웠고, 난 필요하다고 생각해서 허락했어. 그게 옳았는지 틀렸는지는 금요일에 알게 돼.
 Noor: (fluistert) Je was... een undercoveragent. En nu zit je in onze redactie.
-(속삭인다) 당신은... 잠입 요원이었어. 그런데 지금 우리 편집국에 있고.
+(속삭인다) 잠입 요원이었다니... 그런데 지금 우리 편집국에 있고요.
 Femke: Nu ben ik journalist. Maar wat ik toen leerde, verleer je niet. En soms is het nuttig, zoals nu. En soms is het precies wat jullie nu voelen: eng.
-지금은 기자예요. 그런데 그때 배운 건 안 잊혀요. 가끔은 지금처럼 쓸모 있고요. 가끔은 지금 여러분이 느끼는 바로 그거죠. 무서운 것.
+지금은 기자야. 그런데 그때 배운 건 안 잊혀. 가끔은 지금처럼 쓸모 있고. 가끔은 지금 너희가 느끼는 바로 그거지. 무서운 것.
 Jip: Dus de vrouw die ons leerde elkaar te vertrouwen, verdiende vroeger haar geld met het verraden van vertrouwen.
 그럼 우리한테 서로 믿으라고 가르친 사람이, 예전엔 신뢰를 배신해서 먹고살았다는 거네요.
 Femke: (onbewogen, maar het kost haar iets) Ja. Zo kun je het zeggen. En daarom weet ik beter dan wie ook hoe erg dit voelt. Ik heb aan beide kanten van deze deur gestaan.
-(동요 없이, 그러나 대가를 치르며) 네. 그렇게 말할 수 있죠. 그래서 전 누구보다 이게 얼마나 끔찍한지 알아요. 전 이 문 양쪽에 다 서 봤으니까.
+(동요 없이, 그러나 대가를 치르며) 응. 그렇게 말할 수 있지. 그래서 난 누구보다 이게 얼마나 끔찍한지 알아. 난 이 문 양쪽에 다 서 봤으니까.
 Lucas: (bitter) Fantastisch. Een deepfake-expert die zegt "geloof niemand", en een ex-undercover die zegt "vertrouw het team". We zijn een circus van maskers.
 (쓰게) 멋지네요. "아무도 믿지 마라"는 딥페이크 전문가와 "팀을 믿어라"는 전직 잠입 요원. 우린 가면들의 서커스예요.
 Bram: Lucas —
@@ -156,7 +156,7 @@ Bram: Lucas —
 Lucas: Nee. Laat me uitpraten. Ik heb maanden geprobeerd te bewijzen dat ik te vertrouwen ben. Na de telefoons, na alles. En jouw antwoord is een verborgen test met een speciaal merkteken voor mij. (zijn stem breekt) Weet je hoe dat voelt?
 아뇨. 끝까지 말할게요. 전 몇 달을 믿을 만한 사람이란 걸 증명하려 애썼어요. 폰 사건 뒤, 다 겪고 나서. 그런데 당신 답은 나한테만 특별한 낙인을 붙인 숨은 테스트예요. (목소리가 갈라진다) 그게 어떤 기분인지 알아요?
 Bram: Jouw merkteken is niet specialer dan dat van de anderen. Noor kreeg een vrouw, Jip een man, Margreet een stad, ik een eigen woord. Jij kreeg een telefoonnummer. Vijf gelijke merktekens.
-네 낙인은 다른 사람들 것보다 특별하지 않아. 노르는 여자, 집은 남자, 마르흐레이트는 도시, 난 내 단어. 넌 전화번호. 똑같은 낙인 다섯 개.
+네 낙인은 다른 사람들 것보다 특별하지 않아. 노르는 여자, 입은 남자, 마르흐레이트는 도시, 난 내 단어. 넌 전화번호. 똑같은 낙인 다섯 개.
 Lucas: (even stil) Margreet zit er ook in?
 (잠시 침묵) 마르흐레이트도 들어 있어요?
 Bram: Iedereen. Ook ik. Een val met een uitzondering is geen val.
@@ -164,7 +164,7 @@ Bram: Iedereen. Ook ik. Een val met een uitzondering is geen val.
 Noor: (gaat zitten, wrijft over haar ogen) Ik weet niet eens of ik boos ben of verdrietig. Ik dacht dat dit de ene plek was waar niemand spelletjes speelde.
 (앉아서 눈을 비빈다) 제가 화난 건지 슬픈 건지도 모르겠어요. 여긴 아무도 수작 안 부리는 유일한 곳인 줄 알았는데.
 Femke: Dat is het ook. Dat is waarom het pijn doet. Op een plek waar niemand liegt, is één leugen een aardbeving. Dat jullie dit zo voelen, bewijst juist hoe gezond deze redactie is.
-여긴 그런 곳 맞아요. 그래서 아픈 거예요. 아무도 거짓말 안 하는 곳에선, 거짓말 하나가 지진이죠. 여러분이 이걸 이렇게 느낀다는 게 오히려 이 편집국이 얼마나 건강한지 증명해요.
+여긴 그런 곳 맞아. 그래서 아픈 거야. 아무도 거짓말 안 하는 곳에선, 거짓말 하나가 지진이지. 너희가 이걸 이렇게 느낀다는 게 오히려 이 편집국이 얼마나 건강한지 증명해.
 Lucas: Spaar me de les, Femke. (tegen Bram) Ik wil weten: wat als er niks lekt? Dan heb je ons voor niks bespioneerd en zeg je gewoon "sorry, fijn dat niemand het was"?
 설교는 됐어요, 펨커. (브람에게) 알고 싶어요. 아무것도 안 새면요? 그럼 우릴 괜히 염탐해 놓고 그냥 "미안, 아무도 아니라 다행"이라고요?
 Bram: Als er niks lekt, dan zeg ik precies dat. Sorry, en dank jullie wel. En dan draag ik de schaamte, niet jullie. Dat is de afspraak die ik met mezelf maakte voor ik dit deed.
@@ -182,17 +182,17 @@ Lucas: Dat hoeft niemand te zeggen. Zo werkt het niet. Je zegt het niet, je dén
 Jip: Dat patroon ken ik ook. Alleen bij mij heet het "de jongste, de minst ervaren, vast een foutje gemaakt". We dragen allemaal een label, Lucas. Dat van jou is luider. Niet echter.
 그 패턴 나도 알아. 다만 나한텐 "제일 어리고, 경험 제일 적고, 분명 실수했겠지"라고 불려. 우리 다 라벨을 달아, 뤼카스. 네 게 더 시끄러울 뿐이야. 더 진짜인 게 아니라.
 Lucas: (kijkt Jip aan, iets zachter) Wanneer ben jij zo wijs geworden?
-(집을 본다, 조금 누그러져) 넌 언제 이렇게 지혜로워졌냐?
+(입을 본다, 조금 누그러져) 넌 언제 이렇게 지혜로워졌냐?
 Jip: Vanmiddag. Bij het koffieapparaat. Het was een zware middag.
 오늘 오후에. 커피 머신 옆에서. 힘든 오후였거든.
 Lucas: (bijna een glimlach, dan weer hard) Het verandert niks. Een luider label is een label dat als eerste wordt voorgelezen.
 (거의 미소, 그러다 다시 굳으며) 바뀌는 건 없어. 더 시끄러운 라벨이 제일 먼저 낭독되는 라벨이야.
 Bram: Dat laat ik niet gebeuren.
 그렇게 두지 않을 거야.
-Lucas: Dat kún je niet beloven. (pakt zijn tas) Weet je wat? Ik ga naar Zwolle niet. Ik doe niet mee aan een test waarin ik de hoofdverdachte ben. Zet je camera maar neer in die bibliotheek. Ik kom niet.
+Lucas: Dat kún je niet beloven. (pakt zijn tas) Weet je wat? Ik ga niet naar Zwolle. Ik doe niet mee aan een test waarin ik de hoofdverdachte ben. Zet je camera maar neer in die bibliotheek. Ik kom niet.
 그건 약속 못 해요. (가방을 집는다) 그거 알아요? 저 즈볼러 안 가요. 제가 주범인 테스트엔 안 껴요. 그 도서관에 카메라나 놓으세요. 전 안 가요.
 Femke: (rustig) Als jij niet gaat, bewijst dat niks. Niet je schuld, niet je onschuld. Het laat de vraag alleen openstaan.
-(차분히) 안 가면 아무것도 증명 안 돼요. 유죄도, 무죄도. 그냥 물음을 열린 채로 둘 뿐이죠.
+(차분히) 안 가면 아무것도 증명 안 돼. 유죄도, 무죄도. 그냥 물음을 열린 채로 둘 뿐이지.
 Lucas: Dan staat de vraag maar open. Ik ben het beu om mijn onschuld te moeten verdienen. (bij de deur) Als dit is hoe we hier met elkaar omgaan, dan werk ik hier niet meer.
 그럼 열린 채로 두죠. 제 무죄를 벌어야 하는 거 지긋지긋해요. (문가에서) 여기서 서로 이렇게 대한다면, 전 여기서 더 일 안 해요.
 Bram: Lucas. Niet zo. Niet nu. Alsjeblieft.
@@ -214,16 +214,16 @@ Bram: (knikt zwaar) Afgesproken. Dit is de laatste. Wat er vrijdag ook uitkomt, 
 Jip: (staat op, zacht) Ik ben niet boos meer. Ik ben moe. Er zijn te veel lagen. Een bureau dat ons bespioneert, een redactie die zichzelf bespioneert, een lek dat we niet kunnen vinden. Ik weet niet meer wie bovenaan staat.
 (일어서며 작게) 이제 화 안 나요. 피곤해요. 층이 너무 많아요. 우릴 염탐하는 회사, 자길 염탐하는 편집국, 못 찾는 유출. 누가 맨 위에 있는지 더는 모르겠어요.
 Femke: Dat is precies wat zij willen, Jip. Niet dat je de verkeerde verdenkt. Dat je iedereen een beetje verdenkt, de hele tijd, tot je te moe bent om nog iets te geloven. Twijfel is hun product. Wij mogen het niet voor ze kopen.
-그게 바로 걔네가 원하는 거예요, 집. 네가 엉뚱한 사람을 의심하는 게 아니라. 네가 모두를 조금씩, 내내 의심하다가 아무것도 못 믿을 만큼 지치는 것. 의심이 걔네 상품이에요. 우린 그걸 걔네 대신 사 주면 안 돼요.
-Jip: En hoe koop ik het niet, als het op mijn eigen keukentafel is gezet door mijn eigen hoofdredacteur?
-그럼 내 편집장이 내 부엌 식탁에 그걸 올려놨는데 어떻게 안 사요?
+그게 바로 걔네가 원하는 거야, 입. 네가 엉뚱한 사람을 의심하는 게 아니라. 네가 모두를 조금씩, 내내 의심하다가 아무것도 못 믿을 만큼 지치는 것. 의심이 걔네 상품이야. 우린 그걸 걔네한테서 사 주면 안 돼.
+Jip: En hoe koop ik het niet, als het op mijn eigen keukentafel is gezet door mijn eigen chef?
+그럼 우리 팀장이 내 부엌 식탁에 그걸 올려놨는데 어떻게 안 사요?
 Femke: Door te blijven. Door vrijdag af te wachten. Door daarna, hardop, te eisen dat het nooit meer gebeurt — en dat is precies wat jullie net deden. Dat is geen zwakte. Dat is hoe een team zich herstelt.
 남음으로써. 금요일을 기다림으로써. 그 뒤에 소리 내서 다신 없어야 한다고 요구함으로써 — 방금 너희가 한 게 바로 그거야. 그건 약함이 아냐. 팀이 회복하는 방식이야.
 Margreet: (verschijnt in de deuropening, had een deel gehoord) Wat is hier aan de hand? Ik hoor "bespioneren" tot in de gang.
 (문가에 나타난다, 일부를 들었다) 여기 무슨 일이야? 복도까지 "염탐"이 들리는데.
 Noor: (kijkt van Margreet naar Bram) U wist het. U zat er zelf in. U kreeg ook een versie.
 (마르흐레이트에서 브람으로 시선을 옮기며) 당신은 알았어요. 본인이 들어 있었잖아요. 당신도 버전을 받았고요.
-Margreet: (rustig, zonder te ontkennen) Ja. Bram heeft het me netjes gemeld, zoals hoort. Ik heb het goedgekeurd. En weten jullie waarom? Omdat het alternatief erger is: een hoofdredacteur die in het donker gokt en op een dag de verkeerde de laan uitstuurt op basis van een gevoel.
+Margreet: (rustig, zonder te ontkennen) Ja. Bram heeft het me netjes gemeld, zoals het hoort. Ik heb het goedgekeurd. En weten jullie waarom? Omdat het alternatief erger is: een hoofdredacteur die in het donker gokt en op een dag de verkeerde de laan uitstuurt op basis van een gevoel.
 (차분히, 부인 없이) 응. 브람이 규정대로 깔끔하게 보고했어. 내가 승인했고. 왜인 줄 알아? 대안이 더 나쁘니까. 어둠 속에서 어림짐작하다가 어느 날 느낌만으로 엉뚱한 사람을 쫓아내는 편집장.
 Lucas: (bitter) U keurde goed dat we bespioneerd werden.
 (쓰게) 우리가 염탐당하는 걸 승인하셨네요.
@@ -237,8 +237,8 @@ Lucas: "Handelen." Dat betekent iemand eruit.
 "조치." 그건 누군가를 내보낸다는 거죠.
 Margreet: Dat betekent de krant beschermen. Als dat samenvalt met iemand eruit, dan is dat de prijs. Ik verzin die regels niet, Lucas. Ik erf ze van dertig jaar kranten die wél of niet overleefden.
 그건 신문을 지킨다는 거야. 그게 누굴 내보내는 거랑 겹치면, 그게 대가지. 내가 그 규칙을 지어내는 게 아냐, 뤼카스. 살아남거나 못 남은 삼십 년 신문들한테서 물려받는 거지.
-Bram: (zacht) Je klinkt al alsof de beslissing al genomen is.
-(작게) 벌써 결정이 내려진 것처럼 들려.
+Bram: (zacht) Je klinkt alsof de beslissing al genomen is.
+(작게) 벌써 결정이 내려진 것처럼 들리네요.
 Margreet: De beslissing hangt af van een leeg of vol vel, Bram. Ik bereid alleen mijn hoofd voor op allebei. Dat is mijn werk. Jij bereidt je hart voor, ik mijn hoofd. Zo doen we dit al dertig jaar.
 결정은 빈 종이냐 찬 종이냐에 달렸어, 브람. 난 그냥 둘 다에 머리를 준비해 두는 거야. 그게 내 일이지. 넌 마음을 준비하고, 난 머리를 준비해. 우린 삼십 년을 그렇게 해 왔어.
 Jip: (zacht, tegen Noor) Waarom klinkt "mijn hoofd voorbereiden" zo koud als het zo verstandig is?
@@ -345,7 +345,7 @@ Zeg het pas als het vel niet meer leeg is — pas als(비로소 ~할 때) + niet
 ## 취재 노트
 🗞️ 이 화는 하이브리드 위협 서사에서 잠시 벗어나, "조직 내부의 신뢰"라는 주제를 정면으로 다룬다. 카나리아 트랩은 유출자를 잡는 기법이지만, 동시에 그것을 알게 된 구성원 모두에게 깊은 상처를 남긴다 — 함정이 "작동"하기도 전에 말이다. 작품은 기법의 효율과 인간적 비용을 나란히 보여 주려 했다.
 
-🗞️ 펨커의 과거(경찰 잠입 요원, 9년)가 이 화에서 공개된다. 이는 PLAN의 설정(펨커는 전직 infiltrant, 과거 때문에 5부에서 의심받음)을 회수하는 장면이다. "신뢰를 가르친 사람이 예전엔 신뢰를 배신해서 먹고살았다"는 집의 날 선 지적과, "나는 이 문 양쪽에 다 서 봤다"는 펨커의 응답은, 뒤 화(특히 14~15화)에서 펨커 자신이 의심의 대상이 될 수 있다는 복선이기도 하다. 다만 실제 경찰 잠입 수사의 구체적 전술은 묘사하지 않고, 인물의 내적 비용에 초점을 맞췄다.
+🗞️ 펨커의 과거(경찰 12년, 그중 잠입 요원 8년)가 이 화에서 공개된다. 이는 PLAN의 설정(펨커는 전직 infiltrant, 과거 때문에 5부에서 의심받음)을 회수하는 장면이다. "신뢰를 가르친 사람이 예전엔 신뢰를 배신해서 먹고살았다"는 입의 날 선 지적과, "나는 이 문 양쪽에 다 서 봤다"는 펨커의 응답은, 뒤 화(특히 14~15화)에서 펨커 자신이 의심의 대상이 될 수 있다는 복선이기도 하다. 다만 실제 경찰 잠입 수사의 구체적 전술은 묘사하지 않고, 인물의 내적 비용에 초점을 맞췄다.
 
 🗞️ «의심은 그들의 상품(Twijfel is hun product)»은 이 부 전체의 주제문이다. 펨커의 논리 — 적의 목표는 "네가 엉뚱한 사람을 의심하는 것"이 아니라 "모두를 조금씩, 내내 의심하다 지쳐 아무것도 못 믿게 되는 것" — 은 실제 허위정보·심리전의 핵심 효과(특정 거짓을 믿게 하는 것보다 '아무것도 못 믿게' 만드는 것)를 반영한다.
 

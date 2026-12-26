@@ -1,5 +1,5 @@
 # 3부 1화. Schuim op het water (물 위의 거품)
-수준: 중급~중상급 (B1~B2) | 장소: 편집국 → 도르드레흐트 근처 메르베더 강변 → 코뷔스의 배 → 화학 공장 정문 | 시간: 2027년 6월, 월요일 → 화요일 아침
+수준: 중급~중상급 (B1~B2) | 장소: 편집국 → 도르드레흐트 근처 메르베더 강변 → 코뷔스의 배 → 화학 공장 정문 | 시간: 2027년 6월, 월요일 아침 → 밤
 핵심 표현: Dat zie je hier vaker · Is het gevaarlijk? · Het valt binnen de normen · Luister naar de rivier · Wie is er verantwoordelijk?
 
 ## 대화
@@ -12,7 +12,7 @@ Noor: "Kobus van der Linden. Beroepsvisser. Sliedrecht. Al veertig jaar op de Me
 Lucas: (buigt zich over het scherm) Wat is dat? Sneeuw? In juni?
 (화면 쪽으로 몸을 숙이며) 저게 뭐예요? 눈이요? 6월에?
 Noor: Schuim. Wit schuim op het water. Een hele laag. Bij de oever.
-거품이에요. 물 위의 하얀 거품. 한 겹 전체가요. 강가에요.
+거품이에요. 물 위의 하얀 거품. 두껍게 한 겹 덮였어요. 강가에요.
 Jip: Dat kan van alles zijn. Zeep, algen, gewoon wind.
 그건 뭐든 될 수 있어요. 비누, 조류, 그냥 바람이거나.
 Noor: (scrolt) Hij schrijft verder: "Elke keer na een regenbui. Vlak bij de lozingspijp van de fabriek. De vissen hebben zweren. Mijn kleinzoon mag niet meer zwemmen."
@@ -28,15 +28,15 @@ PFAS가 뭐예요?
 Jip: Duizenden chemische stoffen die nooit afbreken. Ze heten "forever chemicals". Ze zitten in pannen, regenjassen, blusschuim. En als ze eenmaal in je lichaam zitten, gaan ze er bijna niet meer uit.
 절대 분해되지 않는 화학 물질 수천 가지예요. «영원한 화학 물질»이라고 불러요. 프라이팬, 비옷, 소화 거품에 들어 있어요. 그리고 한번 몸에 들어가면 거의 빠져나가지 않아요.
 Margreet: (vanuit haar deur, met een kop koffie) Na het algoritme willen jullie meteen een nieuw verhaal? Jullie hebben nog geen week vakantie gehad.
-(커피를 들고 자기 방 문간에서) 알고리즘 기사 끝나자마자 바로 새 기사를 하겠다고요? 아직 일주일 휴가도 못 갔잖아요.
+(커피를 들고 자기 방 문간에서) 알고리즘 기사 끝나자마자 바로 새 기사를 하겠다고? 아직 일주일 휴가도 못 갔잖아.
 Bram: Kees zei altijd: "Na een groot verhaal moet je direct een nieuw verhaal beginnen. Anders ga je denken dat je klaar bent."
 케이스가 늘 그랬잖아요: "큰 기사를 끝내면 바로 새 기사를 시작해라. 안 그러면 다 끝난 줄 착각한다."
 Margreet: (glimlacht) En hij had nooit vakantie. (zucht) Goed. Ga kijken. Bram en Lucas. Morgen wil ik weten wat je hebt gezien.
-(미소 지으며) 그리고 그 사람은 휴가를 간 적이 없죠. (한숨 쉬며) 좋아요. 가 봐요. 브람이랑 뤼카스. 내일 뭘 봤는지 알고 싶어요.
+(미소 지으며) 그리고 그 사람은 휴가를 간 적이 없었지. (한숨 쉬며) 좋아. 가 봐. 브람이랑 뤼카스. 내일 뭘 봤는지 듣고 싶어.
 Noor: En Van Oosterhout?
 판 오스터하우트는요?
 Margreet: (een korte stilte) Eén verhaal tegelijk, Noor. De notaris loopt niet weg.
-(짧은 침묵) 한 번에 하나씩이에요, 노르. 공증인은 도망가지 않아요.
+(짧은 침묵) 한 번에 하나씩이야, 노르. 공증인은 도망 안 가.
 Femke: (zacht, tegen haar scherm) Nee. Maar hij gaat ook niet vanzelf open.
 (자기 화면을 향해 조용히) 그렇지. 그렇다고 저절로 열리지도 않지.
 Bram: (later, bij het koffieapparaat, zacht tegen Femke) Hoe gaat het met je honderd manieren?
@@ -121,7 +121,7 @@ Kobus: Voor een Dordtenaar is dat erger dan een jaar zonder bier. (lacht) Ik vra
 도르드레흐트 사람한텐 1년 동안 맥주를 못 마시는 것보다 더 심하지. (웃으며) 물어볼게. 좋다고 할 거야. 나만큼 고집이 세거든.
 Kobus: (kijkt naar het water) Luister naar de rivier, jongen. Ze praat. Je moet alleen stil genoeg zijn.
 (물을 바라보며) 강의 말을 들어 봐, 젊은이. 강은 말을 해. 충분히 조용히만 하면 들려.
-Kobus: Kom. Ik laat je de pijp zien. Van het water af. Vanaf de dijk mogen ze ons wegsturen. Vanaf het water niet. Het water is van iedereen.
+Kobus: Kom. Ik laat je de pijp zien. Vanaf het water. Vanaf de dijk mogen ze ons wegsturen. Vanaf het water niet. Het water is van iedereen.
 가세. 관을 보여 줄게. 물 위에서. 제방 위에선 우리를 쫓아낼 수 있지만, 물 위에선 못 해. 물은 모두의 거니까.
 Lucas: (in een klein vissersbootje dat zachtjes schommelt) Mag ik filmen?
 (살짝 흔들리는 작은 어선 안에서) 촬영해도 돼요?
@@ -151,6 +151,14 @@ Bram: Als u wilt, laten we drie monsters onderzoeken. Van verschillende maanden.
 원하시면 시료 세 개를 분석해 볼게요. 각기 다른 달 걸로요. 우리 비용으로요.
 Kobus: (kijkt naar het water, lang) Veertig jaar op deze rivier. (zijn stem breekt een beetje) Je bent de eerste die vraagt of hij mijn flesjes mag hebben.
 (오랫동안 물을 바라보며) 이 강에서 40년이야. (목소리가 조금 갈라진다) 내 병을 가져가도 되냐고 묻는 사람은 자네가 처음이야.
+Lucas: (wijst plotseling naar de kant) Bram. Daar. Er staat iemand op de dijk. Met een verrekijker.
+(갑자기 강가를 가리키며) 브람. 저기요. 제방 위에 누가 서 있어요. 쌍안경을 들고요.
+Kobus: (kijkt niet eens om) Beveiliging van Rivierchem. Die staat er elke keer als ik met de boot vlak bij de pijp kom. Zwaai maar.
+(돌아보지도 않고) 리비르헴 보안 요원이야. 내가 배를 타고 관 가까이 올 때마다 서 있어. 손이나 흔들어 줘.
+Lucas: (zwaait aarzelend; de man op de dijk zwaait niet terug)
+(머뭇거리며 손을 흔든다; 제방 위의 남자는 손을 흔들지 않는다)
+Kobus: (start de motor weer) Ze zwaaien nooit terug. Dertig jaar geleden zwaaiden ze nog. Toen waren het mannen uit Sliedrecht. Nu zijn het mannen van een beveiligingsbedrijf uit Rotterdam.
+(다시 시동을 걸며) 절대 손 안 흔들어. 30년 전엔 흔들었지. 그땐 슬리드레흐트 사람들이었으니까. 지금은 로테르담 보안 회사 사람들이야.
 Truus: (in de keuken van het dijkhuis van Kobus, een uur later, met haar armen over elkaar) Neem ze mee. Alsjeblieft. Allemaal. Dan heb ik eindelijk weer plek voor mijn ijs.
 (한 시간 뒤, 제방 옆 코뷔스 집 부엌에서 팔짱을 끼고) 가져가요. 제발요. 전부 다요. 그럼 드디어 아이스크림 둘 자리가 생기겠네요.
 Kobus: Truus. Ze nemen er drie.
@@ -169,14 +177,6 @@ Bram: Dat beloof ik u, mevrouw.
 약속드릴게요, 부인.
 Truus: Truus. (pakt een plastic tas en stopt er drie bevroren flesjes in, voorzichtig, alsof het eieren zijn) Hier. Maart vorig jaar, oktober, en vorige week. De ergste maanden.
 트뤼스라고 불러요. (비닐봉지를 꺼내 언 병 세 개를 달걀이라도 되는 듯 조심스럽게 넣으며) 여기요. 작년 3월, 10월, 그리고 지난주 거요. 제일 심했던 달들이에요.
-Lucas: (wijst plotseling naar de kant) Bram. Daar. Er staat iemand op de dijk. Met een verrekijker.
-(갑자기 강가를 가리키며) 브람. 저기요. 제방 위에 누가 서 있어요. 쌍안경을 들고요.
-Kobus: (kijkt niet eens om) Beveiliging van Rivierchem. Die staat er elke keer als ik met de boot vlak bij de pijp kom. Zwaai maar.
-(돌아보지도 않고) 리비르헴 보안 요원이야. 내가 배를 타고 관 가까이 올 때마다 서 있어. 손이나 흔들어 줘.
-Lucas: (zwaait aarzelend; de man op de dijk zwaait niet terug)
-(머뭇거리며 손을 흔든다; 제방 위의 남자는 손을 흔들지 않는다)
-Kobus: (start de motor weer) Ze zwaaien nooit terug. Dertig jaar geleden zwaaiden ze nog. Toen waren het mannen uit Sliedrecht. Nu zijn het mannen van een beveiligingsbedrijf uit Rotterdam.
-(다시 시동을 걸며) 절대 손 안 흔들어. 30년 전엔 흔들었지. 그땐 슬리드레흐트 사람들이었으니까. 지금은 로테르담 보안 회사 사람들이야.
 Portier: (bij de slagboom van Rivierchem, in een glazen hokje) Goedemiddag. Heeft u een afspraak?
 (리비르헴 차단기 옆 유리 부스 안에서) 안녕하세요. 약속 있으세요?
 Bram: Nee. Ik ben journalist. Ik wil graag iemand spreken over het schuim op de Merwede.
@@ -207,7 +207,7 @@ De Bruin: Schuim op rivieren is een natuurlijk verschijnsel. Het ontstaat door e
 강의 거품은 자연 현상입니다. 단백질, 조류, 바람 때문에 생기죠. 네덜란드 어디에서나 나타납니다.
 Lucas: Alleen bij uw pijp?
 귀사 관 옆에서만요?
-De Bruin: (glimlacht naar Lucas, maar haar ogen niet) Ook bij onze pijp. Zoals overal.
+De Bruin: (glimlacht naar Lucas, maar haar ogen lachen niet mee) Ook bij onze pijp. Zoals overal.
 (뤼카스에게 미소 짓지만 눈은 웃지 않는다) 우리 관 옆에서도요. 다른 곳들처럼요.
 Bram: Wie is er verantwoordelijk als het schuim níet natuurlijk blijkt te zijn?
 그 거품이 자연적인 게 아닌 걸로 밝혀지면 누가 책임집니까?
@@ -242,7 +242,7 @@ Noor: (aan de telefoon, via de luidspreker) Mijn vriendin in Wageningen zegt ja.
 Bram: Hoeveel kost het?
 얼마야?
 Noor: Vijftienhonderd euro. Ik heb het Margreet gevraagd. Ze zei: "Het is een vreemd budget. Maar Kees zou het hebben betaald."
-1,500유로요. 마르흐레이트한테 물어봤어요. 이렇게 말하더라고요: "이상한 예산이네요. 그래도 케이스라면 냈을 거예요."
+1,500유로요. 마르흐레이트한테 물어봤어요. 이렇게 말하더라고요: "이상한 예산이네. 그래도 케이스라면 냈을 거야."
 Lucas: (lacht) Kees betaalt alles, ook nu hij er niet meer is.
 (웃으며) 케이스는 다 내 주시네요, 돌아가신 지금도.
 Noor: Ik heb ook de RIVM-rapporten over Dordrecht gelezen. Een paar jaar geleden kregen mensen in de buurt van zo'n fabriek het advies om geen groente uit eigen tuin te eten. En geen eieren van eigen kippen.
@@ -273,7 +273,7 @@ Kobus: (een sms, 's avonds laat) [SMS] Vanavond lag er een briefje onder de ruit
 (늦은 밤 문자) [문자] 오늘 밤 내 차 와이퍼 밑에 쪽지가 있었어. "오늘 많이 잡았나?" 이름도 없이. 난 40년째 고기를 잡았어. 무섭지 않아. 근데 내 딸은 무서워해.
 Bram: (staart naar het bericht; typt) "Bel me als er iets gebeurt. Dag of nacht."
 (메시지를 응시한다; 입력한다) "무슨 일 생기면 전화하세요. 밤이든 낮이든."
-Bram: (belt hem meteen) Kobus? Ik bel je liever dan dat ik sms. Gaat het?
+Bram: (belt hem meteen) Kobus? Ik bel u liever dan dat ik sms. Gaat het?
 (바로 전화를 건다) 코뷔스? 문자보다 전화가 나을 것 같아서요. 괜찮아요?
 Kobus: (aan de telefoon, kalm) Het gaat. Truus is boos. Op hen, niet op jou. Ze heeft het briefje in een plastic zakje gedaan. "Voor de politie," zegt ze. "Of voor die journalist."
 (전화로, 차분하게) 괜찮아. 트뤼스는 화났어. 그놈들한테, 자네가 아니라. 쪽지를 비닐 지퍼백에 넣어 뒀어. "경찰한테 주든지," 그러더라고. "아니면 그 기자한테."
@@ -292,17 +292,17 @@ Kobus: Misschien is het niks. Mannen met een verrekijker lijken op elkaar.
 Bram: Misschien. (stilte) Slaap lekker, Kobus. Doe de deur op slot.
 그럴지도요. (침묵) 잘 자요, 코뷔스. 문 잠그시고요.
 Bram: (typt een bericht aan Margreet) "Dordrecht: veel gezien. Monsters naar Wageningen. De visser kreeg vanavond een briefje onder zijn ruitenwisser."
-(마르흐레이트에게 메시지를 입력하며) "도르드레흐트: 본 게 많음. 시료는 바헤닝언으로. 어부가 오늘 밤 와이퍼 밑에 쪽지를 받음."
+(마르흐레이트에게 메시지를 입력하며) "도르드레흐트: 본 게 많아요. 시료는 바헤닝언으로. 어부가 오늘 밤 와이퍼 밑에 쪽지를 받았어요."
 Margreet: [Bericht] Wat stond erop?
-[메시지] 뭐라고 쓰여 있었어요?
+[메시지] 뭐라고 쓰여 있었어?
 Bram: (typt) "Goed gevist vandaag?" En hij denkt dat hij de bewaker van de fabriek eerder heeft gezien. In Brabant. Bij een boer met een schuur.
 (입력하며) "오늘 많이 잡았나?" 그리고 공장 경비원을 전에 본 적이 있대요. 브라반트에서. 헛간이 있는 농부네서요.
 Margreet: [Bericht] Brabant. Waar precies? 🙏 Pas goed op jullie visser.
-[메시지] 브라반트요. 정확히 어디요? 🙏 그 어부 잘 챙겨요.
+[메시지] 브라반트. 정확히 어디? 🙏 그 어부 잘 챙겨.
 Bram: (typt) "Weet ik nog niet. Morgen meer." (legt de telefoon weg; kijkt naar de koelbox in de gang, vol verse koelelementen, met de drie flesjes erin)
-(입력하며) "아직 몰라요. 내일 더." (휴대전화를 내려놓는다; 새 아이스팩을 가득 채운 복도의 아이스박스를 바라본다, 그 안에 병 세 개가 들어 있다)
-Kobus: [SMS] Dat zei die politieman van dertig jaar geleden ook. (stilte) Maar ik geloof jou. Je hebt mijn flesjes meegenomen.
-[문자] 30년 전 그 경찰관도 그렇게 말했지. (침묵) 그래도 자네는 믿네. 내 병들을 가져갔으니까.
+(입력하며) "아직 몰라요. 내일 더 알려 드릴게요." (휴대전화를 내려놓는다; 새 아이스팩을 가득 채운 복도의 아이스박스를 바라본다, 그 안에 병 세 개가 들어 있다)
+Kobus: [SMS] (nog later, als antwoord op Brams eerdere sms) Dat zei die politieman van dertig jaar geleden ook. (stilte) Maar ik geloof jou. Je hebt mijn flesjes meegenomen.
+[문자] (더 늦게, 브람의 앞선 문자에 대한 답장으로) 30년 전 그 경찰관도 그렇게 말했지. (침묵) 그래도 자네는 믿네. 내 병들을 가져갔으니까.
 
 ## 주요 단어
 het schuim | 헷 스하위엄 | 거품
@@ -330,14 +330,14 @@ de omgevingsdienst | 더 옴헤빙스딘스트 | 환경청(지역 환경 감독 
 **Is het gevaarlijk? — 형용사 서술:** 짧은 핵심 질문. Is het schadelijk?(해로워요?) · Is het veilig?(안전해요?)
 **Het valt binnen de normen — vallen binnen:** "~의 범위 안에 들다." Het valt binnen de normen.(기준 이내다) · Dat valt buiten mijn budget.(그건 내 예산을 벗어난다)
 **Luister naar de rivier — luisteren naar:** "~의 말을 듣다." 전치사 naar가 꼭 필요합니다. Luister naar me!(내 말 좀 들어!)
-**Wie is er verantwoordelijk? — er + 형용사:** "누가 책임이 있나?" verantwoordelijk zijn voor(~에 책임이 있다)
+**Wie is er verantwoordelijk? — 의문사 wie + 허사 er:** "누가 책임이 있나?" 의문사 주어 뒤에 er를 넣는 것이 자연스럽습니다. verantwoordelijk zijn voor(~에 책임이 있다)
 **gewend zijn aan(~에 익숙하다):** Ik ben gewend aan water.(물에 익숙하다) · Je went eraan.(곧 익숙해질 거야)
 **Vraag dat aan de vissen — vragen aan:** "~에게 묻다." Vraag het aan Noor.(노르한테 물어봐) — 전치사 aan을 씁니다.
 **sinds een jaar of vijf(한 5년 전부터):** een jaar of vijf = 대략 5년. een uur of drie(세 시쯤) · een man of tien(열 명 정도)
 **er is geen aanleiding voor(~할 근거가 없다):** Er is geen aanleiding voor nader onderzoek.(추가 조사를 할 근거가 없다) 공문서 정형구.
 **Daar ga ik niet op in — ingaan op:** "그것엔 답하지 않겠다." daarop → daar … op 분리. Ik ga daar later op in.(그건 나중에 얘기할게)
 **hypothetisch(가정적인):** Dat is een hypothetische vraag.(가정에 기반한 질문이네요) — 대변인의 회피용 단골 표현.
-**zwaaien naar / terug zwaaien:** "~에게 손을 흔들다 / 답례로 흔들다." Zwaai maar.(손이나 흔들어) · Ze zwaaien nooit terug.(절대 손을 안 흔들어 준다)
+**zwaaien naar / terugzwaaien:** "~에게 손을 흔들다 / 답례로 흔들다." Zwaai maar.(손이나 흔들어) · Ze zwaaien nooit terug.(절대 손을 안 흔들어 준다)
 **아이스박스·병 표현:** een koelbox(아이스박스) · flesjes(작은 병들, 축소형 -je) · in de vriezer(냉동고에) · naast de erwtensoep(완두콩 수프 옆에) — 축소형은 친근함과 작음을 동시에 나타냅니다.
 **Momentje(잠시만요):** moment의 축소형으로 일상적인 "잠깐만요". Een momentje, alstublieft.(잠시만 기다려 주세요)
 

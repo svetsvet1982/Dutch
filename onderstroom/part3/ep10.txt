@@ -23,8 +23,8 @@ Bram: Hij is net zo erg als ik.
 할아버지도 아빠만큼 심하네.
 Lieke: Erger. Hij vroeg of ik wel een jas meeneem. Het is dertig graden.
 더 심해. 외투 챙기냐고 물으셨어. 30도인데.
-Bram: In Friesland weet je het nooit. (hij geeft haar een envelop) Hier. Voor de suikerbrood bij oma. En voor ijsjes.
-프리슬란트는 모르는 일이야. (봉투를 건네며) 자. 할머니네서 설탕빵 사 먹고. 아이스크림도 사 먹어.
+Bram: In Friesland weet je het nooit. (hij geeft haar een envelop) Hier. Voor ijsjes. En voor patat.
+프리슬란트는 모르는 일이야. (봉투를 건네며) 자. 아이스크림 사 먹어. 감자튀김도.
 Lieke: (kijkt in de envelop) Papa! Dat is veel te veel.
 (봉투 안을 보며) 아빠! 이건 너무 많아.
 Bram: Dan koop je ook iets voor opa. Een nieuwe pet. Zijn oude is van 1998.
@@ -139,8 +139,8 @@ Bram: Precies. Vertrouwelijk. Toch wist een fonds wat erin stond.
 바로 그거예요. 기밀이죠. 그런데도 한 펀드는 그 안에 뭐가 있는지 알았어요.
 Hermans: Of het fonds heeft goede analisten. Iedereen kan een kaart van Natura 2000 lezen, meneer Hoekstra.
 아니면 그 펀드에 좋은 분석가가 있겠죠. 누구나 나투라 2000 지도를 읽을 수 있습니다, 후크스트라 씨.
-Bram: (een halve seconde stilte) Dat argument heb ik eerder gehoord. Deze week. Bijna woord voor woord.
-(반 초간 침묵) 그 논리는 전에 들은 적이 있어요. 이번 주에요. 거의 토씨 하나 안 틀리고요.
+Bram: (een halve seconde stilte) Dat argument heb ik eerder gehoord. Onlangs. Bijna woord voor woord.
+(반 초간 침묵) 그 논리는 전에 들은 적이 있어요. 얼마 전에요. 거의 토씨 하나 안 틀리고요.
 Hermans: Dan is het misschien een goed argument.
 그럼 좋은 논리인가 보죠.
 Bram: Of iemand heeft het rondgestuurd. (hij bladert) GroenGrond Advies. Uw provincie gaf dat bureau in december een opdracht van 1,8 miljoen euro. Zonder aanbesteding. Voor de berekeningen achter de lijst.
@@ -305,7 +305,7 @@ Bram: [Bericht] Woensdag. De eerste trein.
 [메시지] 수요일. 첫차로.
 
 ## 주요 단어
-de gedeputeerde | 더 헤데퓌테이르더 | 도 집행위원
+de gedeputeerde | 더 허데퓌테이르더 | 도 집행위원
 het provinciehuis | 헷 프로핀시하위스 | 도청사
 de beleidsadviseur | 더 벌레이츠아드피쇠르 | 정책 보좌관
 de conceptversie | 더 콘셉트페르시 | 초안
@@ -313,7 +313,7 @@ het werkdocument | 헷 베르크도퀴먼트 | 업무 문서
 de opdracht | 더 옵드라흐트 | (용역) 계약, 의뢰
 de aanbesteding | 더 안버스테딩 | 공개 입찰
 de spoedprocedure | 더 스푸트프로세뒤러 | 긴급 절차
-contractueel vastgelegd | 콘트락튀엘 파스트헬레흐트 | 계약서에 명시된
+contractueel vastgelegd | 콘트락튀엘 파스트헐레흐트 | 계약서에 명시된
 het ambtelijk apparaat | 헷 암털럭 아파라트 | 공무원 조직
 de integriteitsfunctionaris | 더 인테흐리테이츠퓡크시오나리스 | 청렴 담당관
 de echtgenote | 더 에흐트헤노터 | 부인, 배우자(여)

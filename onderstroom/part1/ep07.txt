@@ -59,7 +59,7 @@ Sevda: Mijn man wilde dat ik stopte. Ik niet. Nu ben ik gescheiden en word ik be
 남편은 제가 그만두길 원했어요. 전 아니었고요. 지금은 이혼했고 경호를 받고 있죠. (짧게 웃으며) 두 가지를 동시에요.
 Bram: Dat herken ik. Het eerste deel in elk geval.
 그건 저도 알아요. 적어도 앞부분은요.
-Sevda: Kees zei al dat u een collega in het leed bent.
+Sevda: Kees zei al dat u een lotgenoot bent.
 케이스가 그러더군요, 당신도 같은 아픔을 겪는 동료라고요.
 Bram: Bent u niet bang?
 무섭지 않으세요?
@@ -105,8 +105,8 @@ Bram: En zijn familie?
 그의 가족은요?
 Sevda: (stilte) Zijn broer is vorig jaar doodgeschoten. Voor zijn eigen huis. Hij had niets met de zaak te maken. Hij was elektricien.
 (침묵) 그의 형이 작년에 총에 맞아 죽었어요. 자기 집 앞에서요. 사건과는 아무 상관이 없었어요. 전기 기사였어요.
-Lucas: Omdat zijn broer had gepraat?
-동생이 진술했기 때문에요?
+Lucas: Omdat uw cliënt had gepraat?
+의뢰인이 진술했기 때문에요?
 Sevda: Dat is de boodschap. "Als jij praat, betaalt je familie."
 그게 메시지예요. "네가 말하면, 네 가족이 대가를 치른다."
 Bram: Hoe gaat het nu met hem?
@@ -233,7 +233,7 @@ Femke: (fronst) Helemaal niets? Geen boete, geen melding, niets?
 (얼굴을 찌푸리며) 완전히 아무것도? 벌금도, 신고 기록도, 아무것도?
 Bram: Zo schrijft hij het.
 그렇게 썼어.
-Femke: Iemand die elke maand vijfduizend euro krijgt en nergens in staat… Dat is niet raar, Bram. Dat is schoon gemaakt.
+Femke: Iemand die elke maand vijfduizend euro krijgt en nergens in staat… Dat is niet raar, Bram. Dat is schoongemaakt.
 매달 5천 유로를 받는데 어디에도 기록이 없는 사람이라… 그건 이상한 게 아니야, 브람. 누가 깨끗하게 지운 거지.
 Bram: Of hij werkt zelf voor iemand bij de politie.
 아니면 그 사람 자신이 경찰 쪽 누군가를 위해 일하든가.
@@ -249,7 +249,7 @@ Bram: Hoe groot is het risico?
 위험이 얼마나 커요?
 Dennis: Klein. Heel klein. Je doet een poort open en dicht. Dat doe je elke nacht toch ook?
 작아. 아주 작아. 문을 열었다 닫는 거야. 그거 어차피 매일 밤 하는 일이잖아?
-Bram: (diep ademhalen) Oké. Ik ben erbij.
+Bram: (haalt diep adem) Oké. Ik ben erbij.
 (깊게 숨을 쉬며) 좋아요. 나도 할게요.
 Dennis: (slaat hem op de schouder) Goed zo! Ik wist het. Je bent een slimme jongen.
 (어깨를 치며) 잘했어! 그럴 줄 알았어. 너 똑똑한 녀석이야.
@@ -277,8 +277,8 @@ Bram: Wie maakt die papieren?
 그 서류는 누가 만드는데요?
 Dennis: (kijkt hem aan) Daar hebben we het over gehad, Bert.
 (그를 쳐다보며) 그 얘기는 이미 했잖아, 버르트.
-Bram: [Bericht aan Tante Ria] Alles goed. Morgen wordt het regenachtig, zeggen ze. Maar ik heb een paraplu.
-[리아 이모에게 메시지] 다 괜찮아. 내일 비가 올 것 같대. 그래도 나 우산 있어.
+Bram: [Bericht aan Tante Ria] Alles goed. Morgen wordt het bewolkt, zeggen ze. Maar ik heb een paraplu.
+[리아 이모에게 메시지] 다 괜찮아. 내일 흐릴 거래. 그래도 나 우산 있어.
 Femke: [Bericht] Pas goed op jezelf. Paraplu's gaan snel kapot in de wind.
 [메시지] 몸조심해. 우산은 바람에 금방 망가져.
 Sevda: (aan de telefoon, vrijdag zes uur 's ochtends) Meneer Hoekstra? Met Sevda Kaya.
@@ -338,7 +338,7 @@ in brand steken → in brand gestoken | 인 브란트 스테이컨 | 불을 지�
 **ondanks(~에도 불구하고):** Ondanks de bewaking.(경호에도 불구하고) 전치사라 뒤에 명사가 옵니다. 문장이 오면 hoewel: Hoewel ze bewaakt wordt…
 **durven(감히 ~하다):** Mijn secretaresse durft niet meer naar de bakker.(비서가 이제 빵집에도 무서워서 못 가요) durven + 부정사(te 없이 또는 te와 함께).
 **Zeg maar Sevda — 격식 풀기:** 변호사인데도 먼저 이름 부르기를 제안합니다. 2년 경호 생활이 격식을 무의미하게 만들었다는 인물 묘사가 담긴 표현.
-**머뭇거림 표현:** (zwijgt een tijdje) · (diep ademhalen) · Ik heb er drie nachten niet van geslapen.(그것 때문에 사흘 밤을 못 잤어요) er … van = 그것 때문에
+**머뭇거림 표현:** (zwijgt een tijdje) · (haalt diep adem) · Ik heb er drie nachten niet van geslapen.(그것 때문에 사흘 밤을 못 잤어요) er … van = 그것 때문에
 **vertrouwen의 파생:** te vertrouwen zijn(믿을 만하다) · Hoekstra is te vertrouwen. · het vertrouwen(신뢰) · vertrouwelijk(기밀의)
 
 ## 취재 노트

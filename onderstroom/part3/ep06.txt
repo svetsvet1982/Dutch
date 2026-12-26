@@ -107,8 +107,8 @@ Gijs: (als ze terugrijden) Hij was vroeger anders. Hij was voorzitter van de voe
 (돌아가는 길에) 예전엔 저런 분이 아니었어요. 축구 클럽 회장이었어요. 마을 축제 때 팬케이크도 구웠어요.
 Bram: Wat is er gebeurd?
 무슨 일이 있었던 거예요?
-Gijs: Hij tekende bij de provincie. Hij kreeg geld. Maar de bank nam het meeste. Toen kwamen die mannen. Ze boden drieduizend per maand. Eerst was het "alleen opslag". Toen was het meer.
-도청이랑 서명했어요. 돈을 받았죠. 근데 은행이 대부분 가져갔어요. 그다음에 그 남자들이 왔어요. 매달 3천을 주겠다고 했죠. 처음엔 "그냥 보관만"이었어요. 그다음엔 그 이상이 됐고요.
+Gijs: Hij stopte met de koeien. Hij had schulden. De bank nam bijna alles. Toen kwamen die mannen. Ze boden drieduizend per maand. Eerst was het "alleen opslag". Toen was het meer.
+소를 접었어요. 빚이 있었거든요. 은행이 거의 다 가져갔어요. 그다음에 그 남자들이 왔어요. 매달 3천을 주겠다고 했죠. 처음엔 "그냥 보관만"이었어요. 그다음엔 그 이상이 됐고요.
 Bram: En toen hij nee wilde zeggen?
 그럼 거절하려고 했을 땐요?
 Gijs: Toen stond er een man in zijn keuken. Om drie uur 's nachts. Die alleen maar zei: "Mooie foto's van je kleinkinderen."
@@ -187,7 +187,7 @@ Ilse: (stilte; dan zachter) De gemeente heeft één toezichthouder voor tweehond
 (침묵; 그리고 더 조용히) 지자체엔 빈 헛간 이백 개에 감독관이 한 명 있어요. 저요. (장갑을 끼며) 그거나 적으세요.
 Noor: (aan de telefoon) Ik heb Gijs' foto. De tatoeage. Een anker met twee letters eronder. Het is wazig, maar ik denk… "R" en "S".
 (전화로) 하이스 사진 받았어요. 문신이요. 닻 아래 글자 두 개요. 흐릿하지만 제 생각엔… "R"이랑 "S"예요.
-Bram: Zegt je dat iets?
+Bram: Zegt dat je iets?
 뭐 짚이는 거 있어?
 Noor: Nog niet. Maar ik heb ook het kenteken uit Toons agenda nagetrokken. Van Mertens. Die auto staat op naam van een leasebedrijf. Het leasecontract loopt via… Polder Capital Agrarisch.
 아직이요. 그런데 톤 수첩에 있던 차량 번호도 조회해 봤어요. 메르턴스 차요. 리스 회사 명의예요. 리스 계약은… 폴더르 캐피털 농업을 통해 돼 있어요.
@@ -267,7 +267,7 @@ Bart: Ik zei dat ik erover nadenk. Zoals u zei. (stilte) Was dat goed?
 생각해 보겠다고 했어요. 말씀하신 대로요. (침묵) 그거 잘한 거예요?
 Bram: Dat was goed. (staat op) Wie heeft jullie gestuurd, vroeg ik me vandaag af. Bij Hendriks. Bij die vaten. (stilte) Nu weet ik het een beetje. Ze sturen elkaar. Het grondbedrijf. De verkenner. De man in de keuken om drie uur 's nachts.
 잘했어요. (일어서며) 오늘 헨드릭스네서, 그 드럼통들 옆에서, 누가 이 사람들을 보냈을까 생각했어요. (침묵) 이제 조금 알겠어요. 서로가 서로를 보내는 거예요. 토지 회사. 정찰차. 새벽 세 시 부엌의 남자.
-Bart: (zacht) Wie heeft jullie gestuurd? Dat vroeg Mertens ook. Aan het eind. "Wie heeft jullie gestuurd? Die visser?"
+Bart: (zacht) Wie heeft jullie gestuurd? Dat vroeg Mertens ook. Aan het eind. "Wie heeft ze gestuurd? Die visser?"
 (조용히) 누가 당신들을 보냈냐고요? 메르턴스도 그걸 물었어요. 마지막에요. "누가 그 사람들을 보냈습니까? 그 어부요?"
 Bram: (bevriest) Hij noemde Kobus?
 (얼어붙으며) 코뷔스를 언급했다고요?
@@ -295,7 +295,7 @@ Lucas: (te snel) Ja. Waarom?
 (너무 빨리) 네. 왜요?
 Bram: Je nam niet op. Dat doe je anders altijd.
 안 받았잖아. 평소엔 늘 받으면서.
-Lucas: (kijkt naar het plafond) Omdat ik weet wat ze gaat zeggen. Ze vraagt waar papa is. Elke keer. En dan moet ik het weer vertellen. Dat hij dood is. Elke keer opnieuw. (stilte) Soms kan ik dat niet. Niet met u ernaast.
+Lucas: (kijkt naar het plafond) Omdat ik weet wat ze gaat zeggen. Ze vraagt waar papa is. Elke keer. En dan moet ik het weer vertellen. Dat hij dood is. Elke keer opnieuw. (stilte) Soms kan ik dat niet. Niet met jou ernaast.
 (천장을 보며) 무슨 말 하실지 알거든요. 아빠 어디 있냐고 물으세요. 매번요. 그럼 또 말씀드려야 해요. 돌아가셨다고. 매번 처음처럼요. (침묵) 가끔은 못 하겠어요. 선배가 옆에 있을 때는요.
 Bram: (stil) Sorry. Dat had ik niet moeten vragen.
 (조용히) 미안. 묻지 말았어야 했는데.
@@ -314,7 +314,7 @@ het oplosmiddel | 헷 옵로스미델 | 용제, 용매
 het zuur (mv. zuren) | 헷 쥐르 | 산(酸)
 de bandensporen | 더 반던스포런 | 바퀴 자국
 de verkenner | 더 페르케너르 | 정찰자, 정찰차
-de verrekijker | 더 페레케이커르 | 쌍안경
+de verrekijker | 더 페러케이커르 | 쌍안경
 het slot | 헷 슬롯 | 자물쇠
 de opslag | 더 옵슬라흐 | 보관, 저장
 het drugslab | 헷 드뤽스랍 | 마약 제조실
@@ -322,7 +322,7 @@ slopen | 슬로펀 | 철거하다
 het asbest | 헷 아스베스트 | 석면
 de opruiming | 더 옵라위밍 | 정리, 처리, 청소
 de grondeigenaar | 더 흐론트에이허나르 | 토지 소유주
-geflitst worden | 헤플리츠트 보르던 | 과속 카메라에 찍히다
+geflitst worden | 허플리츠트 보르던 | 과속 카메라에 찍히다
 het leasecontract | 헷 리스콘트락트 | 리스 계약
 
 ## 문법·표현 정리

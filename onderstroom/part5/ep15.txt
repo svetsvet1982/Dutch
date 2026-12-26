@@ -1,5 +1,5 @@
 # 5부 15화. Arrestatie (체포) 🧩
-수준: C1 | 장소: 자위다스 브뤼흐바흐터 타워 앞(새벽, 생중계) → 편집국 → 운하 옆 레스토랑(팀 회식) → 레스토랑 뒷골목 → 뤼카스의 빈 집 | 시간: 2028년 3월 넷째 주, 금요일
+수준: C1 | 장소: 자위다스 브뤼흐바흐터 타워 앞(새벽, 생중계) → 편집국 → 운하 옆 레스토랑(팀 회식) → 레스토랑 뒷골목 → 뤼카스의 빈 집 | 시간: 2028년 3월 셋째 주, 금요일
 핵심 표현: Het is voorbij · Codenaam Vuurtoren · Ik was het niet, Bram
 
 ## 대화
@@ -18,7 +18,7 @@ Jip: (scrolt) Een anoniem account. "Waakzaam Nederland." Twee weken oud. Twintig
 Bram: Twintigduizend volgers in twee weken.
 2주 만에 팔로워 이만.
 Femke: Dat is geen publiek. Dat is een orkest. Schrijf de naam op, Jip. Niet nu over praten.
-그건 청중이 아니라 오케스트라야. 이름 적어 둬, 집. 지금은 얘기하지 말고.
+그건 청중이 아니라 오케스트라야. 이름 적어 둬, 입. 지금은 얘기하지 말고.
 Noor: (tegen de camera) Het is zes uur. Mensen in burger en in uniform lopen nu naar de ingang. Ze dragen dozen. Lege dozen, zo te zien.
 (카메라를 향해) 여섯 시입니다. 사복과 제복 차림의 사람들이 지금 입구로 걸어갑니다. 상자를 들고 있습니다. 보기엔 빈 상자들입니다.
 Bram: (zacht tegen Femke) Lege dozen erin. Volle dozen eruit. Het enige wat we vandaag niet zien, is wat er in die dozen gaat.
@@ -28,7 +28,7 @@ Femke: En wie het erin legt.
 Jip: Duizend kijkers. (stil) Op een vrijdagochtend om zes uur. Dat is geen toeval.
 시청자 천. (침묵) 금요일 새벽 여섯 시에. 우연이 아니에요.
 Bram: Niks vandaag is toeval, Jip. Maar we zeggen het niet hardop. Niet op een open microfoon.
-오늘은 아무것도 우연이 아냐, 집. 그래도 소리 내 말하진 마. 켜진 마이크 앞에선.
+오늘은 아무것도 우연이 아냐, 입. 그래도 소리 내 말하진 마. 켜진 마이크 앞에선.
 Noor: (tegen de camera) Op de vierentwintigste verdieping gaat het licht aan. Kamer na kamer. Het is nu tien over zes.
 (카메라를 향해) 24층에 불이 켜집니다. 방 하나씩. 지금 여섯 시 십 분입니다.
 Femke: (kijkt omhoog) Daar zaten wij twee weken geleden. Toen we koffie weigerden.
@@ -99,10 +99,10 @@ Femke: (heel stil) Ze hebben ons al die tijd gevolgd. Vanaf de haven.
 (아주 조용히) 그동안 내내 우릴 따라왔구나. 항구부터.
 Jip: En dit? Onderaan. "Bronnen." Met één naam erin.
 그럼 이건요? 맨 아래. "취재원." 이름 하나가 있어요.
-Bram: (leest, langzaam) "Codenaam Vuurtoren. Betalingen: elf. Laatste betaling: veertien maart."
-(천천히 읽는다) "암호명 뷔르토런. 지급: 열한 번. 마지막 지급: 3월 14일."
-Noor: Veertien maart. Dat is... (rekent) de dag na Zwolle.
-3월 14일. 그건... (계산한다) 즈볼러 다음 날이에요.
+Bram: (leest, langzaam) "Codenaam Vuurtoren. Betalingen: elf. Laatste betaling: tien maart."
+(천천히 읽는다) "암호명 뷔르토런. 지급: 열한 번. 마지막 지급: 3월 10일."
+Noor: Tien maart. Dat is... (rekent) de dag na Zwolle.
+3월 10일. 그건... (계산한다) 즈볼러 다음 날이에요.
 Bram: (leest verder, zijn stem wordt dun) "Omschrijving laatste levering: ontmoeting bron, donderdag, Zwolle, bibliotheek, contact via afgeschermd nummer."
 (계속 읽는다, 목소리가 가늘어진다) "마지막 납품 내용: 취재원 만남, 목요일, 즈볼러, 도서관, 비공개 번호로 연락."
 Jip: (fluistert) Lucas' versie. Woord voor woord.
@@ -134,13 +134,13 @@ Noor: En wie heeft ons dit papier gegeven? Erik. Niet justitie. Niet een rechter
 Jip: Hij heeft het uit het dossier. Dat schrijft hij.
 수사 기록에서 가져왔대요. 그렇게 썼잖아요.
 Noor: Dat schrijft hij. Op welke trede staat dat, Jip?
-그렇게 썼지. 그건 어느 계단에 서 있어, 집?
+그렇게 썼지. 그건 어느 계단에 서 있어, 입?
 Jip: (een stilte; dan zacht) Op de trede van "iemand zegt het." Oké. Je hebt een punt.
 (침묵; 그런 뒤 작게) "누가 그렇게 말한다"의 계단. 알았어. 일리 있어.
 Jip: Elf betalingen, Bram. Sinds de haven. Wie zat er vanaf de haven bij ons? Wie heeft er al die tijd twee telefoons?
 지급 열한 번이에요, 브람. 항구부터. 항구부터 우리랑 있던 게 누구예요? 그 내내 폰을 두 대 가진 게 누구예요?
 Noor: Wij allemaal zaten er vanaf de haven bij. Jij ook, Jip. Ik ook.
-우리 다 항구부터 있었어. 너도, 집. 나도.
+우리 다 항구부터 있었어. 너도, 입. 나도.
 Jip: (stil) Dat is waar. (dan, zachter) Maar onze versies zijn niet gereisd.
 (침묵) 그건 맞아. (그런 뒤 더 작게) 그런데 우리 버전은 여행 안 했잖아.
 Bram: (zacht) En vrijdag, Den Haag? Margreets versie. Kwam daar iemand?
@@ -174,11 +174,11 @@ Femke: Er staat een codenaam. Geen naam. En de map is vorige week aangemaakt.
 Margreet: (één tel stilte; dan glimlachend) Mappen worden verplaatst bij elke back-up. Dat weet iedereen die ooit een computer heeft gehad. (tegen Bram) Bram. Kijk me aan. Je hebt alles goed gedaan. De val werkte. Je hebt je antwoord. Het is voorbij.
 (한 박자 침묵; 그런 뒤 미소 지으며) 폴더는 백업할 때마다 옮겨져. 컴퓨터 한 번이라도 써 본 사람은 다 알아. (브람에게) 브람. 날 봐. 넌 다 잘했어. 함정은 작동했어. 넌 답을 얻었어. 끝났어.
 Bram: (kijkt haar aan, lang) Waarom wist je gisteravond al van de doorzoeking, Margreet? Toen we om acht uur over de kop praatten?
-(그녀를 오래 바라본다) 마르흐레이트, 어젯밤 여덟 시에 헤드라인 얘기할 때 왜 이미 압수수색을 알고 있었어?
+(그녀를 오래 바라본다) 마르흐레이트, 어젯밤 여덟 시에 헤드라인 얘기할 때 왜 이미 압수수색을 알고 계셨어요?
 Margreet: (zonder haperen) Omdat Erik het me vertelde onder strikte geheimhouding. Ik mocht het niet zeggen, zelfs niet aan jou. Dat zul jij als geen ander begrijpen. Jij zette vorige week zelf een val voor mij, met een geheim dat ik niet mocht delen.
 (막힘 없이) 에릭이 철저한 비밀로 알려 줬으니까. 너한테조차 말하면 안 됐어. 너라면 누구보다 이해할 거야. 지난주에 너도 나한테 함정을 놨잖아, 내가 공유하면 안 되는 비밀이랑 같이.
 Bram: (stil; het argument is perfect) Ja. Dat deed ik.
-(침묵; 그 논리는 완벽하다) 그래. 그랬지.
+(침묵; 그 논리는 완벽하다) 네. 그랬죠.
 Margreet: Zie je. We hebben allebei geheimen bewaard om het goede te doen. Dat is wat goede mensen in slechte tijden doen. (pakt haar jas) Acht uur. Het restaurant aan de Prinsengracht. Allemaal.
 봐. 우린 둘 다 옳은 일을 하려고 비밀을 지켰어. 그게 나쁜 시절에 좋은 사람들이 하는 거야. (외투를 집는다) 여덟 시. 프린선흐라흐트 레스토랑. 다 같이.
 Femke: (als Margreet weg is, heel zacht) Elf.
@@ -204,7 +204,7 @@ Noor: Voor hem niet. Voor hem is het einde het vonnis.
 Jip: (zacht, naast Noor) Ze heeft gelijk, Margreet. Voor Lucas is het geen einde. Het is het begin van alles wat hij straks bij elke sollicitatie moet uitleggen.
 (노르 옆에서 작게) 노르 말이 맞아요, 마르흐레이트. 뤼카스한텐 끝이 아니에요. 앞으로 지원서마다 설명해야 할 모든 것의 시작이죠.
 Margreet: (kijkt Jip lang aan) Jij ook, Jip? Vanochtend las jij het papier nog hardop voor.
-(집을 오래 본다) 너도, 집? 오늘 아침만 해도 네가 그 종이를 소리 내서 읽었잖아.
+(입을 오래 본다) 너도, 입? 오늘 아침만 해도 네가 그 종이를 소리 내서 읽었잖아.
 Jip: Ik las het voor. Dat is iets anders dan het geloven. Dat heb ik deze maand geleerd.
 읽었죠. 그건 믿는 거랑 달라요. 이번 달에 배웠어요.
 Margreet: (een korte stilte; dan tegen de tafel) Noor is loyaal. Dat waarderen we. Loyaliteit is mooi. Ook als ze aan de verkeerde kant staat. (glimlacht) Proost.
@@ -220,7 +220,7 @@ Bram: (zijn glas onaangeroerd) Ik moet even naar buiten. Ik heb Lucas iets beloo
 Margreet: (ziet hem opstaan) Je gaat hem bellen. (zacht) Wees mild, Bram. Maar wees duidelijk. Laat hem niet hopen op iets wat er niet is.
 (그가 일어서는 걸 본다) 그한테 전화하는구나. (작게) 부드럽게 해, 브람. 그래도 분명하게. 없는 걸 바라게 하진 마.
 Bram: (bij de deur) Ik laat hem hopen op wat er is. Een vraag die nog open staat.
-(문가에서) 있는 걸 바라게 할 거야. 아직 열려 있는 질문 하나.
+(문가에서) 있는 걸 바라게 할 거예요. 아직 열려 있는 질문 하나요.
 Bram: (in de steeg achter het restaurant, de grachten zwart, belt) Lucas. Met mij.
 (레스토랑 뒷골목, 검은 운하, 전화를 건다) 뤼카스. 나야.
 Lucas: (door de telefoon, vlak) Ik heb de stream gezien. Vanochtend. Ik zag Noor achter mijn camera staan. Ze deed het goed.
@@ -238,7 +238,7 @@ Bram: Er staat geen naam bij. Geen rekening. Alleen de codenaam. Ik zeg het je p
 Lucas: En wat denken zij? Margreet? Het team?
 그럼 걔넨 어떻게 생각해요? 마르흐레이트는? 팀은?
 Bram: (eerlijk) Margreet denkt dat jij Vuurtoren bent. Jip twijfelt, maar het papier weegt zwaar voor hem. Noor drinkt niet op het einde. Femke schrijft op wat er niet klopt.
-(솔직하게) 마르흐레이트는 네가 뷔르토런이라고 생각해. 집은 망설이지만 종이가 그한테 무겁게 쳐져. 노르는 끝에 건배 안 해. 펨커는 안 맞는 걸 적고 있어.
+(솔직하게) 마르흐레이트는 네가 뷔르토런이라고 생각해. 입은 망설이지만 종이가 그한테 무겁게 쳐져. 노르는 끝에 건배 안 해. 펨커는 안 맞는 걸 적고 있어.
 Lucas: En jij?
 그럼 당신은요?
 Bram: Ik sta op dezelfde trede als donderdag. Een versie is gereisd. Ik weet niet wie haar droeg. Dat is de waarheid, en die zeg ik ook morgen, als iedereen al zeker is.
@@ -281,10 +281,10 @@ Femke: Wat zei je?
 뭐라고 했어?
 Bram: Dat ik hem hoor, en zoek. Niet dat ik hem geloof. (kijkt naar het zwarte water) Ik haat dat dat het eerlijkste antwoord was.
 들으면서 찾고 있다고. 믿는다고는 아니고. (검은 물을 본다) 그게 제일 정직한 답이었다는 게 싫어.
-Femke: Het was ook het moedigste. Binnen proosten twaalf mensen op een einde. Jij staat hier met een vraag.
-그게 제일 용감한 답이기도 했어. 안에선 열두 명이 끝에 건배하고 있어. 넌 여기 질문 하나를 들고 서 있고.
-Bram: Negen maart. Een map van vorige week met een geschiedenis van een jaar. Een directeur die niet naar de camera's keek maar naar de overkant. Een vogeltje dat altijd hetzelfde is. En een champagnefles die er al stond voor wij het papier lazen.
-3월 9일. 일 년 치 이력이 든 지난주 폴더. 카메라가 아니라 맞은편을 보던 대표. 늘 같은 작은 새. 그리고 우리가 종이를 읽기도 전에 와 있던 샴페인 병.
+Femke: Het was ook het moedigste. Binnen proosten acht mensen op een einde. Jij staat hier met een vraag.
+그게 제일 용감한 답이기도 했어. 안에선 여덟 명이 끝에 건배하고 있어. 넌 여기 질문 하나를 들고 서 있고.
+Bram: Negen maart. Een map van vorige week met een geschiedenis van twee jaar. Een directeur die niet naar de camera's keek maar naar de overkant. Een vogeltje dat altijd hetzelfde is. En een champagnefles die er al stond voor wij het papier lazen.
+3월 9일. 이 년 치 이력이 든 지난주 폴더. 카메라가 아니라 맞은편을 보던 대표. 늘 같은 작은 새. 그리고 우리가 종이를 읽기도 전에 와 있던 샴페인 병.
 Femke: Schrijf het op. Allemaal. Niet om te publiceren. Om het niet te vergeten als iedereen het vergeten is.
 적어 둬. 전부. 내려고가 아니라. 다들 잊었을 때 잊지 않으려고.
 Bram: (pakt zijn notitieboekje) Wat is de eerste zin?

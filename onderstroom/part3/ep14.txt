@@ -1,5 +1,5 @@
 # 3부 14화. De rekensom (계산)
-수준: 고급 (C1) | 장소: 편집국 «전쟁실»(작은 회의실) → 룩셈부르크 상업 등기 화상 통화 → 위트레흐트 카페(소피) → 자위다스 폴더르 캐피털 사무실 33층 → 편집국 | 시간: 2027년 8월 셋째 주, 월요일 → 목요일
+수준: 고급 (C1) | 장소: 편집국 «전쟁실»(작은 회의실) → 위트레흐트 중앙역 커피숍(소피) → 자위다스 폴더르 캐피털 사무실 33층 → 편집국 | 시간: 2027년 8월 셋째 주, 월요일 → 목요일
 핵심 표현: Volg het geld · Het klopt tot op de cent · Een brievenbusfirma · Wij handelen binnen de wet
 
 ## 대화
@@ -27,7 +27,7 @@ Noor: Tegen nul procent rente. Zonder aflossingsschema. (stilte) Een lening die 
 금리 0%로요. 상환 일정도 없이요. (침묵) 절대 갚지 않는 대출은 대출이 아니에요. 세금 없이 이익을 옮기는 방법이죠.
 Bram: En in Luxemburg?
 그럼 룩셈부르크에선?
-Noor: Daar wordt het spannend. (ze opent haar laptop en draait het scherm) Ik heb het handelsregister van Luxemburg doorzocht. Polder Capital Holding heeft een adres in de Boulevard Royal. Op dat adres zitten… tweehonderdzestien bedrijven.
+Noor: Daar wordt het spannend. (ze opent haar laptop en draait het scherm) Ik heb het handelsregister van Luxemburg doorzocht. Polder Capital Holding heeft een adres aan de Boulevard Royal. Op dat adres zitten… tweehonderdzestien bedrijven.
 거기서부터 흥미로워져요. (노트북을 열어 화면을 돌린다) 룩셈부르크 상업 등기부를 뒤져 봤어요. 폴더르 캐피털 홀딩 주소는 불바르 루아얄이에요. 그 주소에 있는 회사가… 216개예요.
 Lucas: Tweehonderdzestien? In één gebouw?
 216개요? 한 건물에요?
@@ -113,14 +113,14 @@ Bram: En het weekend daarna?
 그다음 주말은요?
 Sophie: Was er een receptie op Eikenhorst. Ik weet het, omdat zijn vrouw me vroeg of ik de zaal wilde helpen versieren. (stilte) Ik heb nee gezegd.
 에이컨호르스트에서 리셉션이 있었어요. 제가 아는 건 그분 부인이 홀 장식을 도와줄 수 있냐고 물어봤거든요. (침묵) 거절했어요.
-Bram: Waarom vertelt u dit nu?
-왜 지금 이걸 말씀해 주세요?
 Bram: Wist mevrouw Hermans wat er op die stick stond?
 헤르만스 부인은 그 스틱에 뭐가 있었는지 알았나요?
 Sophie: (aarzelt) Ik denk het niet. Ze is… ze houdt van oude gebouwen. Van bloemstukken. Ze vroeg me ooit wat "piekbelaster" betekende. (stilte) Laat haar erbuiten, meneer Hoekstra. Als u kunt.
 (망설이며) 아닐 거예요. 그분은… 오래된 건물을 좋아하세요. 꽃꽂이를요. 언젠가 저한테 "최대 배출원"이 무슨 뜻이냐고 물어보신 적도 있어요. (침묵) 그분은 빼 주세요, 후크스트라 씨. 가능하면요.
 Bram: Dat is ook wat mijn hoofdredacteur zei.
 제 편집국장도 그렇게 말했어요.
+Bram: (na een stilte) Waarom vertelt u dit nu?
+(잠시 침묵한 뒤) 왜 지금 이걸 말씀해 주시는 거예요?
 Sophie: (zet haar zonnebril recht) Omdat ik las wat er met de dochter van een journalist gebeurde. En ik heb zelf een dochter. (ze loopt weg in de menigte)
 (선글라스를 고쳐 쓰며) 어느 기자 딸한테 무슨 일이 있었는지 읽었거든요. 그리고 저도 딸이 있어요. (인파 속으로 걸어간다)
 Bram: (aan de telefoon, op het perron) Hanneke. Ik heb het lek.
@@ -225,8 +225,8 @@ Femke: (woensdagavond, in de oorlogskamer; Bram heeft alles verteld) Hij zei "ma
 (수요일 저녁, 전쟁실; 브람이 다 이야기했다) 그가 "세일러복"이라고 했어?
 Bram: Hetzelfde woord als Margreet in juni. "Een jongetje van tien in een matrozenpakje." Op een borrel van de krant.
 6월에 마르흐레이트가 쓴 단어랑 같아. "세일러복 입은 열 살 꼬마." 신문사 모임에서.
-Femke: Dan klopt het in ieder geval. Ze kenden elkaar. Twintig jaar geleden. Dat heeft ze zelf gezegd.
-그럼 적어도 그건 맞네. 서로 알았던 거. 20년도 더 전에. 본인이 그렇게 말했잖아.
+Femke: Dan klopt het in ieder geval. Ze kenden elkaar. Bijna dertig jaar geleden. Dat heeft ze zelf gezegd.
+그럼 적어도 그건 맞네. 서로 알았던 거. 30년 가까이 전에. 본인이 그렇게 말했잖아.
 Bram: Ja. Ze heeft het zelf gezegd. (stilte) Hij noemde het IJsselmeer, Femke. "Een diepe zee." Het woord uit het bericht aan Lieke.
 그래. 본인이 말했어. (침묵) 그가 에이설호를 말했어, 펨커. "깊은 바다." 리커한테 온 메시지의 단어야.
 Femke: (heel stil) Dat is geen toeval.

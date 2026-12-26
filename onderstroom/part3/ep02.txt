@@ -1,5 +1,5 @@
 # 3부 2화. Het bloedonderzoek (혈액 검사)
-수준: 중상급 (B2) | 장소: 바헤닝언 대학 실험실 → 도르드레흐트 마리커의 텃밭 → 동네 의원 진료실 → 주민 설명회 → 주민 센터 뒷마당 | 시간: 2027년 6월, 화요일 → 목요일 밤
+수준: 중상급 (B2) | 장소: 바헤닝언 대학 실험실 → 도르드레흐트 마리커의 텃밭 → 동네 의원 진료실 → 주민 설명회 → 주민 센터 뒷마당 | 시간: 2027년 6월, 그다음 주 화요일 → 목요일 밤
 핵심 표현: De waarden zijn verhoogd · Dat kunnen we nog niet zeggen · Moet ik me zorgen maken? · Er kan geen verband worden aangetoond · Dat staat niet in de vergunning
 
 ## 대화
@@ -49,8 +49,8 @@ Fenna: (zachter) Noor… de vergunning van zo'n fabriek is openbaar, toch? Kijk 
 (목소리를 낮추며) 노르… 그런 공장의 허가서는 공개돼 있잖아? 거기 어떤 물질이 적혀 있는지 봐. 이건 거기 없을 것 같아.
 Lucas: (in de auto op weg naar Dordrecht) Femke heeft het briefje van Kobus opgehaald?
 (도르드레흐트로 가는 차 안에서) 펨커가 코뷔스 쪽지를 가져왔어요?
-Bram: Vanochtend. In een plastic zakje, zoals Truus het had bewaard. Femke zegt dat er geen vingerafdrukken op zitten. Iemand heeft handschoenen gedragen.
-오늘 아침에. 트뤼스가 보관해 둔 대로 비닐 지퍼백에 넣어서. 펨커 말로는 지문이 하나도 없대. 누가 장갑을 꼈다는 거지.
+Bram: Vorige week dinsdag al. In een plastic zakje, zoals Truus het had bewaard. Femke zegt dat er geen vingerafdrukken op zitten. Iemand heeft handschoenen gedragen.
+지난주 화요일에 벌써. 트뤼스가 보관해 둔 대로 비닐 지퍼백에 넣어서. 펨커 말로는 지문이 하나도 없대. 누가 장갑을 꼈다는 거지.
 Lucas: Handschoenen. Voor een briefje van vier woorden.
 장갑이라니. 네 단어짜리 쪽지 하나에.
 Bram: Professioneel. (stilte) Net als bij Sevda's auto. Net als bij Kees.
@@ -85,8 +85,8 @@ Bram: Thijs komt niet in de krant. Geen naam, geen foto. Alleen "een jongen van 
 테이스는 신문에 안 나와요. 이름도 사진도요. "여섯 살 남자아이"라고만요.
 Marieke: Dat zei mijn vader ook. "Die Fries is eerlijk," zei hij. "Hij heeft mijn flesjes meegenomen." (lacht kort) Voor mijn vader is dat het hoogste compliment dat er bestaat.
 아빠도 그렇게 말했어요. "그 프리슬란트 사람은 정직해," 그러더라고요. "내 병들을 가져갔으니까." (짧게 웃으며) 우리 아빠한텐 그게 세상에서 제일 큰 칭찬이에요.
-Marieke: (haalt een envelop uit haar zak) Ik heb vorige maand zijn bloed laten onderzoeken. Bij een privélab. Tweehonderdvijftig euro. De huisarts wilde het niet aanvragen.
-(주머니에서 봉투를 꺼내며) 지난달에 애 피 검사를 했어요. 사설 실험실에서요. 250유로요. 가정의는 검사 의뢰를 안 해 주려고 했어요.
+Marieke: (haalt een envelop uit haar zak) Ik heb vorige maand het bloed van Thijs laten onderzoeken. Bij een privélab. Tweehonderdvijftig euro. De huisarts wilde het niet aanvragen.
+(주머니에서 봉투를 꺼내며) 지난달에 테이스 피 검사를 했어요. 사설 실험실에서요. 250유로요. 가정의는 검사 의뢰를 안 해 주려고 했어요.
 Bram: Waarom niet?
 왜요?
 Marieke: "Omdat de uitslag niets verandert aan de behandeling." Dat zei ze. (geeft hem de envelop) Lees maar.
@@ -133,7 +133,7 @@ Smits: Dan kunnen we zijn afweer laten meten. Of de vaccins hebben gewerkt. Dat 
 그럼 면역력을 측정해 볼 수 있어요. 백신이 들었는지요. 간단한 혈액 검사예요. (뭔가를 적으며) 그건 내가 의뢰할게요. 그건 치료를 바꿀 수 있으니까요.
 Marieke: (zacht) Dank u.
 (조용히) 감사합니다.
-Smits: Bedank me niet. Ik had het vorige maand moeten doen. (stilte) Toen je met die uitslag kwam, was ik moe. Ik heb dertig van zulke gesprekken gehad dit jaar. Dat is geen excuus. Het spijt me.
+Smits: Bedank me niet. Ik had het vorige maand moeten doen. (stilte) Toen je met die uitslag kwam, was ik moe. Ik heb dit jaar dertig van zulke gesprekken gehad. Dat is geen excuus. Het spijt me.
 고마워하지 마요. 지난달에 했어야 했어요. (침묵) 그 결과를 들고 왔을 때 내가 지쳐 있었어요. 올해 그런 상담을 서른 번이나 했거든요. 변명은 아니에요. 미안해요.
 Bram: Dertig. Dat is een getal.
 서른이라. 그게 숫자네요.
@@ -158,7 +158,7 @@ Smits: Ik heb hem drie jaar geoefend. 's Nachts.
 Hoogendoorn: (in een volle buurtzaal in Dordrecht, op een podium met een microfoon; achter hem een scherm met de titel "Informatieavond PFAS — Omgevingsdienst Zuid-Holland Zuid") Goedenavond, allemaal. Fijn dat u er bent. Ik ben Rob Hoogendoorn, van de omgevingsdienst.
 (도르드레흐트의 꽉 찬 주민 센터, 마이크를 든 채 연단 위에서; 뒤 화면에 "PFAS 주민 설명회 — 남홀란트 남부 환경청"이라는 제목) 안녕하세요, 여러분. 와 주셔서 감사합니다. 저는 환경청의 롭 호헌도른입니다.
 Lucas: (fluistert tegen Bram, achterin de zaal) Er zijn meer dan tweehonderd mensen. Er staan mensen in de gang.
-(방 뒤쪽에서 브람에게 속삭이며) 이백 명도 넘어요. 복도에도 사람들이 서 있어요.
+(홀 뒤쪽에서 브람에게 속삭이며) 이백 명도 넘어요. 복도에도 사람들이 서 있어요.
 Bram: (fluistert terug) Iemand heeft het nieuws van het schuim al verspreid. Kobus, denk ik. Of zijn vrouw.
 (속삭이며 대답한다) 누가 벌써 거품 소식을 퍼뜨렸네. 코뷔스겠지. 아니면 그 부인이거나.
 Hoogendoorn: Ik wil u vanavond vertellen wat wij weten. Rivierchem heeft een vergunning. In die vergunning staan grenswaarden voor vier PFAS-stoffen. En de metingen laten zien: alle lozingen vallen binnen de normen.
@@ -167,8 +167,8 @@ Vrouw: (staat op in het midden van de zaal) En de stoffen die niet in de vergunn
 (방 가운데서 일어서며) 그럼 허가에 없는 물질들은요?
 Hoogendoorn: (een korte stilte) Wat bedoelt u, mevrouw?
 (짧은 침묵) 무슨 뜻이세요, 부인?
-Vrouw: Ik ben scheikundeleraar. Er bestaan duizenden PFAS-stoffen. In de vergunning staan er vier. Wie meet de andere negenhonderdzesennegentig?
-저는 화학 교사예요. PFAS 물질은 수천 가지가 있어요. 허가엔 네 가지가 있고요. 나머지 구백구십여섯 가지는 누가 측정하죠?
+Vrouw: Ik ben scheikundeleraar. Er bestaan duizenden PFAS-stoffen. In de vergunning staan er vier. Wie meet al die duizenden andere?
+저는 화학 교사예요. PFAS 물질은 수천 가지가 있어요. 허가엔 네 가지가 있고요. 나머지 수천 가지는 누가 측정하죠?
 Hoogendoorn: Wij meten wat in de vergunning staat. Dat is de wet.
 저희는 허가에 있는 것을 측정합니다. 그게 법입니다.
 Man: (achterin, luid) Dus als ze iets lozen wat niet in de vergunning staat, meet niemand het!
@@ -184,7 +184,7 @@ De Bruin: (staat op naast Hoogendoorn, met een microfoon) Mag ik iets zeggen? In
 Vrouw: Volgens úw regels!
 당신네 규칙대로겠지!
 De Bruin: (blijft rustig) Volgens de regels van de provincie, mevrouw. Wij schrijven de regels niet.
-(침착함을 유지하며) 도청의 규칙대로요, 부인. 규칙은 우리가 쓰지 않아요.
+(침착함을 유지하며) 도청의 규칙대로요, 부인. 규칙은 우리가 만들지 않아요.
 Man: Maar u betaalt de lobbyisten die ze helpen schrijven!
 그래도 그 규칙 쓰는 걸 돕는 로비스트한테 돈은 대잖아!
 De Bruin: (een korte stilte) Daar ga ik vanavond niet op in.
@@ -209,8 +209,8 @@ Lucas: (filmt; zacht tegen Bram) Ze zegt precies wat dokter Smits zei. Woord voo
 (촬영하며 브람에게 조용히) 스미츠 선생님이 한 말이랑 똑같네요. 한 마디 한 마디.
 Bram: (zacht) Dokter Smits heeft het haar geleerd. Drie jaar 's nachts geoefend.
 (조용히) 스미츠 선생님이 가르쳐 준 거지. 3년 동안 밤마다 연습한 문장.
-Kobus: (staat op, achterin, met zijn pet in zijn handen) Mag een oude visser ook iets zeggen?
-(뒤쪽에서 모자를 손에 쥐고 일어서며) 늙은 어부도 한마디 해도 되겠소?
+Kobus: (stapt naar voren vanuit de deuropening, met zijn pet in zijn handen) Mag een oude visser ook iets zeggen?
+(문간에서 앞으로 나서며, 모자를 손에 쥐고) 늙은 어부도 한마디 해도 되겠소?
 Hoogendoorn: (zucht zacht) Natuurlijk, meneer Van der Linden.
 (작게 한숨 쉬며) 물론이죠, 판 데르 린던 씨.
 Kobus: Meneer Hoogendoorn kent mijn naam. Want ik heb hem drie brieven gestuurd. (stilte) Ik heb twaalfhonderd flesjes rivierwater in mijn vriezer. Twee jaar lang. Elke week. Wie wil ze komen meten?
@@ -249,7 +249,7 @@ Bram: Iedereen heeft kinderen.
 다들 아이가 있죠.
 Man: (kijkt hem aan in het donker) Precies. Daarom sta ik hier. (loopt weg, terug naar het licht van de zaal)
 (어둠 속에서 그를 쳐다보며) 바로 그거예요. 그래서 내가 여기 서 있는 거고. (홀의 불빛 쪽으로 돌아간다)
-Bram: (roept zacht hem na) Hoe kan ik u bereiken?
+Bram: (roept hem zacht na) Hoe kan ik u bereiken?
 (그의 뒤에 대고 조용히 부르며) 어떻게 연락드리면 돼요?
 Man: (blijft staan, zonder zich om te draaien) Niet. Ik bereik u. Als ik durf.
 (돌아보지 않은 채 멈춰 서서) 연락하지 마요. 내가 연락할게요. 용기가 나면요.
@@ -267,14 +267,14 @@ Bram: Hoe weten ze dat de monsters naar Wageningen gingen?
 시료가 바헤닝언으로 간 걸 어떻게 알았지?
 Noor: Dat vraag ik me ook af. Ik heb het alleen tegen Fenna gezegd. En tegen jullie.
 저도 그게 궁금해요. 펜나한테만 말했어요. 그리고 여러분한테요.
-Bram: (stilte; hij denkt aan het bericht dat hij gisteravond aan Margreet stuurde: "Monsters naar Wageningen.") En de professor?
-(침묵; 어젯밤 마르흐레이트에게 보낸 메시지를 떠올린다: "시료는 바헤닝언으로.") 그래서 교수는?
+Bram: (stilte; hij denkt aan het bericht dat hij vorige week maandagavond aan Margreet stuurde: "Monsters naar Wageningen.") En de professor?
+(침묵; 지난주 월요일 밤 마르흐레이트에게 보낸 메시지를 떠올린다: "시료는 바헤닝언으로.") 그래서 교수는?
 Noor: Hij is nerveus. Rivierchem financiert twee promovendi bij zijn vakgroep. Hij wil dat Fenna de resultaten "voorlopig niet deelt".
 불안해하고 있어요. 리비르헴이 그 학과 박사과정생 두 명을 지원하고 있대요. 펜나가 결과를 "당분간 공유하지 않길" 원한대요.
 Bram: Heeft ze ze al gedeeld?
 펜나는 벌써 공유했어?
-Noor: Met mij. Vanochtend. Op papier. (stilte) Ik heb het papier nog. En ik heb er een foto van gemaakt. En een kopie bij Hanneke gelegd.
-저한테요. 오늘 아침에요. 종이로요. (침묵) 그 종이 아직 갖고 있어요. 사진도 찍었고요. 하네커한테 사본도 맡겼어요.
+Noor: Met mij. Dinsdag. Op papier. (stilte) Ik heb het papier nog. En ik heb er een foto van gemaakt. En een kopie bij Hanneke gelegd.
+저한테요. 화요일에요. 종이로요. (침묵) 그 종이 아직 갖고 있어요. 사진도 찍었고요. 하네커한테 사본도 맡겼어요.
 Bram: (glimlacht in het donker, ondanks alles) Je leert snel, Noor.
 (그 와중에도 어둠 속에서 미소 지으며) 빨리 배우는구나, 노르.
 Noor: Ik heb van de beste geleerd. (stilte) Bram? Wie wist er van Wageningen?
@@ -285,8 +285,8 @@ Bram: (belt Femke, op de dijk, in de wind) Femke. Rivierchem wist dat de monster
 (제방 위, 바람 속에서 펨커에게 전화하며) 펨커. 리비르헴이 시료가 바헤닝언으로 간 걸 알았어.
 Femke: (stilte) Wie wist het?
 (침묵) 누가 알았는데?
-Bram: Noor en Fenna. Lucas en ik. Kobus en Truus. (stilte) En Margreet. Ik heb het haar gisteravond gestuurd. "Monsters naar Wageningen."
-노르랑 펜나. 뤼카스랑 나. 코뷔스랑 트뤼스. (침묵) 그리고 마르흐레이트. 어젯밤에 보냈어. "시료는 바헤닝언으로."
+Bram: Noor en Fenna. Lucas en ik. Kobus en Truus. (stilte) En Margreet. Ik heb het haar vorige week maandagavond gestuurd. "Monsters naar Wageningen."
+노르랑 펜나. 뤼카스랑 나. 코뷔스랑 트뤼스. (침묵) 그리고 마르흐레이트. 지난주 월요일 밤에 보냈어. "시료는 바헤닝언으로."
 Femke: En Kobus vertelt het aan iedereen op de dijk. Zijn vrouw aan de buren. En Fenna's professor aan zijn collega's. (stilte) Het kan via honderd wegen zijn gegaan.
 그리고 코뷔스는 제방 위에서 만나는 사람마다 얘기했겠지. 부인은 이웃들한테. 펜나 교수는 동료들한테. (침묵) 백 가지 경로로 갔을 수 있어.
 Bram: Honderd wegen. Net als jouw honderd manieren.

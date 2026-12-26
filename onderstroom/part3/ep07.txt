@@ -36,7 +36,7 @@ Jip: (kijkt naar Bram; Bram knikt langzaam) Jip Verbeek. Student milieukunde, Ra
 Margreet: (schrijft het op) Jip Verbeek. GroenGrond Advies. Den Bosch. Hoe lang?
 (받아 적으며) 입 페르베이크. 그룬흐론트 자문. 덴보스. 얼마나?
 Jip: Drie weken. Misschien vier.
-3주요. 어쩌면 4주.
+3주요. 어쩌면 4주요.
 Margreet: Twee. En elke avond een bericht aan Bram. Als je één avond niets stuurt, haal ik je eruit. Ik meen het.
 2주. 그리고 매일 저녁 브람한테 보고해. 하루라도 연락 없으면 빼낼 거야. 진심이야.
 Jip: (glimlacht) U klinkt als mijn moeder.
@@ -91,7 +91,7 @@ Jip: (typt) Zesduizend varkens. Stalsysteem: luchtwasser, type… (hij stopt) An
 (입력하며) 돼지 6천 마리. 축사 시스템: 공기 정화기, 유형… (멈춘다) 아나우크? 여기 공기 정화기가 90%를 걸러 낸다고 돼 있는데요.
 Anouk: Klopt. Dat staat in de vergunning.
 맞아. 허가서에 그렇게 돼 있어.
-Jip: Maar bij college leerden we dat die luchtwassers in de praktijk vaak maar vijftig procent halen. Er was een onderzoek van Wageningen. En de rechter heeft…
+Jip: Maar in de colleges leerden we dat die luchtwassers in de praktijk vaak maar vijftig procent halen. Er was een onderzoek van Wageningen. En de rechter heeft…
 그런데 수업에서 그런 공기 정화기는 실제로는 50%밖에 못 걸러 낸다고 배웠어요. 바헤닝언 연구도 있었고요. 그리고 법원도…
 Anouk: (onderbreekt hem vriendelijk) Jip. Wij rekenen met de officiële cijfers. Wat er in de praktijk gebeurt, is niet ons probleem. Zo doen we dat hier.
 (친절하게 말을 끊으며) 입. 우린 공식 수치로 계산해. 실제로 무슨 일이 일어나는지는 우리 문제가 아니야. 여기선 그렇게 해.
@@ -121,9 +121,9 @@ Bram: [Signal] En de mensen?
 [시그널] 사람들은?
 Jip: [Signal] Wouter is charmant. Te charmant. Anouk is slim en moe. Ze lacht om haar eigen grappen voordat ze ze vertelt.
 [시그널] 바우터는 매력적이에요. 너무 매력적이에요. 아나우크는 똑똑하고 지쳐 있어요. 농담을 하기도 전에 자기가 먼저 웃어요.
-Bram: [Signal] Moe mensen praten. Vroeg of laat.
+Bram: [Signal] Vermoeide mensen praten. Vroeg of laat.
 [시그널] 지친 사람들은 말을 해. 조만간.
-Wouter: (woensdag, bij Jip's bureau, met een map onder zijn arm) Jip. Je eerste eigen klant. Een belangrijke. Ik wil dat jij hem doet. Anouk kijkt mee.
+Wouter: (woensdag, bij Jips bureau, met een map onder zijn arm) Jip. Je eerste eigen klant. Een belangrijke. Ik wil dat jij hem doet. Anouk kijkt mee.
 (수요일, 겨드랑이에 서류철을 끼고 입의 책상 옆에서) 입. 네 첫 고객이야. 중요한 고객이지. 네가 맡았으면 해. 아나우크가 같이 봐 줄 거야.
 Jip: (opent de map) "Distributiecentrum Logistiek Park Brabant. Vijftigduizend vierkante meter. Bij de A50." (kijkt op) Dit is geen boer.
 (서류철을 열며) "브라반트 물류 단지 유통 센터. 5만 제곱미터. A50 옆." (고개를 들며) 이건 농부가 아니네요.
@@ -151,7 +151,7 @@ Wouter: (legt een hand op zijn schouder; vriendelijk, maar zwaar) Jip. Pas die i
 (그의 어깨에 손을 얹는다; 친절하지만 무겁게) 입. 그 입력값 좀 고쳐. 그다음 점심 먹으러 가자. 내가 살게.
 Jip: (stilte; dan typt hij) Zeshonderd. Via de A50.
 (침묵; 그리고 입력한다) 육백 대. A50 경유.
-Wouter: (kijkt naar het resultaat op het scherm) Nul komma nul vier mol. (hij klopt op Jip's schouder) Zie je? Binnen de norm. Je bent een natuurtalent.
+Wouter: (kijkt naar het resultaat op het scherm) Nul komma nul vier mol. (hij klopt op Jips schouder) Zie je? Binnen de norm. Je bent een natuurtalent.
 (화면의 결과를 보며) 0.04몰. (입의 어깨를 두드리며) 봤지? 기준 이내야. 넌 타고났어.
 Jip: (in de toiletruimte, met de deur op slot, fluisterend in zijn telefoon) Bram. Hij liet me het aantal vrachtwagens verlagen. Van duizend naar zeshonderd. Ik heb het gedaan.
 (화장실 칸에서 문을 잠그고 휴대폰에 속삭이며) 브람. 그 사람이 트럭 수를 줄이라고 시켰어요. 천 대에서 육백 대로요. 제가 했어요.
@@ -291,8 +291,8 @@ Jip: (later, in de trein, met zijn hoofd tegen het raam) Bram? Ik zit erin.
 (나중에, 기차 안에서 창에 머리를 기댄 채) 브람? 탔어요.
 Bram: Goed zo. (stilte) Jip. Je hebt het vandaag goed gedaan.
 잘했어. (침묵) 입. 오늘 잘했어.
-Jip: Ik heb vandaag vierhonderd vrachtwagens laten verdwijnen. Met één toets. (stilte) Zo makkelijk is het.
-오늘 키 하나로 트럭 사백 대를 없앴어요. (침묵) 그렇게 쉬운 거예요.
+Jip: Ik heb gisteren vierhonderd vrachtwagens laten verdwijnen. Met één toets. (stilte) Zo makkelijk is het.
+어제 키 하나로 트럭 사백 대를 없앴어요. (침묵) 그렇게 쉬운 거예요.
 Bram: Daarom moeten we het opschrijven. Omdat het zo makkelijk is.
 그러니까 우리가 기록해야 하는 거야. 그렇게 쉬우니까.
 Margreet: [Bericht] Hoe gaat het met onze stagiair?

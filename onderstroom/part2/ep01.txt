@@ -1,11 +1,11 @@
 # 2부 1화. Een brief van de gemeente (시청의 편지)
-수준: 중급 (B1) | 장소: 오스도르프의 파티마 이모 집 → 편집국 → 노르의 어머니 집 | 시간: 2027년 2월, 월요일 → 화요일 밤
+수준: 중급 (B1) | 장소: 오스도르프의 파티마 이모 집 → 편집국 → 노르의 어머니 집 | 시간: 2027년 2월, 월요일 → 다음 주 월요일 밤
 핵심 표현: U bent geselecteerd voor een controle · Waarom ik? · Ik heb niks verkeerd gedaan · Op basis van een risicoanalyse · Dat mag ik u niet vertellen
 
 ## 대화
 Fatima: (opent de deur) Noor! Habibti, kom binnen. Je bent zo mager. Eet je wel?
 (문을 열며) 노르! 우리 아가, 들어와. 너무 말랐다. 밥은 먹고 다니니?
-Noor: Ik eet, tante. Echt. Je belde dat het dringend was?
+Noor: Ik eet, tante. Echt. Je zei aan de telefoon dat het dringend was?
 먹어요, 이모. 진짜로요. 급한 일이라고 전화하셨죠?
 Fatima: (pakt een envelop van de tafel) Deze brief. Van de gemeente. Ik begrijp hem niet. Alle woorden zijn zo lang.
 (식탁에서 봉투를 집으며) 이 편지. 시청에서 온 거야. 무슨 말인지 모르겠어. 단어들이 다 너무 길어.
@@ -51,7 +51,7 @@ Fatima: Is dat belangrijk?
 그게 중요해?
 Noor: Misschien, tante. Misschien is het heel belangrijk.
 어쩌면요, 이모. 어쩌면 아주 중요할지도 몰라요.
-Fatima: (schenkt thee in, met veel suiker) Drink. Je ziet wit.
+Fatima: (schenkt thee in, met veel suiker) Drink. Je ziet bleek.
 (설탕을 듬뿍 넣어 차를 따르며) 마셔. 얼굴이 하얘.
 Noor: (pakt het glas) Dank je, tante.
 (잔을 받으며) 고마워요, 이모.
@@ -256,7 +256,7 @@ Khadija: (draait zich om naar het fornuis) Laat het, Noor.
 Noor: Mama…
 엄마…
 Khadija: Laat het. Ze winnen altijd. Ik heb zeven jaar gevochten. Brieven, advocaten, Kamerleden. Ik heb gehuild voor de televisie. En kijk naar mij. Ik heb nog steeds een map van tien centimeter.
-그만두라니까. 그 사람들은 늘 이겨. 난 7년을 싸웠어. 편지, 변호사, 국회의원들. 텔레비전 앞에서 울기까지 했어. 그런데 나를 봐. 아직도 10센티짜리 서류철을 갖고 있잖아.
+그만두라니까. 그 사람들은 늘 이겨. 난 7년을 싸웠어. 편지, 변호사, 국회의원들. 텔레비전에 나와서 울기까지 했어. 그런데 나를 봐. 아직도 10센티짜리 서류철을 갖고 있잖아.
 Noor: Daarom moet ik het doen, mama. Omdat jij die map nog steeds hebt.
 그래서 해야 하는 거예요, 엄마. 엄마가 아직도 그 서류철을 갖고 있으니까요.
 Khadija: (stilte) En als ze jou ook pakken? Als ze jouw naam in een computer stoppen?

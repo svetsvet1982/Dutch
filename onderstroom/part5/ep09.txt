@@ -9,8 +9,8 @@ Bram: Nee. Maar ik weet zeker dat ik niet verder kan zonder het te weten. Dat is
 아니. 그런데 모른 채로는 더 못 간다는 건 확실해. 그건 원하는 거랑은 달라.
 Femke: Dan nog iets. Dit blijft tussen ons twee. Niet omdat ik de anderen wantrouw, maar omdat een lektest waarvan het team weet, geen lektest is.
 그럼 하나 더. 이건 우리 둘 사이에만 남아. 다른 사람들을 못 믿어서가 아니라, 팀이 아는 유출 테스트는 유출 테스트가 아니니까.
-Bram: Begrepen. Maar waarom nu? We hebben drie weken niet aan een mol gedacht.
-알았어. 그런데 왜 지금이야? 우린 삼 주 동안 첩자 생각은 안 했잖아.
+Bram: Begrepen. Maar waarom nu? We denken al weken aan een mol.
+알았어. 그런데 왜 지금이야? 우린 몇 주째 첩자 생각만 했잖아.
 Femke: Door Daan. Een tipgever die "Vuurtoren" heet, betaald door Brugwachter, een paar dagen na "iets". Dat "iets" bleef me wakker houden.
 단 때문이야. "뷔르토런"이라는 제보자, 브뤼흐바흐터가 돈을 주고, "뭔가" 며칠 뒤. 그 "뭔가"가 날 잠 못 들게 했어.
 Bram: Je denkt dat het "iets" onze eigen plannen zijn.
@@ -19,7 +19,7 @@ Femke: Ik denk niks zeker. Daarom bouwen we de val. Een vermoeden is geen bewijs
 확실히는 아무것도 생각 안 해. 그래서 함정을 짓는 거야. 의심은 증거가 아니고, 증거는 틀릴 수도 있는 테스트에서 시작하니까.
 Bram: Fout uitpakken — je bedoelt: leeg blijven.
 틀리게 나온다 — 비어 있는 거 말이지.
-Femke: Precies. Een goede test wil net zo graag onschuld bewijzen als schuld. Wie alleen schuld zoekt, vindt hem altijd, ook waar hij niet is.
+Femke: Precies. Een goede test wil net zo graag onschuld bewijzen als schuld. Wie alleen schuld zoekt, vindt die altijd, ook waar die niet is.
 그렇지. 좋은 테스트는 유죄만큼 무죄도 똑같이 증명하고 싶어 해. 유죄만 찾는 사람은 없는 데서도 늘 찾아내거든.
 Bram: (knikt) Daarom doe ik dit met jou en niet alleen.
 (끄덕이며) 그래서 혼자가 아니라 너랑 하는 거야.
@@ -52,8 +52,8 @@ Femke: Dat zijn de beste beelden in dit vak. Ze maken het draaglijk om naar te k
 Bram: (kijkt naar de vijf vellen) Vijf vellen. Dus vijf mensen.
 (종이 다섯 장을 본다) 다섯 장. 그럼 다섯 명.
 Femke: Noor. Jip. Lucas. Margreet. En jij.
-노르. 집. 뤼카스. 마르흐레이트. 그리고 너.
-Bram: (verrast) Ik? Ik lek niks. Ik ben de hoofdredacteur van dit onderzoek.
+노르. 입. 뤼카스. 마르흐레이트. 그리고 너.
+Bram: (verrast) Ik? Ik lek niks. Ik leid dit onderzoek.
 (놀라며) 나? 난 아무것도 안 흘려. 내가 이 취재의 책임자야.
 Femke: Iedereen. Ook jij, ook ik.
 전원. 너도, 나도.
@@ -70,7 +70,7 @@ Bram: (stil) Je hebt jezelf verdacht gemaakt bij een advocaat.
 Femke: Ik heb mezelf controleerbaar gemaakt. Dat is het enige verschil tussen een onderzoeker en een verdachte: of je je laat controleren.
 난 나를 확인 가능하게 만든 거야. 조사하는 사람과 용의자의 유일한 차이가 그거야. 자길 확인하게 두느냐 마느냐.
 Bram: (pakt een pen, legt hem weer neer) Dit voelt verkeerd, Femke. Deze mensen vertrouwen mij. Noor kwam hier als stagiair. Jip zou voor me door het vuur gaan. En nu ga ik tegen ze liegen aan mijn eigen keukentafel.
-(펜을 집었다 다시 내려놓는다) 이건 잘못된 것 같아, 펨커. 이 사람들은 날 믿어. 노르는 인턴으로 왔고. 집은 날 위해 불구덩이에도 뛰어들 거야. 그런데 이제 내 부엌 식탁에서 걔네한테 거짓말을 하려는 거잖아.
+(펜을 집었다 다시 내려놓는다) 이건 잘못된 것 같아, 펨커. 이 사람들은 날 믿어. 노르는 인턴으로 왔고. 입은 날 위해 불구덩이에도 뛰어들 거야. 그런데 이제 내 부엌 식탁에서 걔네한테 거짓말을 하려는 거잖아.
 Femke: Je liegt niet over wie ze zijn. Je geeft ze een verhaal met een onzichtbare streep eronder. Als niemand lekt, komt er niets naar buiten en heeft niemand ooit iets gemerkt. De val die niemand voelt doet niemand pijn.
 사람됨에 대해 거짓말하는 게 아냐. 보이지 않는 밑줄이 그어진 이야기를 주는 거야. 아무도 안 흘리면 밖으로 아무것도 안 나오고 아무도 뭘 눈치채지 못해. 아무도 못 느끼는 함정은 아무도 아프게 하지 않아.
 Bram: En als iemand wél lekt?
@@ -80,11 +80,11 @@ Femke: Dan heeft die persoon ervoor gekozen. Niet jij. Onthoud dat. Jij hebt nie
 Bram: (ademt uit) Oké. Help me de vijf verhalen bouwen. Ze moeten geloofwaardig zijn. Als ze te glad zijn, ruikt iedereen de val.
 (숨을 내쉰다) 좋아. 다섯 이야기 짜는 거 도와줘. 그럴듯해야 해. 너무 매끄러우면 다들 함정 냄새를 맡아.
 Femke: Daarom bouwen we ze rond het echte verhaal. We hebben het valse alarm, weet je nog? De veertig slapende accounts in Vechtzijl. Dat is echt, en dat weet het team al half. We zeggen tegen iedereen: "We hebben de persoon gevonden die de accounts aanstuurde."
-그래서 진짜 기사를 중심으로 짜. 가짜 경보 기억나? 페흐트자일의 잠자던 계정 마흔 개. 그건 진짜고 팀도 절반쯤은 알아. 다들한테 이렇게 말해. "계정들을 조종한 사람을 찾았다."
+그래서 진짜 기사를 중심으로 짜. 가짜 경보 기억나? 펙트제일의 잠자던 계정 마흔 개. 그건 진짜고 팀도 절반쯤은 알아. 다들한테 이렇게 말해. "계정들을 조종한 사람을 찾았다."
 Bram: Maar dat hebben we niet.
 그런데 우린 안 찾았잖아.
 Femke: Nee. En dat is de kracht. Er ís geen persoon, dus er kan niets echt uitlekken — behalve ons verzinsel. Elk verzinsel is net anders. Bij Noor is de ontmoeting op dinsdag in Utrecht. Bij Jip op woensdag in Amersfoort. Bij Lucas op donderdag in Zwolle.
-아니. 그게 바로 힘이야. 그 사람은 존재하지 않으니 진짜로 샐 게 없어 — 우리가 꾸민 것 말고는. 꾸며 낸 것마다 조금씩 달라. 노르한텐 화요일 위트레흐트에서 만남. 집한텐 수요일 아머스포르트에서. 뤼카스한텐 목요일 즈볼러에서.
+아니. 그게 바로 힘이야. 그 사람은 존재하지 않으니 진짜로 샐 게 없어 — 우리가 꾸민 것 말고는. 꾸며 낸 것마다 조금씩 달라. 노르한텐 화요일 위트레흐트에서 만남. 입한텐 수요일 아머스포르트에서. 뤼카스한텐 목요일 즈볼러에서.
 Bram: Dag, stad, telkens anders. En als Brugwachter iemand naar "donderdag, Zwolle" stuurt...
 요일, 도시, 매번 다르게. 그럼 브뤼흐바흐터가 "목요일, 즈볼러"로 누굴 보내면...
 Femke: ...dan weten we dat het Lucas' versie was die de reis maakte. Niet dat Lucas het deed — dat Lucas' verháál het deed. Het verschil is alles. We jagen op een lek, niet op een mens.
@@ -122,27 +122,27 @@ Bram: (knikt langzaam, pakt de pen weer) Goed. Vel één. Noor.
 Femke: Noor krijgt: dinsdag, Utrecht, café bij het station. De bron is "een vrouw van rond de vijftig." Onthoud: bij Noor is het een vróuw.
 노르는: 화요일, 위트레흐트, 역 옆 카페. 취재원은 "쉰쯤 된 여자." 기억해. 노르한텐 여자야.
 Bram: (schrijft) Vrouw, vijftig, Utrecht, dinsdag. Vel twee. Jip.
-(적으며) 여자, 쉰, 위트레흐트, 화요일. 둘째 장. 집.
+(적으며) 여자, 쉰, 위트레흐트, 화요일. 둘째 장. 입.
 Femke: Jip krijgt: woensdag, Amersfoort, een parkeerplaats. De bron is "een man met een grijze jas." Bij Jip is het een mán.
-집은: 수요일, 아머스포르트, 주차장. 취재원은 "회색 외투를 입은 남자." 집한텐 남자야.
+입은: 수요일, 아머스포르트, 주차장. 취재원은 "회색 외투를 입은 남자." 입한텐 남자야.
 Bram: (schrijft) En Lucas.
 (적으며) 그리고 뤼카스.
 Femke: Lucas: donderdag, Zwolle, de bibliotheek. De bron "belt vooraf met een afgeschermd nummer." Dat detail — het afgeschermde nummer — krijgt alleen Lucas.
 뤼카스: 목요일, 즈볼러, 도서관. 취재원이 "비공개 번호로 미리 전화한다." 그 세부 — 비공개 번호 — 는 뤼카스만 받아.
 Bram: (stopt) Waarom juist bij Lucas iets extra's? Dat voelt alsof je hem al...
 (멈춘다) 왜 하필 뤼카스한테 추가 세부를? 벌써 그를...
-Femke: Nee. Elke versie krijgt één uniek extra. Noor de vrouw, Jip de man, Lucas het nummer, Margreet de stad Den Haag, jij... iets wat je mij zo meteen zelf influistert zodat zelfs ik het niet opschrijf. Vijf sloten, vijf sleutels. Geen van allen groter dan de ander.
-아니. 모든 버전이 고유한 추가 하나씩 받아. 노르는 여자, 집은 남자, 뤼카스는 번호, 마르흐레이트는 헤이그라는 도시, 너는... 이따가 나한테 직접 속삭여서 나조차 안 적게 할 뭔가. 자물쇠 다섯, 열쇠 다섯. 어느 것도 다른 것보다 크지 않아.
+Femke: Nee. Elke versie krijgt één uniek extra. Noor de vrouw, Jip de man, Lucas het nummer, Margreet de stad Den Haag, jij... iets wat je mij zo meteen zelf influistert zodat zelfs ik het niet opschrijf. Vijf sloten, vijf sleutels. Geen ervan groter dan de andere.
+아니. 모든 버전이 고유한 추가 하나씩 받아. 노르는 여자, 입은 남자, 뤼카스는 번호, 마르흐레이트는 헤이그라는 도시, 너는... 이따가 나한테 직접 속삭여서 나조차 안 적게 할 뭔가. 자물쇠 다섯, 열쇠 다섯. 어느 것도 다른 것보다 크지 않아.
 Bram: (schaamt zich bijna) Sorry. Ik zoek al een schuldige voor de val klaarstaat.
 (거의 부끄러워하며) 미안. 함정이 준비되기도 전에 벌써 범인을 찾고 있네.
 Femke: Dat is menselijk. En dat is precies waarom we dit meten en niet voelen. Een gevoel beschuldigt Lucas omdat hij twee telefoons had. Een val beschuldigt alleen wie door de deur loopt.
 그게 사람이지. 그리고 그게 바로 우리가 이걸 느끼지 않고 재는 이유야. 느낌은 뤼카스가 폰을 두 대 가졌다고 그를 의심해. 함정은 문으로 걸어 들어오는 사람만 의심하지.
 Bram: (knikt) Nog iets wat me dwarszit. Als Brugwachter slim is — en dat zijn ze — ruiken ze een val. Vijf losse ontmoetingen in vijf steden in één week?
 (끄덕이며) 아직 걸리는 게 하나 더. 브뤼흐바흐터가 영리하면 — 그렇고 — 함정 냄새를 맡아. 한 주에 다섯 도시에서 따로따로 다섯 만남?
-Femke: Daarom lekt niet het team alles tegelijk. We laten de versies op verschillende dagen vallen, in losse gesprekken, alsof het per ongeluk gaat. "O ja, ik moet donderdag naar Zwolle, vervelend." Terloops. Een val die naar een val ruikt is al mislukt.
-그래서 팀이 전부를 동시에 흘리는 게 아냐. 버전들을 다른 날에, 따로따로 대화에서, 우연인 것처럼 떨어뜨려. "아 맞다, 나 목요일에 즈볼러 가야 해, 귀찮게." 지나가듯. 함정 냄새가 나는 함정은 이미 실패한 거야.
-Bram: (legt de pen neer, kijkt naar de vijf vellen naast elkaar) Vijf namen. Vier mensen van wie ik hou en één die ik dertig jaar ken. En ik hoop met heel mijn hart dat alle vijf de vellen leeg blijven.
-(펜을 내려놓고 나란히 놓인 다섯 장을 본다) 다섯 이름. 내가 아끼는 네 사람과 삼십 년을 알고 지낸 한 사람. 그리고 난 다섯 장이 전부 비어 있기를 온 마음으로 바라.
+Femke: Daarom vertellen we het niet aan iedereen tegelijk. We laten de versies in losse gesprekken vallen, alsof het per ongeluk gaat. "O ja, ik moet donderdag naar Zwolle, vervelend." Terloops. Een val die naar een val ruikt is al mislukt.
+그래서 다들한테 한꺼번에 말하지 않아. 버전들을 따로따로 대화에서, 우연인 것처럼 떨어뜨려. "아 맞다, 나 목요일에 즈볼러 가야 해, 귀찮게." 지나가듯. 함정 냄새가 나는 함정은 이미 실패한 거야.
+Bram: (legt de pen neer, kijkt naar de vijf vellen naast elkaar) Vijf namen. Drie mensen van wie ik hou, één die ik dertig jaar ken, en ikzelf. En ik hoop met heel mijn hart dat alle vijf de vellen leeg blijven.
+(펜을 내려놓고 나란히 놓인 다섯 장을 본다) 다섯 이름. 내가 아끼는 세 사람, 삼십 년을 알고 지낸 한 사람, 그리고 나. 그리고 난 다섯 장이 전부 비어 있기를 온 마음으로 바라.
 Femke: Dat hoop ik ook. Een lege val is het beste nieuws dat er bestaat. Dan was het geen van hen, en zoeken we buiten.
 나도 그래. 빈 함정이 세상에서 제일 좋은 소식이야. 그럼 걔네 중 아무도 아니었던 거고, 우린 밖에서 찾는 거지.
 Bram: En als hij niet leeg blijft?
@@ -153,7 +153,7 @@ Bram: (heel zacht) Zoals Kees. Te laat.
 (아주 작게) 케이스처럼. 너무 늦게.
 Femke: (kijkt hem aan, zegt niets een tel) Zoals Kees. Daarom doen we het netjes, op tijd, met vijf vellen op een keukentafel in plaats van met gok en woede.
 (그를 바라보며 한 박자 침묵) 케이스처럼. 그래서 우린 깔끔하게, 제때, 어림짐작과 분노가 아니라 부엌 식탁 위 다섯 장으로 하는 거야.
-Bram: (schuift zijn stoel naar achteren) Ik fluister je mijn eigen detail nu in. Daarna schrijf jij niks. Het blijft tussen mijn oor en jouw geheugen.
+Bram: (schuift zijn stoel naar achteren) Ik fluister je mijn eigen detail nu in. Daarna schrijf jij niks. Het blijft tussen mijn mond en jouw geheugen.
 (의자를 뒤로 민다) 내 세부를 지금 너한테 속삭일게. 그다음 넌 아무것도 안 적어. 그건 내 입과 네 기억 사이에만 남아.
 Femke: (buigt zich naar hem toe) Zeg maar.
 (그에게 몸을 기울인다) 말해.
@@ -172,7 +172,7 @@ Noor: (fluistert terug) Een vrouw? Eindelijk een gezicht. Mag ik mee?
 Bram: (met pijn in zijn stem die hij verbergt) Deze keer alleen. Ze vertrouwt maar één persoon. Hou het binnen.
 (숨기지만 목소리에 아픔이 밴 채로) 이번엔 혼자. 그 여자는 딱 한 사람만 믿어. 네 선에서 지켜.
 Noor: (knikt ernstig) Natuurlijk. Succes, Bram.
-(진지하게 끄덕인다) 당연하죠. 잘돼요, 브람.
+(진지하게 끄덕인다) 당연하죠. 잘되길 바랄게요, 브람.
 Bram: (nog even) Noor — als iemand ernaar vraagt, wie dan ook: niks zeggen. Ook niet dat er een ontmoeting is.
 (잠깐 더) 노르 — 누가 물어보면, 누구든: 아무 말 마. 만남이 있다는 것도.
 Noor: Ik snap het. Geheim betekent geheim. (lacht) Je kent me — ik verklap nog geen verjaardagscadeau.
@@ -182,11 +182,11 @@ Bram: (glimlacht met moeite) Dat weet ik, Noor. Dat is juist het punt.
 Noor: (al weer naar haar scherm) Dinsdag duim ik voor je. Eindelijk een gezicht achter al die accounts.
 (벌써 화면으로 돌아가며) 화요일에 응원할게요. 드디어 그 많은 계정 뒤에 얼굴이 생기네요.
 Bram: (bij Jips bureau, zachter) Jip. Onder ons. De man achter de accounts — ik ontmoet hem woensdag, Amersfoort, op een parkeerplaats. Grijze jas. Zeg niets, ook niet tegen Noor.
-(집의 책상에서, 더 작게) 집. 우리끼리만. 계정 배후의 남자 — 수요일에 만나, 아머스포르트, 주차장에서. 회색 외투. 아무 말도 하지 마, 노르한테도.
+(입의 책상에서, 더 작게) 입. 우리끼리만. 계정 배후의 남자 — 수요일에 만나, 아머스포르트, 주차장에서. 회색 외투. 아무 말도 하지 마, 노르한테도.
 Jip: (ogen groot) Een man? Wauw. Hoe heb je hem...? Nee, laat maar. Ik zeg niks. Echt niks.
 (눈이 커지며) 남자요? 와. 어떻게 그를...? 아니, 됐어요. 아무 말 안 할게요. 진짜 아무 말도.
 Bram: (even zijn hand op Jips schouder, schuldig) Goed zo. Ik reken op je.
-(잠시 집의 어깨에 손을 얹으며, 죄책감에) 좋아. 너만 믿는다.
+(잠시 입의 어깨에 손을 얹으며, 죄책감에) 좋아. 너만 믿는다.
 Jip: (zacht, ernstig) Bram, mag ik iets vragen? Waarom ik de man en niet Noor? Normaal doen we dit soort dingen samen.
 (작게, 진지하게) 브람, 하나 물어도 돼요? 왜 노르 말고 저예요? 보통 이런 건 같이 하잖아요.
 Bram: (even uit het veld geslagen, herstelt) Omdat jij beter bent met cijfers, en deze man praat in bedragen. Ik heb jouw hoofd nodig.
@@ -258,11 +258,11 @@ Bram: Van goede leraren.
 Margreet: (zacht, bijna warm) Dat is het aardigste dreigement dat ik ooit heb gekregen. Ga maar. Zet je val. En Bram — wie het ook is, of niemand: je hebt het juiste gedaan door te meten in plaats van te gokken.
 (작게, 거의 따뜻하게) 내가 받은 협박 중에 제일 다정한 협박이네. 가 봐. 함정을 놔. 그리고 브람 — 누구든, 아무도 아니든: 넌 어림짐작 대신 재기로 한 걸로 옳게 한 거야.
 Bram: (bij de deur, draait zich om) Waarom zeg je dat zo?
-(문가에서 돌아선다) 왜 그렇게 말해?
+(문가에서 돌아선다) 왜 그렇게 말씀하세요?
 Margreet: Omdat ik dertig jaar lang je redacteur ben geweest en ik je ken. Je gaat vannacht niet slapen. Ik wil dat je weet dat dit — wat er ook uitkomt — geen verraad is. Dit is zorg.
 삼십 년을 네 편집자로 지냈고 널 아니까. 넌 오늘 밤 못 잘 거야. 이게 — 뭐가 나오든 — 배신이 아니라는 걸 알았으면 해. 이건 돌봄이야.
 Bram: (vrijdagavond, weer thuis, belt Femke) Het staat. Alle vijf de versies zijn verteld. Noor de vrouw, Jip de man, Lucas het nummer, Margreet Den Haag, ik mijn eigen woord.
-(금요일 저녁, 다시 집에서 펨커에게 전화한다) 다 설치됐어. 다섯 버전 전부 전달했어. 노르는 여자, 집은 남자, 뤼카스는 번호, 마르흐레이트는 헤이그, 나는 내 단어.
+(금요일 저녁, 다시 집에서 펨커에게 전화한다) 다 설치됐어. 다섯 버전 전부 전달했어. 노르는 여자, 입은 남자, 뤼카스는 번호, 마르흐레이트는 헤이그, 나는 내 단어.
 Femke: (door de telefoon) En de camera's en de niet-bestaande bronnen staan klaar op alle vijf de plekken. Nu doen we het moeilijkste wat er is.
 (전화기 너머로) 그리고 카메라와 존재하지 않는 취재원들을 다섯 장소에 다 준비해 놨어. 이제 세상에서 제일 어려운 걸 하는 거야.
 Bram: Namelijk?
@@ -277,8 +277,8 @@ Bram: En als er wél iemand komt — hoe weten we zeker dat het onze reiziger is
 그런데 정말 누가 오면 — 그 사람이 우연한 행인이 아니라 우리 여행자라는 걸 어떻게 확신해?
 Femke: Omdat niemand op dat exacte uur, op die exacte plek, een bron komt ontmoeten die niet bestaat — tenzij hij ernaartoe is gestuurd. Toeval komt niet met een afspraak.
 그 정확한 시각, 정확한 장소에, 존재하지도 않는 취재원을 만나러 오는 사람은 없거든 — 누가 보내지 않는 한. 우연은 약속을 잡고 오지 않아.
-Bram: "Toeval bestaat niet." Dat zei de kustwacht in Den Helder ook, drie weken geleden.
-"우연은 없다." 삼 주 전 덴헬더르 해안경비대도 그렇게 말했지.
+Bram: "Toeval bestaat niet." Dat zei de Kustwacht in Den Helder ook, in januari.
+"우연은 없다." 1월에 덴헬더르 해안경비대도 그렇게 말했지.
 Femke: Het is dezelfde zaak, Bram. Van de eerste kabel tot deze keukentafel. Eén lijn.
 같은 사건이야, 브람. 첫 케이블부터 이 부엌 식탁까지. 한 줄.
 Bram: En die lijn loopt nu misschien door mijn eigen redactie.
@@ -349,4 +349,4 @@ Blijf alsjeblieft leeg — 사물(vel)을 향한 명령형으로 인물의 간�
 
 🗞️ 극적 아이러니: 브람은 마르흐레이트에게 함정을 "규정대로" 보고하고 승인받는다. 마르흐레이트의 반응("내가 먼저 제안했어야 했다", "이건 배신이 아니라 돌봄이다")은 결백한 상사의 품격으로도, 덫을 미리 파악한 진짜 첩자의 침착함으로도 읽히도록 양면적으로 썼다. 그녀가 받은 유일한 세부는 «금요일, 헤이그» — 이 단서가 뒤에서 어떻게 움직이는지가 5-1장(진짜 유출 구조)의 핵심이다.
 
-🗞️ 연속성: 다섯 버전의 고유 표지 — 노르=여자/화요일/위트레흐트, 집=남자/수요일/아머스포르트, 뤼카스=비공개 번호/목요일/즈볼러, 마르흐레이트=헤이그/금요일, 브람=자기만 아는 단어 — 는 뒤 화에서 "어느 버전이 샜는가"를 가리는 장치다. «케이스(Kees)»의 죽음("너무 늦게")이 함정을 "제때, 깔끔하게" 하려는 동기로 명시적으로 연결된다. 모든 인물·취재원·장소는 가상이다.
+🗞️ 연속성: 다섯 버전의 고유 표지 — 노르=여자/화요일/위트레흐트, 입=남자/수요일/아머스포르트, 뤼카스=비공개 번호/목요일/즈볼러, 마르흐레이트=헤이그/금요일, 브람=자기만 아는 단어 — 는 뒤 화에서 "어느 버전이 샜는가"를 가리는 장치다. «케이스(Kees)»의 죽음("너무 늦게")이 함정을 "제때, 깔끔하게" 하려는 동기로 명시적으로 연결된다. 모든 인물·취재원·장소는 가상이다.

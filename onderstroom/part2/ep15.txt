@@ -187,15 +187,15 @@ Ilse: Natuurlijk. (zachter) Noor? Het is niet voorbij, hè. De herstelregeling, 
 당연하지. (목소리를 낮추며) 노르? 끝난 게 아니야, 알지. 보상 제도, 대기 명단. 그 기사는 아직 써야 해.
 Noor: Dat weet ik, Ilse. Dat wordt het volgende.
 알아요, 일서. 그게 다음 기사예요.
-Noor: (in de keuken van haar moeder, 's avonds; Fatima zit erbij met een nieuwe printer op schoot, nog in de doos) Ik heb je map terug, mama.
-(저녁, 엄마의 부엌에서; 파티마가 아직 상자에 든 새 프린터를 무릎에 올려놓고 함께 앉아 있다) 서류철 돌려드릴게요, 엄마.
+Noor: (in de keuken van haar moeder, 's avonds; Fatima zit erbij, met drie prints op schoot) Ik heb je map terug, mama.
+(저녁, 엄마의 부엌에서; 파티마가 출력본 세 장을 무릎에 올려놓고 함께 앉아 있다) 서류철 돌려드릴게요, 엄마.
 Khadija: (pakt hem aan, legt haar hand erop) Hij is niet dunner geworden.
 (받아서 그 위에 손을 얹으며) 얇아지진 않았네.
 Noor: Nog niet. Maar er zit één papier meer in. (geeft haar een print van het artikel) Dit.
 아직은요. 그래도 종이 한 장이 더 들어 있어요. (기사 출력본을 건네며) 이거요.
 Khadija: (leest de kop; haar lippen bewegen) "Het algoritme dat de slachtoffers opnieuw straft." (stilte) Opnieuw.
 (제목을 읽는다; 입술이 움직인다) "피해자들을 다시 벌주는 알고리즘." (침묵) 다시라.
-Fatima: Ik heb het laten printen op mijn nieuwe printer. (lacht) Drie keer. Eén voor mij, één voor mevrouw Bouzid en één voor meneer Yildiz.
+Fatima: Ik heb het geprint op mijn nieuwe printer. (lacht) Drie keer. Eén voor mij, één voor mevrouw Bouzid en één voor meneer Yildiz.
 내 새 프린터로 뽑았어. (웃으며) 세 장이나. 하나는 나, 하나는 부지드 부인, 하나는 일드즈 씨 거.
 Khadija: (stopt de print voorzichtig in de map, bovenop) Je vader zou dit hebben opgeschreven. In zijn dagboek. (kijkt Noor aan) Nu heb jij het opgeschreven. In de krant.
 (출력본을 조심스럽게 서류철 맨 위에 넣으며) 네 아빠라면 이걸 일기장에 적었을 거야. (노르를 보며) 이제 네가 적었구나. 신문에.
@@ -326,13 +326,13 @@ het aktenummer | 헷 악터뉘머르 | 증서 번호
 het pensioenfonds | 헷 펜시운폰츠 | 연기금
 
 ## 문법·표현 정리
-**De vordering wordt afgewezen — 판결의 수동태:** 판결은 행위자 없이 수동태로 선고됩니다. De vorderingen worden afgewezen.(청구를 기각한다) · Eiseres wordt veroordeeld in de proceskosten.(소송 비용은 신청인이 부담한다)
+**De vorderingen worden afgewezen — 판결의 수동태:** 판결은 행위자 없이 수동태로 선고됩니다. De vorderingen worden afgewezen.(청구를 기각한다) · Eiseres wordt veroordeeld in de proceskosten.(소송 비용은 신청인이 부담한다)
 **We mogen publiceren — 허가의 mogen:** "발행해도 된다." 판결 덕분에 생긴 권리. We mogen het zeggen.(그걸 말해도 된다)
 **Weer dat nummer — weer(또):** Weer dat nummer.(또 그 번호야) · Weer die toren.(또 그 빌딩) — 반복되는 단서를 마주할 때.
 **Wees heel voorzichtig — 명령형 + heel:** heel(아주)로 경고를 강화. Wees heel voorzichtig.(아주 조심해) · Let heel goed op.(아주 잘 봐)
 **Hij weet de jouwe al heel lang — 소유대명사 de jouwe:** de jouwe(네 것 — 여기선 네 이름). zijn naam → de zijne, jouw naam → de jouwe, mijn naam → de mijne. het 명사면 het jouwe.
-**overwegt als volgt(다음과 같이 판단한다):** 판결문의 정형구. als volgt(다음과 같이) · De rechter beslist als volgt.
-**daarvan is geen sprake(그런 경우가 아니다):** Daarvan is hier geen sprake.(이 사건은 그런 경우에 해당하지 않는다) 3화의 er is sprake van과 연결해 보세요.
+**overweegt als volgt(다음과 같이 판단한다):** 판결문의 정형구. als volgt(다음과 같이) · De rechter beslist als volgt.
+**daarvan is geen sprake(그런 경우가 아니다):** Daarvan is hier geen sprake.(이 사건은 그런 경우에 해당하지 않는다) 1부 3화의 er is sprake van과 연결해 보세요.
 **ten aanzien van(~에 관하여, 격식체):** Ten aanzien van de werkwijze…(취재 방식에 관하여) = wat betreft, over. (도전 C1)
 **gelet op(~을 고려하여):** gelet op de ernst van de misstand(비리의 심각성을 고려하여) · gelet op het voorgaande(앞서 말한 것을 고려하여)
 **naar aanleiding van(~을 계기로, ~에 따라):** naar aanleiding van een melding(신고에 따라) · naar aanleiding van uw brief(귀하의 편지와 관련하여)

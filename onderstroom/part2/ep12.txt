@@ -91,7 +91,7 @@ Hanneke: (een korte stilte) Dan kunt u aantonen dat u het intern heeft geprobeer
 (짧은 침묵) 그럼 내부에서 시도했다는 것, 그리고 리사가 겪은 일이 두려워할 이유였다는 걸 입증할 수 있어요. 그게 중요해요. 그럼 법의 보호를 받아요. 제대로만 한다면요.
 Sven: Hoe doe ik het goed?
 어떻게 하면 제대로 하는 건데요?
-Hanneke: Eerst een melding bij de Autoriteit Persoonsgegevens en bij het Huis voor Klokkenluiders. Officieel. Met datum. Dan pas de pers. Op die volgorde.
+Hanneke: Eerst een melding bij de Autoriteit Persoonsgegevens en bij het Huis voor Klokkenluiders. Officieel. Met datum. Dan pas de pers. In die volgorde.
 먼저 개인정보보호청이랑 내부고발자의 집에 신고해요. 공식적으로요. 날짜가 남게요. 그다음에 언론이에요. 그 순서대로요.
 Sven: (kijkt naar Bram) En jullie? Wachten jullie dan?
 (브람을 보며) 그럼 당신들은요? 기다려 줄 거예요?
@@ -175,8 +175,8 @@ Noor: Voor publicatie. Niet nu.
 발행 전엔요. 지금이 아니라.
 Bram: (stilte) Waarom zeg je dit, Noor?
 (침묵) 왜 이런 말을 해, 노르?
-Noor: (draait haar kop rond) Ik weet het niet. Echt niet. Ik heb vorige week in mijn schrift geschreven: "Niemand anders. Ook niet Margreet." En ik schrok ervan. (kijkt hem aan) Maar ik schreef het wel.
-(찻잔을 돌리며) 모르겠어요. 정말로요. 지난주에 공책에 이렇게 썼어요: "다른 사람은 안 됨. 마르흐레이트도." 그리고 깜짝 놀랐어요. (그를 쳐다보며) 그래도 썼어요.
+Noor: (draait haar kop rond) Ik weet het niet. Echt niet. Ik heb gisteravond in mijn schrift geschreven: "Niemand anders. Ook niet Margreet." En ik schrok ervan. (kijkt hem aan) Maar ik schreef het wel.
+(찻잔을 돌리며) 모르겠어요. 정말로요. 어젯밤에 공책에 이렇게 썼어요: "다른 사람은 안 됨. 마르흐레이트도." 그리고 깜짝 놀랐어요. (그를 쳐다보며) 그래도 썼어요.
 Bram: (zegt een lange tijd niets)
 (오랫동안 아무 말도 하지 않는다)
 Noor: Ik zeg niet dat er iets is met Margreet. Ik zeg: Sven heeft een baby. En hij vroeg om één ding.
@@ -255,8 +255,8 @@ Noor: (pakt het batje) Eén potje, Daan.
 (탁구채를 받으며) 한 판만요, 다안.
 Daan: (na tien minuten, met open mond) Elf-negen. Je hebt gewonnen. Je hebt van mij gewonnen!
 (10분 뒤, 입을 벌린 채) 11 대 9. 이겼어요. 나를 이겼어요!
-Noor: (geeft hem het batje terug) Ik heb drie weken van je geleerd. (stilte) Daan… denk aan je oma. In Charlois.
-(탁구채를 돌려주며) 3주 동안 당신한테 배웠잖아요. (침묵) 다안… 할머니 생각해요. 샤를루아의.
+Noor: (geeft hem het batje terug) Ik heb vier weken van je geleerd. (stilte) Daan… denk aan je oma. In Charlois.
+(탁구채를 돌려주며) 4주 동안 당신한테 배웠잖아요. (침묵) 다안… 할머니 생각해요. 샤를루아의.
 Daan: (fronst) Waarom zeg je dat?
 (얼굴을 찌푸리며) 왜 그런 말을 해요?
 Noor: Zomaar. (pakt haar jas) Fijn weekend, Daan.
@@ -332,7 +332,7 @@ de ontvangstbevestiging | 더 온트방스트버페스터힝 | 접수 확인
 **Ik heb het intern geprobeerd — intern / extern:** intern melden(내부에 신고) ↔ extern melden(외부에 신고). 내부고발자 보호법의 핵심 구분입니다.
 **Er is geen weg terug(되돌릴 길은 없다):** 관용 표현. Er is geen weg terug. · Nu kan ik niet meer terug.(이제 돌이킬 수 없다)
 **redelijkerwijs(합리적으로 보아):** als u redelijkerwijs bang moest zijn(두려워할 합리적 이유가 있었다면) — 법률 문체의 부사. (도전 C1)
-**pas(그제야, ~이 되어서야):** Dan pas de pers.(그다음에야 언론) · Op die volgorde.(그 순서대로) — 순서를 강조할 때.
+**pas(그제야, ~이 되어서야):** Dan pas de pers.(그다음에야 언론) · In die volgorde.(그 순서대로) — 순서를 강조할 때.
 **Bedank me niet / Ik doe dit niet voor jullie:** 감사를 거절하는 말. Ik doe het voor Lisa.(리사를 위해서 한다) voor + 사람 = ~를 위해
 **Het kan allebei waar zijn(둘 다 사실일 수 있다):** allebei(둘 다). Allebei is mogelijk. · We gaan allebei.(우리 둘 다 간다)
 **oud genoeg zijn(다 큰 어른이다):** Je bent oud genoeg.(당신도 다 컸잖아요 — 스스로 책임지라는 뉘앙스)
