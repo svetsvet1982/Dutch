@@ -161,8 +161,8 @@ Noor: En als ik het model niet eerlijk vind?
 그럼 제가 그 모델이 공정하지 않다고 생각하면요?
 Floris: Dan maak je het eerlijk. Je krijgt vanaf maandag toegang tot de productieomgeving. Alles. Je mag alles zien. Alle logs, alle data. Zoek maar. Als je iets vindt, verbeter je het. Voor de persconferentie.
 그럼 공정하게 만들면 돼요. 월요일부터 운영 환경 접근 권한을 줄게요. 전부요. 다 볼 수 있어요. 모든 로그, 모든 데이터. 찾아봐요. 뭔가 찾으면 고쳐요. 기자회견 전에요.
-Noor: (stilte) Na drie weken? De proeftijd duurt toch twee maanden?
-(침묵) 3주 만에요? 수습 기간은 두 달이잖아요?
+Noor: (stilte) Na vijf weken? De proeftijd duurt toch twee maanden?
+(침묵) 5주 만에요? 수습 기간은 두 달이잖아요?
 Floris: Regels zijn er voor gewone mensen. (staat op, kijkt uit het raam naar de parkeerplaats) Weet je, ik heb gisteravond een journalist ontmoet. In Den Haag. Bram Hoekstra. Ken je hem?
 규칙은 평범한 사람들을 위한 거예요. (일어서서 창밖의 주차장을 본다) 그거 알아요? 어젯밤에 헤이그에서 기자 한 명을 만났어요. 브람 후크스트라. 알아요?
 Noor: (haar stem blijft gelijk) Van naam. Van dat stuk over de haven.
@@ -243,8 +243,8 @@ Noor: (kijkt naar de eenden in de vijver) Ik ga niet op dat podium staan. (stilt
 (연못의 오리들을 바라보며) 그 무대엔 안 서요. (침묵) 그래도 월요일에 운영 환경은 볼 거예요. 한 번만요. 보는 건 괜찮잖아요.
 Hanneke: Kijken mag. Niets kopiëren. Niets veranderen. En daarna stop je.
 보는 건 돼요. 아무것도 복사하지 말고. 아무것도 바꾸지 말고. 그다음엔 그만둬요.
-Femke: Vier weken was de afspraak. Je zit nu in week drie. Volgende vrijdag is je laatste dag. Wat er ook gebeurt.
-4주가 약속이었어. 지금 3주째고. 다음 주 금요일이 마지막 날이야. 무슨 일이 있어도.
+Femke: Zes weken was de afspraak. Je zit nu in week vijf. Volgende vrijdag is je laatste dag. Wat er ook gebeurt.
+6주가 약속이었어. 지금 5주째고. 다음 주 금요일이 마지막 날이야. 무슨 일이 있어도.
 Noor: (knikt, ook al kan niemand het zien) Volgende vrijdag.
 (아무도 볼 수 없지만 고개를 끄덕이며) 다음 주 금요일.
 Bram: En Noor? Wat Smit zei over het logboek van de serverruimte… schrijf het vanavond op. Woord voor woord.

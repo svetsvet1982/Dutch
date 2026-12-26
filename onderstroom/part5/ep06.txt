@@ -1,6 +1,6 @@
 # 5부 6화. Undercover in de chat (채팅방 잠입) 🕵️
 수준: B2 (straattaal) | 장소: 편집국 전쟁실(위장 신분 회의) → 입의 지하 작업실·밤 → 마르흐레이트의 사무실 → 전문가 인터뷰(화상) → 편집국 | 시간: 2028년 2월 셋째 주, 월요일 → 목요일
-핵심 표현: Bro, wat is de klus? · Je bent slimmer dan de rest · Ik stap eruit · Het is niet jij die…
+핵심 표현: Bro, wat is de klus? · Je bent slimmer dan de rest · Ik stap eruit · Jij bent het niet die…
 
 ## 대화
 Jip: (maandagochtend, in de oorlogskamer; hij heeft een capuchontrui aan en een petje achterstevoren op) Wat vinden jullie? Zeventien? Vmbo? Woont bij zijn oma in Zoetermeer?
@@ -101,7 +101,7 @@ Jip: (staart naar het scherm; zijn hand trilt) Sinds wanneer? Ik heb niets fout 
 (화면을 노려본다; 손이 떨린다) 언제부터요? 전 아무것도 잘못 안 했어요. 이름도 안 댔어요. 신문사도. 아무것도요.
 Femke: (heel stil) Je hebt niets fout gedaan, Jip. (stilte) Iemand anders heeft iets gezegd.
 (아주 조용히) 넌 아무것도 잘못 안 했어, 입. (침묵) 다른 누군가가 뭔가를 말한 거야.
-Femke: (legt een hand op zijn schouder) Het is niet jij die dit verkeerd deed. (stilte) Onthoud dat. Wat er ook uit komt.
+Femke: (legt een hand op zijn schouder) Jij bent het niet die dit verkeerd deed. (stilte) Onthoud dat. Wat er ook uit komt.
 (그의 어깨에 손을 얹으며) 이걸 잘못한 건 네가 아니야. (침묵) 기억해 둬. 뭐가 나오든.
 Noor: (zacht) Wie wist dat Jip undercover ging?
 (조용히) 입이 잠입하는 거 누가 알았어요?
@@ -330,7 +330,7 @@ gokken | 고컨 | 추측하다, 넘겨짚다
 **Bro, wat is de klus?(브로, 무슨 일이야?):** straattaal(거리 말투)의 호칭 bro. de klus = 일거리. 열일곱 살의 말투를 흉내 낸 첫 접근.
 **Je bent slimmer dan de rest(넌 나머지보다 똑똑해):** slim의 비교급 + dan de rest(나머지보다). 조종자의 상투적 칭찬 — 5화 "kunstenaar"와 짝.
 **Ik stap eruit(발을 뺄게):** eruit stappen = (관계·일에서) 빠져나오다. 분리 + er. 마르흐레이트의 "eruit stappen voelt als verraad"로 울림.
-**Het is niet jij die dit verkeerd deed(이걸 잘못한 건 네가 아니다):** 5부 강조 구문 Het is … die… 의 부정형. 펨커가 입을 안심시키는 말.
+**Jij bent het niet die dit verkeerd deed(이걸 잘못한 건 네가 아니다):** 강조 구문 Het is … die…의 부정형. 인칭대명사가 오면 주어 자리로 나와 "Jij bent het (niet) die…"가 된다("Het is niet jij die…"는 비표준). 펨커가 입을 안심시키는 말.
 **In een chat ben ik zo oud als mijn taalgebruik(채팅방에선 내 말투만큼 나이 먹는다):** zo … als = ~만큼. 입의 위장 논리.
 **We weten wát ze vragen. We willen weten hóé ze vragen:** 강조 악센트 wát/hóé = 무엇을/어떻게. 이번 화의 취재 목표를 가르는 대비.
 **Zodra er een klus komt, ben je eruit(일이 들어오는 순간 넌 빠진다):** zodra = ~하자마자. 윤리적 경계선을 정하는 조건절.

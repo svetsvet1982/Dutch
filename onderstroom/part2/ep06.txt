@@ -293,8 +293,8 @@ Noor: (typt) "Ja. Ik heb iets gevonden. Hoofdstuk 7 van een handleiding. En een 
 (입력하며) "네. 뭔가 찾았어요. 매뉴얼 7장이요. 그리고 이름 하나: 리사. 데이터 과학자, 작년에 퇴사. 찾아 줄 수 있어요? 메일로는 말고요."
 Bram: [Bericht] Morgen. Zonder mail. Slaap.
 [메시지] 내일. 메일 없이. 자.
-Noor: (typt) "Bram? Ik heb de hele dag gelachen om grappen van mensen die ik over een maand ga verraden."
-(입력하며) "브람? 한 달 뒤에 배신할 사람들의 농담에 하루 종일 웃었어요."
+Noor: (typt) "Bram? Ik heb de hele dag gelachen om grappen van mensen die ik over zes weken ga verraden."
+(입력하며) "브람? 6주 뒤에 배신할 사람들의 농담에 하루 종일 웃었어요."
 Bram: [Bericht] Dat is het zwaarste deel. Dat zei ik toch. Het wordt niet makkelijker. Je wordt er alleen beter in.
 [메시지] 그게 제일 힘든 부분이라고 했잖아. 쉬워지진 않아. 그냥 익숙해질 뿐이야.
 Noor: (zacht) Ik weet niet of ik daar beter in wil worden.
