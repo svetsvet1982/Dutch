@@ -90,15 +90,15 @@ Mevrouw Brouwer : (knielt bij het luik, zodat ze Kees kan zien) Natuurlijk, mene
 Opa Kees : Die oude pannen. Als ze eraf gaan, en er weer op. Mogen we er dan iets op schrijven? Aan de binnenkant? Waar niemand het ziet?
 Mevrouw Brouwer : (verrast) Wat wilt u erop schrijven?
 Opa Kees : Namen. Van de mensen die een dakpan hebben gekocht. Bij de crowdfunding. Een paar duizend mensen. Iedereen die heeft geholpen.
-Daan : Kees, dat zijn duizenden namen. Er liggen maar een paar duizend pannen op het dak.
-Opa Kees : Dan is het precies genoeg. Eén naam per pan. Een echte dakpan voor iedereen die een dakpan kocht.
+Daan : Kees, dat zijn duizenden namen.
+Opa Kees : En er liggen duizenden pannen op het dak. Eén naam per pan. Een echte dakpan voor iedereen die een dakpan kocht.
 Sander : (langzaam) Een echte dakpan. Voor iedereen. (kijkt naar Daan) Dat is... dat is eigenlijk heel mooi.
 Mevrouw Brouwer : (blijft even geknield zitten) Meneer De Vries. Het is wettelijk niet verboden om aan de binnenkant van een dakpan iets te schrijven. Met een stift die niet uitloopt. (pauze) Ik heb het nog nooit gezien. Maar ik zou het willen zien.
-Opa Kees : Dan kom je kijken. Als ze erop gaan.
+Opa Kees : Dan komt u kijken. Als ze erop gaan.
 Mevrouw Brouwer : Dat moet ik toch. Voor de controle. (staat op, veegt haar knieën af) Maar ik neem dan een stift mee. Voor mijn eigen naam. Ik heb ook een dakpan gekocht.
 Daan : (verbaasd) U? Een dakpan?
 Mevrouw Brouwer : In januari. Mijn dochter stuurde me de link. Ze woont in Zuid. Ze betaalt de helft van haar loon aan huur.
-Opa Kees : Dan heeft je dochter ook een dakpan. Op ons dak.
+Opa Kees : Dan heeft uw dochter ook een dakpan. Op ons dak.
 Mevrouw Brouwer : (kijkt naar de rij oude pannen, dan naar Kees) Dat is een vreemd soort monument. Een dak vol namen. (pauze) Maar ik denk dat het past. In een beschermd stadsgezicht.
 Sander : Waarom?
 Mevrouw Brouwer : Omdat een stadsgezicht niet alleen uit stenen bestaat, meneer. Ook uit mensen die blijven.
@@ -130,7 +130,7 @@ Opa Kees : Niemand. (pauze) Daarom schrijf ik "zijn". Dan heb ik vijftig procent
 ## 낭독 포인트
 - g/ch: gekocht, gekleurde, geluid, gesmoord, geïsoleerd, gelijk, goedkoop, glaswol, graden / nachts, gracht — g·ch는 [χ]. 'geïsoleerd'는 ɣə-i-zo-LEERT, ï에서 음절을 끊는다.
 - ui: luik, huis, schuine, buitenunit, binnentuinen, geluid, gebruikt, uitloopt, Zuid / 숫자 -duizend: zevenduizend, veertigduizend, honderdzeventienduizend — [œy]. 'buitenunit'은 네덜란드어 buiten [œy] + 영어 unit.
-- ij/ei: rijksmonument, Rijk, steil, kozijnen, schijnt, lijst, bijvoorbeeld, wettelijk, tijdelijk, waarschijnlijk / eigen, kleine, koeien, moeilijke — [ɛi]. 'koeien'은 KOE-jən: oe [u] 뒤에 ie가 [j]처럼 붙는다.
+- ij/ei: rijksmonument, Rijk, steil, kozijnen, schijnt, lijst, bijvoorbeeld, wettelijk, tijdelijk, waarschijnlijk / eigen, kleine, moeilijke — [ɛi].
 - eu: kleur, euro — [øː] / nieuw의 ieuw는 [iu]. "in een donkere kleur"의 kleur [kløːr].
 - oe/uu: oe [u] doel, koelkast, zoemt, hoek, koeien, goedkoop / uu [y] duur, duurder, duurt, huur, kilowattuur, buurvrouw, stuur. 'kilowattuur'는 KI-lo-wat-uur, 끝 uur [yːr].
 - sch: schuine, schijnt, beschermd, schriftelijk, schrijven, waarschijnlijk, misschien — sch는 [sχ]. "Als de zon schijnt."의 schijnt [sχɛint].
@@ -238,8 +238,8 @@ Opa Kees : Niemand. (pauze) Daarom schrijf ik "zijn". Dan heb ik vijftig procent
 오파 케이스 : 그 옛날 기와 말이야. 떼었다가 다시 올릴 때. 거기 뭘 좀 써도 되나? 안쪽에? 아무도 안 보이는 데에?
 브라우어르 씨 : (놀라서) 뭘 쓰고 싶으신데요?
 오파 케이스 : 이름들. 기와를 산 사람들의 이름. 크라우드펀딩 때. 몇천 명은 될 거야. 도와준 사람 전부.
-단 : 케이스, 그건 수천 명이에요. 지붕에 기와는 몇천 장밖에 없어요.
-오파 케이스 : 그럼 딱 맞네. 기와 한 장에 이름 하나. 기와를 산 모든 사람에게 진짜 기와 한 장씩.
+단 : 케이스, 이름이 수천 개예요.
+오파 케이스 : 지붕엔 기와가 수천 장 있잖아. 기와 한 장에 이름 하나. 기와를 산 모든 사람에게 진짜 기와 한 장씩.
 산더 : (천천히) 진짜 기와. 모두에게. (단을 본다) 그거… 그거 사실 정말 멋진데요.
 브라우어르 씨 : (잠시 무릎을 꿇은 채로 있다) 더 프리스 씨. 기와 안쪽에 뭔가를 쓰는 건 법으로 금지돼 있지 않아요. 번지지 않는 펜으로요. (잠시 뒤) 그런 건 본 적이 없어요. 그래도 보고 싶네요.
 오파 케이스 : 그럼 보러 와. 기와 올릴 때.

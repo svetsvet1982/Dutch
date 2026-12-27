@@ -54,7 +54,7 @@ Opa Kees : (heel stil) Dat is het wreedste wat je ooit tegen me gezegd hebt.
 Wilma : (geschrokken) Pap, zo bedoelde ik het niet...
 Opa Kees : Ik weet hoe je het bedoelde. Je bedoelde het lief. Maar het voelde als een deur die dichtging.
 (Lange stilte. Het gourmetstel sist. Marieke legt haar hand op Wilma's arm.)
-Marieke : Wilma. Mag ik iets zeggen? Ik ken jullie nog maar een uur. Maar ik heb hetzelfde gehad. Met mijn vader. Een paar weken geleden. In de keuken boven.
+Marieke : Wilma. Mag ik iets zeggen? Ik ken jou nog maar een uur. Maar ik heb hetzelfde gehad. Met mijn vader. Een paar weken geleden. In de keuken boven.
 Wilma : (kijkt op) Hetzelfde?
 Marieke : Ik was boos dat hij niet voor zijn gezondheid zorgde. Dat hij al zijn geld in het café wilde stoppen. Ik schreeuwde. Hij vloekte. En toen bleek dat we allebei hetzelfde deden. We beschermden elkaar. En we vertelden elkaar niks.
 Bram : (zacht) Twee koppige ezels.
@@ -67,11 +67,11 @@ Wilma : Vier buren is geen dochter.
 Opa Kees : Nee. Maar vier buren zijn er wél elke dag. En een dochter is er vier keer per jaar. Dat is geen verwijt. Dat is gewoon zo. Jij hebt je leven daar. Ik heb het mijne hier.
 Bram : Mag ik ook iets zeggen, Wilma? Als buurman?
 Wilma : (knikt) Ja.
-Bram : Ik heb je vader in oktober zien thuiskomen van de dokter. Bleek. Bang. Hij zat een uur op het bankje bij de gracht. Alleen. Ik heb hem niet gestoord. (pauze) Maar sinds hij vicevoorzitter is, loopt hij weer rechtop. Hij gaat naar begrafenissen en houdt toespraken. Hij leert een jongen van elf schaatsen. Hij zet koffie. Slechte koffie. Maar hij zet het. (pauze) Als je hem naar Middelburg haalt, krijgt hij een trap minder. Maar ik weet niet of zijn hart daar beter van wordt.
+Bram : Ik heb je vader in oktober zien thuiskomen van de dokter. Bleek. Bang. Hij zat een uur op het bankje bij de gracht. Alleen. Ik heb hem niet gestoord. (pauze) Maar sinds hij vicevoorzitter is, loopt hij weer rechtop. Hij gaat naar begrafenissen en houdt toespraken. Hij wil een jongen van elf leren schaatsen. Hij zet koffie. Slechte koffie. Maar hij zet het. (pauze) Als je hem naar Middelburg haalt, krijgt hij een trap minder. Maar ik weet niet of zijn hart daar beter van wordt.
 Wilma : (stil, kijkt van Bram naar haar vader) Is dat zo, pap? Loop je weer rechtop?
 Opa Kees : (glimlacht) Vraag het aan Emre. Hij zegt dat ik de man van de zolder ben.
 Wilma : (lacht door haar tranen) De man van de zolder. Dat heeft opa altijd van jou gezegd. Na de ramp.
-Opa Kees : Dat weet Emre niet. Dat heeft hij zelf bedacht. (pauze) Kinderen zien dingen.
+Opa Kees : Dat weet Emre niet. Hij kent alleen het verhaal van die nacht. De rest heeft hij zelf bedacht. (pauze) Kinderen zien dingen.
 Wilma : (knijpt in zijn hand) Goed. Ik zal niet meer over Middelburg beginnen. Vanavond.
 Opa Kees : Vanavond. (glimlacht) Dat is een goed begin.
 Wilma : Maar ik wil iets anders. Ik wil meedoen.
@@ -83,7 +83,7 @@ Marieke : Vanaf tweehonderdvijftig euro.
 Wilma : (kijkt haar vader aan) Ik had voor jou een benedenwoning in Middelburg willen huren. Voor tien jaar. Dat geld leg ik nu hier in. In jouw dak.
 Opa Kees : (heel stil, dan) Wilma. Dat hoeft niet.
 Wilma : Dat weet ik. Daarom doe ik het. (pauze) Mama zou het ook gedaan hebben.
-Opa Kees : (kijkt naar de foto van Annemarie, dan naar Wilma, met vochtige ogen) Je moeder had altijd gelijk. En jij nu ook.
+Opa Kees : (kijkt naar het kaarsje, dan naar Wilma, met vochtige ogen) Je moeder had altijd gelijk. En jij nu ook.
 Bram : (schraapt zijn keel, staat op) Zo. Wie wil er nog wijn? Of druivensap voor de man met de plaspillen?
 Opa Kees : Wijn. Eén glas. Het is kerst.
 Wilma : Een half glas.
@@ -121,7 +121,7 @@ Wilma : (kijkt naar haar vader, verwonderd) Pap. Er gebeurt meer in jouw leven d
 Opa Kees : Dat komt door de buren. (pakt een stuk kerststol) Daar heb je in Middelburg niet zoveel van.
 Wilma : Wij hebben ook buren.
 Opa Kees : Maar geen buren die je naar begrafenissen brengen. Met een paraplu.
-Wilma : Morgen blijf ik nog. Tot tweede kerstdag. Dan rijd ik terug. Fleur heeft een kerstvoorstelling op de crèche. Ze is een schaapje.
+Wilma : Morgen blijf ik nog. Tweede kerstdag. Zondag neem ik de trein terug. Fleur speelt mee in het kerstspel van de kerk. Ze is een schaapje.
 Opa Kees : Een schaapje! Zeg dat ik trots ben. En dat ze mooi moet blaten.
 Wilma : (lacht) Ze kan niet blaten. Ze kan alleen "opa" zeggen.
 Opa Kees : (stil, met een glimlach) Dat is beter dan blaten.
@@ -132,7 +132,7 @@ Opa Kees : (heft zijn kopje) Op het dak. En op de koppige ezels. Alle vier.
 Wilma : Vier? Ik ben geen koppige ezel. (Bram, Marieke en Opa Kees kijken haar aan.) (lacht) Goed. Vier.
 
 ## 낭독 포인트
-- g/ch: gourmetstel(프랑스어 차용, g는 [ɣ]가 아니라 [g]에 가깝게: goer-MEE-stel), gezondheid, gelijkvloers, geoefend, gebeurt / lacht, zacht — 네덜란드어 고유어의 g·ch는 [χ].
+- g/ch: gourmetstel(프랑스어 차용이지만 g는 보통 네덜란드식 [ɣ]로 읽고, -met는 [mɛ]: goer-MÈ-stel), gezondheid, gelijkvloers, geoefend, gebeurt / lacht, zacht — 네덜란드어 고유어의 g·ch는 [χ].
 - ui: huis, thuis, thuiskomen, buiten, druivensap, uitbrengen — [œy]. 'druivensap'은 DRUI-ven-sap.
 - ij/ei: wijn, lijkt, lijken, gelijkvloers, amandelspijs, boerderij, verwijt, hopelijk / gezondheid, trein, Eindhoven, allebei — [ɛi]. 'Ze lijkt op jou.'의 lijkt를 또렷하게.
 - eu: keuken, deur, Fleur, steunlid, gebeurt, euro — [øː]. 'Fleur'는 [fløːr] / schreeuwde의 eeuw는 [eːu].
@@ -142,10 +142,10 @@ Wilma : Vier? Ik ben geen koppige ezel. (Bram, Marieke en Opa Kees kijken haar a
 - 식탁 기도: 케이스의 짧은 기도는 느리고 낮게, 이름(Truus. Annemarie. Wim.) 사이를 한 박자씩 쉰다.
 
 ## 학습 포인트 정리
-- 크리스마스 어휘: eerste / tweede kerstdag(12월 25일 / 26일), het gourmetstel / gourmetten(테이블 위 작은 팬에 각자 고기를 구워 먹는 네덜란드식 크리스마스 식사), het pannetje, de kerststol(아몬드 페이스트를 넣은 크리스마스 빵), de amandelspijs, de toost uitbrengen, het tafelgebed / bidden voor het eten, de kerstvoorstelling.
+- 크리스마스 어휘: eerste / tweede kerstdag(12월 25일 / 26일), het gourmetstel / gourmetten(테이블 위 작은 팬에 각자 고기를 구워 먹는 네덜란드식 크리스마스 식사), het pannetje, de kerststol(아몬드 페이스트를 넣은 크리스마스 빵), de amandelspijs, de toost uitbrengen, het tafelgebed / bidden voor het eten, het kerstspel.
 - 걱정과 간섭: Pap, niet zoveel spek. Je hart. / Je hart weet niet dat het kerst is. / Ik doe het weer, hè? / Ik ben de hele dag bezig met hem te controleren.
 - 감정 직면: Wanneer dan wel? / Als ik niet aan tafel zeg wat ik denk, wanneer dan? / Zo bedoelde ik het niet. / Ik weet hoe je het bedoelde. Maar het voelde als een deur die dichtging.
-- 중재: Mag ik iets zeggen? Ik ken jullie nog maar een uur. Maar… / Jij bent bang dat je hem verliest. Hij is bang dat hij zichzelf verliest.
+- 중재: Mag ik iets zeggen? Ik ken jou nog maar een uur. Maar… / Jij bent bang dat je hem verliest. Hij is bang dat hij zichzelf verliest.
 - 화해와 타협: Ik zal er niet meer over beginnen. Vanavond. — Dat is een goed begin. / Een half glas. — Een driekwart glas. Laten we onderhandelen. / Laat je kind je helpen.
 - 비현실 과거(종합): Ik had een benedenwoning willen huren. / Mama zou het ook gedaan hebben. / Annemarie zou het mooi gevonden hebben.
 
@@ -208,7 +208,7 @@ Wilma : Vier? Ik ben geen koppige ezel. (Bram, Marieke en Opa Kees kijken haar a
 빌마 : (깜짝 놀라서) 아빠, 그런 뜻이 아니라...
 오파 케이스 : 무슨 뜻인지 안다. 다정한 뜻이었겠지. 그런데 문이 닫히는 것 같았어.
 (긴 침묵. 구르메 그릴이 지글거린다. 마리커가 빌마의 팔에 손을 얹는다.)
-마리커 : 빌마. 한마디 해도 돼요? 두 분을 안 지 한 시간밖에 안 됐어요. 그런데 저도 똑같은 일을 겪었어요. 아빠랑요. 몇 주 전에요. 위층 부엌에서요.
+마리커 : 빌마. 한마디 해도 돼요? 빌마를 안 지 한 시간밖에 안 됐어요. 그런데 저도 똑같은 일을 겪었어요. 아빠랑요. 몇 주 전에요. 위층 부엌에서요.
 빌마 : (고개를 든다) 똑같은 일이요?
 마리커 : 아빠가 건강을 안 챙겨서 화가 났어요. 돈을 전부 카페에 넣으려고 해서요. 저는 소리 질렀고요. 아빠는 욕했어요. 그런데 알고 보니 우리 둘 다 똑같은 걸 하고 있었어요. 서로를 보호하고 있었던 거예요. 그리고 서로한테 아무 말도 안 했고요.
 브람 : (작게) 고집 센 당나귀 두 마리.
@@ -221,11 +221,11 @@ Wilma : Vier? Ik ben geen koppige ezel. (Bram, Marieke en Opa Kees kijken haar a
 오파 케이스 : 아니지. 그래도 이웃 넷은 '매일' 있어. 딸은 1년에 네 번 있고. 탓하는 게 아니야. 그냥 그렇다는 거지. 넌 거기 네 삶이 있고. 난 여기 내 삶이 있어.
 브람 : 저도 한마디 해도 될까요, 빌마? 이웃으로서요?
 빌마 : (고개를 끄덕인다) 네.
-브람 : 10월에 아버님이 병원에서 돌아오시는 걸 봤어요. 창백하고. 겁먹은 얼굴로요. 운하 옆 벤치에 한 시간을 앉아 계셨어요. 혼자서요. 방해하지 않았어요. (잠시 뒤) 그런데 부위원장이 되신 뒤로 다시 허리를 펴고 걸으세요. 장례식에 가서 추도사도 하시고요. 열한 살짜리한테 스케이트도 가르치시고요. 커피도 끓이세요. 맛없는 커피지만요. 그래도 끓이세요. (잠시 뒤) 미델뷔르흐로 모셔 가면 계단은 하나 줄겠죠. 그런데 그게 심장에 더 좋을지는 모르겠어요.
+브람 : 10월에 아버님이 병원에서 돌아오시는 걸 봤어요. 창백하고. 겁먹은 얼굴로요. 운하 옆 벤치에 한 시간을 앉아 계셨어요. 혼자서요. 방해하지 않았어요. (잠시 뒤) 그런데 부위원장이 되신 뒤로 다시 허리를 펴고 걸으세요. 장례식에 가서 추도사도 하시고요. 열한 살짜리한테 스케이트도 가르쳐 주시겠대요. 커피도 끓이세요. 맛없는 커피지만요. 그래도 끓이세요. (잠시 뒤) 미델뷔르흐로 모셔 가면 계단은 하나 줄겠죠. 그런데 그게 심장에 더 좋을지는 모르겠어요.
 빌마 : (조용히, 브람에게서 아버지에게로 시선을 옮긴다) 정말이에요, 아빠? 다시 허리를 펴고 걸으세요?
 오파 케이스 : (미소 짓는다) 에므레한테 물어봐. 내가 다락의 남자래.
 빌마 : (눈물 속에 웃는다) 다락의 남자. 할아버지가 늘 아빠를 그렇게 불렀잖아요. 홍수 뒤에요.
-오파 케이스 : 에므레는 그걸 몰라. 자기가 생각해 낸 거야. (잠시 뒤) 아이들은 보는 게 있어.
+오파 케이스 : 에므레는 그걸 몰라. 그날 밤 얘기만 알지. 나머지는 자기가 생각해 낸 거야. (잠시 뒤) 아이들은 보는 게 있어.
 빌마 : (그의 손을 꼭 쥔다) 좋아요. 미델뷔르흐 얘긴 다시 안 꺼낼게요. 오늘 밤은요.
 오파 케이스 : 오늘 밤은. (미소 짓는다) 좋은 시작이구나.
 빌마 : 그 대신 다른 걸 하고 싶어요. 저도 같이 하고 싶어요.
@@ -237,7 +237,7 @@ Wilma : Vier? Ik ben geen koppige ezel. (Bram, Marieke en Opa Kees kijken haar a
 빌마 : (아버지를 본다) 미델뷔르흐에서 아빠 1층 집을 빌리려고 했어요. 10년 동안이요. 그 돈을 이제 여기 넣을게요. 아빠 지붕에요.
 오파 케이스 : (아주 조용해졌다가) 빌마. 그럴 필요 없다.
 빌마 : 알아요. 그래서 하는 거예요. (잠시 뒤) 엄마도 그랬을 거예요.
-오파 케이스 : (안네마리의 사진을 보고, 빌마를 보며 눈시울을 붉힌다) 네 엄마는 늘 옳았지. 그리고 이번엔 너도 옳구나.
+오파 케이스 : (촛불을 보고, 빌마를 보며 눈시울을 붉힌다) 네 엄마는 늘 옳았지. 그리고 이번엔 너도 옳구나.
 브람 : (목을 가다듬고 일어선다) 자. 와인 더 드실 분? 아니면 이뇨제 드시는 분은 포도 주스?
 오파 케이스 : 와인. 한 잔. 크리스마스잖아.
 빌마 : 반 잔.
@@ -275,7 +275,7 @@ Wilma : Vier? Ik ben geen koppige ezel. (Bram, Marieke en Opa Kees kijken haar a
 오파 케이스 : 이웃들 덕분이지. (크리스마스 빵 한 조각을 집는다) 미델뷔르흐엔 그런 게 별로 없잖니.
 빌마 : 우리도 이웃 있어요.
 오파 케이스 : 그런데 장례식에 우산 들고 데려다주는 이웃은 없잖아.
-빌마 : 내일은 더 있을 거예요. 크리스마스 둘째 날까지요. 그다음엔 차 타고 돌아가요. 플뢰르가 어린이집에서 크리스마스 공연을 해요. 아기 양이에요.
+빌마 : 내일은 더 있을 거예요. 크리스마스 둘째 날이니까요. 일요일에 기차 타고 돌아가요. 플뢰르가 교회 성탄극에 나가거든요. 아기 양이에요.
 오파 케이스 : 아기 양! 자랑스럽다고 전해. 그리고 예쁘게 매애 하라고.
 빌마 : (웃는다) 매애는 못 해요. '할아버지'밖에 못 해요.
 오파 케이스 : (미소를 띤 채 조용히) 그게 매애보다 낫지.

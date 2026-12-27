@@ -4,7 +4,7 @@
 학습 포인트: 회의 진행 · 합의와 의견 대립 · 양보와 사과 · 규정 문구 해석
 
 ## 대화
-(Donderdag 6 mei, acht uur 's avonds. 't Hoekje is gesloten voor een extra ledenvergadering. De tafels staan in een U-vorm. Op elke tafel ligt een groen en een rood stemkaartje. Aan het hoofd zit Yasmin met de voorzittershamer. Naast haar zit Mevrouw Smit achter haar typemachine. Daan, Sander, Mila, Jesse, Marieke, Bram en een paar andere leden zitten eromheen. Opa Kees is er niet.)
+(Donderdag 6 mei, acht uur 's avonds. 't Hoekje is gesloten voor een extra ledenvergadering. De tafels staan in een U-vorm. Op elke tafel ligt een groen en een rood stemkaartje. Aan het hoofd zit Yasmin met de voorzittershamer. Naast haar zit Mevrouw Smit achter haar typemachine. Daan, Sander, Mila, Jesse, Marieke, Bram, Karin en een paar andere leden zitten eromheen. Opa Kees is er niet.)
 Yasmin : (slaat met de hamer op tafel) Goedenavond. Ik open de extra ledenvergadering. Het is acht uur en twee minuten. Ria?
 Mevrouw Smit : (typt) Acht uur en twee minuten. Aanwezig: elf leden. Afwezig met kennisgeving: de heer De Vries. Hij is bij zijn dochter in Middelburg. Hij heeft mij een schriftelijke volmacht gegeven.
 Daan : Kees heeft een volmacht gegeven? Aan u?
@@ -78,7 +78,7 @@ Yasmin : Twintigduizend. Die hebben we niet in de begroting.
 (Marieke steekt achterin haar hand op.)
 Mevrouw Smit : Marieke heeft haar hand opgestoken, voorzitter.
 Yasmin : Marieke? Je bent geen bestuurslid. Maar je mag iets zeggen. Als lid.
-Daan : (leest voor wat Marieke zegt, want ze praat zacht vanachter de tafel) Ze zegt: de huur van Sander en Mila gaat omhoog door de extra kamer. Twaalf meter extra. Dat is ongeveer honderdtwintig euro per maand. Over vijftien jaar is de dakkapel terugverdiend.
+Daan : (herhaalt wat Marieke zegt, want ze praat zacht achterin) Ze zegt: de huur van Sander en Mila gaat omhoog door de extra kamer. Twaalf meter extra. Dat is ongeveer honderdtwintig euro per maand. Over vijftien jaar is de dakkapel terugverdiend.
 Sander : Honderdtwintig euro. (kijkt naar Mila) Dat kunnen we betalen. Dat is minder dan een verhuizing.
 Jesse : En de studio? Wat betaal ik dan? Voor vier meter minder?
 Daan : Minder. Kostprijshuur. Ongeveer negenhonderd in plaats van duizend. Ik heb het net op mijn telefoon uitgerekend. Marieke knikt, dus het klopt.
@@ -157,7 +157,7 @@ Mevrouw Smit : In mijn notulen wel. (legt het vel op de stapel) Dat is het belan
 - 문화 메모: 네덜란드 공동 주택에서는 화재 안전 때문에 계단실에 유모차나 자전거를 두지 못하게 하는 규정이 흔하다. 협동조합 총회에서는 초록/빨강 카드로 공개 투표를 하는 경우가 많다.
 
 ## 한글 해석
-(5월 6일 목요일, 저녁 8시. 't 후커는 임시 조합원 총회 때문에 문을 닫았다. 테이블이 U자 모양으로 놓여 있다. 테이블마다 초록색과 빨간색 투표 카드가 놓여 있다. 상석에는 의사봉을 든 야스민이 앉아 있다. 그 옆에서 스미트 부인이 타자기 앞에 앉아 있다. 단, 산더, 밀라, 예서, 마리커, 브람과 다른 조합원 몇 명이 둘러앉았다. 오파 케이스는 없다.)
+(5월 6일 목요일, 저녁 8시. 't 훅여는 임시 조합원 총회 때문에 문을 닫았다. 테이블이 U자 모양으로 놓여 있다. 테이블마다 초록색과 빨간색 투표 카드가 놓여 있다. 상석에는 의사봉을 든 야스민이 앉아 있다. 그 옆에서 스미트 부인이 타자기 앞에 앉아 있다. 단, 산더, 밀라, 예서, 마리커, 브람, 카린과 다른 조합원 몇 명이 둘러앉았다. 오파 케이스는 없다.)
 야스민 : (의사봉으로 테이블을 두드린다) 안녕하세요. 임시 조합원 총회를 개회합니다. 8시 2분입니다. 리아?
 스미트 부인 : (타자를 친다) 8시 2분. 출석: 조합원 열한 명. 사전 통보 결석: 더 프리스 씨. 미델뷔르흐의 따님 댁에 가 계심. 저에게 서면 위임장을 주셨음.
 단 : 케이스가 위임장을 줬어요? 스미트 부인한테요?

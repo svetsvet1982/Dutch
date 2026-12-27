@@ -4,7 +4,7 @@
 학습 포인트: 숫자·비용 어휘 · 근사 표현(grofweg, pakweg, zo'n) · 문제 제기와 해결책 찾기
 
 ## 대화
-(Dinsdagavond, acht uur. Twee dagen voor kerst. In 't Hoekje hangen lichtjes en er staat een kleine kerstboom op de bar. Achterin, aan de grote tafel, liggen laptops, een rekenmachine en een stapel uitdraaien. Fatima heeft een spreadsheet op het scherm. Marieke, sinds een week werkloos, zit met een kleurige map naast Yasmin. Daan heeft een notitieboekje. Sander zit iets apart, met zijn armen over elkaar.)
+(Dinsdagavond, acht uur. Drie dagen voor kerst. In 't Hoekje hangen lichtjes en er staat een kleine kerstboom op de bar. Achterin, aan de grote tafel, liggen laptops, een rekenmachine en een stapel uitdraaien. Fatima heeft een spreadsheet op het scherm. Marieke, sinds een week werkloos, zit met een kleurige map naast Yasmin. Daan heeft een notitieboekje. Sander zit iets apart, met zijn armen over elkaar.)
 Fatima : Ik had gezegd: cijfers in januari. Maar Yasmin belde me elke dag. Dus hier zijn ze. Vóór kerst. Ik waarschuw alvast: dit is een eerste doorrekening. Een conceptbegroting. Alles kan nog veranderen. Ik houd een slag om de arm.
 Marieke : Dat is goed. Ik heb tien jaar IT-projecten begroot. Elke eerste begroting is fout. De vraag is alleen hoe fout.
 Fatima : Precies zo. (klikt) We beginnen met de investering. Wat kost het om het huis te kopen en in orde te maken? Niet alleen de koopsom. Alles.
@@ -98,7 +98,7 @@ Fatima : Noem het zoals je wilt. In de praktijk betekent het: Kees kan blijven.
 Daan : (zonder aarzelen) Vijfenzeventig euro voor Kees. Dat is één fietsreparatie. Dat betaal ik met plezier.
 Sander : Ik ook.
 Marieke : En het café? Wat betaalt mijn vader?
-Fatima : Ik heb gerekend met tweeduizend vijfhonderd per maand. Iets meer dan nu. Maar met een contract voor onbepaalde tijd. En zonder ooit nog bang te hoeven zijn voor een fonds.
+Fatima : Ik heb gerekend met tweeduizend vijfhonderd per maand. Zeshonderd meer dan nu. Maar met een contract voor onbepaalde tijd. En zonder ooit nog bang te hoeven zijn voor een fonds.
 Marieke : (knikt langzaam) Dat zal hij willen. Dat weet ik zeker. Voor zekerheid betaalt hij alles.
 Yasmin : (kijkt naar het papier vol cijfers en pijlen) Dus... kan het? Echt? Fatima, wees eerlijk.
 Fatima : (leunt achterover, denkt na) Eerlijk? Het is krap. Heel krap. Het gat is honderdtien, honderdtwintigduizend. Als de koopsom lager wordt, is het gat dicht. Als de crowdfunding goed gaat, is het gat dicht. Als allebei tegenvalt... dan wordt het moeilijk. (pauze) Maar ik heb coöperaties zien slagen met slechtere cijfers. En met minder mensen die zo hard willen.
@@ -138,7 +138,7 @@ Marieke : Ik heb het van hem geleerd. Hij vertelde mij ook alle slechte nieuwtje
 - oe/uu: oe [u] goedkoper, groen, toetjes, werkgroep, uitvoerder, miljoen / uu [y] huur, huurder, duurder, buurt. 'miljoen'은 mil-JOEN.
 - sch: schatting, schatten, schieten, scheur, waarschuw, lidmaatschap, verschil / 어말 -isch: optimistisch, onrealistisch [-is] — sch는 [sχ]. 'Ik was te optimistisch.'
 - 숫자 읽기: drie komma vier miljoen, vier komma één miljoen, driehonderdduizend, honderdveertigduizend, zestienhonderdvijftig, tweeduizend vierhonderd — 큰 수는 덩어리마다 짧게 쉬되, 하나의 수는 한 숨에. komma는 [ˈkɔmaː]로 또렷하게.
-- 긴장과 해소: "We komen pakweg driehonderdduizend tekort." 뒤에 긴 침묵. 산더르의 "Optie vier... de zolder."는 망설이며 낮게, 마리커의 "In de mensen. Altijd in de mensen."은 조용하지만 단단하게.
+- 긴장과 해소: "We komen pakweg driehonderdduizend tekort." 뒤에 긴 침묵. 산더의 "Optie vier... de zolder."는 망설이며 낮게, 마리커의 "In de mensen. Altijd in de mensen."은 조용하지만 단단하게.
 
 ## 학습 포인트 정리
 - 근사 표현(C1): grofweg(대략), pakweg(얼추), ruwweg(대충), zo'n(…쯤), rond de(…안팎), ongeveer, afgerond(반올림해서), twee à drie procent(2~3퍼센트), een slag om de arm houden(단정하지 않고 여지를 두다).
@@ -156,13 +156,13 @@ Marieke : Ik heb het van hem geleerd. Hij vertelde mij ook alle slechte nieuwtje
 - tussen twee levens (마리커의 말): '두 인생 사이에 있다' — 실업자라는 말 대신 쓴 시적인 표현.
 
 ## 한글 해석
-(화요일 저녁 8시. 크리스마스 이틀 전. 't 훅여에 꼬마전구가 걸려 있고 바 위에 작은 크리스마스트리가 놓여 있다. 안쪽 큰 테이블엔 노트북, 계산기, 출력물 더미가 있다. 파티마의 화면에 스프레드시트가 떠 있다. 일주일 전부터 백수가 된 마리커가 알록달록한 파일을 들고 야스민 옆에 앉아 있다. 단은 수첩을 들고 있다. 산더르는 팔짱을 끼고 조금 떨어져 앉아 있다.)
+(화요일 저녁 8시. 크리스마스 사흘 전. 't 훅여에 꼬마전구가 걸려 있고 바 위에 작은 크리스마스트리가 놓여 있다. 안쪽 큰 테이블엔 노트북, 계산기, 출력물 더미가 있다. 파티마의 화면에 스프레드시트가 떠 있다. 일주일 전부터 백수가 된 마리커가 알록달록한 파일을 들고 야스민 옆에 앉아 있다. 단은 수첩을 들고 있다. 산더는 팔짱을 끼고 조금 떨어져 앉아 있다.)
 파티마 : 1월에 숫자를 가져오겠다고 했었죠. 그런데 야스민이 매일 전화했어요. 그래서 여기 있어요. 크리스마스 전에요. 미리 경고할게요. 이건 첫 번째 시산이에요. 예산 초안이요. 다 바뀔 수 있어요. 단정하진 않을게요.
 마리커 : 좋아요. 전 10년 동안 IT 프로젝트 예산을 짰어요. 첫 예산은 늘 틀려요. 문제는 얼마나 틀리느냐뿐이죠.
 파티마 : 딱 그거예요. (클릭한다) 투자부터 시작할게요. 집을 사고 제대로 만드는 데 얼마가 드느냐? 매입가만이 아니라요. 전부요.
 단 : (펜을 든다) 같이 적을게요.
 파티마 : 매입가: 340만으로 잡을게요. 야스민 추정치였는데 합리적인 것 같아요. 그다음 취득세. 여기서 첫 번째 문제가 생겨요.
-산더르 : 무슨 문제요?
+산더 : 무슨 문제요?
 파티마 : 개인이 직접 살려고 집을 사면 낮은 세율을 내요. 그런데 협동조합은 법인이에요. 높은 세율을 내요. 대략 8에서 10퍼센트예요.
 마리커 : (계산한다) 340만의... 얼추 30만 유로네요. 세금만으로.
 단 : (펜을 떨어뜨린다) 30만이요? 아무것도 아닌 데에요?
@@ -173,7 +173,7 @@ Marieke : Ik heb het van hem geleerd. Hij vertelde mij ook alle slechte nieuwtje
 파티마 : 그리고 큰 거: 대규모 보수. 1890년에 지은 집이에요. 단, 지붕 상태는 단이 우리보다 더 잘 알죠.
 단 : 나빠요. 방수포가 아직 덮여 있어요. 데 브라윈 쪽 지붕 수리공이 틈을 메웠어요. 그런데 말 그대로 이랬어요. "겨울 두 번 지나면 지붕을 새로 해야 해요."
 파티마 : 바로 그거예요. 새 지붕, 단열, 새 창틀, 배관. 건축 감정사한테 견적을 받아 봤어요. 대충 40만 유로예요. 몇 년에 걸쳐서요.
-산더르 : (휘파람) 40만.
+산더 : (휘파람) 40만.
 파티마 : 합계: 340만 더하기 30만 더하기 5만 더하기 40만. (클릭한다) 반올림해서 410만 유로예요.
 (테이블에 정적.)
 마리커 : 410만. 야스민 첫 추정보다 70만이 더 많네요.
@@ -189,7 +189,7 @@ Marieke : Ik heb het van hem geleerd. Hij vertelde mij ook alle slechte nieuwtje
 파티마 : 발표를 잘하면요. 그건 1월에 얘기할게요. 셋: 채권. 서명이 312개 있죠. 그중 상당수가 돈을 넣는다면... 30만에서 40만은 가능할 것 같아요. 이자는 2~3퍼센트로요.
 단 : 샤크는 저축을 전부 넣겠대요. 그렇게 말했어요. 브람 골려 주려고요.
 파티마 : 이유가 뭐든 좋은 이유예요. 넷: 조합원 자기 부담금. 집 하나, 상업 공간 하나당 평균 2만으로 계산했어요. 일곱 단위요. 그럼 14만이에요.
-산더르 : 그걸 다 더하면요?
+산더 : 그걸 다 더하면요?
 파티마 : (클릭하자 빨간색 큰 숫자가 뜬다) 230만 더하기 100만 더하기 40만 더하기 14만. 대략 380만이요.
 마리커 : (작게) 그리고 우린 410만이 필요하고요.
 파티마 : 네. 얼추 30만이 모자라요.
@@ -200,19 +200,19 @@ Marieke : Ik heb het van hem geleerd. Hij vertelde mij ook alle slechte nieuwtje
 단 : 선택지 둘: 보수를 줄이기. 지붕 먼저, 나머진 나중에.
 파티마 : 그건 위험해요. 그래도 가능해요. 미루는 건 취소가 아니에요. 언젠가는 해야 하죠.
 야스민 : 선택지 셋: 채권을 더 많이. 더 큰 크라우드펀딩 캠페인. 동네만이 아니라. 암스테르담 전체로. 예서가 할 수 있어요.
-산더르 : 선택지 넷... (망설인다) 선택지 넷: 다락이요.
+산더 : 선택지 넷... (망설인다) 선택지 넷: 다락이요.
 파티마 : 다락이요?
-산더르 : 얼마 전에 야스민이 밀라랑 제가 다락을 우리 집에 합칠 수 있을지도 모른다고 했어요. 그런데 그렇게 안 하면요? 다락을 별도 주택으로 개조하면요? 작은 원룸으로요. 학생 같은 사람한테요. 그럼 조합에 세입자가 하나 더 생겨요. 추가 수입이요.
-(정적. 모두 산더르를 본다.)
-야스민 : 산더르. 거긴 너희 아이 방이잖아.
-산더르 : 알아요. (침을 삼킨다) 어젯밤에 밀라랑 얘기했어요. 그러더라고요. "아이는 아직 없잖아. 집도 아직 없고. 집이 먼저야."
+산더 : 얼마 전에 야스민이 밀라랑 제가 다락을 우리 집에 합칠 수 있을지도 모른다고 했어요. 그런데 그렇게 안 하면요? 다락을 별도 주택으로 개조하면요? 작은 원룸으로요. 학생 같은 사람한테요. 그럼 조합에 세입자가 하나 더 생겨요. 추가 수입이요.
+(정적. 모두 산더를 본다.)
+야스민 : 산더. 거긴 너희 아이 방이잖아.
+산더 : 알아요. (침을 삼킨다) 어젯밤에 밀라랑 얘기했어요. 그러더라고요. "아이는 아직 없잖아. 집도 아직 없고. 집이 먼저야."
 마리커 : (작게) 큰 희생이네요.
-산더르 : 희생 아니에요. 계산이에요. 요르단의 28제곱미터 원룸이면... 한 달에 600, 700유로는 나와요. 1년이면 7천 넘게요. 그걸로 꽤 큰 대출을 갚을 수 있어요.
+산더 : 희생 아니에요. 계산이에요. 요르단의 28제곱미터 원룸이면... 한 달에 600, 700유로는 나와요. 1년이면 7천 넘게요. 그걸로 꽤 큰 대출을 갚을 수 있어요.
 파티마 : (빠르게 계산한다) 1년에 7천이 더 있으면 대략 14만을 더 빌릴 수 있어요. 구멍의 거의 절반이에요.
-단 : (작게) 산더르...
-산더르 : 그리고 나중에 형편이 나아지면, 대출을 갚고 나면, 그때 원룸을 다시 우리 집에 합치면 돼요. 10년 뒤에요. 우리 아이가 열 살 되면요. 그땐 어차피 자기 방을 원하겠죠. 부모랑 멀리 떨어진.
+단 : (작게) 산더...
+산더 : 그리고 나중에 형편이 나아지면, 대출을 갚고 나면, 그때 원룸을 다시 우리 집에 합치면 돼요. 10년 뒤에요. 우리 아이가 열 살 되면요. 그땐 어차피 자기 방을 원하겠죠. 부모랑 멀리 떨어진.
 마리커 : (감동한 채 웃는다) 다 생각해 뒀네요.
-산더르 : IT 쪽 사람이잖아요. 끝까지 다 생각해요. 출구 전략까지요.
+산더 : IT 쪽 사람이잖아요. 끝까지 다 생각해요. 출구 전략까지요.
 파티마 : (적는다) 선택지 넷. 다락 원룸. 한시적. 아래층 집의 회수권 포함. 그건 내부 규칙에 넣을 수 있어요.
 야스민 : 하나 더 있어도 돼요? 선택지 다섯. (마리커를 본다) 마리커. 카페에 돈을 넣고 싶다고 했잖아.
 마리커 : (고개를 끄덕인다) 모아 둔 돈이 있어요. 아빠는 싫대요. 그런데 아빠가 좋아할 필요는 없어요. 제 돈이니까요. 그걸 대출로 협동조합에 넣으면, 아빠한테 주는 선물이 아니에요. 제가 언젠가 카페를 운영할지도 모르는 집에 대한 투자죠.
@@ -225,7 +225,7 @@ Marieke : Ik heb het van hem geleerd. Hij vertelde mij ook alle slechte nieuwtje
 단 : 11만. 30만보다는 훨씬 덜 무섭네요.
 마리커 : 그리고 선택지 하나는요? 더 낮은 제안이요? 재융자 얘기가 데커르 말대로라면 매도 희망가보다 20만~30만 낮게 제안할 수 있을지도 몰라요.
 파티마 : 그건 추측이에요. 그래도 비현실적이진 않아요. 돈이 급한 펀드는 가끔 더 낮은 제안도 받아들여요. 특히 자금 조달 조건이 없는 제안이라면요.
-산더르 : 조건이 없다고요? 우리가 어떻게 조건 없이 제안해요? 자금 조달도 아직 안 됐는데요.
+산더 : 조건이 없다고요? 우리가 어떻게 조건 없이 제안해요? 자금 조달도 아직 안 됐는데요.
 파티마 : 그래서 먼저 자금 조달을 마무리해야 해요. 그다음에 제안하는 거예요. 그럼 강한 매수자가 되죠. 바로 돈을 낼 수 있는 매수자요.
 야스민 : 먼저 생각하고, 그다음에 뛰기.
 파티마 : (미소 지으며) 제가 한 말은 아니지만 맞는 말이네요.
@@ -236,27 +236,27 @@ Marieke : Ik heb het van hem geleerd. Hij vertelde mij ook alle slechte nieuwtje
 단 : 그래서요?
 파티마 : 평균적으로 집 한 채당 한 달에 1,650유로쯤 나와요.
 단 : (조용히) 1,650. 지금 저는 1,100을 내요. 제 집에요.
-산더르 : 우린 1,400 내요. 인상 이후로는 1,470이요.
+산더 : 우린 1,400 내요. 인상 이후로는 1,470이요.
 야스민 : 전 1,300 내요.
 파티마 : 알아요. 지금보다 많죠. 그게 솔직한 사실이에요. 그런데 다른 쪽을 보세요. (클릭한다) 이게 리모델링 후에 암스텔크바르티르가 받으려는 금액이에요. 그쪽 계획에 따르면요. 그쪽 편지를 읽었어요.
 마리커 : (읽는다) 한 달에 2,400에서 2,800. 똑같은 집인데요.
 파티마 : 바로 그거예요. 그러니까 비교는 '협동조합 대 지금'이 아니에요. '협동조합 대 나중'이에요. 그리고 나중은 더 비싸요. 훨씬 더요.
 단 : (수염을 문지른다) 1,650. 지금. 그럼 10년 뒤엔요?
 파티마 : 거의 같아요. 물가 상승분만 더하고요. 이윤을 원하는 펀드가 없으니까요. 20년 뒤엔 아마 시장보다 싸겠죠. 훨씬 싸요.
-산더르 : 그럼 케이스는요? 케이스는 지금 540을 내잖아요.
+산더 : 그럼 케이스는요? 케이스는 지금 540을 내잖아요.
 파티마 : 케이스네 집은 사회 주택으로 남아요. 그게 시가 대출해 주는 조건이에요. 최대 600쯤 내시게 될 거예요. 그 말은 나머지 분들이 조금 더 낸다는 뜻이에요. 집마다 한 달에 얼추 75유로씩이요.
 야스민 : 연대 분담금이네요.
 파티마 : 뭐라고 부르든 상관없어요. 실제로는 이런 뜻이에요: 케이스가 남을 수 있다.
 단 : (망설임 없이) 케이스를 위해 75유로. 자전거 수리 한 번 값이네요. 기꺼이 낼게요.
-산더르 : 저도요.
+산더 : 저도요.
 마리커 : 그럼 카페는요? 아빠는 얼마를 내요?
-파티마 : 한 달에 2,500으로 계산했어요. 지금보다 조금 더요. 그 대신 기간 정함 없는 계약이에요. 그리고 다시는 펀드를 두려워할 필요가 없죠.
+파티마 : 한 달에 2,500으로 계산했어요. 지금보다 600 더요. 그 대신 기간 정함 없는 계약이에요. 그리고 다시는 펀드를 두려워할 필요가 없죠.
 마리커 : (천천히 고개를 끄덕인다) 아빠는 그걸 원할 거예요. 확실해요. 안정을 위해서라면 뭐든 낼 사람이에요.
 야스민 : (숫자와 화살표로 가득한 종이를 본다) 그래서... 되는 거예요? 정말로요? 파티마, 솔직하게 말해 주세요.
 파티마 : (등을 기대고 생각한다) 솔직히요? 빠듯해요. 아주 빠듯해요. 구멍이 11만, 12만이에요. 매입가가 낮아지면 구멍은 메워져요. 크라우드펀딩이 잘되면 구멍은 메워져요. 둘 다 안 되면... 그땐 어려워져요. (잠시 뒤) 그래도 이보다 나쁜 숫자로 성공한 협동조합들을 봤어요. 이렇게 간절히 원하는 사람이 더 적었는데도요.
 단 : 빠듯한 건 괜찮아요. 전 프리랜서예요. 제 인생 전체가 빠듯해요.
 마리커 : 서류상으로는 불가능했는데 성공한 프로젝트들을 봤어요. 그리고 서류상으로는 완벽했는데 실패한 프로젝트들도요. 차이는 한 번도 스프레드시트에 있지 않았어요.
-산더르 : 그럼 어디에 있었는데요?
+산더 : 그럼 어디에 있었는데요?
 마리커 : 사람들한테요. 늘 사람들한테요.
 파티마 : (노트북을 반쯤 닫는다) 좋아요. 다음 단계. 여러분 선택지를 넣어서 두 번째 버전을 만들게요. 마리커, 재정 작업반을 이끌어 줄래요? 야스민은 실행자가 아니라 자문으로요.
 마리커 : (놀라서) 제가요? 이끌라고요?
@@ -268,14 +268,14 @@ Marieke : Ik heb het van hem geleerd. Hij vertelde mij ook alle slechte nieuwtje
 마리커 : 색깔 있는 스프레드시트를 만드는 거예요. 확실한 건 초록. 아마 될 것 같은 건 주황. 도박 같은 건 빨강. 우리가 어떤 상황인지 다들 한눈에 볼 수 있게요.
 야스민 : (웃는다) 그럴 줄 알았어. 색깔.
 마리커 : '내가' 고른 색깔. 예전 동료들한테 약속했거든요.
-산더르 : (일어나 외투를 든다) 집에 갈게요. 밀라한테 다락이 원룸이 된다고 말해야 해요. 당분간은요.
+산더 : (일어나 외투를 든다) 집에 갈게요. 밀라한테 다락이 원룸이 된다고 말해야 해요. 당분간은요.
 단 : 괜찮을까?
-산더르 : 밀라가 직접 제안한 거예요. 새벽 3시에요. (미소 짓는다) 그러더라고요. "알메러에서 이웃 없이 정원 있는 것보다 요르단에서 원룸 있는 게 나아."
+산더 : 밀라가 직접 제안한 거예요. 새벽 3시에요. (미소 짓는다) 그러더라고요. "알메러에서 이웃 없이 정원 있는 것보다 요르단에서 원룸 있는 게 나아."
 파티마 : 크라우드펀딩 영상에 넣을 문장이네요.
-산더르 : (문가에서) 가져가셔도 돼요. 인스타그램에 배경 음악 깔아서 올리지만 않으면요.
+산더 : (문가에서) 가져가셔도 돼요. 인스타그램에 배경 음악 깔아서 올리지만 않으면요.
 단 : 하저스 깔아서.
-산더르 : (웃으며) 그럼 조합 탈퇴할 거예요.
-(산더르가 나간다. 테이블이 조용해진다. 파티마가 짐을 챙긴다. 마리커가 종이를 바라본다.)
+산더 : (웃으며) 그럼 조합 탈퇴할 거예요.
+(산더가 나간다. 테이블이 조용해진다. 파티마가 짐을 챙긴다. 마리커가 종이를 바라본다.)
 마리커 : (야스민에게 작게) 5만. 아빠한텐 아직 말 안 했어요.
 야스민 : 언제 말할 건데?
 마리커 : 크리스마스에요. 식탁에서요. 아빠가 너무 많이 먹어서 도망 못 갈 때요.

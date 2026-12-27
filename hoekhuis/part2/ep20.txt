@@ -1,5 +1,5 @@
 # 2부 20화. Jesse zoekt een kamer (예서, 방을 구하다)
-난이도: B1~B2 | 장소: 산더르의 집(4층) 소파 → 암스테르담 동쪽의 셰어하우스 거실(호스피테르 면접) | 시간: 6월 둘째 주 화요일 저녁 7시 → 수요일 저녁 8시
+난이도: B1~B2 | 장소: 산더의 집(4층) 소파 → 암스테르담 동쪽의 셰어하우스 거실(호스피테르 면접) | 시간: 6월 둘째 주 화요일 저녁 7시 → 수요일 저녁 8시 → 목요일 밤 10시
 등장인물: Jesse, Sander, Floor, Bas
 학습 포인트: 임대 어휘 · 질문 화법 · 비교
 
@@ -12,8 +12,8 @@ Jesse : Drie uur en vierenzestig advertenties. Moet je deze horen. "Kamer in de 
 Sander : Elfhonderd euro voor twaalf vierkante meter? Dat is bijna honderd euro per vierkante meter.
 Jesse : En ik ben geen vrouwelijke student. Dus die valt al af. Volgende. "Mooie kamer in West. Negenhonderd euro. Inschrijven op dit adres is niet mogelijk."
 Sander : Dat is lastig, hè? Zonder inschrijving.
-Jesse : Heel lastig. Zonder inschrijving krijg ik geen huisarts. En geen huurtoeslag. En ik kan niet stemmen bij de gemeenteraad.
-Sander : Wil je stemmen bij de gemeenteraad?
+Jesse : Heel lastig. Zonder inschrijving krijg ik geen huisarts. En geen huurtoeslag. En ik kan niet stemmen voor de gemeenteraad.
+Sander : Wil je stemmen voor de gemeenteraad?
 Jesse : Dat is het punt niet, Sander. Het gaat om het principe. Ik wil gewoon ergens bestaan.
 Sander : (gaat naast hem zitten) Nog meer?
 Jesse : "Antikraak in Noord. Tweehonderd euro. Je kunt binnen vier weken op straat staan."
@@ -45,7 +45,7 @@ Sander : Goed. Maar oefen eerst. Ik ben de huisgenoot. (zet een serieuze stem op
 Jesse : Eh... Ik ben Jesse. Ik ben zevenentwintig. Ik werk in de marketing.
 Sander : Saai. Iedereen werkt in de marketing. Wat maakt jou bijzonder?
 Jesse : Ik... ik heb een kat gevonden. Op een bank.
-Sander : (lacht) Begin daar mee! Dat is een goed verhaal.
+Sander : (lacht) Begin daarmee! Dat is een goed verhaal.
 (Woensdagavond, acht uur. Een woonkamer in een oud huis in Amsterdam-Oost. Op de bank zitten Floor en Bas met een notitieboekje. Jesse zit tegenover hen op een krukje. Op de gang wachten nog meer mensen.)
 Floor : Hoi! Jij bent... Jesse, toch? Welkom. Ik ben Floor. Dit is Bas. Onze derde huisgenoot, Noor, is aan het werk.
 Jesse : Hoi Floor. Hoi Bas. Leuk dat ik mocht komen.
@@ -115,7 +115,7 @@ Jesse : Een vriend van een vriend. Dat is altijd zo, hè? Wie je kent, niet wat 
 Sander : Niet altijd. Maar vaak wel. Kom op. Morgen zoeken we verder.
 Jesse : (kijkt naar de laptop) Er is morgen een bezichtiging. Van een studio. In West. Vijfendertig vierkante meter. Een eigen voordeur.
 Sander : Een studio voor jezelf? Hoeveel?
-Jesse : Twaalfhonderd. Dat is meer dan ik kan betalen. Maar als ik er een paar maanden niet uitga, lukt het misschien.
+Jesse : Twaalfhonderd. Dat is meer dan ik kan betalen. Maar als ik een paar maanden niet uitga, lukt het misschien.
 Sander : Niet uitgaan? Jij? Dat houd je nooit vol.
 Jesse : Ik moet wel. Over drie maanden komt Mila. En dan sta ik met mijn slaapzak op de stoep.
 Sander : Dan slaap je bij Ria. Die heeft nu een kattenmand over.
@@ -133,7 +133,7 @@ Jesse : Met pesto. Dat is mijn sterkste punt. Dat zet ik bovenaan.
 - g/ch: gezellig, groter, goedkoper, gekozen, gemeenteraad, genoeg, groetjes, grappig / lichter, echt, nachts(vannacht) → g[ɣ]·ch[x]. "Gezellig huis"는 광고의 단골 표현.
 - ui: huis, huisgenoot, huisarts, tuin, ruim, duim, luiaard, juist, verhuizen, thuiskomt, opruimen, uitgaan → ui[œy]. "Ik duim"과 "luiaard"[ˈlœyaːrt]. buurvrouw, huur의 uu[y]와 구별.
 - ij/ei: inschrijven, inschrijving, tijdelijk, vrij, Dijk, Pijp, schrijven, vijftien, vijfendertig(ij) / eigen, eigenaar, paleis, weinig, specialiteit, zei(ei) → 같은 소리 '에이'. 어미 -lijk는 [lək]: tijdelijk, mogelijk, makkelijk, moeilijke, vrouwelijke, eerlijk.
-- eu: leuk, keuze, beurt(om de beurt), voordeur, nieuwe, serieus, euro → eu[øː]. "Het was een moeilijke keuze"의 keuze.
+- eu: leuk, keuze, beurt(om de beurt), voordeur, serieus, euro → eu[øː]. "Het was een moeilijke keuze"의 keuze.
 - oe/uu: zoeken, goedkoop, goedkoper, vloer, hoek, stoep, groetjes, oefen, huurtoeslag(oe[u]) / huur, buurvrouw, uur(uu[yː]). "huurtoeslag"는 uu와 oe가 한 단어에 — huur-toe-slag.
 - sch: schoonmaken, schoonmaakrooster, scheef, schrijf, inschrijven, misschien → s+ch[sx]. "inschrijven"은 in-schrij-ven으로 끊어 읽는다.
 - 면적·가격 읽기: 12 m² → twaalf vierkante meter / €1.100 → elfhonderd euro / €850 → achthonderdvijftig euro / 35 m² → vijfendertig vierkante meter. 월세는 "per maand"를 붙이고, "inclusief"(관리비 포함)인지 꼭 묻는다.
@@ -157,48 +157,48 @@ Jesse : Met pesto. Dat is mijn sterkste punt. Dat zet ik bovenaan.
 - Dat houd je nooit vol (구어): '넌 절대 못 버텨'.
 
 ## 한글 해석
-(화요일 저녁 7시. 4층 산더르의 집. 예서가 노트북을 배 위에 올려놓고 소파에 누워 있다. 손목에는 아직 붕대가 감겨 있다. 산더르가 파스타 두 접시를 들고 부엌에서 나온다.)
-산더르 : 밥 먹자. 바질 페스토 파스타. 내 특기야. 유일한 특기.
+(화요일 저녁 7시. 4층 산더의 집. 예서가 노트북을 배 위에 올려놓고 소파에 누워 있다. 손목에는 아직 붕대가 감겨 있다. 산더가 파스타 두 접시를 들고 부엌에서 나온다.)
+산더 : 밥 먹자. 바질 페스토 파스타. 내 특기야. 유일한 특기.
 예서 : 고마워. 거기 둬. 나 찾는 중이야.
-산더르 : 아직도? 그 사이트만 세 시간째야.
+산더 : 아직도? 그 사이트만 세 시간째야.
 예서 : 세 시간에 광고 64개. 이거 들어 봐. "더 파이프의 방. 12제곱미터. 월 1,100유로. 여학생 전용."
-산더르 : 12제곱미터에 1,100유로? 제곱미터당 거의 100유로잖아.
+산더 : 12제곱미터에 1,100유로? 제곱미터당 거의 100유로잖아.
 예서 : 그리고 난 여학생이 아니지. 그러니까 이건 탈락. 다음. "베스트의 예쁜 방. 900유로. 이 주소로 전입 신고 불가."
-산더르 : 그거 곤란하지? 전입 신고가 안 되는 거.
+산더 : 그거 곤란하지? 전입 신고가 안 되는 거.
 예서 : 엄청 곤란해. 전입 신고가 안 되면 가정의도 못 정하고. 주거 보조금도 못 받고. 시의회 투표도 못 해.
-산더르 : 너 시의회 투표하고 싶어?
-예서 : 그게 요점이 아니야, 산더르. 원칙의 문제지. 그냥 어딘가에 존재하고 싶다고.
-산더르 : (옆에 앉으며) 또 있어?
+산더 : 너 시의회 투표하고 싶어?
+예서 : 그게 요점이 아니야, 산더. 원칙의 문제지. 그냥 어딘가에 존재하고 싶다고.
+산더 : (옆에 앉으며) 또 있어?
 예서 : "노르트의 빈집 관리 거주. 200유로. 4주 안에 길거리에 나앉을 수 있음."
-산더르 : 빈집 관리는 싸지. 근데 불안해. 내 사촌이 그렇게 살았어. 2년 동안 네 번이나 이사해야 했어.
+산더 : 빈집 관리는 싸지. 근데 불안해. 내 사촌이 그렇게 살았어. 2년 동안 네 번이나 이사해야 했어.
 예서 : 네 번! 그럴 바엔 네 소파에 사는 게 낫다. 적어도 이건 안정적이잖아.
-산더르 : (머뭇거리며) 그 소파 말인데... 너한테 할 말이 있어.
+산더 : (머뭇거리며) 그 소파 말인데... 너한테 할 말이 있어.
 예서 : 아 안 돼. 불길하게 들리는데.
-산더르 : 나쁜 건 아니야. 그게... 밀라가 나랑 같이 살고 싶대. 9월부터.
+산더 : 나쁜 건 아니야. 그게... 밀라가 나랑 같이 살고 싶대. 9월부터.
 예서 : 밀라? 네 여자 친구? 여기서?
-산더르 : 응. 위트레흐트 계약이 끝나거든. 그리고 둘이 같이 내면 더 싸기도 하고. 특히 월세가 오르는 지금은.
+산더 : 응. 위트레흐트 계약이 끝나거든. 그리고 둘이 같이 내면 더 싸기도 하고. 특히 월세가 오르는 지금은.
 예서 : (노트북을 내려놓는다) 그러니까 나 나가야 하는구나. 9월에.
-산더르 : 이런 말 하기 싫어. 근데 그래. 방 두 개에 두 사람이랑 얹혀사는 사람 하나는... 안 돼.
+산더 : 이런 말 하기 싫어. 근데 그래. 방 두 개에 두 사람이랑 얹혀사는 사람 하나는... 안 돼.
 예서 : 그래. 당연히 안 되지. 이해해. 진짜로.
-산더르 : 미안해, 야. 넌 괜찮은 손님이야. 새벽 3시에 들어올 때만 빼면.
+산더 : 미안해, 야. 넌 괜찮은 손님이야. 새벽 3시에 들어올 때만 빼면.
 예서 : (억지로 웃으며) 그리고 간식으로 고양이를 꾀어낼 때만 빼면.
-산더르 : 그것도. (노트북을 집어 든다) 어디 보자. 뭔가 있을 거야.
+산더 : 그것도. (노트북을 집어 든다) 어디 보자. 뭔가 있을 거야.
 예서 : 있긴 있어. 봐. 입주자 면접. 내일. 오스트에서.
-산더르 : 호스피테르! 아이고. 나 학생 때 해 봤어. 열두 번. 열세 번째에 겨우 붙었지.
+산더 : 호스피테르! 아이고. 나 학생 때 해 봤어. 열두 번. 열세 번째에 겨우 붙었지.
 예서 : 호스피테르가 정확히 뭐야? 흐로닝언에선 그냥 친구 통해서 방을 구했거든.
-산더르 : 그 집에 사는 사람들이 새 하우스메이트를 직접 고르는 거야. 열 명, 스무 명을 초대해. 한 사람당 10분씩. 그리고 질문을 하지.
+산더 : 그 집에 사는 사람들이 새 하우스메이트를 직접 고르는 거야. 열 명, 스무 명을 초대해. 한 사람당 10분씩. 그리고 질문을 하지.
 예서 : 무슨 질문?
-산더르 : 전부. "무슨 일 해요? 요리 좋아해요? 청소는 얼마나 자주 해요?" 가끔 이상한 질문도. "당신이 동물이라면 무슨 동물일 것 같아요?"
+산더 : 전부. "무슨 일 해요? 요리 좋아해요? 청소는 얼마나 자주 해요?" 가끔 이상한 질문도. "당신이 동물이라면 무슨 동물일 것 같아요?"
 예서 : 진짜로?
-산더르 : 진짜로. 난 한 번 "나무늘보"라고 했어. 그게 실수였지.
+산더 : 진짜로. 난 한 번 "나무늘보"라고 했어. 그게 실수였지.
 예서 : (웃는다) 광고에 뭐라고 쓰여 있는지 보자. (읽는다) "세 명이 사는 정겨운 집에서 네 번째 사람을 찾습니다. 16제곱미터 방. 관리비 포함 850유로. 전입 신고 가능. 직장인, 너무 깔끔하지도 너무 지저분하지도 않고, 같이 밥 먹는 걸 좋아하는 사람을 찾아요."
-산더르 : 괜찮은데. 16제곱미터. 더 파이프 방보다 크고. 더 싸고.
+산더 : 괜찮은데. 16제곱미터. 더 파이프 방보다 크고. 더 싸고.
 예서 : 그리고 전입 신고도 돼! (거의 벌떡 일어난다) 갈 거야.
-산더르 : 좋아. 근데 먼저 연습해. 내가 하우스메이트야. (진지한 목소리로) 자, 예서 씨. 자기소개 좀 해 주세요.
+산더 : 좋아. 근데 먼저 연습해. 내가 하우스메이트야. (진지한 목소리로) 자, 예서 씨. 자기소개 좀 해 주세요.
 예서 : 어... 저는 예서예요. 스물일곱이에요. 마케팅 쪽에서 일해요.
-산더르 : 지루해. 다들 마케팅에서 일해. 당신을 특별하게 만드는 게 뭐예요?
+산더 : 지루해. 다들 마케팅에서 일해. 당신을 특별하게 만드는 게 뭐예요?
 예서 : 저는... 고양이를 찾았어요. 소파 위에서요.
-산더르 : (웃는다) 그걸로 시작해! 좋은 이야기잖아.
+산더 : (웃는다) 그걸로 시작해! 좋은 이야기잖아.
 (수요일 저녁 8시. 암스테르담 오스트의 오래된 집 거실. 소파에 플로르와 바스가 수첩을 들고 앉아 있다. 예서는 그 맞은편 작은 의자에 앉아 있다. 복도에는 다른 사람들이 더 기다리고 있다.)
 플로르 : 안녕! 예서... 맞죠? 환영해요. 나는 플로르. 이쪽은 바스. 세 번째 하우스메이트 노르는 일하는 중이에요.
 예서 : 안녕하세요, 플로르. 안녕하세요, 바스. 불러 주셔서 감사해요.
@@ -233,14 +233,14 @@ Jesse : Met pesto. Dat is mijn sterkste punt. Dat zet ik bovenaan.
 예서 : 어... 누가 묻지도 않고 제 음식을 먹는 거요.
 플로르 : 좋은 대답이에요. 바스?
 바스 : 내 질문은 좀 이상해요. 당신이 동물이라면 무슨 동물일 것 같아요?
-예서 : (산더르를 떠올리며) 나무늘보는 아니에요.
+예서 : (산더를 떠올리며) 나무늘보는 아니에요.
 바스 : 왜요?
 예서 : 제 친구가 예전에 그렇게 말했거든요. 그리고 방을 못 구했어요. (웃는다) 저는 고양이일 거예요. 어디든 들어가고, 늘 네 발로 착지하니까요.
 플로르 : (뭔가 적고 미소 지으며) 멋지네요. 우리한테 물어볼 거 있어요?
 예서 : 네. 방을 볼 수 있을까요?
 (바스가 고개를 끄덕인다. 세 사람이 계단을 올라간다. 바스가 문을 연다.)
 바스 : 여기예요. 16제곱미터. 창문은 정원 쪽으로 나 있어요.
-예서 : (둘러본다) 와. 생각보다 커요. 그리고 밝아요. 산더르 방보다 훨씬 밝아요.
+예서 : (둘러본다) 와. 생각보다 커요. 그리고 밝아요. 산더 방보다 훨씬 밝아요.
 플로르 : 바닥이 좀 기울었어요. 구슬을 놓아 보면 알아요.
 예서 : 기운 건 좋아요. 그럼 다 한쪽 구석으로 굴러가잖아요. 청소하기 쉽죠.
 바스 : (웃는다) 이 사람 웃기네요. 적어 둬야겠어.
@@ -256,28 +256,28 @@ Jesse : Met pesto. Dat is mijn sterkste punt. Dat zet ik bovenaan.
 바스 : 지난번엔 서른다섯 명이었어요. 열다섯 명이면 적은 편이에요.
 예서 : 그럼 행운을 빌어야겠네요. 물 고마워요. 그리고 질문들도요. 생각보다 좋은 질문들이었어요.
 플로르 : 행운을 빌어요, 예서! 고양이한테도 안부 전해 줘요.
-(목요일 밤 10시. 산더르의 소파. 예서가 휴대폰을 보고 있다. 산더르가 들어온다.)
-산더르 : 어때? 연락 왔어?
+(목요일 밤 10시. 산더의 소파. 예서가 휴대폰을 보고 있다. 산더가 들어온다.)
+산더 : 어때? 연락 왔어?
 예서 : 방금. 플로르한테서 메시지. 들어 볼래?
-산더르 : 읽어 봐.
+산더 : 읽어 봐.
 예서 : "안녕 예서! 와 줘서 고마워요. 우린 예서가 정말 좋고 재밌다고 생각했어요. 정말 어려운 선택이었어요. 아쉽게도 다른 사람을 선택했어요. 집 구하는 데 행운을 빌어요!"
-산더르 : (한숨) 아. 아쉽다, 야.
+산더 : (한숨) 아. 아쉽다, 야.
 예서 : "정말 좋고 재밌다." 근데 충분히 좋진 않았던 거지.
-산더르 : 내가 그런 말을 몇 번이나 들었는지 알아? 열두 번. 아무 의미 없어. 이미 아는 사람을 고르는 경우가 많아. 친구의 친구라든가.
+산더 : 내가 그런 말을 몇 번이나 들었는지 알아? 열두 번. 아무 의미 없어. 이미 아는 사람을 고르는 경우가 많아. 친구의 친구라든가.
 예서 : 친구의 친구. 늘 그렇지? 실력보다 인맥.
-산더르 : 늘 그런 건 아니야. 그래도 자주 그래. 힘내. 내일 또 찾자.
+산더 : 늘 그런 건 아니야. 그래도 자주 그래. 힘내. 내일 또 찾자.
 예서 : (노트북을 보며) 내일 집 보기가 있어. 스튜디오. 베스트에. 35제곱미터. 현관문도 따로 있어.
-산더르 : 혼자 쓰는 스튜디오? 얼마야?
+산더 : 혼자 쓰는 스튜디오? 얼마야?
 예서 : 1,200유로. 내가 낼 수 있는 것보다 많아. 근데 몇 달 동안 놀러 안 나가면 될지도 몰라.
-산더르 : 안 놀러 나간다고? 네가? 절대 못 버텨.
+산더 : 안 놀러 나간다고? 네가? 절대 못 버텨.
 예서 : 버텨야지. 석 달 뒤면 밀라가 와. 그럼 난 침낭 들고 보도에 서 있게 될 거야.
-산더르 : 그럼 리아네서 자. 이제 고양이 바구니 하나 남잖아.
+산더 : 그럼 리아네서 자. 이제 고양이 바구니 하나 남잖아.
 예서 : (그래도 웃으며) 아주 웃기네. (클릭한다) 됐다. 신청했어. 내일 6시. 나 혼자는 아니겠지.
-산더르 : 몇 명이나 올 것 같아?
+산더 : 몇 명이나 올 것 같아?
 예서 : 광고에 따르면: "제시간에 오세요. 관심이 많습니다." 그건 100명이라는 뜻이지.
-산더르 : 그럼 눈에 띄어야 해. 뭐라도 가져가. 케이크. 선물. 이력서.
+산더 : 그럼 눈에 띄어야 해. 뭐라도 가져가. 케이크. 선물. 이력서.
 예서 : 스튜디오 보는데 이력서를?
-산더르 : 여긴 암스테르담이야, 예서. 여기선 자전거 보관소 하나에도 이력서가 필요해.
+산더 : 여긴 암스테르담이야, 예서. 여기선 자전거 보관소 하나에도 이력서가 필요해.
 예서 : (노트북을 덮으며) 그럼 오늘 밤에 하나 쓰지 뭐. "예서 판 데이크. 경력: 소파 생활 2개월. 특기: 고양이 찾기."
-산더르 : 그리고 토스티 만들기.
+산더 : 그리고 토스티 만들기.
 예서 : 페스토 넣어서. 그게 내 가장 큰 강점이지. 맨 위에 쓸게.

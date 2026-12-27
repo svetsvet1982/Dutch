@@ -26,7 +26,7 @@ Opa Kees : Weer knikken. Ik word nog de beste knikker van Amsterdam.
 Dhr. Van Rooijen : Goedenavond. Dank u dat ik zo kort van tevoren mocht komen.
 Bram : Goedenavond, meneer Van Rooijen. Koffie? Zwart, zonder suiker, als ik het me goed herinner.
 Dhr. Van Rooijen : (verrast) U heeft een goed geheugen, meneer De Wit.
-Bram : Dat is mijn vak. Twintig jaar lang onthoud ik wat mensen drinken. (zet de koffie neer) Gaat u zitten.
+Bram : Dat is mijn vak. Al twintig jaar onthoud ik wat mensen drinken. (zet de koffie neer) Gaat u zitten.
 Dhr. Van Rooijen : (gaat zitten, kijkt naar de poster) "Koop een dakpan." (pauze) Vierhonderdtwaalfduizend euro. Indrukwekkend.
 Yasmin : Dank u. Van vijfhonderdzestig mensen.
 Dhr. Van Rooijen : Dat weet ik. Ik volg het. (legt zijn handen op tafel) Ik zal meteen ter zake komen. Mijn fonds heeft een bod gekregen op dit pand.
@@ -72,7 +72,7 @@ Bram : (lacht ondanks zichzelf) Hij mocht vanavond alleen knikken.
 Dhr. Van Rooijen : Dan doet hij het heel goed.
 Yasmin : Hoeveel tijd hebben we?
 Dhr. Van Rooijen : De directie neemt op één april een besluit. Wat er dan op tafel ligt, wordt besproken. Wat er niet ligt... (spreidt zijn handen)
-Marieke : Eén april. Dat is over zevenentwintig dagen.
+Marieke : Eén april. Dat is over achtentwintig dagen.
 Bram : Eén april. Als dat maar geen grap is.
 Dhr. Van Rooijen : (glimlacht niet) Helaas niet, meneer De Wit.
 Yasmin : Meneer Van Rooijen. Mag ik u iets direct vragen?
@@ -122,7 +122,7 @@ Marieke : Wat ik raar vind: hij wilde dat we wonnen. Zag je dat niet?
 Yasmin : Ik zag een man die zijn werk deed.
 Marieke : Ja. Maar hij gaf ons drie dingen. De datum. Het voorbehoud. En de tip over de gemeente. Dat hoeft niet. Dat doet een tegenpartij niet.
 Bram : (zacht) Tenzij hij geen tegenpartij wil zijn.
-Opa Kees : Bussum. (kijkt naar het kaartje van Sinterklaas, dat nog achter de bar hangt, naast de foto van An) Er wonen veertigduizend mensen in Bussum. Zegt Ria.
+Opa Kees : Bussum. (kijkt naar het kaartje van Sinterklaas, dat nog achter de bar hangt, naast de foto van An) Er wonen dertigduizend mensen in Bussum. Zegt Ria.
 Yasmin : Laat het, Kees. Het maakt niet uit wie het was. Het maakt uit wat we nu doen.
 Bram : En wat doen we nu, voorzitter?
 Yasmin : (staat op, pakt haar telefoon) Morgen om negen uur bel ik Dekker. Hij moet nagaan of dat bod echt is. Om tien uur bel ik Sanne. Om elf uur de bank. En zaterdag: een extra ledenvergadering.
@@ -130,25 +130,25 @@ Marieke : En ik ga vannacht rekenen.
 Bram : Jij gaat slapen. (pauze) Na middernacht. Ik ken je.
 Marieke : (glimlacht) Na middernacht.
 Opa Kees : (klapt zijn ijsdagboek dicht) Ik schrijf het op. "Vier maart. Er ligt geen ijs meer. Maar het wordt spannend."
-Yasmin : Zevenentwintig dagen.
-Bram : (zet een rij glazen op de bar) Zevenentwintig dagen. (schenkt in) Op het huis.
+Yasmin : Achtentwintig dagen.
+Bram : (zet een rij glazen op de bar) Achtentwintig dagen. (schenkt in) Op het huis.
 
 ## 낭독 포인트
 - g/ch: gemaild, gemeente, geheugen, gekregen, gezegd, graag, groet, grap, gooi / echt, dacht, middernacht — g·ch는 [χ]. 'Ik gooi een glas'는 [χ]가 연달아 두 번.
-- ui: huis, uit, uitponden, uitroeptekens, bruin, suiker, besluit, luisteren, juist, overtuigd, bedrijfsruimte / 숫자 끝 -duizend: tweehonderdduizend, vierhonderdtwaalfduizend, veertigduizend — [œy].
+- ui: huis, uit, uitponden, uitroeptekens, bruin, suiker, besluit, luisteren, juist, overtuigd, bedrijfsruimte / 숫자 끝 -duizend: tweehonderdduizend, vierhonderdtwaalfduizend, dertigduizend — [œy].
 - ij/ei: partij, partijen, tegenpartij, prijs, tijd, altijd, tenzij, zwijg, schriftelijk, vertrouwelijk, mogelijk, ongelijk, bedrijfsruimte / eigenaar, eigenlijk, trein, waarheid — [ɛi]. 이름 Rooijen은 예외로 oo 뒤의 ij가 [j]처럼 붙어 ROO-jən [ˈroːjə(n)].
 - eu: geheugen, voorkeur, euro — [øː] / nieuwe, nieuws의 ieuw는 [iu].
 - oe/uu: oe [u] boekje, dagboek, onderzoek, bezoekjes, koe, noemen, miljoen, vastgoedman, hoeveel, hoeft / uu [y] huurders, duurt, uur, natuurlijk. 'Als een koe bij de slager'의 koe는 짧게 끊지 말고 [ku].
 - sch: schatting, schikken, schone, schriftelijk, schrijf, misschien / 어말 -isch: juridisch, technisch [-is] — sch는 [sχ].
 - 행간 읽기 억양: 판 로이옌의 "Dat heb ik niet gezegd."와 "Ik zeg niets. Ik informeer."는 단조롭고 정중하게, 그러나 눈빛으로 신호를 주듯 문장 끝을 살짝 늦춘다. 마리커의 "Pagina veertien."은 짧고 건조하게.
-- 침묵: "Ik lieg niet. Ik zwijg soms." 앞의 긴 정적과, 문간에서 "Meestal, meneer De Vries. Niet altijd."를 돌아보지 않고 말하는 장면을 살린다. 마지막 "Zevenentwintig dagen."은 두 사람이 다른 온도로 — 야스민은 무겁게, 브람은 결심하듯.
+- 침묵: "Ik lieg niet. Ik zwijg soms." 앞의 긴 정적과, 문간에서 "Meestal, meneer De Vries. Niet altijd."를 돌아보지 않고 말하는 장면을 살린다. 마지막 "Achtentwintig dagen."은 두 사람이 다른 온도로 — 야스민은 무겁게, 브람은 결심하듯.
 
 ## 학습 포인트 정리
 - 돌려 말하기(완곡 화법): een ontwikkeling rond het pand(= 문제가 생겼다) / Officieel… Onofficieel… / Dat heb ik niet gezegd. — U liet het me raden. / Ik zeg niets. Ik informeer. / Als ik u was, zou ik die zin onthouden.
 - 진위 확인하기: Mag ik u iets direct vragen? / Bestaat dat bod echt? / Dat is geen antwoord. / Kunnen we het zien? — Dat is vertrouwelijk. / Ik lieg niet. Ik zwijg soms. Dat is iets anders.
 - 부동산·거래 어휘(C1): het bod, een tegenbod, de belegger, een internationale partij, de tegenpartij, onder voorbehoud van financiering, de due diligence(실사), de transactie, de directie, uitponden(건물을 세대별로 쪼개 파는 것), de bedrijfsruimte, de hoogste bieder, herfinancieren, de jaarrekening.
 - 비교와 가치 판단: Een hoger bod met voorbehoud is misschien minder waard dan een lager bod zonder voorbehoud. / Tweehonderdduizend meer dan onze schatting.
-- 마감과 계획: Hoeveel tijd hebben we? / De directie neemt op één april een besluit. / Dat is over zevenentwintig dagen. / Morgen om negen uur bel ik… Om tien uur… En zaterdag: een extra ledenvergadering.
+- 마감과 계획: Hoeveel tijd hebben we? / De directie neemt op één april een besluit. / Dat is over achtentwintig dagen. / Morgen om negen uur bel ik… Om tien uur… En zaterdag: een extra ledenvergadering.
 - 관용 표현: ter zake komen(본론으로 들어가다) / kort van tevoren(촉박하게) / iets loslaten(정보를 흘리다) / Zou zes uur schikken?(6시 괜찮으시겠습니까? — 격식 메일체).
 
 ## 속어 노트
@@ -160,7 +160,7 @@ Bram : (zet een rij glazen op de bar) Zevenentwintig dagen. (schenkt in) Op het 
 - 문화 메모: uitponden은 네덜란드 임대 시장에서 논란이 큰 관행이다. 4월 1일(1 april)은 네덜란드에서도 만우절이라 브람이 농담을 한다. 이 화의 펀드·투자자·금액은 모두 가상이다.
 
 ## 한글 해석
-(3월 4일 목요일, 5시 반. 't 후커. 밖에는 비가 온다. 브람이 잔을 헹군다. 오파 케이스는 단골 테이블에 앉아 얼음 일기를 쓰고 있다. 벽에는 밀라의 로고와 모금 온도계(€412,000)가 그려진 "기와 한 장을 사세요" 포스터가 붙어 있다.)
+(3월 4일 목요일, 5시 반. 't 훅여. 밖에는 비가 온다. 브람이 잔을 헹군다. 오파 케이스는 단골 테이블에 앉아 얼음 일기를 쓰고 있다. 벽에는 밀라의 로고와 모금 온도계(€412,000)가 그려진 "기와 한 장을 사세요" 포스터가 붙어 있다.)
 브람 : 케이스, 한 시간째 그 공책에 뭘 쓰세요. 얼음은 다 녹았어요. 3월이에요.
 오파 케이스 : 그러니까 쓰는 거야. 기억나는 걸 적어 두는 거지. 잊어버리기 전에.
 브람 : 뭐가 기억나는데요?
@@ -228,7 +228,7 @@ Bram : (zet een rij glazen op de bar) Zevenentwintig dagen. (schenkt in) Op het 
 판 로이옌 씨 : 그럼 아주 잘하고 계시네요.
 야스민 : 저희한테 시간이 얼마나 있어요?
 판 로이옌 씨 : 경영진이 4월 1일에 결정합니다. 그때 테이블 위에 있는 건 논의되겠죠. 없는 건… (두 손을 펼친다)
-마리커 : 4월 1일. 27일 남았네요.
+마리커 : 4월 1일. 28일 남았네요.
 브람 : 4월 1일이라. 만우절 농담이면 좋겠네.
 판 로이옌 씨 : (웃지 않는다) 유감스럽게도 아닙니다, 더 윗 씨.
 야스민 : 판 로이옌 씨. 직접적으로 하나 여쭤봐도 될까요?
@@ -252,7 +252,7 @@ Bram : (zet een rij glazen op de bar) Zevenentwintig dagen. (schenkt in) Op het 
 야스민 : 위원장이니까요. 많이 알아야죠.
 판 로이옌 씨 : (문가에서) 4월 1일. 서면으로. 가능하면 시청 편지를 첨부해서요. (잠시 뒤) 갖고 계시다면요.
 마리커 : (작게) 어떻게 알고…
-오파 케이스 : (물잔을 든다) 함께 버티는 사람은 대개 정의를 찾는 법이지.
+오파 케이스 : (물잔을 든다) 함께 서 있는 사람은 대개 자기 권리를 찾는 법이지.
 (판 로이옌이 문손잡이에 손을 얹은 채 서 있다. 돌아보지 않는다.)
 판 로이옌 씨 : 대개는요, 더 프리스 씨. 늘 그런 건 아니죠. (문을 연다) 안녕히 계십시오.
 (문이 닫힌다. 문 위의 종이 여운을 남기며 울린다. 아무도 말이 없다.)
@@ -278,13 +278,13 @@ Bram : (zet een rij glazen op de bar) Zevenentwintig dagen. (schenkt in) Op het 
 야스민 : 난 자기 일 하는 사람을 봤는데.
 마리커 : 맞아요. 그런데 세 가지를 줬어요. 날짜. 조건부라는 것. 그리고 시청 편지 힌트. 그럴 필요 없잖아요. 상대편은 그런 거 안 해요.
 브람 : (작게) 상대편이 되고 싶지 않은 게 아니라면.
-오파 케이스 : 뷔쉼. (아직 바 뒤에 걸려 있는 신터클라스 카드를 본다. 안의 사진 옆이다) 뷔쉼엔 4만 명이 산다더라. 리아 말로는.
+오파 케이스 : 뷔쉼. (아직 바 뒤에 걸려 있는 신터클라스 카드를 본다. 브람의 아내 안의 사진 옆이다) 뷔쉼엔 3만 명이 산다더라. 리아 말로는.
 야스민 : 그만해요, 케이스. 누구였는지는 중요하지 않아요. 지금 우리가 뭘 하느냐가 중요하죠.
 브람 : 그래서 이제 뭘 하는데, 위원장님?
-야스민 : (일어나 휴대폰을 집는다) 내일 9시에 데커한테 전화할게요. 그 제안이 진짜인지 확인해야 해요. 10시엔 사네. 11시엔 은행. 그리고 토요일엔 임시 조합원 총회.
+야스민 : (일어나 휴대폰을 집는다) 내일 9시에 데커한테 전화할게요. 그 제안이 진짜인지 확인해야 해요. 10시엔 산너. 11시엔 은행. 그리고 토요일엔 임시 조합원 총회.
 마리커 : 그리고 전 오늘 밤에 계산할게요.
 브람 : 넌 자. (잠시 뒤) 자정 넘어서겠지. 내가 널 알지.
 마리커 : (미소 짓는다) 자정 넘어서요.
 오파 케이스 : (얼음 일기를 덮는다) 적어 둬야지. "3월 4일. 얼음은 다 녹았다. 하지만 흥미진진해진다."
-야스민 : 27일.
-브람 : (바에 잔을 한 줄로 놓는다) 27일. (술을 따른다) 이 집을 위하여.
+야스민 : 28일.
+브람 : (바에 잔을 한 줄로 놓는다) 28일. (술을 따른다) 이 집을 위하여.

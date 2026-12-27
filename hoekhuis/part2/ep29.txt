@@ -65,20 +65,20 @@ Lisa : (aan de telefoon) Bel de klant. Nu. Voordat je te laat bent. Dat is beter
 Jesse : Ja. Je hebt gelijk. Wat moet ik zeggen?
 Lisa : Gewoon de waarheid. "Door de tramstaking kom ik ongeveer twintig minuten later. Mijn excuses. Ik kom op de fiets." Iedereen weet van de staking.
 Jesse : Oké. En jij? Hoe kom jij naar het ziekenhuis?
-Lisa : Ik ben al hier. Ik ben om zes uur vertrokken. Op de fiets. Ik wist het gisteren al.
+Lisa : Ik ben er al. Ik ben om zes uur vertrokken. Op de fiets. Ik wist het gisteren al.
 Jesse : Natuurlijk wist je het al. Jij weet alles al.
 Lisa : Ik lees het nieuws, Jesse. Jij leest alleen memes.
 Jesse : (lacht) Touché. Tot vanavond. Ik kook. Pasta.
 Lisa : Je kookt elke keer pasta.
 Jesse : Het is mijn specialiteit. (hangt op en belt opnieuw) Goedemorgen, met Jesse van Dijk van het bureau. Ik bel even over onze afspraak van half negen...
 (Vijf uur 's middags. Café 't Hoekje. Marieke en Jesse zitten aan de bar met een drankje. Daan komt binnen met twee fietsen aan de hand. Lisa komt net binnen, nog in haar uniform onder haar jas.)
-Daan : Zo. Mijn fietsen zijn terug. Allemaal heel. En ik heb vandaag tweehonderdvijftig euro verdiend.
+Daan : Zo. Mijn fietsen zijn terug. Allemaal heel. En ik heb vandaag tweehonderdvijftig euro verdiend. Met verhuur en reparaties.
 Jesse : Aan ellende. Je bent een rampenprofiteur.
 Daan : Een rampenhelper. Dat is iets anders.
 Lisa : Hoe was jouw presentatie, Jesse?
 Jesse : (trots) Goed! Ik was zeventien minuten te laat. Maar ik had gebeld. En de klant zei: "Geen probleem. De helft van ons team is er ook nog niet."
 Marieke : Zie je? Bellen helpt altijd.
-Jesse : En ik ben in de zwaarste versnelling over de brug bij het IJ gefietst. Ik kwam aan als een tomaat.
+Jesse : En na de pont over het IJ ben ik in recordtijd naar de werf gefietst. Ik kwam aan als een tomaat.
 Lisa : Hoe was de bedrijfsarts, Marieke?
 Marieke : (glimlacht) Goed. Echt goed. Hij zegt dat ik vooruitga. Ik mag over twee weken voor halve dagen terug. Eerst twee dagen per week.
 Daan : Dat is mooi nieuws!
@@ -91,7 +91,7 @@ Daan : En?
 Marieke : Hij zei: "Ze hebben gelijk. In mijn tijd hebben we twee keer gestaakt. In 1979 en in 1983. Ik stond zelf bij de remise met een bord." En toen zei hij: "Maar vertel het niet aan Bram. Die vindt dat staken voor luie mensen is."
 Daan : (lacht) Bram vindt alles voor luie mensen. Behalve zijn eigen middagdutje.
 Jesse : Kees heeft gestaakt? Onze Kees? Met een bord?
-Marieke : Hij heeft een foto. Uit de krant. Ik heb hem gezien. Hij was dertig jaar jonger en had een enorme snor.
+Marieke : Hij heeft een foto. Uit de krant. Ik heb hem gezien. Hij was ruim veertig jaar jonger en had een enorme snor.
 Lisa : Dat wil ik zien!
 Jesse : Kees met een snor. Dat kan ik me niet voorstellen.
 Marieke : Hij zag eruit als een filmster uit de jaren zeventig. Truus stond naast hem op de foto. Met een bord: "Ook onze mannen verdienen rust."
@@ -102,8 +102,8 @@ Lisa : Romantischer dan pasta.
 Jesse : Niets is romantischer dan pasta. Vraag maar aan de Italianen.
 Daan : Wanneer is de staking voorbij?
 Jesse : (kijkt op zijn telefoon) Morgen rijden ze weer. Maar ze dreigen met meer acties. Als er geen akkoord komt.
-Lisa : Dan moet ik een vaste fiets regelen. Mijn oude fiets is te klein. En de ketting valt er steeds af.
-Daan : (glimlacht) Een vaste fiets? Kom maar langs. Ik heb een mooie. Voor een verpleegkundige: korting.
+Lisa : Dan moet ik een betere fiets regelen. Mijn oude fiets is te klein. En de ketting valt er steeds af.
+Daan : (glimlacht) Een betere fiets? Kom maar langs. Ik heb een mooie. Voor een verpleegkundige: korting.
 Jesse : Hé! Ik kreeg geen korting!
 Daan : Jij redt geen levens, Jesse. Jij maakt presentaties.
 Jesse : Presentaties kunnen ook levens redden. Als ze goed zijn.
@@ -172,7 +172,7 @@ Jesse : Elke dag. Tot ik ook korting krijg.
 마리커 : 확실해? 앱에서 다시 잘 확인해 봐.
 예서 : (확인한다) "페리는 시간표대로 운항합니다." 좋았어. 근데 페리까지 어떻게 가지? 중앙역 뒤에 있잖아요?
 마리커 : 걸어서. 20분. 아니면 자전거.
-예서 : 제 자전거는 보스 엔 로머르에 있어요. 리사네 집에요. 어젯밤엔 산더르네서 잤어요. 소파에서요. 마지막으로요. 남은 짐 챙기려고요.
+예서 : 제 자전거는 보스 엔 로머르에 있어요. 리사네 집에요. 어젯밤엔 산더네서 잤어요. 소파에서요. 마지막으로요. 남은 짐 챙기려고요.
 마리커 : 그럼 문제가 있네. (시계를 본다) 나도 그렇고. 자위다스까지 걸어가면 한 시간이야.
 예서 : 택시는요?
 마리커 : (앱을 본다) 오늘 택시는 45유로야. 대기 시간은 40분이고. 다들 택시를 잡으려고 해.
@@ -225,13 +225,13 @@ Jesse : Elke dag. Tot ik ook korting krijg.
 리사 : 넌 맨날 파스타야.
 예서 : 내 특기니까. (전화를 끊고 다시 건다) 안녕하세요, 에이전시의 예서 판 데이크입니다. 8시 반 미팅 건으로 잠깐 전화드렸는데요...
 (오후 5시. 카페 't 훅여. 마리커와 예서가 바에 앉아 음료를 마시고 있다. 단이 자전거 두 대를 끌고 들어온다. 리사가 재킷 안에 아직 근무복을 입은 채 막 들어온다.)
-단 : 자. 자전거 다 돌아왔어요. 전부 멀쩡하게. 그리고 오늘 250유로 벌었어요.
+단 : 자. 자전거 다 돌아왔어요. 전부 멀쩡하게. 그리고 오늘 250유로 벌었어요. 대여랑 수리로요.
 예서 : 남의 불행으로요. 재난으로 돈 버는 사람이네.
 단 : 재난 도우미지. 그건 다른 거야.
 리사 : 예서, 발표는 어땠어?
 예서 : (뿌듯하게) 좋았어! 17분 늦었어. 근데 전화를 했잖아. 그랬더니 고객이 그러더라: "괜찮아요. 우리 팀 절반도 아직 안 왔어요."
 마리커 : 거봐? 전화는 언제나 도움이 돼.
-예서 : 그리고 IJ 다리를 제일 무거운 기어로 넘었어요. 도착했을 땐 토마토였어요.
+예서 : 그리고 페리로 IJ강을 건넌 다음 부두까지 기록적인 속도로 달렸어요. 도착했을 땐 토마토였어요.
 리사 : 마리커 씨, 산업의는 어땠어요?
 마리커 : (미소 지으며) 좋았어요. 정말 좋았어요. 나아지고 있대요. 2주 뒤부터 반일 근무로 복귀해도 된대요. 처음엔 일주일에 이틀이요.
 단 : 좋은 소식이네요!
@@ -244,7 +244,7 @@ Jesse : Elke dag. Tot ik ook korting krijg.
 마리커 : 그러더라: "그 사람들 말이 맞아. 우리 때도 두 번 파업했어. 1979년이랑 1983년에. 나도 직접 차고 앞에 피켓 들고 서 있었지." 그리고 이렇게 말했어: "그래도 브람한텐 말하지 마. 파업은 게으른 사람들이나 하는 거라고 생각하거든."
 단 : (웃는다) 브람은 뭐든 게으른 사람들이 하는 거래요. 자기 낮잠만 빼고.
 예서 : 케이스가 파업을 했다고요? 우리 케이스가? 피켓 들고?
-마리커 : 사진도 있어. 신문에 난 거. 내가 봤어. 30년은 젊고 콧수염이 엄청났어.
+마리커 : 사진도 있어. 신문에 난 거. 내가 봤어. 40년도 더 젊고 콧수염이 엄청났어.
 리사 : 그거 보고 싶어요!
 예서 : 콧수염 난 케이스. 상상이 안 돼요.
 마리커 : 70년대 영화배우 같았어. 트뤼스가 사진에서 그 옆에 서 있었어. 피켓을 들고: "우리 남편들도 쉴 권리가 있다."
@@ -255,8 +255,8 @@ Jesse : Elke dag. Tot ik ook korting krijg.
 예서 : 파스타보다 로맨틱한 건 없어. 이탈리아 사람들한테 물어봐.
 단 : 파업은 언제 끝나요?
 예서 : (휴대폰을 보며) 내일은 다시 다녀요. 근데 합의가 안 되면 더 큰 행동을 하겠대요.
-리사 : 그럼 제대로 된 자전거를 하나 장만해야겠어요. 지금 자전거는 너무 작아요. 그리고 체인이 자꾸 빠져요.
-단 : (미소 지으며) 제대로 된 자전거? 들러요. 좋은 게 하나 있어요. 간호사한텐: 할인.
+리사 : 그럼 더 좋은 자전거를 하나 장만해야겠어요. 지금 자전거는 너무 작아요. 그리고 체인이 자꾸 빠져요.
+단 : (미소 지으며) 더 좋은 자전거? 들러요. 좋은 게 하나 있어요. 간호사한텐: 할인.
 예서 : 야! 난 할인 안 해 줬잖아!
 단 : 넌 생명을 구하지 않잖아, 예서. 넌 발표를 하지.
 예서 : 발표도 생명을 구할 수 있어요. 잘하면요.

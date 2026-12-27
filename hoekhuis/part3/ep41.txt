@@ -13,7 +13,7 @@ Meester Jeroen : (lacht) Goed. Dit is een startgesprek. Dat doen we met alle kin
 Emre : Moet ik ook iets zeggen?
 Meester Jeroen : Natuurlijk. Jij bent de belangrijkste persoon aan deze tafel.
 Emre : (gaat rechtop zitten) Oké.
-Meester Jeroen : Ik wil beginnen met een vraag aan jou, Emre. Hoe vind je het in groep 8? Je zit hier nu zes weken.
+Meester Jeroen : Ik wil beginnen met een vraag aan jou, Emre. Hoe vind je het in groep 8? Je zit hier nu acht weken.
 Emre : Goed. Leuker dan groep 7. Maar ook moeilijker.
 Meester Jeroen : Wat vind je leuker?
 Emre : De projecten. Over de Gouden Eeuw. En dat we zelf mogen kiezen wat we lezen.
@@ -21,7 +21,7 @@ Meester Jeroen : En wat vind je moeilijker?
 Emre : (aarzelt) Begrijpend lezen. Die teksten zijn zo lang. En dan moet je vragen beantwoorden. En de vragen zijn altijd een beetje een strikvraag.
 Meester Jeroen : (glimlacht) Dat vinden veel kinderen. Dank je voor je eerlijkheid. Mevrouw Aksoy... Yasmin. Hoe ervaar jij het thuis?
 Yasmin : Hij gaat met plezier naar school. Dat merk ik. Hij vertelt veel over de Gouden Eeuw. Vorige week wist hij meer over Rembrandt dan ik.
-Emre : Rembrandt woonde hier vlakbij! In de Rozengracht. Toen hij arm was.
+Emre : Rembrandt woonde hier vlakbij! Op de Rozengracht. Toen hij arm was.
 Meester Jeroen : Helemaal goed. Dat heb je goed onthouden.
 Yasmin : Maar ik merk ook dat hij thuis soms... afgeleid is. Hij maakt zijn huiswerk, maar zijn hoofd is ergens anders.
 Meester Jeroen : Dat wilde ik ook bespreken. Maar eerst het goede nieuws. Mag ik?
@@ -87,7 +87,7 @@ Emre : Wat betekent dat?
 Meester Jeroen : Dat je kunt kiezen, Emre. Als je hard werkt. Je bent slim genoeg voor veel scholen. Het gaat erom wat bij jou past.
 Emre : Ik wil naar een school met een werkplaats. En met geschiedenis.
 Yasmin : Zo'n school bestaat niet, schat.
-Meester Jeroen : Nou... er zijn scholen met technasium. Daar doe je projecten. Met je handen én met je hoofd. Misschien is dat iets om te bekijken. Op de open dagen.
+Meester Jeroen : Nou... er zijn scholen met een technasium. Daar doe je projecten. Met je handen én met je hoofd. Misschien is dat iets om te bekijken. Op de open dagen.
 Emre : Technasium! Mama, dat klinkt als iets van Daan!
 Yasmin : (glimlacht) Dat klinkt als iets voor jou.
 Meester Jeroen : We hebben nog tijd. De open dagen zijn in januari en februari. Ga er samen naartoe. Kijk rond. Stel vragen.
@@ -130,7 +130,7 @@ Emre : Ik zal het vriendelijk zeggen. Met een tekening van een kerstboom.
 - g/ch: goedemiddag, gemiddelde, geschiedenis, Gouden Eeuw, groep, gesprek, Rozengracht — g는 목구멍의 [χ]. 'gemiddelde'에서 ge-와 -del-을 뭉개지 말 것: ge-MID-del-de.
 - ui: huis, thuis, huiswerk, uit, luisteren, verhuizen — [œy]. 'Ik wil niet verhuizen'의 verhuizen은 ver-HUI-zen, ui에 강세.
 - ij/ei: tijd, tijdens, schrijven, begrijpend, aardrijkskunde, vriendelijk / afgeleid, eigen, eigenlijk, eerlijkheid — [ɛi]. 'erfelijk', 'eerlijk'의 -lijk은 [lək]으로 약하게.
-- eu: deur, leuker, gebeuren, nieuwsgierig, spreekbeurt / Eeuw의 eeuw는 [eːu] — eu와 다른 소리. 'Gouden Eeuw'와 'leuker'를 비교해 읽는다.
+- eu: deur, leuker, gebeuren, spreekbeurt / Eeuw의 eeuw는 [eːu] — eu와 다른 소리(nieuwsgierig의 ieuw [iu]도 eu가 아니다). 'Gouden Eeuw'와 'leuker'를 비교해 읽는다.
 - oe/uu: oe [u] groep, boek, stoel, broer, moeder, voetbal, doorstroomtoets, Jeroen / uu [y] buurt, buurman, trambestuurder. 'Jeroen'은 je-ROEN.
 - sch: school, scholen, schooladvies, schat, geschiedenis, misschien / schrijven, schrijfopdracht — sch는 [sχ]. 'schrijven'은 s-ch-r를 한 덩어리로.
 - 상담 억양: 선생님의 칭찬과 우려는 같은 따뜻한 톤으로, 우려를 꺼낼 때만 속도를 늦추고 "Mag ik dat nu bespreken?"에서 잠시 쉰다. 야스민은 처음엔 공손하고 조금 긴장한 톤, 집 이야기를 할 때 숨을 들이쉬는 쉼을 살린다.
@@ -161,7 +161,7 @@ Emre : Ik zal het vriendelijk zeggen. Met een tekening van een kerstboom.
 에므레 : 저도 뭘 말해야 해요?
 예룬 선생님 : 당연하지. 이 테이블에서 네가 제일 중요한 사람이야.
 에므레 : (똑바로 앉는다) 알겠어요.
-예룬 선생님 : 먼저 너한테 질문 하나로 시작하고 싶어, 에므레. 8학년은 어때? 이제 6주 됐지.
+예룬 선생님 : 먼저 너한테 질문 하나로 시작하고 싶어, 에므레. 8학년은 어때? 이제 8주 됐지.
 에므레 : 좋아요. 7학년보다 재밌어요. 그런데 더 어려워요.
 예룬 선생님 : 뭐가 더 재밌어?
 에므레 : 프로젝트요. 황금시대에 관한 거요. 그리고 읽을 걸 우리가 직접 고를 수 있는 거요.

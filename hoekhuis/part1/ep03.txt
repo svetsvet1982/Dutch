@@ -1,5 +1,5 @@
 # 1부 3화. Lawaai na tienen (10시 이후의 소음)
-난이도: A2~B1 | 장소: 건물 4층 산더르의 집 → 건물 현관 → 카페 't Hoekje | 시간: 4월 초 금요일 밤 10시 40분 → 이튿날 토요일 오후 1시 15분
+난이도: A2~B1 | 장소: 건물 4층 산더의 집 → 건물 현관 → 카페 't Hoekje | 시간: 4월 초 금요일 밤 10시 40분 → 이튿날 토요일 오후 1시 15분
 등장인물: Jesse, Sander, Mevrouw Smit, Bram
 학습 포인트: 정중한 항의 · kunnen/moeten/mogen · 사과
 
@@ -91,7 +91,7 @@ Jesse : Een goed hart? Waar dan? Ik heb het niet gezien.
 Bram : Toen de vrouw van Kees overleed, bracht ze hem elke dag soep. Een jaar lang.
 Jesse : Echt? Elke dag?
 Bram : Elke dag. Ze praat streng, maar ze doet lief.
-Jesse : Hm. Ik moet haar sorry zeggen. Maar hoe?
+Jesse : Hm. Ik moet sorry tegen haar zeggen. Maar hoe?
 Bram : Gewoon eerlijk. Geen grapjes. Ze houdt niet van grapjes.
 Jesse : Geen grapjes? Dat wordt moeilijk voor mij.
 Bram : (kijkt naar de deur) Nou, je kunt meteen oefenen. Daar is ze.
@@ -134,7 +134,7 @@ Mevrouw Smit : Moeten? Nee hoor. Je mág het doen. Dat is nog mooier. (neemt haa
 ## 낭독 포인트
 - g/ch: gebeld, geschreeuw, gaat, gewone, gisteravond, gelijk, grappig, gek → g[ɣ]. "geschreeuw"는 g + sch[sx]가 이어지니 천천히: ge-schreeuw.
 - ui: zet de muziek uit, uitgerekend, juist, opruimen, naar huis → ui[œy]. buurvrouw·buren의 uu[y]와 섞이지 않게 입을 더 벌린다.
-- ij/ei: vrijdag, mijn, spijt, vijf, bijna, voorbij(ij) / zei, moeilijk의 ei → 같은 소리 '에이'. 단, 어미 -lijk는 [lək](럭)으로 약하게: natuurlijk, eerlijk, makkelijk, vrolijk, onmogelijk, gelijk.
+- ij/ei: vrijdag, mijn, spijt, vijf, bijna, voorbij(ij) / zei의 ei → 같은 소리 '에이'. 단, 어미 -lijk는 [lək](럭)으로 약하게: natuurlijk, moeilijk, eerlijk, makkelijk, vrolijk, onmogelijk. (gelijk은 예외: -lijk에 강세가 있어 [ɣəˈlɛik]로 온전히 읽는다.)
 - eu: gebeurd, gebeuren, sigarettenpeuken → eu[øː], 입술을 둥글게 한 '외'. "Het zal niet meer gebeuren"을 또박또박. (geschreeuw의 eeuw는 eu가 아니라 ee+uw.)
 - oe/uu: moe, goed, doe, Poes(oe[u]) / buurvrouw, buren, muren(uu[yː]). "buren"과 "Poes"를 번갈아 읽어 [y]와 [u]를 구별한다.
 - sch: geschreeuw → s+ch. "Shit"는 영어식 [ʃ]로 읽는다.
@@ -144,7 +144,7 @@ Mevrouw Smit : Moeten? Nee hoor. Je mág het doen. Dat is nog mooier. (neemt haa
 ## 학습 포인트 정리
 - 정중한 항의: Weet u hoe laat het is? / Ik hoor uw muziek in mijn slaapkamer. / Kunnen jullie de muziek zachter zetten? Alstublieft. / Zachter is niet genoeg. / Het gaat om de muziek.
 - kunnen(할 수 있다·부탁): Kunnen jullie …? / Dat kan. / Je kunt meteen oefenen. / Vroeger kon je hier gewoon wonen.
-- moeten(해야 한다): Hij moet uit. / Ik moet morgen om zes uur op. / Ik moet haar sorry zeggen. / Moet ik die opruimen?
+- moeten(해야 한다): Hij moet uit. / Ik moet morgen om zes uur op. / Ik moet sorry tegen haar zeggen. / Moet ik die opruimen?
 - mogen(해도 된다·허락): Mag ik een voorstel doen? / Mag ik even iets zeggen? — Dat mag. / Je mág het doen.
 - 마지막 장면의 핵심 대비: Moeten? Nee hoor. Je mág het doen. → 의무(moeten)와 허락(mogen)을 뒤집어 말하는 네덜란드식 유머.
 - 사과: Sorry. / Het spijt me van gisteravond. / Dat was niet oké. / Dat had ik wel moeten doen. / Het zal niet meer gebeuren. / Als excuus.
@@ -157,32 +157,32 @@ Mevrouw Smit : Moeten? Nee hoor. Je mág het doen. Dat is nog mooier. (neemt haa
 - jongeman (속어 아님): 나이 든 사람이 젊은 남성을 부를 때 쓰는 약간 훈계조의 호칭.
 
 ## 한글 해석
-(금요일 밤 10시 40분. 운하변 건물 4층, 산더르의 집. 음악이 크게 틀어져 있다. 방 안에 친구 여섯 명이 앉아 있다. 예서는 스피커 옆에 서 있다.)
-예서 : 산더르! 이거 더 크게 틀어야 돼! 내 노래야!
-산더르 : 안 돼, 야. 벌써 늦었어. 거의 11시야.
+(금요일 밤 10시 40분. 운하변 건물 4층, 산더의 집. 음악이 크게 틀어져 있다. 방 안에 친구 여섯 명이 앉아 있다. 예서는 스피커 옆에 서 있다.)
+예서 : 산더! 이거 더 크게 틀어야 돼! 내 노래야!
+산더 : 안 돼, 야. 벌써 늦었어. 거의 11시야.
 예서 : 11시? 안 늦었어. 금요일이잖아!
-산더르 : 그렇긴 한데, 여기 벽이 얇아. 진짜 엄청 얇아.
+산더 : 그렇긴 한데, 여기 벽이 얇아. 진짜 엄청 얇아.
 예서 : 에이, 금요일엔 다들 안 자잖아.
-산더르 : 다 그런 건 아니지. 3층 케이스 할아버지는 9시에 주무셔.
+산더 : 다 그런 건 아니지. 3층 케이스 할아버지는 9시에 주무셔.
 예서 : 케이스? 그분은 이제 아무것도 안 들리시잖아, 야.
-산더르 : 그런 말 안 하는 게 좋을걸. 케이스는 다 들으셔.
+산더 : 그런 말 안 하는 게 좋을걸. 케이스는 다 들으셔.
 예서 : (웃는다) 알았어, 알았어. 한 곡만 더. 그다음에 줄일게.
-산더르 : 한 곡. 약속?
+산더 : 한 곡. 약속?
 예서 : 약속. 야, 맥주 더 마실 사람?
-산더르 : 나 하나 더 줘.
+산더 : 나 하나 더 줘.
 예서 : 갑니다. 맥주 하나, 노래 한 곡.
 (초인종이 울린다. 두 번, 길게.)
-산더르 : 젠장. 누구야, 이 시간에?
+산더 : 젠장. 누구야, 이 시간에?
 예서 : 피자? 누가 피자 시켰어?
-산더르 : 아니. 피자 아니야. 저렇게 누르는 사람은 옆집 아주머니밖에 없어.
+산더 : 아니. 피자 아니야. 저렇게 누르는 사람은 옆집 아주머니밖에 없어.
 예서 : 무슨 옆집 아주머니?
-산더르 : 스미트 부인. 옆 건물. 음악 꺼, 빨리!
+산더 : 스미트 부인. 옆 건물. 음악 꺼, 빨리!
 예서 : 진정해. 내가 문 열게. 나 이웃 대하는 거 잘해.
-산더르 : 네가? 너 여기 살지도 않잖아!
+산더 : 네가? 너 여기 살지도 않잖아!
 예서 : 그러니까 더 좋지. 그분은 아직 날 모르잖아. (문 쪽으로 간다)
 (예서가 가파른 계단을 내려가 현관문을 연다. 문 앞에 스미트 부인이 잠옷 가운 차림으로 회색 고양이를 안고 서 있다.)
-스미트 부인 : 안녕하세요. 산더르 씨인가요?
-예서 : 아니요, 저는 예서예요. 산더르 친구요. 안녕하세요, 부인.
+스미트 부인 : 안녕하세요. 산더 씨인가요?
+예서 : 아니요, 저는 예서예요. 산더 친구요. 안녕하세요, 부인.
 스미트 부인 : 스미트예요. 옆집에 살아요. 지금 몇 시인지 아세요?
 예서 : 어... 11시쯤이요?
 스미트 부인 : 11시 10분 전이에요. 그리고 댁의 음악이 우리 집 침실에서 들려요.
@@ -198,7 +198,7 @@ Mevrouw Smit : Moeten? Nee hoor. Je mág het doen. Dat is nog mooier. (neemt haa
 스미트 부인 : 그건 예의예요, 젊은이. 어디 적혀 있을 필요가 없죠.
 예서 : 네. 아니요. 당연하죠.
 스미트 부인 : 음악 소리 좀 줄여 줄 수 있어요? 부탁해요.
-예서 : 네, 물론이죠. 그럴게요. 산더르한테 바로 말할게요.
+예서 : 네, 물론이죠. 그럴게요. 산더한테 바로 말할게요.
 스미트 부인 : 줄이는 걸로는 안 돼요. 꺼야 해요.
 예서 : 꺼요? 아예요? 그래도 금요일인데...
 스미트 부인 : 나는 내일 6시에 일어나야 해요. 노르더르마르크트에서 언니 치즈 가판대를 도와요.
@@ -219,17 +219,17 @@ Mevrouw Smit : Moeten? Nee hoor. Je mág het doen. Dat is nog mooier. (neemt haa
 예서 : 부인도요, 스미트 부인. 그리고 시끄럽게 해서 죄송해요. 진짜로요.
 스미트 부인 : (잠시 그를 쳐다보며) 흠. 두고 보죠. 가자, 푸스.
 (부인이 걸어간다. 예서가 문을 닫고 계단을 뛰어 올라간다.)
-산더르 : 어때? 살아 있냐?
+산더 : 어때? 살아 있냐?
 예서 : 겨우. 그분 완전 장군이야.
-산더르 : 내가 말했잖아. 뭐라고 약속했어?
+산더 : 내가 말했잖아. 뭐라고 약속했어?
 예서 : 음악 줄이기. 그리고 11시에 끄기.
-산더르 : 11시? 벌써 11시 5분 전이야!
+산더 : 11시? 벌써 11시 5분 전이야!
 예서 : 그러네... 그건 계산을 못 했다.
-산더르 : (음악을 끈다) 자, 얘들아, 파티 끝났다.
-예서 : 미안, 산더르. 내일 내가 그분한테 찾아갈게. 꽃이라도 들고.
-산더르 : 꽃? 스미트 부인한테? 차라리 고양이 사료를 가져가.
+산더 : (음악을 끈다) 자, 얘들아, 파티 끝났다.
+예서 : 미안, 산더. 내일 내가 그분한테 찾아갈게. 꽃이라도 들고.
+산더 : 꽃? 스미트 부인한테? 차라리 고양이 사료를 가져가.
 (토요일 오후 1시 15분. 카페 't 훅여. 예서가 큰 커피를 앞에 두고 바에 앉아 있다. 피곤해 보인다.)
-브람 : 안녕! 아주 쌩쌩해 보이네, 그려.
+브람 : 안녕! 아주 쌩쌩해 보이네.
 예서 : 하하. 진짜 웃기네요, 브람. 머리가 엉망이에요.
 브람 : 어제 파티가 길었어?
 예서 : 아니요, 오히려 짧았어요. 11시에 끝났어요.
@@ -258,7 +258,7 @@ Mevrouw Smit : Moeten? Nee hoor. Je mág het doen. Dat is nog mooier. (neemt haa
 스미트 부인 : 그래요, 잘못이었죠.
 예서 : 이웃 생각을 안 했어요. 했어야 했는데요.
 스미트 부인 : 11시 반에도 길에서 사람들 소리가 들렸어요. 우리 집 창문 아래에서요.
-예서 : 그건 산더르 친구들이었어요. 집에 가는 길이었어요. 좀... 들떠 있었고요.
+예서 : 그건 산더 친구들이었어요. 집에 가는 길이었어요. 좀... 들떠 있었고요.
 스미트 부인 : 들떠 있었다. 그렇게 말할 수도 있겠네요.
 예서 : 다시는 이런 일 없을 거예요. 약속드려요.
 스미트 부인 : 약속은 쉽죠, 젊은이.
@@ -272,7 +272,7 @@ Mevrouw Smit : Moeten? Nee hoor. Je mág het doen. Dat is nog mooier. (neemt haa
 예서 : 네, 예서요. 그럼 저도... 리아라고 불러도 될까요?
 스미트 부인 : 아니. 너한테는 아직 당분간 스미트 부인이야.
 예서 : (웃으며) 알겠어요. 공평하네요.
-스미트 부인 : 너 지금 산더르네 사니?
+스미트 부인 : 너 지금 산더네 사니?
 예서 : 아니요, 사는 건 아니고요. 걔네 소파에서 자요. 벌써 3주째요.
 스미트 부인 : 3주를 소파에서? 그건 사는 게 아니지.
 예서 : 아니죠. 근데 암스테르담에서 방 구하는 건... 거의 불가능해요.

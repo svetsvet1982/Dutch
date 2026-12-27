@@ -14,7 +14,7 @@ Opa Kees : Sinds de zomer, denk ik. Die hittegolf. Toen begon het. Maar ik dacht
 Dr. Jansen : Bent u ook 's nachts benauwd? Als u plat ligt?
 Opa Kees : (aarzelt) Soms. Dan leg ik een extra kussen neer. Dan gaat het beter.
 Dr. Jansen : Hoeveel kussens gebruikt u nu?
-Opa Kees : Drie. Vroeger één. Truus zei altijd dat ik sliep als een plank.
+Opa Kees : Drie. Vroeger één. Truus zei altijd dat ik sliep als een blok.
 Dr. Jansen : En uw enkels? Zijn die weleens dik? Aan het eind van de dag?
 Opa Kees : (kijkt verbaasd) Hoe weet u dat? Ja. Mijn schoenen zitten 's avonds strak. 's Ochtends niet.
 Dr. Jansen : Bent u moe? Meer dan normaal?
@@ -25,7 +25,7 @@ Dr. Jansen : Goed. Dank u. Dat is heel duidelijk. Mag ik u even onderzoeken? Wil
 Opa Kees : (knoopt langzaam los) Mijn beste overhemd. Voor niks.
 Dr. Jansen : Het is niet voor niks. Het is voor mij. (luistert met de stethoscoop) Diep inademen... en uit. Nog een keer... en uit.
 Opa Kees : (ademt) Hoort u iets?
-Dr. Jansen : Even stil, meneer De Vries. (luistert lang) ... Zo. U mag weer aankleden. Ik meet nog even uw bloeddruk. En ik wil uw enkels zien.
+Dr. Jansen : Even stil, meneer De Vries. (luistert lang) ... Zo. U mag zich weer aankleden. Ik meet nog even uw bloeddruk. En ik wil uw enkels zien.
 (Dr. Jansen meet de bloeddruk en drukt met een duim op Kees' enkel. Er blijft een kuiltje staan.)
 Opa Kees : Daar blijft een gat in zitten. Net klei.
 Dr. Jansen : Dat heet oedeem. Vocht. (gaat zitten) Meneer De Vries, ik ga eerlijk tegen u zijn. Uw bloeddruk is hoog. Honderdzestig over vijfennegentig. En ik hoor iets aan uw longen. Een beetje vocht onderin.
@@ -58,7 +58,7 @@ Dr. Jansen : (glimlacht) Dan merkt u het verschil niet. En ik wil dat u zich elk
 Opa Kees : Mijn buurjongen heeft me geleerd hoe ik dingen in mijn telefoon zet. Emre. Hij is elf. Hij doet dat voor me.
 Dr. Jansen : Perfect. (pauze) Nog één ding. De trap. U woont twee hoog. Dat is eigenlijk niet ideaal met deze klachten.
 Opa Kees : (scherp) Ik ga niet verhuizen, dokter. Dat zegt iedereen nu. Het fonds. De makelaar. En nu u ook?
-Dr. Jansen : Nee, nee. Ik zeg niet dat u moet verhuizen. Traplopen is zelfs goed. Rustig. Met pauzes. (pauze) Maar ik hoorde over de renovatie. Mevrouw De Wit vertelde het. Als u tijdelijk ergens anders moet wonen, kan ik een medische verklaring schrijven. Dat u een woning op de begane grond nodig heeft. Of met een lift.
+Dr. Jansen : Nee, nee. Ik zeg niet dat u moet verhuizen. Traplopen is zelfs goed. Rustig. Met pauzes. (pauze) Maar ik hoorde over de renovatie. Meneer De Wit van het café vertelde het. Als u tijdelijk ergens anders moet wonen, kan ik een medische verklaring schrijven. Dat u een woning op de begane grond nodig heeft. Of met een lift.
 Opa Kees : (stil) Een verklaring. Dat ik zwak ben.
 Dr. Jansen : Nee. Een verklaring dat u recht heeft op een goede tijdelijke woning. Dat is iets anders. Het beschermt u.
 Opa Kees : (na een lange pauze) Ik zal erover nadenken. Ik bespreek het met de commissie. Ik ben vicevoorzitter.
@@ -66,7 +66,7 @@ Dr. Jansen : Dat heb ik gehoord. Dan moet uw hart nog lang meegaan. (staat op) D
 Opa Kees : Dank u, dokter. Ook voor uw eerlijkheid.
 (Dinsdagavond, zeven uur. De keuken van Opa Kees. Op tafel: een pot thee, een plastic zakje met pillen van de apotheek en een stapel brieven van de zorgverzekeraar. Yasmin zit naast hem met haar laptop.)
 Yasmin : Hartfalen. Kees, waarom heb je me niet meteen gebeld?
-Opa Kees : Ik heb je toch gebeld? Nu. Om zeven uur.
+Opa Kees : Ik heb je toch gebeld? Net. Om half zeven.
 Yasmin : Je ging om tien uur naar de dokter! Ik heb de hele dag op mijn telefoon gekeken.
 Opa Kees : Ik moest eerst zelf nadenken. Alleen. Met een kopje koffie. Op de bank bij de gracht.
 Yasmin : (zacht) Was je bang?
@@ -87,7 +87,7 @@ Yasmin : Dan betaal je elke maand voor iets wat je niet gebruikt. Die aanvullend
 Opa Kees : (rekent) Vierhonderdtwintig. Dat is meer dan het eigen risico.
 Yasmin : Precies. Als je die opzegt, heb je je eigen risico er al uit.
 Opa Kees : Mag dat? Opzeggen?
-Yasmin : Ja. Elk jaar mag je overstappen of je verzekering aanpassen. Vóór één januari. Je moet het vóór 31 december regelen.
+Yasmin : Ja. Elk jaar mag je overstappen of je verzekering aanpassen. Vóór één januari. Je moet het uiterlijk 31 december regelen.
 Opa Kees : Maar wat als ik volgend jaar wel fysiotherapie nodig heb? Voor mijn hart?
 Yasmin : Goede vraag. (zoekt op de laptop) Hartrevalidatie... dat valt meestal onder de basisverzekering. Als de cardioloog het voorschrijft. Daar heb je geen aanvullende verzekering voor nodig.
 Opa Kees : Hoe weet jij dat allemaal?
@@ -149,7 +149,7 @@ Opa Kees : Slecht. Dat weet ik nu al. Maar met een goed gevoel.
 ## 속어 노트
 - 이 화에는 [속어] 태그가 붙는 거친 표현이 없다.
 - uitblazen (구어): '숨을 돌리다, 한숨 돌리다'.
-- slapen als een plank (구어): '통나무처럼 자다' (네덜란드어는 '판자처럼').
+- slapen als een blok (구어): '통나무처럼 자다' (네덜란드어는 '나무토막처럼').
 - een pensioentje (축소형): 작은 연금 — -tje를 붙여 '쥐꼬리만 한' 느낌을 준다.
 - sluw (일상어): '교활한, 꾀 많은'. 친한 사이에서 칭찬처럼 쓰기도 한다.
 
@@ -208,7 +208,7 @@ Opa Kees : Slecht. Dat weet ik nu al. Maar met een goed gevoel.
 오파 케이스 : 이웃 꼬마가 휴대폰에 뭘 저장하는 법을 가르쳐 줬어요. 에므레요. 열한 살이에요. 그 애가 해 줄 겁니다.
 얀선 의사 : 완벽하네요. (잠시 뒤) 하나만 더요. 계단이요. 3층에 사시죠. 이런 증상이면 사실 이상적이진 않아요.
 오파 케이스 : (날카롭게) 저 이사 안 갑니다, 선생님. 요즘 다들 그 말이에요. 펀드도. 중개인도. 그런데 선생님까지요?
-얀선 의사 : 아니, 아니에요. 이사하셔야 한다는 게 아니에요. 계단 오르는 건 오히려 좋아요. 천천히. 쉬어 가면서요. (잠시 뒤) 그런데 리모델링 얘기를 들었어요. 더 윗 씨가 말해 줬어요. 임시로 다른 데 사셔야 하면 제가 진단서를 써 드릴 수 있어요. 1층 집이 필요하다고요. 아니면 엘리베이터가 있는 곳이요.
+얀선 의사 : 아니, 아니에요. 이사하셔야 한다는 게 아니에요. 계단 오르는 건 오히려 좋아요. 천천히. 쉬어 가면서요. (잠시 뒤) 그런데 리모델링 얘기를 들었어요. 카페 하시는 더 윗 씨가 말해 줬어요. 임시로 다른 데 사셔야 하면 제가 진단서를 써 드릴 수 있어요. 1층 집이 필요하다고요. 아니면 엘리베이터가 있는 곳이요.
 오파 케이스 : (침묵) 진단서라. 제가 약하다는.
 얀선 의사 : 아니요. 좋은 임시 주거를 받을 권리가 있다는 진단서죠. 그건 다른 거예요. 선생님을 보호해 주는 거예요.
 오파 케이스 : (한참 뒤) 생각해 보겠습니다. 위원회랑 의논해 볼게요. 제가 부위원장이거든요.
@@ -216,7 +216,7 @@ Opa Kees : Slecht. Dat weet ik nu al. Maar met een goed gevoel.
 오파 케이스 : 감사합니다, 선생님. 솔직하게 말씀해 주신 것도요.
 (화요일 저녁 7시. 오파 케이스의 부엌. 테이블 위에: 찻주전자, 약국에서 받은 약 봉지, 보험사에서 온 편지 더미. 야스민이 노트북을 들고 그의 옆에 앉아 있다.)
 야스민 : 심부전이라뇨. 케이스, 왜 바로 전화 안 하셨어요?
-오파 케이스 : 했잖니? 지금. 7시에.
+오파 케이스 : 했잖니? 방금. 6시 반에.
 야스민 : 10시에 병원 가셨잖아요! 하루 종일 휴대폰만 봤어요.
 오파 케이스 : 먼저 혼자 생각해야 했어. 혼자서. 커피 한 잔이랑. 운하 옆 벤치에서.
 야스민 : (조용히) 무서우셨어요?
@@ -237,7 +237,7 @@ Opa Kees : Slecht. Dat weet ik nu al. Maar met een goed gevoel.
 오파 케이스 : (계산한다) 420. 자기 부담금보다 많구나.
 야스민 : 맞아요. 그걸 해지하시면 자기 부담금이 벌써 빠지는 거예요.
 오파 케이스 : 그래도 되니? 해지해도?
-야스민 : 네. 매년 보험사를 바꾸거나 보험을 조정할 수 있어요. 1월 1일 전에요. 12월 31일 전에 처리하셔야 해요.
+야스민 : 네. 매년 보험사를 바꾸거나 보험을 조정할 수 있어요. 1월 1일 전에요. 12월 31일까지는 처리하셔야 해요.
 오파 케이스 : 그런데 내년에 정말 물리 치료가 필요하면? 심장 때문에?
 야스민 : 좋은 질문이에요. (노트북으로 검색한다) 심장 재활은... 보통 기본 보험으로 처리돼요. 심장내과 의사가 처방하면요. 그건 추가 보험 없어도 돼요.
 오파 케이스 : 넌 그걸 다 어떻게 아니?
@@ -259,7 +259,7 @@ Opa Kees : Slecht. Dat weet ik nu al. Maar met een goed gevoel.
 오파 케이스 : GVB 시절 내 사원 번호야. 그건 절대 안 잊어.
 야스민 : (웃는다) 그럴 줄 알았어요. (잠시 뒤) 소리 내서 말하진 마세요. 그건 케이스 거예요. 그리고 의사 선생님 말씀 들으세요. 약도요. 체중계도요.
 오파 케이스 : 난 체중계가 없는데.
-야스민 : 그럼 내일 하나 살게요. 모퉁이 약국에서요. 20유로요.
+야스민 : 그럼 내일 하나 살게요. 모퉁이 드러그스토어에서요. 20유로요.
 오파 케이스 : 20유로! 돈이 또 드는구나.
 야스민 : 그건 제가 낼게요. 치과에서 아끼신 돈으로요.
 오파 케이스 : (크게 웃는다) 넌 좋은 회계사이기도 하구나.

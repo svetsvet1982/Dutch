@@ -10,7 +10,7 @@ Jesse : Dank je wel, Ria. Dat je ons wilt helpen.
 Mevrouw Smit : Dertig jaar heb ik brieven getypt voor een advocaat. Eindelijk kan ik het zelf eens gebruiken. Wat is het probleem precies?
 Lisa : We betalen zeventienhonderd euro per maand. Voor een appartement van achtenvijftig vierkante meter in Bos en Lommer. Twee slaapkamers.
 Jesse : En vorige week las ik op internet dat dat misschien te veel is. Veel te veel.
-Yasmin : Daarom ben ik er. Er is een puntensysteem. Elke woning krijgt punten. Voor de oppervlakte, de keuken, de badkamer, de energielabel, de buitenruimte. Hoe meer punten, hoe hoger de maximale huur.
+Yasmin : Daarom ben ik er. Er is een puntensysteem. Elke woning krijgt punten. Voor de oppervlakte, de keuken, de badkamer, het energielabel, de buitenruimte. Hoe meer punten, hoe hoger de maximale huur.
 Mevrouw Smit : Het woningwaarderingsstelsel. Zo heet het officieel.
 Jesse : Wo-ning-waar-de-rings-stel-sel. Wat een woord.
 Mevrouw Smit : Nederlands is een taal van lange woorden, Jesse. Wen er maar aan.
@@ -32,7 +32,7 @@ Lisa : (pakt het contract) "Huurprijs: zeventienhonderd euro, exclusief servicek
 Mevrouw Smit : Die zin betekent niks. Ook als je hebt getekend, mag je de huurprijs laten toetsen. Dat is je recht.
 Jesse : Echt waar? Ook als ik heb getekend?
 Mevrouw Smit : Echt waar. Een contract kan de wet niet opzijzetten. Wanneer zijn jullie erin getrokken?
-Lisa : Op één augustus. Twee weken geleden.
+Lisa : Op vijftien juli. Vijf weken geleden.
 Mevrouw Smit : Mooi. Dan zijn jullie op tijd. Je kunt de aanvangshuur laten toetsen binnen zes maanden na het begin van het contract. Daarna wordt het veel moeilijker.
 Yasmin : Zes maanden. Dat had ik niet gezien. Goed dat je het weet, Ria.
 Mevrouw Smit : Ik heb ooit honderd van die zaken getypt. Ik droom er nog weleens van.
@@ -60,7 +60,7 @@ Lisa : Ons contract is tijdelijk. Twee jaar. Als we naar de Huurcommissie gaan..
 Mevrouw Smit : (zucht) Dat is de vraag die iedereen stelt. En het eerlijke antwoord is: dat kan gebeuren. Officieel mag hij jullie niet straffen omdat jullie je recht halen. Maar in de praktijk...
 Yasmin : In de praktijk is iedereen bang. Daarom doen zo weinig mensen het. Sander is ook bang. Met zijn bezwaar tegen de huurverhoging.
 Jesse : (kijkt naar Lisa) Wat denk jij?
-Lisa : (denkt na) Ik denk dat ik al acht maanden zoek. En dat ik niet nog eens op straat wil staan.
+Lisa : (denkt na) Ik denk dat ik negen maanden heb gezocht. En dat ik niet nog eens op straat wil staan.
 Jesse : Ik ook niet. Ik heb drie maanden op een bank gelegen.
 Lisa : Maar zeshonderd euro per maand... Daar kan ik van sparen. Voor een eigen huis. Ooit.
 Mevrouw Smit : Laat me jullie iets vertellen. Mijn baas, de advocaat, zei altijd: "Wie zijn recht niet haalt, betaalt ervoor. Elke maand."
@@ -72,9 +72,9 @@ Mevrouw Smit : Bovenaan: jullie namen, het adres, de datum. Dan: "Geachte heer V
 Jesse : Geachte. Niet "Beste"?
 Mevrouw Smit : Geachte. Dit is een zakelijke brief. "Beste" is voor je tante.
 Jesse : (typt) "Geachte heer Vermeulen."
-Mevrouw Smit : "Op één augustus jongstleden zijn wij ingetrokken in de woning aan de..." vul het adres in. "...tegen een kale huurprijs van zeventienhonderd euro per maand."
+Mevrouw Smit : "Op vijftien juli jongstleden zijn wij ingetrokken in de woning aan de..." vul het adres in. "...tegen een kale huurprijs van zeventienhonderd euro per maand."
 Jesse : (typt) Jongstleden. Wat betekent dat?
-Mevrouw Smit : Dat betekent "van dit jaar". Het klinkt officieel. Verhuurders worden er nerveus van.
+Mevrouw Smit : Dat betekent "de laatste die voorbij is". Dus van dit jaar. Het klinkt officieel. Verhuurders worden er nerveus van.
 Lisa : (lacht) Goed zo.
 Mevrouw Smit : Verder: "Op grond van het woningwaarderingsstelsel hebben wij een puntentelling gemaakt. Uit deze berekening blijkt dat de woning honderdachtendertig punten heeft."
 Yasmin : Zet erbij dat de puntentelling als bijlage is toegevoegd.
@@ -104,8 +104,8 @@ Mevrouw Smit : (kijkt naar Poes in haar mand) Kattensnoepjes. Met zalm. En kom o
 Jesse : (lacht) Afgesproken.
 Lisa : Mag ik nog iets vragen? Hoe lang duurt het? Tot er een uitspraak is?
 Mevrouw Smit : Een paar maanden. Soms een half jaar. Maar als jullie gelijk krijgen, krijgen jullie het teveel betaalde terug. Vanaf het begin.
-Jesse : Vanaf het begin? Dus vanaf één augustus?
-Mevrouw Smit : Vanaf één augustus. Elke euro.
+Jesse : Vanaf het begin? Dus vanaf vijftien juli?
+Mevrouw Smit : Vanaf vijftien juli. Elke euro.
 Lisa : (rekent) Als het een half jaar duurt... zes keer zeshonderd... Dat is drieduizend zeshonderd euro.
 Jesse : Drieduizend zeshonderd euro! Dan kunnen we... dan kunnen we een bank kopen. Een echte. Voor de woonkamer.
 Lisa : (lacht) Een bank? Na alles wat je hebt meegemaakt?
@@ -137,7 +137,7 @@ Mevrouw Smit : (lacht hard, voor het eerst die avond) Jongeman, de huurcommissie
 - 억양: 리아는 자신감 있는 법률 비서의 톤 — 빠르고 정확하게. 예서는 처음엔 불안하게, 편지가 완성될수록 단단하게. 마지막 리아의 웃음과 한마디는 크게 터뜨리듯.
 
 ## 학습 포인트 정리
-- 법적·공식 표현: op grond van(~에 근거하여) / uit deze berekening blijkt dat(이 계산에서 ~이 드러난다) / wij zijn van mening dat(우리는 ~라고 판단한다) / wij verzoeken u(~해 주시기를 요청합니다) / met ingang van(~부터) / indien(만약 — als의 공식체) / zich wenden tot(~에 호소하다, 문의하다) / jongstleden(지난, 올해의) / bijlage(첨부) / schriftelijke reactie.
+- 법적·공식 표현: op grond van(~에 근거하여) / uit deze berekening blijkt dat(이 계산에서 ~이 드러난다) / wij zijn van mening dat(우리는 ~라고 판단한다) / wij verzoeken u(~해 주시기를 요청합니다) / met ingang van(~부터) / indien(만약 — als의 공식체) / zich wenden tot(~에 호소하다, 문의하다) / jongstleden(날짜 뒤에서: 가장 최근에 지난 → 올해의) / bijlage(첨부) / schriftelijke reactie.
 - 주장과 근거: 근거(Uit deze berekening blijkt…) → 주장(Wij zijn daarom van mening…) → 요청(Wij verzoeken u…) → 기한(binnen veertien dagen) → 다음 단계(Indien… zullen wij…).
 - 공식 편지 형식: Geachte heer/mevrouw … (Beste는 친한 사이) / Met vriendelijke groet (Hoogachtend는 구식) / aangetekend versturen(등기로 보내다).
 - 임대차 법 어휘: de Huurcommissie, het woningwaarderingsstelsel(WWS, 주택 점수제), het puntensysteem/de puntentelling, de maximale huurprijs, de kale huur, de aanvangshuur laten toetsen(입주 시 월세를 심사받다), binnen zes maanden, het verzoek indienen, de hoorzitting(청문회), de uitspraak(결정), het teveel betaalde terugkrijgen.
@@ -179,7 +179,7 @@ Mevrouw Smit : (lacht hard, voor het eerst die avond) Jongeman, de huurcommissie
 스미트 부인 : 그 문장은 아무 의미 없어. 서명했어도 월세 심사를 받을 수 있어. 그건 너희 권리야.
 예서 : 정말요? 서명했어도요?
 스미트 부인 : 정말이야. 계약이 법을 무시할 순 없어. 언제 들어갔어?
-리사 : 8월 1일이요. 2주 전에요.
+리사 : 7월 15일이요. 5주 전에요.
 스미트 부인 : 좋아. 그럼 시간 안에 들어왔네. 입주 시 월세는 계약 시작 후 6개월 안에 심사를 받을 수 있어. 그 뒤엔 훨씬 어려워져.
 야스민 : 6개월. 그건 못 봤네요. 알고 계셔서 다행이에요, 리아.
 스미트 부인 : 그런 사건을 백 건은 타자로 쳤어. 아직도 가끔 꿈에 나와.
@@ -205,9 +205,9 @@ Mevrouw Smit : (lacht hard, voor het eerst die avond) Jongeman, de huurcommissie
 스미트 부인 : 그러려고 모인 거야.
 리사 : 저희 계약은 기간제예요. 2년이요. 임대차 위원회에 가면... 집주인이 화내지 않을까요? 그럼 계약을 연장 안 해 주지 않을까요?
 스미트 부인 : (한숨) 다들 그걸 물어. 솔직한 대답은: 그럴 수도 있어. 공식적으로는 권리를 찾았다고 벌줄 수 없어. 하지만 실제로는...
-야스민 : 실제로는 다들 무서워해요. 그래서 하는 사람이 거의 없어요. 산더르도 무서워해요. 월세 인상에 이의 제기한 것 때문에요.
+야스민 : 실제로는 다들 무서워해요. 그래서 하는 사람이 거의 없어요. 산더도 무서워해요. 월세 인상에 이의 제기한 것 때문에요.
 예서 : (리사를 본다) 넌 어떻게 생각해?
-리사 : (생각한다) 난 여덟 달을 찾아 헤맸어. 그리고 다시 길에 나앉고 싶지 않아.
+리사 : (생각한다) 난 아홉 달을 찾아 헤맸어. 그리고 다시 길에 나앉고 싶지 않아.
 예서 : 나도 그래. 소파에서 석 달을 지냈어.
 리사 : 그래도 매달 600유로면... 그걸로 저축할 수 있어. 내 집 마련을 위해서. 언젠가.
 스미트 부인 : 하나 얘기해 줄게. 우리 사장님, 그 변호사가 늘 그러셨어: "자기 권리를 찾지 않는 사람은 그 대가를 치른다. 매달."
@@ -219,9 +219,9 @@ Mevrouw Smit : (lacht hard, voor het eerst die avond) Jongeman, de huurcommissie
 예서 : '존경하는'이요? '안녕하세요'가 아니라?
 스미트 부인 : '존경하는'. 이건 사무적인 편지야. '안녕하세요'는 이모한테나 쓰는 거지.
 예서 : (친다) "존경하는 페르묄런 귀하."
-스미트 부인 : "저희는 올해 8월 1일 ...의 주택에 입주하였습니다" 주소 넣어. "...기본 월세 1,700유로에."
+스미트 부인 : "저희는 올해 7월 15일 ...의 주택에 입주하였습니다" 주소 넣어. "...기본 월세 1,700유로에."
 예서 : (친다) 용스틀레이던(jongstleden). 그게 무슨 뜻이에요?
-스미트 부인 : '올해의'라는 뜻이야. 공식적으로 들리지. 집주인들이 긴장해.
+스미트 부인 : '가장 최근에 지난'이라는 뜻이야. 그러니까 올해 거. 공식적으로 들리지. 집주인들이 긴장해.
 리사 : (웃는다) 좋네요.
 스미트 부인 : 계속: "주택 가치 평가 제도에 근거하여 저희는 점수 계산을 하였습니다. 이 계산에 따르면 해당 주택은 138점입니다."
 야스민 : 점수 계산표를 첨부했다고 넣어요.
@@ -251,8 +251,8 @@ Mevrouw Smit : (lacht hard, voor het eerst die avond) Jongeman, de huurcommissie
 예서 : (웃는다) 그럴게요.
 리사 : 하나만 더 물어봐도 돼요? 결정이 나기까지 얼마나 걸려요?
 스미트 부인 : 몇 달. 가끔은 반년. 그래도 이기면 더 낸 돈을 돌려받아. 처음부터.
-예서 : 처음부터요? 그러니까 8월 1일부터요?
-스미트 부인 : 8월 1일부터. 1유로도 빠짐없이.
+예서 : 처음부터요? 그러니까 7월 15일부터요?
+스미트 부인 : 7월 15일부터. 1유로도 빠짐없이.
 리사 : (계산한다) 반년이 걸리면... 600 곱하기 6... 3,600유로네요.
 예서 : 3,600유로! 그럼 우리... 소파를 살 수 있어. 진짜 소파. 거실용으로.
 리사 : (웃는다) 소파? 그 일을 다 겪고 나서?

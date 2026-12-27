@@ -1,5 +1,5 @@
 # 2부 23화. Feedback is een cadeau (피드백은 선물이다)
-난이도: B1~B2 | 장소: 사무실 — 이사 엘런의 방 → 작은 회의실 → 다시 엘런의 방 | 시간: 6월 넷째 주 목요일 오후 1시~5시 반
+난이도: B1~B2 | 장소: 사무실 — 이사 엘런의 방 → 작은 회의실 → 다시 엘런의 방 | 시간: 6월 넷째 주 목요일 오후 1시~5시
 등장인물: Marieke, Ellen, Thijs, Priya
 학습 포인트: 직설 화법 · 완곡 표현 비교 · 피드백 주고받기
 
@@ -130,12 +130,12 @@ Marieke : (bij de deur) Uit. Helemaal uit. Ik zal het proberen.
 Ellen : Niet proberen. Doen. Dat is ook directe feedback.
 
 ## 낭독 포인트
-- g/ch: gekleineerd, gehuild, gevoel, geraden, getest, gedraaid, gelijk, gewoon, gang / echt, lacht → g[ɣ]·ch[x]. "Ik voelde me gekleineerd"의 ge-klei-neerd.
+- g/ch: gekleineerd, gehuild, gevoel, geraden, getest, gedraaid, gelijk, gewoon, gang / echt, lacht → g[ɣ]·ch[x]. "Ze voelde zich gekleineerd"의 ge-klei-neerd.
 - ui: uitnodiging, uitnodigende, uitzondering, uitgevallen, uitkomt, buiten, ruil, gehuild, duidelijk, huis → ui[œy]. "een uitnodiging in plaats van een oordeel"을 리듬 있게. Ruud, uur의 uu[y]와 구별.
 - ij/ei: wijziging, verwijs, beschrijft, schrijven, spijt, vrij, Thijs, tijd(ij) / klein, gekleineerd, leidinggevende, onderscheid, eisen, mei, allebei(ei) → 같은 소리 '에이'. 어미 -lijk·-heid: verantwoordelijkheid, duidelijkheid, persoonlijk, moeilijk — -lijk는 [lək].
 - eu: keuze, programmeur → eu[øː]. 반대로 nieuws, opnieuw, benieuwd의 ieuw[iu]는 eu가 아니다: "Helemaal opnieuw doen."
 - oe/uu: gevoel, voel, voelde, voelt, oefenen, bedoeld, noemde, hoeft(oe[u]) / Ruud, stuur, uur(uu[yː]). "Ik voel me soms klein"의 voel.
-- sch: schreef, schrijven, beschrijft, schuld, verschil, onderscheid, misschien → s+ch[sx]. 단 boodschap(ik-boodschap)은 bood-schap으로 s와 ch가 음절 경계에 걸쳐 [sx].
+- sch: schreef, schrijven, beschrijft, schuld, verschil, onderscheid, misschien → s+ch[sx]. boodschap(ik-boodschap)은 bood-schap으로 끊어 읽고, 둘째 음절 첫머리 sch도 [sx].
 - 직설과 완곡의 낭독: 같은 내용을 두 버전으로 소리 내어 비교한다. "Dit is slecht."(짧고 단호, 끝을 내림) ↔ "Ik zie drie fouten. Zullen we er samen naar kijken?"(부드럽게, 끝을 올림).
 - 억양: 엘런은 빠르고 단호한 경영자 톤, 마리커는 처음엔 방어적이다가 마지막 장면에서 차분하고 단단하게. 테이스의 사과는 어색하고 끊기듯. 프리야의 ik-boodschap는 숨을 한 번 고르고 천천히, 또박또박.
 

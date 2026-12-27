@@ -114,12 +114,12 @@ Bram : Nog één ding. (wordt ernstiger) Mijn contract voor het café loopt tot 
 Yasmin : (kijkt op) Verkocht? Waarom vraag je dat?
 Bram : Zomaar. Kees zei iets. Over meneer Groen en zijn zoons.
 Yasmin : Kees zei ook iets tegen mij. Na de brief van de huur. Maar hij wilde niet zeggen wat.
-Marieke : Pap, als het huis verkocht wordt, blijft je huurcontract gewoon geldig. Koop breekt geen huur. Dat is de wet.
+Marieke : (roept vanachter de bar) Pap, als het huis verkocht wordt, blijft je huurcontract gewoon geldig. Koop breekt geen huur. Dat is de wet.
 Bram : Koop breekt geen huur. Dat ken ik. Maar wat als de nieuwe eigenaar de huur verdubbelt? In 2028?
 Yasmin : Dan... dan wordt het moeilijk. Met achtendertighonderd euro winst.
 Karin : Hou op, jullie. Er wordt niks verkocht. Meneer Groen is zevenentachtig. Die verkoopt niks meer.
 Bram : (glimlacht weer) Karin heeft gelijk. We gaan niet zwartkijken. We gaan feestvieren.
-Marieke : (komt terug met koffie) Waar gaat het over?
+Marieke : (komt terug met koffie) Goed zo. Waar gaan we het dan nu over hebben?
 Bram : Over het feest. Dertig mei. Met een dj die Hazes draait. Twee bitterballen per persoon. En glazen die breken.
 Marieke : (zet de koffie neer) En als het regent?
 Bram : Als het regent, dansen we binnen. Als het niet regent, dansen we buiten. Als er niemand komt...
@@ -266,12 +266,12 @@ Bram : (heft zijn kopje) Op twintig jaar 't Hoekje. En op de volgende twintig. A
 야스민 : (고개를 든다) 팔리면요? 왜 그런 걸 물어요?
 브람 : 그냥. 케이스가 뭐라고 했어. 흐룬 씨랑 그 아들들 얘기를.
 야스민 : 케이스가 저한테도 뭐라고 했어요. 월세 편지 받은 뒤에요. 근데 뭔지는 말 안 하려고 했어요.
-마리커 : 아빠, 건물이 팔려도 아빠 임대 계약은 그대로 유효해. 매매는 임대차를 깨지 않아. 그게 법이야.
+마리커 : (바 뒤에서 큰 소리로) 아빠, 건물이 팔려도 아빠 임대 계약은 그대로 유효해. 매매는 임대차를 깨지 않아. 그게 법이야.
 브람 : 매매는 임대차를 깨지 않는다. 그건 알아. 근데 새 주인이 월세를 두 배로 올리면? 2028년에?
 야스민 : 그럼... 그럼 힘들어지죠. 이익이 3,800유로인데.
 카린 : 그만들 해요. 팔리는 거 없어요. 흐룬 씨는 여든일곱이에요. 이제 와서 뭘 팔겠어요.
 브람 : (다시 미소 지으며) 카린 말이 맞아. 비관하지 말자. 잔치나 하자.
-마리커 : (커피를 들고 돌아온다) 무슨 얘기 중이야?
+마리커 : (커피를 들고 돌아온다) 좋아. 그럼 이제 무슨 얘기 할까?
 브람 : 잔치 얘기. 5월 30일. 하저스 트는 DJ. 한 사람당 비터발 두 개. 그리고 깨질 잔.
 마리커 : (커피를 내려놓으며) 그런데 비 오면?
 브람 : 비 오면 안에서 춤추고. 비 안 오면 밖에서 춤추고. 아무도 안 오면...

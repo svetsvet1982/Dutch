@@ -9,7 +9,7 @@ Lisa : Jesse. Wat doe je?
 Jesse : (zet de blender aan) Een smoothie! Banaan, spinazie en... (vrrrrrr)
 Lisa : (harder) JESSE! Zet dat ding uit!
 Jesse : (zet hem uit) Wat? Wat is er?
-Lisa : Ik heb vannacht gewerkt. Twaalf uur. Ik ben om negen uur naar bed gegaan. En jij staat om drie uur 's middags te mixen. Naast mijn slaapkamer.
+Lisa : Ik heb vannacht gewerkt. Twaalf uur. Ik ben om half vijf naar bed gegaan. En jij staat om drie uur 's middags te mixen. Naast mijn slaapkamer.
 Jesse : O. Sorry. Ik dacht dat je al wakker was.
 Lisa : Ik ben nu wakker. Door jou. Voor de derde keer vandaag.
 Jesse : De derde keer? Wat bedoel je?
@@ -29,7 +29,7 @@ Jesse : Er stond geen naam op.
 Lisa : Er stond een L op. Een grote L. Met een stift.
 Jesse : Ik dacht dat L voor "lekker" stond.
 Lisa : (staart hem aan) Is dat een grap? Serieus?
-Jesse : (zwakke glimlach) Een slechte grap. Sorry. Ik had geen melk meer. En de supermarkt was nog dicht. En ik wilde een smoothie voor Tess maken. Ze komt zo.
+Jesse : (zwakke glimlach) Een slechte grap. Sorry. Ik had geen melk meer. En ik had geen tijd meer voor de supermarkt. En ik wilde een smoothie voor Tess maken. Ze komt zo.
 Lisa : Tess komt hier? Nu?
 Jesse : Om vier uur. Ik wilde het je vertellen.
 Lisa : Wanneer? Wanneer wilde je het me vertellen? Als ze al op de bank zat?
@@ -50,10 +50,10 @@ Jesse : Jij laat je haar in het doucheputje liggen. Elke dag. Lange haren. Ik mo
 Lisa : (kijkt verrast) O.
 Jesse : En jij zet de verwarming op drieëntwintig graden. In augustus. Omdat je het altijd koud hebt na een nachtdienst.
 Lisa : Dat... dat is waar. Ik heb het koud na een nacht.
-Jesse : En jij hebt een koptelefoon die zo lek is dat ik je muziek door de muur hoor. Om vier uur 's nachts. Als je thuiskomt. Taylor Swift. Elke keer.
+Jesse : En jij zet je muziek zo hard dat ik hem door de muur hoor. Om vier uur 's nachts. Als je thuiskomt. Taylor Swift. Elke keer.
 Lisa : (een kleine glimlach) Dat is geen klacht. Dat is een cadeau.
 Jesse : (moet ook lachen) Niet om vier uur 's nachts.
-Lisa : Oké. Dus we zijn allebei geen perfecte huisgenoot.
+Lisa : Oké. Dus we zijn allebei geen perfecte huisgenoten.
 Jesse : Nee. Ik ben slordig. En jij bent... ook niet heilig.
 Lisa : Niet heilig. (zucht) Dat is het eerlijkste wat iemand ooit tegen me heeft gezegd.
 (De bel gaat. Jesse springt op.)
@@ -62,7 +62,7 @@ Lisa : Wat is er mis met mijn pyjama?
 Jesse : Er staan eenhoorns op.
 Lisa : Eenhoorns zijn tijdloos. (staat op) Doe maar open. Ik blijf zitten. Ik ben hier ook thuis.
 (Jesse doet open. Tess komt binnen met een zak verse croissants.)
-Tess : Hoi! Ik heb croissants mee. Van de bakker om de hoek. (ziet Lisa) O, hoi! Jij bent Lisa. Van het ondersteboven boek.
+Tess : Hoi! Ik heb croissants meegenomen. Van de bakker om de hoek. (ziet Lisa) O, hoi! Jij bent Lisa. Van het ondersteboven boek.
 Lisa : (een beetje stug) Hoi. Ja. Dat ben ik.
 Tess : (kijkt van de een naar de ander, dan naar de gootsteen) Eh... kom ik op een slecht moment?
 Jesse : Nee! Nee, helemaal niet. We hadden net een... gesprek.
@@ -91,7 +91,7 @@ Jesse : (pakt een stift en een vel papier) Huisvergadering. Officieel. Tess is d
 Tess : Ik? Ik woon hier niet eens.
 Jesse : Daarom ben je neutraal. Net als de Huurcommissie.
 Tess : (pakt de stift) Oké. Regel één?
-Lisa : Stille uren. Als ik nachtdienst heb gehad, is het tot twee uur 's middags stil in huis. Geen stofzuiger, geen blender, geen deuren gooien.
+Lisa : Stille uren. Als ik nachtdienst heb gehad, is het tot twee uur 's middags stil in huis. Geen stofzuiger, geen blender, geen deuren dichtgooien.
 Jesse : Akkoord. Maar dan wil ik weten wanneer je nachtdienst hebt. Zet het op de kalender in de gang.
 Lisa : Akkoord.
 Tess : (schrijft) Regel twee?
@@ -133,27 +133,27 @@ Jesse : (fluistert terug, terwijl hij de kraan zachtjes opendraait) Ik weet het.
 ## 낭독 포인트
 - g/ch: gewerkt, dichtgegooid, gebroken, getuige, geniaal, gemeen, gelijk, gootsteen, graden / nacht, nachtdienst, lacht, echt, vroeg → g[ɣ]·ch[x]. "Geniaal én gemeen"의 g를 대비.
 - ui: stofzuiger, huis, huisgenoot, huisgenote, huisvergadering, studentenhuis, thuis, getuige, uitkwam → ui[œy]. 이 단어들을 연달아 읽으며 ui를 연습한다. muur, uur의 uu[y]와 구별.
-- ij/ei: ontbijten, zondagsontbijt, tijdloos, spijt, terwijl, schrijven, blijf(ij) / heilig, weinig, groeit, eigen, allebei(ei) → 같은 소리 '에이'. "Niet heilig"의 heilig. 어미 -lijk는 [lək]: eerlijkste, eigenlijk, gelijk.
-- eu: zeur, kleur, deur, deuren, voordeur, beurt, leuk, neutraal, serieus → eu[øː]. "Ik wilde geen zeur zijn"의 zeur와 "een eigen kleur tape"의 kleur.
+- ij/ei: ontbijten, zondagsontbijt, tijdloos, spijt, terwijl, schrijven, blijf(ij) / heilig, weinig, eigen, allebei(ei) → 같은 소리 '에이'. "Niet heilig"의 heilig. 어미 -lijk는 [lək]: eerlijkste, eigenlijk, gelijk.
+- eu: zeur, kleur, deur, deuren, voordeur, beurt, leuk, neutraal, serieus → eu[øː]. "Ik voel me wel een zeur"의 zeur와 "een eigen kleur tape"의 kleur.
 - oe/uu: moe, voelde, bezoek, koelkast, boek, hoek, indoen, Verhoef(oe[u]) / muur, uur, Huurcommissie(uu[yː]). "Ik ben moe"와 "door de muur"를 대비.
 - sch: schoonmaakrooster, schrijven, schuldig → s+ch[sx]. boodschappen은 bood-schap-pen, elektrische의 -ische는 [isə].
-- 다툼의 억양: 리사의 비난은 처음엔 낮고 지친 목소리로 시작해 "Ik slíép, Jesse!"에서 크게 터진다(강세 표시 slíép, dóé를 살려서). 예서의 변명은 빠르고 우물쭈물하게. 리사가 아이 이야기를 하는 부분은 아주 조용하게 — 장면의 분위기가 바뀌는 지점.
+- 다툼의 억양: 리사의 비난은 처음엔 낮고 지친 목소리로 시작해 "Ik slíép, Jesse!"에서 크게 터진다(강세 표시 slíép를 살려서). 예서의 변명은 빠르고 우물쭈물하게. 리사가 아이 이야기를 하는 부분은 아주 조용하게 — 장면의 분위기가 바뀌는 지점.
 - 마지막 장면은 모두 속삭이듯 작게 읽는다.
 
 ## 학습 포인트 정리
 - 비난 표현: Wat doe je? / Waarom heb je niet…? / Wanneer wilde je het me vertellen? / Je hebt er twee gebroken. In één week. / Dat is het punt! / Elke dag. Elke keer.
 - 변명 표현: Ik dacht dat je al wakker was. / Ik had het je toch verteld? / Hij viel dicht. Door de tocht. / Ik had geen melk meer. / Het was mijn beurt. / Ik dacht dat L voor "lekker" stond.(실패한 농담)
 - 잘못 인정: Ik had moeten nadenken. / Je hebt gelijk. / Schuldig. / Ik heb het begrepen. / Het spijt me. Als ik het had geweten…
-- 반대로 지적하기(균형 맞추기): Maar mag ik ook iets zeggen? / Jij laat… / Dus we zijn allebei geen perfecte huisgenoot.
+- 반대로 지적하기(균형 맞추기): Maar mag ik ook iets zeggen? / Jij laat… / Dus we zijn allebei geen perfecte huisgenoten.
 - 감정 설명: Ik ben moe. En ik ben boos. En ik ben boos dat ik boos ben. / Het voelde alsof niemand zag hoe kapot ik was.
 - 생활 규칙 어휘: het schoonmaakrooster, de beurt, de afwas, de pannen laten weken, de gootsteen, het aanrecht, de stofzuiger, het doucheputje, de eigen plank, stille uren, bezoek melden, de huisvergadering, de notulist, de getuige.
-- 규칙 만들기: Regel één… / Akkoord. / Deal. / Zullen we tekenen? — 네덜란드식 '문서로 합의하기'.
+- 규칙 만들기: Regel één… / Akkoord. / Zullen we tekenen? — 네덜란드식 '문서로 합의하기'.
 
 ## 속어 노트
 - 이 화에는 [속어] 태그가 붙는 거친 표현이 없다. 리사는 화가 났지만 욕 대신 강조(Ik slíép!)로 감정을 표현한다.
 - een zeur (구어): '잔소리꾼, 투덜이'.
 - niet heilig (구어): '성인군자는 아닌, 흠이 있는'.
-- deinzen terug (일상어): '움찔 물러서다'.
+- terugdeinzen (일상어, 본문에서는 deinst terug): '움찔 물러서다'.
 - Geniaal én gemeen (구어): '천재적이면서 못됐다' — én에 강세를 두어 '둘 다'를 강조.
 
 ## 한글 해석
@@ -162,7 +162,7 @@ Jesse : (fluistert terug, terwijl hij de kraan zachtjes opendraait) Ik weet het.
 예서 : (블렌더를 켠다) 스무디! 바나나랑 시금치랑... (위이이잉)
 리사 : (더 크게) 예서! 그거 꺼!
 예서 : (끈다) 왜? 무슨 일이야?
-리사 : 나 어젯밤에 일했어. 열두 시간. 아침 9시에 잤어. 그런데 넌 오후 3시에 믹서를 돌리고 있잖아. 내 방 바로 옆에서.
+리사 : 나 어젯밤에 일했어. 열두 시간. 새벽 4시 반에 잤어. 그런데 넌 오후 3시에 믹서를 돌리고 있잖아. 내 방 바로 옆에서.
 예서 : 아. 미안. 벌써 깬 줄 알았어.
 리사 : 이제 깼지. 너 때문에. 오늘만 세 번째로.
 예서 : 세 번째? 무슨 말이야?
@@ -182,7 +182,7 @@ Jesse : (fluistert terug, terwijl hij de kraan zachtjes opendraait) Ik weet het.
 리사 : L이라고 써 있었잖아. 큰 L. 매직으로.
 예서 : L이 '맛있다(lekker)'의 L인 줄 알았지.
 리사 : (그를 노려본다) 그거 농담이야? 진심으로?
-예서 : (힘없이 웃으며) 썰렁한 농담. 미안. 우유가 다 떨어졌어. 슈퍼는 아직 안 열었고. 테스한테 스무디 만들어 주고 싶었어. 곧 오거든.
+예서 : (힘없이 웃으며) 썰렁한 농담. 미안. 우유가 다 떨어졌어. 슈퍼에 갈 시간도 없었고. 테스한테 스무디 만들어 주고 싶었어. 곧 오거든.
 리사 : 테스가 여기 온다고? 지금?
 예서 : 4시에. 말하려고 했어.
 리사 : 언제? 언제 말하려고 했는데? 그 애가 소파에 앉아 있을 때?
@@ -203,7 +203,7 @@ Jesse : (fluistert terug, terwijl hij de kraan zachtjes opendraait) Ik weet het.
 리사 : (놀라서) 아.
 예서 : 그리고 너 난방을 23도로 맞춰. 8월에. 야간 근무 끝나면 늘 춥다고.
 리사 : 그건... 그건 맞아. 밤새 일하고 나면 추워.
-예서 : 그리고 네 헤드폰은 소리가 너무 새서 벽 너머로 음악이 들려. 새벽 4시에. 네가 집에 올 때. 테일러 스위프트. 매번.
+예서 : 그리고 너 음악을 너무 크게 틀어서 벽 너머로 다 들려. 새벽 4시에. 네가 집에 올 때. 테일러 스위프트. 매번.
 리사 : (작은 미소) 그건 불만이 아니라 선물이지.
 예서 : (같이 웃음이 나서) 새벽 4시엔 아니야.
 리사 : 좋아. 그러니까 우리 둘 다 완벽한 하우스메이트는 아니네.

@@ -1,5 +1,5 @@
 # 2부 32화. Een date via de app (앱으로 만난 데이트)
-난이도: B1~B2 | 장소: 카페 't Hoekje — 오후의 바, 저녁의 창가 테이블 | 시간: 8월 넷째 주 금요일 오후 4시 → 저녁 8시
+난이도: B1~B2 | 장소: 카페 't Hoekje — 오후의 바, 저녁의 창가 테이블 | 시간: 8월 셋째 주 금요일 오후 4시 → 저녁 8시
 등장인물: Jesse, Karin, Lisa, Tess
 학습 포인트: 연애 어휘 · 호감 표현 · 가벼운 놀림
 
@@ -12,7 +12,7 @@ Karin : Links, rechts. Wat betekent dat? In mijn tijd sprak je gewoon iemand aan
 Jesse : Naar rechts vegen betekent: ik vind je leuk. Naar links: nee, dank je. Als jullie allebei naar rechts vegen, heb je een match.
 Karin : Een match. Net als bij voetbal.
 Lisa : Een beetje. Maar dan met meer teleurstelling.
-Jesse : Moet je horen. Vorige week had ik een match. Sophie. Achtentwintig. Leuke foto's. We hebben drie dagen geappt. Grappige berichten. Ik dacht: dit gaat ergens heen.
+Jesse : Moet je horen. Vorige week had ik een match. Sophie. Achtentwintig. Leuke foto's. We hebben drie dagen geappt. Grappige berichten. Ik dacht: dit wordt wat.
 Karin : En?
 Jesse : En toen niks. Ze reageerde gewoon niet meer. Weg. Verdwenen.
 Lisa : Dat heet ghosten. Iemand verdwijnt als een spook.
@@ -92,8 +92,8 @@ Tess : Van het huis? Is dat normaal hier?
 Jesse : Nee. Dat is alleen voor speciale gasten.
 Karin : (knipoogt naar Tess) Jij bent een heel speciale gast. (loopt weg)
 Tess : (zachtjes) Ik vind haar leuk. Ze is erg slecht in niet bemoeien.
-Jesse : De slechtste. En daar in de hoek zit mijn huisgenote. Met een boek dat ondersteboven zit.
-Tess : (kijkt) O mijn god. Het boek zit echt ondersteboven.
+Jesse : De slechtste. En daar in de hoek zit mijn huisgenote. Met een boek dat ze ondersteboven houdt.
+Tess : (kijkt) O mijn god. Ze houdt het boek echt ondersteboven.
 Lisa : (merkt het, draait het boek snel om en zwaait schaapachtig) Eh... hoi!
 Tess : (lacht) Jesse, dit is de raarste date van mijn leven.
 Jesse : (zakt in elkaar) Sorry. Ik had ze moeten verbieden om te komen.
@@ -130,9 +130,9 @@ Karin : Henk. En hij staat elke ochtend om zes uur op. Om mij koffie te brengen.
 Jesse : (stil, dan glimlachend) Dan zet ik maar vast mijn wekker. Voor de olifanten.
 
 ## 낭독 포인트
-- g/ch: geappt, gestreken, gezellig, gekregen, geleerd, goedenavond, groene, groetjes / lacht, echt, nacht(nachtdienst), vroeg → g[ɣ]·ch[x]. "een gestreken overhemd"의 ge-stre-ken.
+- g/ch: geappt, gestreken, gezellig, gekregen, geleerd, goedenavond, groene, groetjes / lacht, echt, nacht, vroeg → g[ɣ]·ch[x]. "een gestreken overhemd"의 ge-stre-ken.
 - ui: bruine, huis, huisgenote, thuisvoordeel, juist, uit → ui[œy]. "het beste bruine café"의 bruine와 "Thuisvoordeel"을 또렷하게.
-- ij/ei: lijkt, verdwijnt, beschrijving, tijd, Pijp(ij) / meisje, bemoeien(oei+e), allebei(ei) → 같은 소리 '에이'. 어미 -lijk는 [lək]: aantrekkelijk, eerlijk, eerlijke, eigenlijk, eindelijk.
+- ij/ei: lijkt, verdwijnt, beschrijving, tijd, Pijp(ij) / meisje, allebei(ei) → 같은 소리 '에이'. 어미 -lijk는 [lək]: aantrekkelijk, eerlijk, eerlijke, eigenlijk, eindelijk.
 - eu: leuk, leuke, leukste, keuze, teleurstelling → eu[øː]. "de leukste date van mijn leven"의 leukste를 둥근 입으로.
 - oe/uu: kroeg, moed, bloemen, boek, hoek, beroep, bezoekers, groetjes, olifantenpoep, moeder, ontmoet(oe[u]) / uur, gestuurd(uu[yː]). bemoeien은 oe + ie[buˈmuiə(n)] — 이 화의 핵심 동사.
 - sch: schep, schept, scherm, schattig, beschrijving → s+ch[sx]. 단 romantisch의 -isch는 [is].
@@ -171,7 +171,7 @@ Jesse : (stil, dan glimlachend) Dan zet ik maar vast mijn wekker. Voor de olifan
 예서 : 그러고는 끝. 그냥 답장을 안 해요. 사라졌어요. 증발했어요.
 리사 : 그걸 고스팅이라고 해요. 유령처럼 사라지는 거요.
 카린 : 고스팅. 단어 한번 대단하네. 우리 땐 그걸 '무례하다'고 했어.
-예서 : 그 전엔요? 더 파이프 카페에서 데이트했어요. 프로필에 5년 전 사진을 올려놨더라고요. 알아보지도 못했어요.
+예서 : 그 전엔요? 더 페이프의 한 카페에서 데이트했어요. 프로필에 5년 전 사진을 올려놨더라고요. 알아보지도 못했어요.
 리사 : (웃는다) 그럼 그 사람인 줄 어떻게 알았어?
 예서 : 나한테 손을 흔들더라고. 내 뒤에 있는 사람한테 흔드는 줄 알았어.
 카린 : (웃음이 터진다) 미안. 미안해, 예서. 계속해.

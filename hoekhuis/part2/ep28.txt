@@ -7,7 +7,7 @@
 (Zaterdag, twaalf uur. De gracht is versierd met regenboogvlaggen. Op de kade staan duizenden mensen. Op het terras van 't Hoekje is geen plekje meer vrij. Bram tapt bier. Karin loopt met een dienblad vol glazen. Jesse en Lisa komen aanlopen, met regenboogkettingen om.)
 Jesse : Bram! Bram! We hebben het gered! Er staat een rij tot aan de brug!
 Bram : Jesse! En dit is...?
-Jesse : Dit is Lisa. Mijn huisgenote. Sinds vorige week. Officieel!
+Jesse : Dit is Lisa. Mijn huisgenote. Al twee weken. Officieel!
 Bram : Huisgenote! Dus je slaapt niet meer op een bank?
 Jesse : Ik slaap in een bed! In een eigen kamer! Met een deur die op slot kan!
 Lisa : (lacht) Hij heeft de eerste nacht de deur vier keer open en dicht gedaan. Gewoon omdat het kon.
@@ -25,7 +25,7 @@ Jesse : Wat voor boten zijn het?
 Daan : Allerlei. Er zijn boten van bedrijven, van sportclubs, van de politie, van ziekenhuizen. En mijn broer vaart mee. Op de boot van zijn voetbalclub.
 Karin : Jouw broer? Thomas?
 Daan : Ja. Met zijn man, Youssef. Ze zijn vorig jaar getrouwd. Ze hebben de hele week aan hun boot gewerkt.
-Lisa : Het OLVG heeft ook een boot! Mijn collega's varen mee. Ik had kunnen meevaren, maar ik moest nachtdienst.
+Lisa : Het OLVG heeft ook een boot! Mijn collega's varen mee. Ik had kunnen meevaren, maar ik had nachtdienst.
 Bram : Dan zwaaien we naar je collega's. Hoe herkennen we ze?
 Lisa : Ze zijn verkleed als verpleegkundigen. Maar dan met glitter. Heel veel glitter.
 (Om één uur klinkt muziek in de verte. Iedereen staat op.)
@@ -79,7 +79,7 @@ Daan : Nederland was het eerste land ter wereld. In 2001 werd het homohuwelijk i
 Lisa : De eerste ter wereld? Dat wist ik niet.
 Daan : Op 1 april 2001. Om middernacht. Vier stellen. De burgemeester trouwde ze zelf.
 Karin : Ik weet het nog. Ik zag het op het nieuws. Ik moest huilen. En ik ken niemand van die stellen.
-Jesse : En nu trouwt Thomas met Youssef en niemand kijkt er nog van op.
+Jesse : En nu is Thomas met Youssef getrouwd en niemand kijkt er nog van op.
 Daan : Bijna niemand. Er zijn nog steeds mensen die het niet goed vinden. Ook hier. Maar het zijn er minder.
 Bram : Daarom is deze dag belangrijk. Het is een feest. Maar het is ook een herinnering.
 Lisa : Een herinnering aan wat?
@@ -136,21 +136,21 @@ Bram : Morgen wordt er opgeruimd. Door mij. Met een bezem. (zucht) Dat is Amster
 ## 낭독 포인트
 - g/ch: georganiseerd, getrouwd, gescholden, gered, gehuild, gelachen, gedanst, gezongen, geheugen, graden, gaaf, gracht / lacht, echt, uitzicht, nacht → g[ɣ]·ch[x]. 과거분사가 많은 화 — ge-를 같은 소리로 고르게.
 - ui: huis, stadhuis, huisgenote, huisgenoot, ziekenhuizen, duizenden, pruik, huilen, gehuild, opgeruimd, uitzicht, toegejuicht → ui[œy]. "Mijn huisgenote"와 "duizenden mensen". duurt, uur의 uu[y]와 구별.
-- ij/ei: vrijheid, vrijgehouden, rij, blij, pijnlijke, verrekijker, bedrijven, tijd(ij) / allerlei, eigenaar, kleiner, spoedeisende, mei(ei) → 같은 소리 '에이'. 어미 -lijk는 [lək]: homohuwelijk, belangrijk, gelijk, natuurlijk.
+- ij/ei: vrijheid, vrijgehouden, rij, blij, pijnlijke, verrekijker, bedrijven, tijd(ij) / allerlei, eigenaar, kleiner, spoedeisende, mei(ei) → 같은 소리 '에이'. 어미 -lijk는 [lək]: homohuwelijk, belangrijk, natuurlijk. (gelijk는 강세가 -lijk에 와서 '에이'.)
 - eu: deur, geheugen, gebeuren → eu[øː]. 반대로 schreeuwen, schreeuwde의 eeuw는 eu가 아니라 ee+uw[eːu].
 - oe/uu: broer, broers, bloemen, voeten, voetbalclub, ingevoerd, toegejuicht, toen, vroeger(oe[u]) / duurt, uur, weggestuurd, stuurt(uu[yː]). "Ik ben trots op jullie" 다음 "broers horen elkaar"의 broers.
 - sch: gescholden, schreeuwen, schreeuwde → s+ch[sx]. "er werd ook gescholden"의 ge-schol-den.
 - 수동태 리듬: "Er werd gelachen, er werd gedanst. Maar er werd ook gescholden." — er werd를 가볍게 반복하고 과거분사에 강세. 마지막 "Er wordt gedanst, gezongen, gehuild, gelachen."도 같은 리듬으로 점점 크게.
 - 감탄 억양: "Wat mooi! Kijk nou!" "Hoe gaaf is dit!" "Wat een sfeer!"는 높고 길게. 단이 형에게 외치는 "THOMAS!"는 운하 건너까지 들리게 크게.
-- 억양: 브람과 다안이 1996년·2001년을 회상하는 대사는 축제 소음 속에서도 조금 낮고 진지하게.
+- 억양: 브람과 단이 1996년·2001년을 회상하는 대사는 축제 소음 속에서도 조금 낮고 진지하게.
 
 ## 학습 포인트 정리
-- 수동태(worden + 과거분사) 현재: Het café wordt overspoeld. / Dat wordt genoteerd. En gecontroleerd. / Mijn pannen worden afgewassen.
+- 수동태(worden + 과거분사) 현재: Dat wordt genoteerd. En gecontroleerd. / Mijn pannen worden afgewassen.
 - 수동태 과거(werd/werden + 과거분사): Wanneer werd de eerste Canal Parade georganiseerd? / In 2001 werd het homohuwelijk ingevoerd. / De eerste stellen werden getrouwd. / Ze werden door de politie weggestuurd.
 - 행위자 door: Die is door het hele team versierd. / door de politie weggestuurd
 - 비인칭 수동태(er + worden): Er werd gelachen, er werd gedanst. / Er wordt gedanst, gezongen, gehuild, gelachen. / Morgen wordt er opgeruimd.
 - 조동사 + 수동: Het moest bevochten worden. / Vrijheid moet worden verdedigd.
-- 완료 수동(zijn + 과거분사): Er zijn al tweehonderd biertjes getapt. / Ze zijn vorig jaar getrouwd.
+- 완료 수동(zijn + 과거분사): Er zijn al tweehonderd biertjes getapt. / Die is door het hele team versierd. (주의: "Ze zijn vorig jaar getrouwd"는 수동태가 아니라 zijn을 쓰는 능동 완료형이다.)
 - 감탄 표현: Wat mooi! / Wat een sfeer! / Wat een boot! / Hoe gaaf is dit! / Kijk nou! / Ik krijg er kippenvel van! / Prachtig gedaan. / Wat een prachtige dag.
 - 행사 어휘: de parade, de boot, de kade, de regenboogvlag, versierd, verkleed, het publiek, juichen, zwaaien, de organisatoren, de burgemeester, de verrekijker, een rondje van het huis.
 - 사회·역사 어휘: het homohuwelijk, uit de kast komen, trots zijn op, bevechten, verdedigen, een herinnering.
@@ -167,7 +167,7 @@ Bram : Morgen wordt er opgeruimd. Door mij. Met een bezem. (zucht) Dat is Amster
 (토요일 낮 12시. 운하가 무지개 깃발로 장식되어 있다. 강둑에 수천 명이 서 있다. 't 훅여 테라스에는 빈자리가 하나도 없다. 브람이 맥주를 따른다. 카린이 잔이 가득한 쟁반을 들고 다닌다. 예서와 리사가 무지개 목걸이를 걸고 걸어온다.)
 예서 : 브람! 브람! 우리 해냈어요! 다리까지 줄이 서 있어요!
 브람 : 예서! 그리고 이분은...?
-예서 : 리사예요. 제 하우스메이트. 지난주부터요. 공식적으로요!
+예서 : 리사예요. 제 하우스메이트. 2주 됐어요. 공식적으로요!
 브람 : 하우스메이트! 그럼 이제 소파에서 안 자는 거야?
 예서 : 침대에서 자요! 내 방에서요! 잠글 수 있는 문도 있어요!
 리사 : (웃는다) 첫날 밤에 문을 네 번이나 열었다 닫았다 했어요. 그냥 그럴 수 있으니까요.
@@ -239,7 +239,7 @@ Bram : Morgen wordt er opgeruimd. Door mij. Met een bezem. (zucht) Dat is Amster
 리사 : 세계 최초요? 몰랐어요.
 단 : 2001년 4월 1일이요. 자정에요. 네 커플이요. 시장이 직접 주례를 섰어요.
 카린 : 기억나요. 뉴스에서 봤어요. 울었어요. 그 커플 중에 아는 사람도 없는데.
-예서 : 그리고 지금은 토마스가 유세프랑 결혼해도 아무도 놀라지 않네요.
+예서 : 그리고 지금은 토마스가 유세프랑 결혼했는데도 아무도 놀라지 않네요.
 단 : 거의 아무도. 아직도 못마땅해하는 사람들이 있어. 여기에도. 그래도 줄었어.
 브람 : 그래서 오늘이 중요한 거야. 축제지. 그런데 기억하는 날이기도 해.
 리사 : 뭘 기억하는 날이요?

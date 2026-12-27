@@ -107,7 +107,7 @@ Agent Visser : Bel ze morgen even. Met dit nummer gaat het sneller.
 Yasmin : Dank u wel voor uw hulp.
 Agent Visser : Graag gedaan. Emre, volgende keer twee sloten. Afgesproken?
 Emre : Afgesproken. Twee sloten. En altijd vast.
-(Die avond. De werkplaats van Daan, één trap op. Overal staan fietsen en ligt gereedschap.)
+(Die avond. De werkplaats van Daan, naast het café. Overal staan fietsen en ligt gereedschap.)
 Daan : Kom binnen! Hoe ging het bij de politie?
 Emre : Goed. We hebben aangifte gedaan. De agent was aardig.
 Daan : Mooi. En nu heb ik een verrassing voor je.
@@ -130,13 +130,13 @@ Yasmin : Emre... één.
 Emre : Eén is voor jou, mam. Ik heb vandaag nog een les geleerd: delen.
 
 ## 낭독 포인트
-- g/ch: gisteren, gestolen, gebeurd, gemeente, geregistreerd, gracht, vlakbij의 g[ɣ/x]. 과거분사 접두사 ge-가 많은 화라 ge-를 목 안쪽에서 일정하게 낸다. "gracht"는 g와 ch가 한 단어에 다 들어 있다.
+- g/ch: gisteren, gestolen, gebeurd, gemeente, geregistreerd, gracht의 g[ɣ/x]. 과거분사 접두사 ge-가 많은 화라 ge-를 목 안쪽에서 일정하게 낸다. "gracht"는 g와 ch가 한 단어에 다 들어 있다.
 - ui: buiten, thuisgekomen, huis, gebruikt → ui[œy]. "naar buiten gegaan"을 한 호흡으로.
 - ij/ei: rijbewijs, bijzonderheden, tijd, vlakbij(ij) / kleine(ei). "rijbewijs"는 ij 두 개를 같은 소리로 읽는다.
 - eu: gebeurd → eu[øː]. "Wanneer is het gebeurd?"에서 입술을 둥글게 한 '외'. ee(meteen, verzekering)와 구별한다.
 - oe/uu: zoeken, goed, Hoekhuis(oe[u]) / duurt, uur(uu[yː]) — "Dat duurt twintig minuten"에서 duurt를 길게.
-- sch: school, schrijf → s+ch[sx]. "Daar mag ik niks over zeggen"의 zeggen은 z+gg[ɣ].
-- 축약·구어: m'n, Mam, Balen, Top, kerel, Tadaa, "Ga nou maar".
+- sch: school, schrijf → s+ch[sx]. "Daar mag ik op mijn werk niks over zeggen"의 zeggen은 z+gg[ɣ].
+- 축약·구어: m'n, Mam, Balen, kerel, Tadaa, "Ga nou maar".
 - 억양: 1장면 에므레는 숨이 차고 높게, 반복("Weg! … Eén week!")은 점점 크게. 경찰서 장면의 아헌트 피서르는 일정하고 차분한 공무 억양, 에므레에게는 한 톤 부드럽게. 마지막 "delen"은 의기양양하게 끝을 내린다.
 
 ## 학습 포인트 정리
@@ -170,7 +170,7 @@ Emre : Eén is voor jou, mam. Ik heb vandaag nog een les geleerd: delen.
 에므레 : 어... 바퀴 자물쇠.
 야스민 : 바퀴 자물쇠만? 에므레, 그럼 체인은 어디 있어?
 에므레 : 위층 복도에 있어. 너무 무겁단 말이야, 엄마.
-야스민 : (한숨) 아이고, 잔음(얘야). 단 아저씨가 그렇게 말했잖아.
+야스민 : (한숨) 아이고, 자늠(얘야). 단 아저씨가 그렇게 말했잖아.
 에므레 : 알아. (울먹이며) 난 진짜 바보야.
 야스민 : 아니야, 넌 바보 아니야. 도둑이 못된 거지.
 에므레 : 산 지 겨우 일주일이야! 일주일!
@@ -259,7 +259,7 @@ Emre : Eén is voor jou, mam. Ik heb vandaag nog een les geleerd: delen.
 야스민 : 도와주셔서 감사합니다.
 아헌트 피서르 : 천만에요. 에므레, 다음엔 자물쇠 두 개. 약속?
 에므레 : 약속해요. 자물쇠 두 개. 그리고 항상 묶어 두기.
-(그날 저녁. 계단 하나 올라간 곳에 있는 단의 작업장. 곳곳에 자전거가 서 있고 공구가 널려 있다.)
+(그날 저녁. 카페 옆에 있는 단의 작업장. 곳곳에 자전거가 서 있고 공구가 널려 있다.)
 단 : 들어와! 경찰서에서는 어떻게 됐어?
 에므레 : 잘됐어요. 신고했어요. 경찰 아저씨가 친절했어요.
 단 : 잘됐네. 그리고 지금 너한테 줄 깜짝 선물이 있어.

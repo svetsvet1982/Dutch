@@ -41,7 +41,7 @@ Priya : Ik kan er ook mee leven. Als ik op woensdag thuis mag blijven.
 Marieke : Mooi. Dan stel ik voor: maandag, dinsdag en donderdag op kantoor. Zijn we het daarover eens?
 Ruud : Wacht even. Voordat we besluiten: hebben we iedereen gehoord?
 Marieke : Er zijn vier mensen in het team, Ruud. Ze zitten allemaal hier.
-Ruud : Ja, maar Sanne en Mohammed zijn met vakantie. Die zijn ook deel van het team. Moeten we hen niet ook vragen?
+Ruud : Ja, maar Sanne en Mohammed zijn met vakantie. Die horen ook bij het team. Moeten we hen niet ook vragen?
 Thijs : (kijkt naar het plafond) Ze komen over twee weken terug.
 Ruud : Dan wachten we twee weken. Het gaat om draagvlak, Thijs. Als mensen niet zijn gehoord, voelen ze zich gepasseerd.
 Marieke : Ruud, de directie wil vóór vrijdag een antwoord.
@@ -112,7 +112,7 @@ Marieke : Goed. Ik plan het in. Over twee weken. Dank jullie wel allemaal. Thijs
 Thijs : Dank je. (staat op, stopt bij de deur) Marieke. Neem vanavond echt vrij. Geen groen bolletje.
 Marieke : (kijkt hem aan, dan zachter) Ik zal het proberen.
 (Thijs en Priya gaan weg. Ruud blijft nog even zitten.)
-Ruud : Marieke. Mag ik iets persoonlijks zeggen? Als leidinggevende, maar ook als collega?
+Ruud : Marieke. Mag ik iets persoonlijks zeggen? Als collega, maar ook als vriend?
 Marieke : Natuurlijk.
 Ruud : Je bent de beste teamleider die ik in jaren heb gehad. Maar ik zie dat je op bent. Ik wil niet dat je omvalt.
 Marieke : Ik val niet om, Ruud.
@@ -131,9 +131,9 @@ Ruud : Zet het erin. Als actiepunt. Dan doe je het wel.
 ## 낭독 포인트
 - g/ch: goedemorgen, gehoord, gezeild, gelijk, gedeeltelijk, geduld, groene, genoteerd, gepasseerd, goedbedoeld / lacht, echt, vannacht → g[ɣ]·ch[x]. "Ik heb weinig geduld"의 geduld.
 - ui: besluit, besluiten, huis, thuis, uit, uitstel, hooguit, luistert → ui[œy]. "Praten is geen besluit"의 besluit를 또렷하게 — 이 화의 핵심 단어. Ruud, uur의 uu[y]와 구별.
-- ij/ei: vrijdag, reistijd, blij, blijven, dijken, IJsselmeer, lijst, Thijs, begrijp(ij) / teamleider, leidinggevende, gezeild, reis, trein, weinig, vermoeiend, allebei(ei) → 같은 소리 '에이'. 어미 -lijk는 [lək]: eindelijk, gedeeltelijk, tegelijk, persoonlijks, eerlijk.
+- ij/ei: vrijdag, reistijd, blij, blijven, dijken, IJsselmeer, lijst, Thijs, begrijp(ij) / teamleider, gezeild, reis, trein, weinig, allebei(ei) → 같은 소리 '에이'. 어미 -lijk는 [lək]: eindelijk, gedeeltelijk, persoonlijks, eerlijk. (tegelijk는 예외 — 강세가 -lijk에 와서 '에이'.)
 - eu: 이 화에는 eu[øː] 단어가 거의 없다. 대신 nieuwe[ˈniuə]의 ieuw를 eu와 혼동하지 않도록 "nieuwe collega's"를 연습한다.
-- oe/uu: moe, vermoeiend, voel, voelen, boeren, bloed, broer, groene, woensdag, boekhouding(oe[u]) / Ruud, buurman, uur(uu[yː]). 이름 Ruud[ryt]는 입술을 오므린 긴 [y].
+- oe/uu: moe, vermoeiend(oei[uj]), voel, voelen, boeren, bloed, broer, groene, woensdag, boekhouding(oe[u]) / Ruud, buurman, uur(uu[yː]). 이름 Ruud[ryt]는 입술을 오므린 긴 [y].
 - sch: verschil, misschien → s+ch[sx]. "Dat is een verschil"의 verschil.
 - 회의 화법 억양: 루드는 느긋하고 부드럽게 길게 말한다("Mag ik even inhaken?"). 테이스는 짧고 직설적으로, 끝을 단호하게 내린다. 프리야는 조심스럽게, 문장 사이에 생각하는 쉼을 둔다. 마리커는 진행자답게 또렷하지만 화가 끝날수록 지친 목소리로.
 - 영어 IT 용어: deploy, release, Teams는 영어식으로 읽되 문장 리듬은 네덜란드어로.
@@ -263,7 +263,7 @@ Ruud : Zet het erin. Als actiepunt. Dan doe je het wel.
 테이스 : 고마워요. (일어나 문 앞에서 멈춘다) 마리커. 오늘 밤엔 진짜 쉬어요. 초록 점 없이.
 마리커 : (그를 보다가 조금 부드럽게) 노력해 볼게요.
 (테이스와 프리야가 나간다. 루드가 잠시 더 앉아 있다.)
-루드 : 마리커. 개인적인 얘기 하나 해도 될까요? 상사로서, 그리고 동료로서도요.
+루드 : 마리커. 개인적인 얘기 하나 해도 될까요? 동료로서, 그리고 친구로서도요.
 마리커 : 물론이죠.
 루드 : 당신은 내가 몇 년 동안 만난 팀장 중 최고예요. 그런데 완전히 지쳐 있는 게 보여요. 당신이 쓰러지는 건 원하지 않아요.
 마리커 : 안 쓰러져요, 루드.

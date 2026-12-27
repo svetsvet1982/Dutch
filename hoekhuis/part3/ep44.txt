@@ -12,7 +12,7 @@ Handhaver Okafor : (leest) Mevrouw R. Smit. Ja. Die boete heb ik vorige week uit
 Mevrouw Smit : Mijn envelop? In een vuilniszak? Naast de container?
 Handhaver Okafor : Zo werkt het, mevrouw. Als wij afval naast de container vinden, kijken we in de zak. Als er iets met een naam in zit, krijgt die persoon de boete.
 Mevrouw Smit : Maar ik zet nooit iets naast de container! Nooit! Ik woon hier veertig jaar. Ik scheid mijn afval keurig. Papier bij het papier. Glas bij het glas. En de rest in de container. Ín de container. Niet ernaast.
-Handhaver Okafor : Dat geloof ik graag. Maar ik heb een bewijs. Ik heb er een foto van. (laat zijn telefoon zien) Kijkt u maar.
+Handhaver Okafor : Dat geloof ik graag. Maar ik heb bewijs. Ik heb er een foto van. (laat zijn telefoon zien) Kijkt u maar.
 Mevrouw Smit : (zet haar bril op) Dat is mijn envelop. Van de woningbouw... nee, van het Beheerkantoor. (stil) Hoe komt die daar?
 Handhaver Okafor : Dat weet ik niet, mevrouw. Dat moet u mij vertellen.
 Mevrouw Smit : Ik heb geen idee! Iemand heeft mijn envelop gestolen. Of iemand heeft mijn papier uit de papiercontainer gehaald.
@@ -83,7 +83,7 @@ Mevrouw Smit : Tweeëndertig en je weet niet hoe je papier weggooit. Wat leren z
 Joost : Ik werk bij een bank, mevrouw Smit. Daar gooien we alles in de papierversnipperaar.
 Femke : (lacht ondanks zichzelf) Dat is waar. Hij weet niet eens waar onze vuilnisbak staat.
 Joost : Dat weet ik wel. Onder het aanrecht. (pauze) Toch?
-Femke : Naast het aanrecht. Sinds twee jaar.
+Femke : Naast het aanrecht. Al twee jaar.
 Mevrouw Smit : (schudt haar hoofd, maar glimlacht een beetje) Kom. Ik laat het je zien. Glas. Papier. Textiel. Restafval. Elk zijn eigen container.
 Joost : (leegt de papierzak in de papiercontainer) Zo?
 Mevrouw Smit : Zo. En de lege zak bij het restafval. En die koffer?
@@ -159,11 +159,11 @@ Mevrouw Smit : Als ik word uitgenodigd. En als jullie gasten niet naast de conta
 스미트 부인 : 이봐요! 이봐요! 이 편지 보낸 분이 당신이에요?
 오카포르 단속원 : 안녕하세요, 부인. 암스테르담시 단속과 오카포르입니다. 편지 좀 볼 수 있을까요?
 스미트 부인 : (편지를 건넨다) 벌금이요! 110유로! 쓰레기 무단 투기로요! 평생 벌금이라고는 받아 본 적이 없어요. 주차 위반 딱지조차요. 차도 없는데!
-오카포르 단속원 : (읽는다) R. 스미트 부인. 네. 그 벌금은 제가 지난주에 발부했습니다. 이 자리에 쓰레기봉투가 컨테이너 옆에 놓여 있었어요. 그리고 그 봉투 안에 봉투가 하나 있었고요. 부인 성함과 주소가 적힌.
+오카포르 단속원 : (읽는다) R. 스미트 부인. 네. 그 벌금은 제가 지난주에 발부했습니다. 이 자리에 쓰레기봉투가 컨테이너 옆에 놓여 있었어요. 그리고 그 쓰레기봉투 안에 편지 봉투가 하나 있었고요. 부인 성함과 주소가 적힌.
 스미트 부인 : 내 봉투가요? 쓰레기봉투 안에요? 컨테이너 옆에요?
 오카포르 단속원 : 원래 그렇게 합니다, 부인. 컨테이너 옆에서 쓰레기를 발견하면 봉투 안을 봐요. 이름이 적힌 게 있으면 그 사람에게 벌금이 나가요.
 스미트 부인 : 그런데 나는 컨테이너 옆에 뭘 둔 적이 한 번도 없어요! 한 번도요! 여기 40년을 살았어요. 분리수거도 깔끔하게 해요. 종이는 종이에. 유리는 유리에. 나머지는 컨테이너에. 컨테이너 '안에'요. 옆이 아니라.
-오카포르 단속원 : 그렇게 믿고 싶습니다. 하지만 증거가 있어요. 사진도 찍었고요. (휴대폰을 보여 준다) 보세요.
+오카포르 단속원 : 그 말씀은 믿습니다. 하지만 증거가 있어요. 사진도 찍었고요. (휴대폰을 보여 준다) 보세요.
 스미트 부인 : (안경을 쓴다) 내 봉투네. 주택 조합... 아니, 관리 사무소에서 온 거네. (조용히) 그게 어떻게 거기 있지?
 오카포르 단속원 : 그건 모르겠습니다, 부인. 그건 부인이 저한테 말씀해 주셔야죠.
 스미트 부인 : 나도 전혀 모르겠어요! 누가 내 봉투를 훔쳤나 봐요. 아니면 누가 종이 컨테이너에서 내 종이를 꺼냈거나.

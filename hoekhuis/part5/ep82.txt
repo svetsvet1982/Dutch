@@ -58,7 +58,7 @@ Marieke : Nu wel.
 Karin : Morgen! Ben ik te laat?
 Bram : Nee hoor, je bent precies op tijd. Het is kwart over zeven.
 Karin : (zet haar fiets neer, kijkt van Bram naar Marieke) Wat is er? Jullie kijken alsof iemand is overleden.
-Marieke : Niemand is overleden. Pap heeft net een stamgast geworden.
+Marieke : Niemand is overleden. Pap is net stamgast geworden.
 Karin : (begrijpt het, zacht) Ah. Vandaag.
 Bram : Vandaag. Om tien uur bij de notaris. Het huis. En daarna... (gebaart naar de bar)
 Karin : Daarna het café. (pauze) Zet jij de koffie, of doe ik dat?
@@ -74,7 +74,7 @@ Marieke : Het is de lievelingssoep van Kees. En vandaag is zijn feest.
 Bram : (knikt langzaam) Goed. Dat is een goede reden. Dat is een baas die nadenkt.
 Marieke : (schrijft verder, hangt dan het bord buiten op, roept naar binnen) Hangt het recht?
 Karin : (van binnen, door het raam) Iets naar links. Ja, zo. Perfect.
-Bram : (fluistert) Dat zei je ook tegen mij. Twintig jaar lang.
+Bram : (fluistert) Dat zei je ook tegen mij. Vijftien jaar lang.
 Karin : (fluistert terug) En het hing nooit recht, Bram. Nooit. Ik zei het om je gelukkig te maken.
 Bram : (kijkt op zijn horloge) Half tien. We moeten gaan. De notaris wacht niet.
 Marieke : Ik ben zenuwachtig. Waarom ben ik zenuwachtig? Het is een handtekening.
@@ -84,7 +84,7 @@ Marieke : In mijn tas. Drie keer gecontroleerd.
 Bram : Vier keer. Ik ken je.
 Marieke : Vier. (pauze) Pap, mag ik iets vragen? Ben je verdrietig?
 Bram : (denkt na) Nee. Ik ben... (zoekt) Ik ben als iemand die zijn fiets uitleent. Je weet dat hij terugkomt. Maar je kijkt toch even hoe hij wegrijdt.
-Karin : Dat is het mooiste wat je in twintig jaar hebt gezegd, Bram.
+Karin : Dat is het mooiste wat je in vijftien jaar hebt gezegd, Bram.
 Bram : Schrijf het op. In het boek.
 Karin : (pakt het stamgastenboek, schrijft) "Bram. Leent zijn fiets uit. Kijkt even hoe hij wegrijdt."
 (Half een. De deur van het café vliegt open. Opa Kees komt binnen, in zijn beste pak, met een opgerold vel papier in zijn hand. Yasmin loopt achter hem aan. Bram en Marieke zijn net terug van de notaris en staan bij de bar. Het café zit vol met mensen die op hen hebben gewacht.)
@@ -159,8 +159,8 @@ Bram : (heft zijn glas schuim, kijkt naar zijn dochter achter de bar) Op Marieke
 - 문화 메모: 네덜란드에서 카페를 운영하려면 시에서 주류·요식업 허가(drank- en horecavergunning)를 운영자 이름으로 받아야 한다. 부동산 소유권 이전은 공증인이 서명 후 카다스터에 등록하며, 등록 정보는 누구나 열람할 수 있다.
 
 ## 한글 해석
-(6월 1일 화요일, 아침 6시 45분. 운하는 밝고 조용하다. 브람이 열쇠 꾸러미를 들고 't 후커 문 앞에 서 있다. 열쇠 꾸러미에는 꽃이 그려진 작은 나무 꼬리표가 달려 있다. 마리커가 보온 컵을 들고 그 옆에 서 있다.)
-브람 : (열쇠를 꽂아 돌리고 문을 밀어 연다) 자. 좋은 아침, 후커. 또 시작이다.
+(6월 1일 화요일, 아침 6시 45분. 운하는 밝고 조용하다. 브람이 열쇠 꾸러미를 들고 't 훅여 문 앞에 서 있다. 열쇠 꾸러미에는 꽃이 그려진 작은 나무 꼬리표가 달려 있다. 마리커가 보온 컵을 들고 그 옆에 서 있다.)
+브람 : (열쇠를 꽂아 돌리고 문을 밀어 연다) 자. 좋은 아침, 훅여. 또 시작이다.
 마리커 : 아빠, 그 말 매일 아침 해?
 브람 : 20년 동안. 매일 아침. 아무도 없을 때도.
 마리커 : 카페한테.
@@ -189,7 +189,7 @@ Bram : (heft zijn glas schuim, kijkt naar zijn dochter achter de bar) Op Marieke
 브람 : 손으로 뭐라도 해야 돼서.
 마리커 : 안 그러면 잔을 던질 테니까. 알아.
 브람 : (고개를 든다) 그건 내가 3월에 한 말인데. 판 로이옌 왔을 때.
-마리커 : 난 다 기억해, 아빠. 그게 내 직업이었으니까. (잠시 뒤) 직업이었지.
+마리커 : 난 다 기억해, 아빠. 그게 내 일이니까. (잠시 뒤) 내 일이었지.
 브람 : 넷. (바 밑의 공책을 가리킨다) 단골 장부.
 마리커 : 그게 뭐야?
 브람 : (커피 얼룩투성이 표지의 오래된 학교 공책을 꺼낸다) 여기에 다들 뭘 마시는지 적혀 있어. 어떻게 마시는지도. 그리고 뭘 물어보면 안 되는지도.
@@ -229,7 +229,7 @@ Bram : (heft zijn glas schuim, kijkt naar zijn dochter achter de bar) Op Marieke
 브람 : (천천히 고개를 끄덕인다) 좋아. 좋은 이유다. 생각할 줄 아는 사장이네.
 마리커 : (계속 쓰고 나서 칠판을 밖에 걸고 안쪽으로 외친다) 똑바로 걸렸어?
 카린 : (안에서 창 너머로) 조금 왼쪽. 그래, 그렇게. 완벽해.
-브람 : (속삭인다) 나한테도 그렇게 말했잖아. 20년 동안.
+브람 : (속삭인다) 나한테도 그렇게 말했잖아. 15년 동안.
 카린 : (속삭여 답한다) 근데 한 번도 똑바로 걸린 적 없어요, 브람. 한 번도. 사장님 기분 좋으라고 그렇게 말한 거예요.
 브람 : (시계를 본다) 9시 반이다. 가야 해. 공증인은 안 기다려 줘.
 마리커 : 긴장돼. 왜 긴장되지? 서명 하나일 뿐인데.
@@ -239,7 +239,7 @@ Bram : (heft zijn glas schuim, kijkt naar zijn dochter achter de bar) Op Marieke
 브람 : 네 번이겠지. 내가 널 알아.
 마리커 : 네 번. (잠시 뒤) 아빠, 하나 물어봐도 돼? 슬퍼?
 브람 : (생각한다) 아니. 난… (말을 고른다) 자전거를 빌려주는 사람 같아. 돌아올 걸 알지. 그래도 떠나가는 모습을 잠깐 지켜보게 되잖아.
-카린 : 20년 동안 하신 말 중에 제일 멋진 말이에요, 브람.
+카린 : 15년 동안 들은 말 중에 제일 멋진 말이에요, 브람.
 브람 : 적어 둬. 장부에.
 카린 : (단골 장부를 집어 적는다) "브람. 자전거를 빌려줌. 떠나가는 모습을 잠깐 지켜봄."
 (12시 반. 카페 문이 벌컥 열린다. 오파 케이스가 가장 좋은 양복을 입고 둘둘 만 종이 한 장을 손에 들고 들어온다. 야스민이 뒤따른다. 브람과 마리커는 공증 사무소에서 막 돌아와 바 옆에 서 있다. 카페는 그들을 기다리던 사람들로 꽉 차 있다.)
@@ -262,7 +262,7 @@ Bram : (heft zijn glas schuim, kijkt naar zijn dochter achter de bar) Op Marieke
 (카페가 조용해진다.)
 브람 : (주머니에서 나무 꼬리표 달린 열쇠 꾸러미를 꺼낸다) 이 카페를 20년 전에 열었어요. 안이랑. 이 꼬리표는 안이 그렸어요. 첫날에. 그 사람이 그랬죠: "꼬리표 없는 열쇠는 잃어버려. 꽃 그려진 열쇠는 안 잃어버리고."
 카린 : (작게) 기억나요.
-브람 : 한 번도 안 잃어버렸어요. (잠시 뒤) 오늘 아침에 이 카페를 마지막으로 열었어요. 사장으로서. 그리고 늘 하던 말을 했죠: "좋은 아침, 후커. 또 시작이다." (정적) 하지만 오늘부터는 '우리'가 시작하는 게 아니에요. 오늘부터는 저 애가 시작하는 거예요.
+브람 : 한 번도 안 잃어버렸어요. (잠시 뒤) 오늘 아침에 이 카페를 마지막으로 열었어요. 사장으로서. 그리고 늘 하던 말을 했죠: "좋은 아침, 훅여. 또 시작이다." (정적) 하지만 오늘부터는 '우리'가 시작하는 게 아니에요. 오늘부터는 저 애가 시작하는 거예요.
 마리커 : (아주 작게) 아빠…
 브람 : (딸에게 열쇠 꾸러미를 건네고 그 손 위에 자기 손을 얹는다) 주류·요식업 허가는 금요일부터 네 이름이야. 협동조합과의 임대 계약도 10시부터 네 이름이고. 그리고 열쇠는… 이제 네 이름이야.
 마리커 : (꽃 그려진 꼬리표를 본다) 엄마 꽃.

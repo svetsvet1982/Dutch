@@ -75,7 +75,7 @@ Dhr. Van Rooijen : (glimlacht dun) Dat zou ik moeten nakijken, mevrouw.
 Yasmin : Wilt u dat doen? En het ons laten weten?
 Dhr. Van Rooijen : Ik zal het noteren.
 Bram : (droog) Noteren. Zoals alles.
-(Hij opent zijn leren tas en haalt drie enveloppen tevoorschijn.)
+(Van Rooijen opent zijn leren tas en haalt drie enveloppen tevoorschijn.)
 Dhr. Van Rooijen : Er is nog één ding dat ik met u wil bespreken. Wij begrijpen dat niet iedereen de renovatie wil afwachten. Daarom bieden wij een vrijwillige vertrekregeling aan.
 Bram : Een wat?
 Dhr. Van Rooijen : Een vertrekregeling. Huurders die vóór één december vrijwillig hun huurovereenkomst beëindigen, ontvangen een vergoeding.
@@ -86,11 +86,11 @@ Opa Kees : Vijfentwintigduizend euro. Om weg te gaan.
 Dhr. Van Rooijen : Voor sommige bewoners kan dit een aantrekkelijke optie zijn, meneer De Vries. Bijvoorbeeld om een woning te kopen buiten de stad. Of om dichter bij familie te gaan wonen.
 Opa Kees : Mijn familie woont in Zeeland. Mijn vrouw ligt hier begraven. Op de Westerbegraafplaats.
 Dhr. Van Rooijen : (zacht) Dat spijt me. Dat wist ik niet.
-Opa Kees : Nee. Dat staat niet in uw tablet.
+Opa Kees : Nee. Dat staat niet op uw tablet.
 Dhr. Van Rooijen : (na een pauze) U heeft gelijk. Mijn excuses. Dat was ongevoelig.
 Opa Kees : Excuses aanvaard. U doet uw werk. Maar ik doe het mijne. Ik blijf.
 Dhr. Van Rooijen : Dat is uw goed recht, meneer De Vries.
-Bram : Dat recht hebben we allemaal. Dat staat ook niet in uw tablet. Maar wel in de wet.
+Bram : Dat recht hebben we allemaal. Dat staat ook niet op uw tablet. Maar wel in de wet.
 Yasmin : Mag ik vragen waarom u dit aanbiedt? Als de huurcontracten toch "gewoon van kracht blijven"?
 Dhr. Van Rooijen : Omdat een renovatie met lege woningen sneller en goedkoper gaat. Dat zeg ik eerlijk.
 Yasmin : Dank u voor uw eerlijkheid. Dus het is goedkoper voor u als wij weggaan.
@@ -158,7 +158,7 @@ Bram : (legt het kaartje met de achterkant naar boven op de bar) Truus had gelij
 (목요일 아침 10시. 카페는 아직 문을 열지 않았다. 맨 안쪽 테이블에 커피 네 잔과 쿠키 한 접시가 놓여 있다. 브람, 야스민, 오파 케이스가 이미 앉아 있다. 야스민은 메모장을 들고 있다. 문이 열린다. 짙은 남색 정장을 입은 남자가 가죽 가방과 태블릿을 들고 들어온다. 5월에 외벽을 재던 그 남자다.)
 판 로이옌 씨 : 안녕하십니까. 암스텔크바르티르 부동산의 판 로이옌입니다. 더 윗 씨 되시죠.
 브람 : (일어서서 짧게 악수한다) 더 윗입니다. 안녕하세요.
-판 로이옌 씨 : 그리고 이분은?
+판 로이옌 씨 : 그리고 실례지만, 누구시죠?
 야스민 : 야스민 악소이입니다. 3층에 삽니다. 세입자들을 대표해서 왔습니다. 괜찮으시다면 메모를 하겠습니다.
 판 로이옌 씨 : 물론이죠. 저희는 투명성을 아주 중요하게 생각합니다. (케이스 쪽으로 돌아서며) 그리고 선생님은...?
 오파 케이스 : 케이스 더 프리스요. 3층. 1976년부터 살았소.
@@ -226,7 +226,7 @@ Bram : (legt het kaartje met de achterkant naar boven op de bar) Truus had gelij
 야스민 : 확인해 주시겠어요? 그리고 저희에게 알려 주시겠어요?
 판 로이옌 씨 : 메모해 두겠습니다.
 브람 : (건조하게) 메모라. 늘 그렇듯이.
-(그가 가죽 가방을 열고 봉투 세 개를 꺼낸다.)
+(판 로이옌이 가죽 가방을 열고 봉투 세 개를 꺼낸다.)
 판 로이옌 씨 : 한 가지 더 논의드리고 싶은 게 있습니다. 모든 분이 리모델링을 기다리고 싶어 하시진 않을 겁니다. 그래서 저희는 자발적 퇴거 지원 제도를 마련했습니다.
 브람 : 뭐라고요?
 판 로이옌 씨 : 퇴거 지원 제도입니다. 12월 1일 이전에 자발적으로 임대 계약을 종료하시는 세입자분께 보상금을 드립니다.
@@ -235,7 +235,7 @@ Bram : (legt het kaartje met de achterkant naar boven op de bar) Truus had gelij
 (침묵.)
 오파 케이스 : 2만 5천 유로. 떠나는 대가로.
 판 로이옌 씨 : 어떤 주민분들께는 매력적인 선택지가 될 수 있습니다, 더 프리스 씨. 예를 들어 도시 밖에 집을 사시거나. 가족 가까이 이사하시거나요.
-오파 케이스 : 내 가족은 젤란트에 살아. 내 아내는 여기 묻혀 있고. 베스터르 묘지에.
+오파 케이스 : 내 가족은 젤란트에 있소. 내 아내는 여기 묻혀 있고. 베스터르 묘지에.
 판 로이옌 씨 : (조용히) 유감입니다. 몰랐습니다.
 오파 케이스 : 모르겠지. 그건 당신 태블릿에 안 나오니까.
 판 로이옌 씨 : (잠시 뒤) 맞는 말씀입니다. 죄송합니다. 배려가 없었습니다.
@@ -268,13 +268,13 @@ Bram : (legt het kaartje met de achterkant naar boven op de bar) Truus had gelij
 브람 : 뭔데?
 야스민 : 어떤 사람들은 이걸 받을 거라는 거요. 그리고 제가 그 사람들을 탓할 수 없다는 거요.
 오파 케이스 : 누구 말이야?
-야스민 : 산더르요. 밀라랑 같이 살잖아요. 둘이 집을 사고 싶어 해요. 2만 5천 유로면 그 사람들한텐 계약금이에요.
+야스민 : 산더요. 밀라랑 같이 살 거잖아요. 둘이 집을 사고 싶어 해요. 2만 5천 유로면 그 사람들한텐 계약금이에요.
 브람 : (봉투를 보며) 분열시켜 지배하라. 저 사람들이 하는 게 그거야.
 오파 케이스 : 1980년에 했던 거랑 똑같아. 그땐 1만 길더를 제안했지.
 야스민 : 그래서 그때는 어떻게 됐어요?
 오파 케이스 : 세 가족이 돈을 받았지. 떠났어. 나머지는 남았고. 그래도 우리는 약해졌어.
 브람 : (판 로이옌의 명함을 집어 들여다본다) "시니어 자산 관리자." 대단한 직함이네. 내 때는 그걸 집주인이라고 불렀는데.
-야스민 : 다음 주 목요일에 세입자 회의예요. 모두 와야 해요. 산더르도요. 특히 산더르요.
+야스민 : 다음 주 목요일에 세입자 회의예요. 모두 와야 해요. 산더도요. 특히 산더요.
 오파 케이스 : 그리고 그때는 정직해야 해. 서로에게. 누가 남고 싶고 누가 떠나고 싶은지. 비난은 하지 말고.
 브람 : 비난 금지. (한숨) 그거 어렵겠는데요, 케이스.
 오파 케이스 : 중요한 건 다 어려워, 브람. 트뤼스가 늘 그랬지.

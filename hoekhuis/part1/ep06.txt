@@ -82,7 +82,7 @@ Mevrouw Smit : Truus was een fijne vrouw. Ze bakte de beste appeltaart van de st
 Wilma : Ja. Beter dan deze. (kijkt naar Bram) Sorry, Bram.
 Bram : Geen probleem. Het is waar. Truus bakte beter dan ik.
 Opa Kees : Ze zou vandaag gelachen hebben. Om ons allemaal hier, in een kring.
-Wilma : Ze had hier graag bij geweest, pap.
+Wilma : Ze was hier graag bij geweest, pap.
 Opa Kees : Dat weet ik, meisje. (pakt haar hand)
 Emre : (voorzichtig) Opa Kees? Heb je ook kinderen behalve Wilma?
 Opa Kees : Nee, alleen Wilma. Maar ik heb twee kleinkinderen. En één achterkleinkind.
@@ -207,9 +207,9 @@ Opa Kees : (denkt even na) Mijn mooiste verjaardag? Dat is vandaag, jongen. Schr
 오파 케이스 : 아니. 첫 번째는 독컴에서 멈췄어. 영하 18도였거든. 발가락이 얼어 버렸지.
 에므레 : 영하 18도! 그럼 두 번째는요?
 오파 케이스 : 두 번째는 완주했지. 200킬로미터. 마흔한 살이었어.
-브람 : 그리고 아직 크라위셔(완주 메달)도 갖고 있어. 다들한테 보여 준다니까.
-오파 케이스 : 다들한테는 아니야. 보고 싶어 하는 사람한테만이지.
-빌마 : 그러니까 다들한테죠. (웃는다)
+브람 : 그리고 아직 크라위셔(완주 메달)도 갖고 있어. 아무한테나 다 보여 준다니까.
+오파 케이스 : 아무한테나는 아니야. 보고 싶어 하는 사람한테만이지.
+빌마 : 그러니까 아무한테나죠. (웃는다)
 에므레 : 크라위셔가 뭐예요?
 오파 케이스 : 메달이야. 코스 전체를 다 타면 받는 거지. 다음 주에 보여 줄게.
 에므레 : 멋지다! 질문 셋. 다음 엘프스테던토흐트는 언제예요?
@@ -222,7 +222,7 @@ Opa Kees : (denkt even na) Mijn mooiste verjaardag? Dat is vandaag, jongen. Schr
 스미트 부인 : 암스테르담도 그래요. 그게 네덜란드식 생일이죠.
 브람 : 빌마, 커피 더 줄까요? 아니면 다른 거? 아드보카트에 생크림 올린 것도 있어요.
 빌마 : 아드보카트! 요즘 그거 아무도 안 마셔요, 브람.
-브람 : 아버님은 마셔요. 생일마다. 이게 벌써 세 번째 잔이야.
+브람 : 아버님은 마셔요. 생일마다. 이게 벌써 세 번째 잔이에요.
 오파 케이스 : 두 번째야, 브람. 부풀리지 마.
 에므레 : 아드보카트가 뭐예요? 법원에 있는 사람이요?
 오파 케이스 : (웃는다) 그것도 맞아. 그런데 이건 음료야. 달걀로 만든 거. 어른용이지.

@@ -38,7 +38,7 @@ Bram : Er is altijd een maar.
 Dhr. Dekker : De bestemming is detailhandel. Geen horeca. U moet een omgevingsvergunning aanvragen om de bestemming te wijzigen. Dat kan zes maanden duren. Of langer. En het is niet zeker dat de gemeente ja zegt.
 Marieke : En als de gemeente nee zegt?
 Dhr. Dekker : Dan heeft u een huurcontract voor een bakkerij. Zonder oven.
-Bram : (tegen Dekker) En wie komen er in Bos en Lommer in een bruin café?
+Bram : (tegen Dekker) En wie gaat er in Bos en Lommer naar een bruin café?
 Dhr. Dekker : Steeds meer mensen. De buurt verandert snel. Jonge gezinnen, studenten, expats. Over vijf jaar is het de nieuwe Jordaan.
 Marieke : Mijn vaders klanten wonen in de Jordaan. Of ze wonen er niet meer, maar ze komen er nog. Elke week. Uit Purmerend, uit Zaandam. Voor 't Hoekje. Niet voor een café in Bos en Lommer.
 Dhr. Dekker : Dat begrijp ik. Klantenbinding is plaatsgebonden. (pauze) Object drie dan. Die is speciaal. Ik heb hem expres als laatste bewaard.
@@ -54,7 +54,7 @@ Dhr. Dekker : Vorig jaar maart. Op zijn eenennegentigste. Hij heeft tot zijn tac
 Bram : (stil) Ik wist het niet. Ik had het moeten weten.
 Marieke : (legt haar hand op zijn arm) Pap...
 Bram : Het gaat. (schraapt zijn keel) Zesenveertigduizend. Dat is bijna vierduizend per maand.
-Dhr. Dekker : Ja. Het is niet goedkoop. Maar het is een echt bruin café. Met een vergunning die nog loopt tot volgend jaar. En de kinderen van meneer Frits willen het liefst iemand die het café laat zoals het is. Ze willen geen pokébar.
+Dhr. Dekker : Ja. Het is niet goedkoop. Maar het is een echt bruin café. Met de bestemming horeca er nog op. En de kinderen van meneer Frits willen het liefst iemand die het café laat zoals het is. Ze willen geen pokébar.
 Marieke : Is dat zo? Of zegt u dat om ons over te halen?
 Dhr. Dekker : (lacht) Dat is een eerlijke vraag. (pauze) Het is zo. De dochter heeft het mij letterlijk gezegd. "Geen poké. Geen koffieketen. Een café." Ze willen zelfs iets van de huur laten zakken voor de juiste huurder.
 Bram : Hoeveel?
@@ -88,7 +88,7 @@ Dhr. Dekker : (na een lange pauze, glimlacht dan) Ik ken iedereen, mevrouw De Wi
 Marieke : (pakt het kaartje) Dank u. Echt.
 Dhr. Dekker : Bedank me niet te vroeg. Het is een lange weg. En er zijn genoeg kapers op de kust.
 Bram : Waarom helpt u ons eigenlijk? U verdient er niks aan.
-Dhr. Dekker : (denkt na) Mijn vader had een sigarenwinkel. Op de Haarlemmerdijk. Hier om de hoek. Hij moest in 2009 weg. De huur werd verdrievoudigd. Nu zit er een winkel in telefoonhoesjes.
+Dhr. Dekker : (denkt na) Mijn vader had een sigarenwinkel. Op de Haarlemmerdijk. Hier verderop. Hij moest in 2009 weg. De huur werd verdrievoudigd. Nu zit er een winkel in telefoonhoesjes.
 Marieke : (zacht) Wat erg.
 Dhr. Dekker : Ik verdien mijn geld met verhuren. Ik ben geen heilige. Maar soms... soms wil ik dat het goed afloopt. Voor één keer.
 Bram : (staat op, schudt zijn hand stevig) Meneer Dekker. Dank u. Voor de objecten. En voor de rest.
@@ -110,9 +110,9 @@ Bram : (kijkt haar aan) Bang.
 Marieke : Je bent bang dat als je 't Hoekje verliest, je alles verliest. Maar dat is niet zo. Dat zei ome Frits zelf.
 Bram : (lange stilte, dan) Wanneer ben jij zo slim geworden?
 Marieke : Toen ik ontslag nam. Toen had ik opeens tijd om na te denken.
-Bram : (lacht kort) Twee weken werkloos en je bent een filosoof.
+Bram : (lacht kort) Eén week werkloos en je bent een filosoof.
 Marieke : Ik ben niet werkloos. Ik werk nog tot vijftien december. En daarna werk ik voor jou. Onbetaald.
-Bram : (lopen weer verder) Marieke. Wat Dekker zei. Over de rente. Over twee panden in de verkoop. Wat betekent dat? Echt?
+Bram : (ze lopen weer verder) Marieke. Wat Dekker zei. Over de rente. Over twee panden in de verkoop. Wat betekent dat? Echt?
 Marieke : Het betekent dat het fonds misschien zwakker is dan we dachten. En dat Yasmins gekke idee misschien niet zo gek is.
 Bram : Het hele huis kopen.
 Marieke : Het hele huis kopen. Met z'n allen. Met de gemeente. Met de obligaties van Sjaak.
@@ -204,7 +204,7 @@ Bram : Twee tosti's. Voor de nieuwe filosoof. Van het huis.
 브람 : (조용히) 몰랐어요. 알았어야 했는데.
 마리커 : (그의 팔에 손을 얹는다) 아빠...
 브람 : 괜찮아. (목을 가다듬는다) 4만 6천. 한 달에 거의 4천이네요.
-데커르 씨 : 네. 싸지는 않아요. 그래도 진짜 전통 술집이에요. 허가도 내년까지 유효하고요. 그리고 프리츠 씨 자녀들은 카페를 그대로 유지할 사람을 제일 원해요. 포케 가게는 싫대요.
+데커르 씨 : 네. 싸지는 않아요. 그래도 진짜 전통 술집이에요. 요식업 용도도 그대로 있고요. 그리고 프리츠 씨 자녀들은 카페를 그대로 유지할 사람을 제일 원해요. 포케 가게는 싫대요.
 마리커 : 정말요? 아니면 저희를 설득하려고 하시는 말씀이에요?
 데커르 씨 : (웃는다) 정직한 질문이네요. (잠시 뒤) 정말이에요. 따님이 저한테 말 그대로 그랬어요. "포케 안 돼요. 커피 체인 안 돼요. 카페요." 맞는 세입자라면 임대료를 좀 깎아 줄 생각까지 있어요.
 브람 : 얼마나요?
@@ -238,7 +238,7 @@ Bram : Twee tosti's. Voor de nieuwe filosoof. Van het huis.
 마리커 : (명함을 받는다) 감사합니다. 정말로요.
 데커르 씨 : 너무 일찍 감사하진 마세요. 먼 길이에요. 그리고 노리는 사람들도 많아요.
 브람 : 그런데 왜 저희를 도와주세요? 이걸로 버시는 것도 없잖아요.
-데커르 씨 : (생각한다) 아버지가 시가 가게를 하셨어요. 하를레메르데이크에서요. 여기 바로 모퉁이에요. 2009년에 나가셔야 했어요. 월세가 세 배가 됐거든요. 지금은 거기 휴대폰 케이스 가게가 있어요.
+데커르 씨 : (생각한다) 아버지가 시가 가게를 하셨어요. 하를레메르데이크에서요. 여기서 조금만 가면 돼요. 2009년에 나가셔야 했어요. 월세가 세 배가 됐거든요. 지금은 거기 휴대폰 케이스 가게가 있어요.
 마리커 : (조용히) 안타깝네요.
 데커르 씨 : 저는 임대로 먹고살아요. 성인군자는 아니에요. 그래도 가끔은... 가끔은 일이 잘 풀렸으면 좋겠어요. 한 번쯤은요.
 브람 : (일어서서 그의 손을 꽉 잡는다) 데커르 씨. 감사합니다. 매물도요. 나머지도요.
@@ -260,7 +260,7 @@ Bram : Twee tosti's. Voor de nieuwe filosoof. Van het huis.
 마리커 : 아빠는 't 훅여를 잃으면 전부 잃는다고 생각해서 무서운 거야. 그런데 안 그래. 프리츠 아저씨가 직접 그렇게 말했잖아.
 브람 : (긴 침묵 끝에) 넌 언제 이렇게 똑똑해졌니?
 마리커 : 사직서 냈을 때. 갑자기 생각할 시간이 생겼거든.
-브람 : (짧게 웃는다) 2주 실업자가 되더니 철학자가 됐네.
+브람 : (짧게 웃는다) 일주일 실업자가 되더니 철학자가 됐네.
 마리커 : 실업자 아니야. 12월 15일까지 일해. 그다음엔 아빠 밑에서 일하고. 무급으로.
 브람 : (다시 걷는다) 마리커. 데커르가 한 말. 금리 얘기. 건물 두 채가 팔린다는 거. 그게 무슨 뜻이야? 진짜로?
 마리커 : 펀드가 우리가 생각한 것보다 약할 수도 있다는 거지. 그리고 야스민의 미친 생각이 그렇게 미친 게 아닐 수도 있다는 거고.

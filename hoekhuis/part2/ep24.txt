@@ -12,7 +12,7 @@ Opa Kees : Dan ga je een verschil merken, jongen. De Noordzee is geen Middelland
 Emre : Wat is het verschil?
 Opa Kees : Dat merk je als je je teen in het water steekt.
 Marieke : (glimlacht, zonder van het raam weg te kijken) Opa Kees bedoelt: hij is ijskoud.
-Bram : Ijskoud is overdreven. Zestien graden. Voor een Nederlander is dat lekker fris.
+Bram : IJskoud is overdreven. Zestien graden. Voor een Nederlander is dat lekker fris.
 Marieke : Voor een Nederlander. Pap, jij bent sinds 1998 niet meer in de zee geweest.
 Bram : Dat is niet waar. 2003. Met jou. Je was elf. Je hebt een kwal aangeraakt en je hebt een uur gehuild.
 Marieke : (lacht) Dat herinner ik me! Hij was paars. En hij brandde.
@@ -23,7 +23,7 @@ Bram : Zie je, Marieke? Je bent nog geen twee dagen vrij en je lacht alweer.
 Marieke : Ik lach omdat jij een koelbox van twintig kilo meesleept naar het strand. Wat zit erin?
 Bram : Broodjes. Kaas, ham, eieren. Komkommer. Appels. Koffie in een thermoskan. En zes flesjes bier.
 Marieke : Zes flesjes bier? Om tien uur 's ochtends?
-Bram : Niet om tien uur. Om twaalf uur. Bij de lunch. Het is mijn vrije dag ook.
+Bram : Niet om tien uur. Om twaalf uur. Bij de lunch. Het is ook mijn vrije dag.
 Opa Kees : (kijkt naar buiten) Kijk. Daar zijn de duinen al. Ruik je het?
 Emre : Wat moet ik ruiken?
 Opa Kees : De zee. Zout. Wind. Als ik dat ruik, ben ik weer jong.
@@ -46,7 +46,7 @@ Bram : Je directeur? Die strenge?
 Marieke : Die strenge. Ze heeft zelf ooit een burn-out gehad. Dat heeft ze me verteld. Ze herkende het bij mij.
 Bram : (stil) Een burn-out. Heb jij... Ben jij...?
 Marieke : Ik weet het niet. Ik slaap slecht. Ik word om vier uur wakker. Ik vergeet dingen. Vorige week ben ik mijn sleutels drie keer kwijtgeraakt.
-Bram : Dat gebeurt iedereen.
+Bram : Dat kan iedereen gebeuren.
 Marieke : Drie keer, pap. In één week. En ik heb in de supermarkt gestaan zonder te weten waarom ik daar was.
 Bram : (pakt haar hand) Schat. Waarom heb je dat niet eerder gezegd?
 Marieke : Omdat jij al genoeg zorgen hebt. Met het huis. Met het café.
@@ -119,7 +119,7 @@ Emre : (schrijft) Bijna zo hoog. Ik heb drie schelpen en een krab gevonden. De k
 Bram : Dat is belangrijk. Schrijf dat erbij.
 Emre : Daarna hebben we gegeten. Er zat zand in mijn broodje. Bram noemt dat een zandwich.
 Marieke : Die mag je weglaten. De juf hoeft niet te weten hoe slecht Brams grappen zijn.
-Emre : (lacht) Ik laat hem staan. Toen zijn Marieke en ik de zee in gegaan. Een grote golf is gekomen. We zijn allebei nat geworden.
+Emre : (lacht) Ik laat hem staan. Toen zijn Marieke en ik de zee in gegaan. Er is een grote golf gekomen. We zijn allebei nat geworden.
 Opa Kees : Tot je middel. Terwijl ik zei: tot je knieën.
 Emre : Dat schrijf ik ook. "Opa Kees heeft gewaarschuwd. Maar de zee heeft niet geluisterd."
 Opa Kees : (glimlacht) Dat is een goede zin. Dat is bijna poëzie.
@@ -139,7 +139,7 @@ Marieke : (leunt met haar hoofd tegen het raam) Ik ga vaker vrij zijn, pap. Dat 
 - g/ch: graden, golven, gehuild, gevlogen, gegeten, gegaan, geworden, gewaarschuwd, geluisterd, gevaarlijk, genoeg / lacht, echt → g[ɣ]·ch[x]. "Opa Kees heeft gewaarschuwd"의 ge-waar-schuwd.
 - ui: duinen, zuidwesten, ruik, ruiken, luistert, geluisterd, gehuild, uitzag, huis → ui[œy]. "Ruik je het?"과 "De zee luistert niet naar Kees". vuurtoren, minuut, uur의 uu[y]와 구별.
 - ij/ei: ijskoud, gevaarlijk, blijf, blijft, kijk, lijkt, pijn, vrij, vrije, kwijtgeraakt, terwijl(ij) / eieren, trein, kleine, kleiner, eind, einde, allebei(ei) → 같은 소리 '에이'. "Het is ijskoud!"을 크게. 어미 -lijk는 [lək]: eerlijk, belangrijk, eindelijk.
-- eu: sleutels, neus, directeur, gebeurd, gebeurt → eu[øː]. "Ik ben mijn sleutels drie keer kwijtgeraakt"의 sleutels.
+- eu: sleutels, neus, directeur, gebeurd, gebeuren → eu[øː]. "Ik ben mijn sleutels drie keer kwijtgeraakt"의 sleutels.
 - oe/uu: koelbox, broek, moe, zoeken, boekhouding, noemt, vroeger(oe[u]) / vuurtoren, minuut, duurt, gestuurd, uur(uu[yː]). "Ik ben moe"와 "de vuurtoren"을 대비.
 - sch: schelpen, schat, school, windscherm, schrijven, verschil, familiegeschiedenis, gewaarschuwd → s+ch[sx]. "drie schelpen"의 schelpen.
 - 날씨 수치 읽기: windkracht vijf(풍력 5) / zestien graden / uit het zuidwesten. 숫자에 강세.
@@ -149,7 +149,7 @@ Marieke : (leunt met haar hoofd tegen het raam) Ik ga vaker vrij zijn, pap. Dat 
 - 해변 어휘: het strand, de duinen, de zee, de golven, de vloedlijn(물가), het windscherm, de strandstoel, de vlieger(vliegeren·oplaten), de schelp, de krab, de kwal, pootjebaden(발만 담그다), de rode vlag, het strandpaviljoen, de vuurtoren, de handdoek, de koelbox, de thermoskan.
 - 날씨 표현: Er staat een harde wind. / windkracht vijf uit het zuidwesten / Het zand waait overal. / Het waait om. / Het water is ijskoud. / lekker fris / Na een minuut went het.
 - 완료시제로 하루 이야기하기(에므레의 일기):
-  · zijn + 이동·변화: We zijn met de trein gegaan. / Het windscherm is omgewaaid. / De vlieger is hoog gevlogen. / We zijn nat geworden. / Een golf is gekomen.
+  · zijn + 이동·변화: We zijn met de trein gegaan. / Het windscherm is omgewaaid. / De vlieger is hoog gevlogen. / We zijn nat geworden. / Er is een golf gekomen.
   · hebben + 그 밖의 동사: Bram heeft een koelbox meegenomen. / Ik heb drie schelpen gevonden. / We hebben gegeten. / Ik heb niet gehuild.
   · 순서어: Eerst… Daarna… Toen… En aan het eind…
 - 과거형과 완료형: 이야기 속 배경은 과거형(Je was eerst verdrietig. En daarna lachte je.), 사건 나열은 완료형.
@@ -255,7 +255,7 @@ Marieke : (leunt met haar hoofd tegen het raam) Ik ga vaker vrij zijn, pap. Dat 
 마리커 : (웃고 또 웃는다) 내 반바지! 완전히 젖었어!
 브람 : (바람막이 쪽에서 소리친다) 무릎까지라고 했잖아, 케이스가! 무릎까지!
 마리커 : (마주 소리친다) 바다는 케이스 말 안 들어, 아빠!
-(5시. 해변 파빌리온. 셋이 안에 앉아 핫초코를 마신다. 에므레는 어깨에 수건을 두르고 있다.)
+(5시. 해변 파빌리온. 넷이 안에 앉아 핫초코를 마신다. 에므레는 어깨에 수건을 두르고 있다.)
 에므레 : 추워요. 그래도 제 인생 최고의 날이었어요.
 오파 케이스 : 최고? 프레이마르크트보다?
 에므레 : 훨씬요. 프레이마르크트에선 안 젖었잖아요.

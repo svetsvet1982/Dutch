@@ -65,7 +65,7 @@ Linda : Hoi, juf Annemiek!
 Juf Annemiek : Hoi, Linda. Hoi, Mark. O, Yasmin, heb je even?
 Yasmin : Ja, natuurlijk. Is er iets met Emre?
 Juf Annemiek : Niks ergs, hoor. Maar hij is de laatste tijd een beetje stil.
-Yasmin : Ja. Zijn fiets is gestolen. Twee weken geleden.
+Yasmin : Ja. Zijn fiets is gestolen. Anderhalve week geleden.
 Juf Annemiek : Ah, dat verklaart veel. Hij heeft er in de kring over verteld.
 Yasmin : Echt? Wat zei hij?
 Juf Annemiek : Dat hij nu een lelijke rode fiets heeft. Maar dat de remmen bijna klaar zijn.
@@ -219,7 +219,7 @@ Yasmin : Dank je. Ik denk er elke dag aan. (lacht en loopt weg)
 안네미크 선생님 : 안녕, 린다. 안녕, 마르크. 아, 야스민, 잠깐 시간 있어요?
 야스민 : 네, 그럼요. 에므레한테 무슨 일 있어요?
 안네미크 선생님 : 별일 아니에요. 그런데 요즘 좀 조용해서요.
-야스민 : 네. 자전거를 도둑맞았어요. 2주 전에요.
+야스민 : 네. 자전거를 도둑맞았어요. 열흘쯤 전에요.
 안네미크 선생님 : 아, 그래서 그랬구나. 아침 모임 시간에 그 얘기를 했어요.
 야스민 : 정말요? 뭐라고 했어요?
 안네미크 선생님 : 지금은 못생긴 빨간 자전거가 있다고요. 근데 브레이크가 거의 다 고쳐졌대요.
@@ -233,7 +233,7 @@ Yasmin : Dank je. Ik denk er elke dag aan. (lacht en loopt weg)
 안네미크 선생님 : 좋아요. 원하는 걸 골라도 돼요. 동물, 나라, 스포츠, 취미.
 야스민 : 사람에 대한 것도 돼요?
 안네미크 선생님 : 네, 돼요. 누구요?
-야스민 : 우리 이웃이요. 오파 케이스요. 곧 여든세 살이 되세요. 예전에 엘프스테던토흐트를 완주하셨어요.
+야스민 : 우리 이웃이요. 오파 케이스요. 곧 여든세 살이 되세요. 예전에 엘프스테던토흐트를 타셨어요.
 안네미크 선생님 : 와! 엘프스테던토흐트! 정말 멋진 주제네요.
 야스민 : 에므레는 케이스 할아버지를 엄청 좋아해요. 그분 얘기라면 몇 시간이고 들어요.
 안네미크 선생님 : 그럼 케이스 할아버지를 인터뷰해야겠네요. 질문을 종이에 적어서요.
@@ -260,7 +260,7 @@ Yasmin : Dank je. Ik denk er elke dag aan. (lacht en loopt weg)
 마르크 : 어... 에먼?
 린다 : 아선! (웃는다) 마르크, 너도 내일 그 시험 봐야겠다.
 마르크 : 아니, 됐어. 난 하헐슬라흐나 할래.
-린다 : 그건 그렇고, 너희 킹스데이에 프레이마르크트 가?
+린다 : 그건 그렇고, 너희 코닝스다흐(국왕의 날)에 프레이마르크트 가?
 야스민 : 응, 에므레가 거기서 옛날 장난감을 팔고 싶대.
 린다 : 셈도! 둘이 같이 돗자리 펴면 되겠다.
 야스민 : 좋은 생각이다. 어디서?
@@ -268,7 +268,7 @@ Yasmin : Dank je. Ik denk er elke dag aan. (lacht en loopt weg)
 마르크 : 거기 일찍 가야 하지 않아? 좋은 자리 잡으려면?
 린다 : 엄청 일찍. 새벽 6시면 벌써 돗자리가 깔려 있어.
 야스민 : 6시에? 쉬는 날에?
-린다 : 응. 킹스데이는 쉬는 날이 아니야. 킹스데이는 일이야. (웃는다)
+린다 : 응. 코닝스다흐는 쉬는 날이 아니야. 코닝스다흐는 일이야. (웃는다)
 마르크 : 그럼 나는 예외여도 되지? 난 늦잠 잘래.
 린다 : 늦잠 자도 돼. 대신 좋은 자리는 없어.
 마르크 : 그거 괜찮아. 난 그냥 너희 애들 물건 사 줄게.

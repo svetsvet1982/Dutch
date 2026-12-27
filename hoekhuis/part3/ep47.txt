@@ -25,7 +25,7 @@ Marieke : (lacht ongelovig) Aan mij. Je dacht het aan mij te vragen. Later. Maar
 Bram : Je naam staat er niet in. Er staat "familie".
 Marieke : Doe niet zo lullig [속어], pap! Je weet precies wat ik bedoel.
 Bram : Let op je woorden. Ik ben je vader.
-Marieke : Dan gedraag je als een vader. In plaats van als een kroegbaas.
+Marieke : Gedraag je dan ook als een vader. In plaats van als een kroegbaas.
 Bram : (zet de pollepel neer met een klap) Wat bedoel je daarmee?
 Marieke : Je weet wat ik bedoel. Het café gaat altijd voor. Altijd. Al twintig jaar.
 Bram : Dat is niet waar.
@@ -56,7 +56,7 @@ Bram : Dat was één keer.
 Marieke : Het was in juni. Je zou terugkomen voor controle. Ben je teruggegaan?
 Bram : (stil) Ik had geen tijd.
 Marieke : Zie je wel! Geen tijd! Voor je eigen hart!
-Bram : Godverdomme [속어], Marieke! Het huis wordt verkocht! Het café gaat dicht! Kees heeft hartfalen! Daan raakt zijn werkplaats kwijt! En jij komt hier zeuren over mijn bloeddruk?!
+Bram : Godverdomme [속어], Marieke! Het huis is verkocht! Het café gaat dicht! Kees heeft hartfalen! Daan raakt zijn werkplaats kwijt! En jij komt hier zeuren over mijn bloeddruk?!
 Marieke : Ik zeur niet! Ik maak me zorgen! Dat is iets anders!
 Bram : Het klinkt hetzelfde!
 Marieke : Omdat je niet luistert! Je hoort alleen wat je wilt horen!
@@ -99,7 +99,7 @@ Bram : (staat op, loopt naar het raam, kijkt naar beneden naar de gracht) Je moe
 Marieke : Wat zou mama?
 Bram : Je moeder zou lachen. Ze zei altijd dat jij de enige was die mij kon tegenspreken. "Die wordt later de baas," zei ze. "Van jou, en van het café."
 Marieke : (zachtjes) Dat zei ze?
-Bram : Elke keer als je als kind achter de bar ging staan. Op een kratje. Om de tap te bedienen. Je was zes.
+Bram : Elke keer als je als kind achter de bar ging staan. Op een kratje. Om de tap te bedienen. Je was veertien. En klein voor je leeftijd.
 Marieke : Ik herinner me het kratje. Het was rood.
 Bram : Groen. Het was een groen bierkratje.
 Marieke : (lacht door haar tranen) Zie je? Je onthoudt het verkeerd. Het was rood.
@@ -134,12 +134,12 @@ Bram : Dan hang ik er een foto van je moeder naast. Dan begrijpen ze het.
 - eu: keuken, deur, zeur, zeuren, heus, euro — [øː]. 'Ik zeur niet!'은 eu를 짧게 끊어 화난 느낌으로 / schreeuwen의 eeuw는 [eːu], 다른 소리.
 - oe/uu: oe [u] erwtensoep, soep, bloeddruk, moeder, kroeg, kroegbaas, pensioen, vloekte, groen / uu [y] uur, gestuurd. 'erwtensoep'은 ERW-ten-soep.
 - sch: schreeuwen, bescherm, beschermt, verschil, misschien — [sχ]. 'Je beschermt me. En ik bescherm jou.'를 리듬 있게.
-- 감정 곡선: 앞부분은 점점 빨라지고 높아진다 — "Dat weet je niet!", "Het wás voor jou!"에서 소리를 지르고, "Godverdomme"에서 정점. 엄마 이야기("Laat mama hier buiten.")부터는 갑자기 작아진다. 긴 침묵 뒤 "Dat is waar."부터는 느리고 낮게, 마지막 이탈리아 장면은 울다 웃는 목소리로.
+- 감정 곡선: 앞부분은 점점 빨라지고 높아진다 — "Ik moest geld verdienen!", "Het wás voor jou!"에서 소리를 지르고, "Godverdomme"에서 정점. 엄마 이야기("Laat mama hier buiten.")부터는 갑자기 작아진다. 긴 침묵 뒤 "Dat is waar."부터는 느리고 낮게, 마지막 이탈리아 장면은 울다 웃는 목소리로.
 - 말 끊기: "Ik kon niet..." — "Je kon niet."처럼 상대 말을 받아서 되던지는 부분은 틈 없이 바로 이어 읽는다.
 
 ## 학습 포인트 정리
 - 따지기: Wat is dit? / Waar heb je die vandaan? / Wie heeft je dat verteld? / Wat bedoel je daarmee? / Hoe is dat anders?
-- 비난: Het café gaat altijd voor. Al twintig jaar. / Je hoort alleen wat je wilt horen. / Dan gedraag je als een vader. In plaats van als een kroegbaas. / Dat zeg je altijd.
+- 비난: Het café gaat altijd voor. Al twintig jaar. / Je hoort alleen wat je wilt horen. / Gedraag je dan ook als een vader. In plaats van als een kroegbaas. / Dat zeg je altijd.
 - 반박과 되받기: Dat is niet waar. / Het wás voor jou! / O ja? / Zie je? Je doet precies hetzelfde. / Het klinkt hetzelfde! — Omdat je niet luistert!
 - 감정 표현: Ik ben bang dat… / Ik maak me zorgen. Dat is iets anders. / Ik wilde je niet ongerust maken. / Ik ben er kapot van gegaan.
 - 사과와 후회: Sorry dat ik "lullig" zei. / Sorry dat ik vloekte. / Ik had haar mee moeten nemen. / Dan had ik het een week dicht moeten doen.(had … moeten = 했어야 했는데)
@@ -205,7 +205,7 @@ Bram : Dan hang ik er een foto van je moeder naast. Dan begrijpen ze het.
 마리커 : 6월이었어. 재검받으러 다시 가기로 했잖아. 갔어?
 브람 : (조용히) 시간이 없었어.
 마리커 : 거 봐! 시간이 없대! 자기 심장 챙길 시간이!
-브람 : 빌어먹을 [속어], 마리커! 건물이 팔린다고! 카페는 문 닫는다고! 케이스는 심부전이야! 단은 작업장을 잃게 생겼어! 그런데 넌 여기 와서 내 혈압 가지고 잔소리야?!
+브람 : 빌어먹을 [속어], 마리커! 건물이 팔렸다고! 카페는 문 닫는다고! 케이스는 심부전이야! 단은 작업장을 잃게 생겼어! 그런데 넌 여기 와서 내 혈압 가지고 잔소리야?!
 마리커 : 잔소리 아니야! 걱정하는 거야! 그건 다른 거야!
 브람 : 똑같이 들려!
 마리커 : 아빠가 안 들으니까! 듣고 싶은 것만 듣잖아!
@@ -248,7 +248,7 @@ Bram : Dan hang ik er een foto van je moeder naast. Dan begrijpen ze het.
 마리커 : 엄마가 들었으면 뭐?
 브람 : 네 엄마가 들었으면 웃었을 거야. 늘 그랬거든. 나한테 대들 수 있는 건 너밖에 없다고. "쟤가 나중에 사장 될 거야." 그러더라. "당신 사장도, 카페 사장도."
 마리커 : (조용히) 엄마가 그랬어?
-브람 : 네가 어릴 때 바 뒤에 올라설 때마다. 상자를 딛고. 맥주 꼭지를 잡으려고. 여섯 살이었지.
+브람 : 네가 어릴 때 바 뒤에 올라설 때마다. 상자를 딛고. 맥주 꼭지를 잡으려고. 열네 살이었지. 나이에 비해 작았고.
 마리커 : 그 상자 기억나. 빨간색이었어.
 브람 : 초록색. 초록색 맥주 상자였어.
 마리커 : (눈물 속에 웃는다) 거 봐? 아빠가 잘못 기억하는 거야. 빨간색이었어.

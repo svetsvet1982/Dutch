@@ -93,7 +93,7 @@ Daan : Kan ik pinnen?
 Bram : Tuurlijk. Hier is het pinapparaat.
 Daan : (pint) Zo. Tot straks, allemaal! Dag Kees!
 Opa Kees : Dag jongen. Rij voorzichtig.
-Daan : Ik loop alleen maar de trap op, Kees. (lacht) Tot zo!
+Daan : Ik loop alleen maar naar hiernaast, Kees. (lacht) Tot zo!
 (Om vijf voor half negen komt Marieke haastig binnen, met haar laptoptas. Haar telefoon zit aan haar oor.)
 Marieke : Ja... ja, prima. Ik bel je straks terug. Doei. (hangt op) Morgen, pap.
 Bram : Goedemorgen, schat. Ga je even zitten?
@@ -131,7 +131,7 @@ Karin : Eerst Kees z'n verjaardag. Dan jouw feest.
 Bram : (kijkt naar buiten, naar de regen) Goed. Maar vandaag is het gewoon dinsdag.
 
 ## 낭독 포인트
-- g/ch: goedemorgen, gewoon, gezellig, dag, gestolen, vroeg, echt의 g·ch는 목 안쪽에서 긁는 [x]·[ɣ] 소리. 암스테르담 사람은 약간 부드럽게 낸다. "Goedemorgen"은 실제 구어에서 "Morgen"으로 줄여 빠르게 말한다.
+- g/ch: goedemorgen, gewoon, gezellig, dag, gestolen, vroeg, echt의 g·ch는 목 안쪽에서 긁는 [x]·[ɣ] 소리. 암스테르담 등 북부에서는 거칠게 긁고, 남부(브라반트·림뷔르흐)에서 부드럽게 낸다. "Goedemorgen"은 실제 구어에서 "Morgen"으로 줄여 빠르게 말한다.
 - ui: uitsmijter, buiten, schuim, duurder의 uu와 대비. ui[œy]는 입술을 둥글게 한 채 '아우'와 '어이' 사이를 미끄러뜨린다.
 - ij/ei: uitsmijter, tijd, rij, lijkt(ij) / meisje, met ei(ei). 두 철자는 발음이 같다. 그래서 브람이 철자를 묻는 장면이 성립한다 — 낭독할 때 같은 소리로 읽을 것.
 - eu: Wat leuk, heus wel → eu[øː]는 입술을 둥글게 한 '외'에 가깝다.
@@ -244,13 +244,13 @@ Bram : (kijkt naar buiten, naar de regen) Goed. Maar vandaag is het gewoon dinsd
 브람 : 당연하지. 여기 카드 단말기.
 단 : (카드로 계산한다) 됐다. 다들 이따 봐요! 안녕히 계세요, 케이스!
 오파 케이스 : 잘 가게. 조심해서 타고 가.
-단 : 계단만 올라가면 되는데요, 케이스. (웃는다) 이따 봐요!
+단 : 바로 옆으로 걸어가기만 하면 되는데요, 케이스. (웃는다) 이따 봐요!
 (8시 25분, 마리커가 노트북 가방을 들고 바삐 들어온다. 휴대폰을 귀에 대고 있다.)
 마리커 : 네... 네, 좋아요. 이따 다시 전화할게요. 안녕. (전화를 끊는다) 좋은 아침, 아빠.
 브람 : 좋은 아침, 우리 딸. 잠깐 앉을래?
 마리커 : 아니, 시간 없어. 카푸치노 테이크아웃으로 하나 돼?
 카린 : 금방 나가요. 좋은 아침, 마리커.
-마리커 : 좋은 아침, 카린. 미안, 내가 좀 바빠서.
+마리커 : 좋은 아침, 카린. 미안해요, 제가 좀 바빠서.
 브람 : 좀? 넌 늘 바쁘잖아.
 마리커 : 9시에 회의가 있어. 10시에 또 하나 있고.
 오파 케이스 : 좋은 아침, 마리커.
@@ -264,7 +264,7 @@ Bram : (kijkt naar buiten, naar de regen) Goed. Maar vandaag is het gewoon dinsd
 브람 : 일은 절대 안 끝나. 그러니까 너는 가끔 멈춰야 해.
 마리커 : 아빠, 또 시작하지 마, 제발.
 카린 : 여기, 카푸치노. 거품 듬뿍.
-마리커 : 카린, 당신은 천사야. 얼마예요?
+마리커 : 카린, 진짜 최고예요. 얼마예요?
 브람 : 됐어. 서비스야.
 마리커 : 고마워, 아빠. (아빠에게 뽀뽀한다) 진짜 가야 돼.
 브람 : 오늘 저녁 먹으러 올래?

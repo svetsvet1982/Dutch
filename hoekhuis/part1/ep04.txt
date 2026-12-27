@@ -47,7 +47,7 @@ Mevrouw Smit : Thee, natuurlijk. Earl Grey.
 Opa Kees : Thee. Altijd thee. Ik snap het niet.
 Mevrouw Smit : Wat snap je niet?
 Opa Kees : Thee is gewoon heet water met een smaakje.
-Mevrouw Smit : En koffie is bruin water dat bitter is.
+Mevrouw Smit : En koffie is gewoon bitter bruin water.
 Karin : O jee, daar gaan we weer. Het grote debat.
 Opa Kees : Koffie is beter. Koffie maakt je wakker.
 Mevrouw Smit : Thee is gezonder. En thee is rustiger voor je maag.
@@ -137,7 +137,7 @@ Opa Kees : Waarom? Ik word drieëntachtig. Ik neem gewoon allebei.
 ## 낭독 포인트
 - g/ch: graden, gisteren, gek, gezonder, gelijk, gewoon, eigenwijs, Groningen, hagel, hagelt, regenboog, lucht, echt → g[ɣ]·ch[x]. "Groningen"은 g가 두 번, "hagelt"는 모음 사이 g라 더 부드럽게.
 - ui: buiten, bruin, juist, opgeruimd, uit → ui[œy]. "bruin water"를 또박또박, "buiten"은 b 다음 바로 ui로 미끄러진다.
-- ij/ei: ijskoffie, ijs, vijftien, drijfnat, kijk, krijg, altijd(ij) / klein, zei, allebei(ei) → 같은 소리 '에이'. eigenwijs는 ei와 ij가 한 단어에 다 있다. 문장 첫머리 IJskoffie는 IJ 두 글자를 모두 대문자로 쓴다. 어미 -lijk는 [lək]: eindelijk, eigenlijk, natuurlijk, gelijk.
+- ij/ei: ijskoffie, ijs, vijftien, drijfnat, kijk, krijg, altijd(ij) / klein, zei, allebei(ei) → 같은 소리 '에이'. eigenwijs는 ei와 ij가 한 단어에 다 있다. 문장 첫머리 IJskoffie는 IJ 두 글자를 모두 대문자로 쓴다. 어미 -lijk는 [lək]: eindelijk, eigenlijk, natuurlijk. (gelijk은 강세가 -lijk에 있어 [ɣəˈlɛik]로 온전히 읽는다.)
 - eu: peuk → eu[øː], 입술을 둥글게 한 '외'. "Elke peuk"를 짧고 분명하게. 날씨 단어 regen[ˈreːɣə(n)]의 ee와 섞지 말 것.
 - oe/uu: stoelen, stoep, koekjes, snoepjes, Poes, vroeger, woensdag, goedemiddag(oe[u]) / uur, natuurlijk(uu[yː]). "koekjes"(oe)와 "koffie"(o)를 대비해서 읽는다.
 - sch: schoon → s+ch[sx]. "De stoep is schoon"에서 st(stoep)와 sch(schoon)를 구별해 읽는다.
@@ -179,7 +179,7 @@ Opa Kees : Waarom? Ik word drieëntachtig. Ik neem gewoon allebei.
 브람 : 카페 사장은 낙천주의자여야 해. 안 그러면 미쳐 버려.
 (두 사람이 테이블과 의자를 밖에 내놓는다. 2시 반에 오파 케이스가 걸어온다.)
 오파 케이스 : 이게 뭐야? 테라스가 나와 있네!
-브람 : 네, 케이스! 봄이 왔어요. 편하게 앉아.
+브람 : 네, 케이스! 봄이 왔어요. 편하게 앉아요.
 오파 케이스 : 밖에? 아니, 됐어. 내 무릎은 다르게 말하거든.
 카린 : 무릎이요? 무릎이 뭐라는데요?
 오파 케이스 : 내 무릎이 그래: 비. 오늘 오후에.
@@ -188,7 +188,7 @@ Opa Kees : Waarom? Ik word drieëntachtig. Ik neem gewoon allebei.
 카린 : (웃는다) 그럼 날씨 앱은 뭐래요, 브람?
 브람 : (휴대폰을 본다) 비 올 확률 0퍼센트. 0!
 오파 케이스 : 그럼 자네 앱이 내 무릎보다 멍청한 거지.
-브람 : 두고 봐요. 뭐 마실래?
+브람 : 두고 봐요. 뭐 마실래요?
 오파 케이스 : 커피. 늘 하던 대로. 안에서, 창가 자리.
 카린 : 창가에 커피 하나. 금방 나가요.
 (잠시 뒤 스미트 부인이 장바구니를 들고 들어온다.)

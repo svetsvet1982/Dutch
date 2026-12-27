@@ -32,14 +32,14 @@ Marieke : Dat weet ik niet. Misschien blijf ik daar. Misschien neem ik het ooit 
 Ellen : (stil) Dat is heel nieuw voor jou.
 Marieke : Ik weet het. Het maakt me ook bang.
 Ellen : Bang is goed. Bang betekent dat het je iets kan schelen.
-Marieke : Dat zei mijn vader ook. Vorige week. Na een enorme ruzie.
+Marieke : Mijn vader gaf vorige week ook toe dat hij bang was. Na een enorme ruzie.
 Ellen : Een ruzie? Met je vader?
 Marieke : Aan de keukentafel. Over geld. Over het café. Over mijn moeder. Alles kwam eruit. Het was vreselijk. En daarna was het beter dan in jaren.
 Ellen : (knikt langzaam) Soms moet je eerst schreeuwen. Dan pas kun je praten.
 Marieke : Zo gaat het bij ons in de familie. Eerst schreeuwen. Dan erwtensoep.
 Ellen : Mag ik eerlijk zijn? Als je baas? En daarna als... ik weet niet. Als iemand die hetzelfde heeft meegemaakt?
 Marieke : Graag.
-Ellen : Als je baas zeg ik: dit is een slecht moment. Ruud gaat in januari met ouderschapsverlof. Priya is net teamlead geworden. We hebben drie releases in het eerste kwartaal. Ik wil je niet kwijt. Ik bied je een sabbatical aan. Drie maanden onbetaald verlof. Dan kom je terug en kijken we verder.
+Ellen : Als je baas zeg ik: dit is een slecht moment. Ruud gaat in januari met ouderschapsverlof. Priya is nog maar net senior. We hebben drie releases in het eerste kwartaal. Ik wil je niet kwijt. Ik bied je een sabbatical aan. Drie maanden onbetaald verlof. Dan kom je terug en kijken we verder.
 Marieke : Dat is heel aardig. Maar...
 Ellen : Laat me even uitpraten. (pauze) En als iemand die hetzelfde heeft meegemaakt zeg ik: ga. Ga nu. Ik had het ook moeten doen. Tien jaar geleden. Na mijn burn-out. Ik had een aanbod om bij een kleine stichting te werken. Voor de helft van het salaris. Ik ben gebleven. Uit angst.
 Marieke : (zacht) Heb je daar spijt van?
@@ -67,7 +67,7 @@ Ellen : Ik ook niet. (staat op, loopt om het bureau heen) Mag ik je een knuffel 
 Marieke : (staat op) Graag.
 (Ze omhelzen elkaar kort. Ellen gaat weer zitten en is meteen weer zakelijk.)
 Ellen : Zo. Ik bevestig je ontslag per e-mail. Vandaag nog. En ik vertel het het team niet. Dat doe jij. Op je eigen manier.
-Marieke : Vandaag. In de lunch. Ik wil niet dat ze het via de wandelgangen horen.
+Marieke : Vandaag. Tijdens de lunch. Ik wil niet dat ze het via de wandelgangen horen.
 Ellen : Verstandig. (pauze) En Marieke? Ik kom een keer langs in dat café. Mag dat?
 Marieke : Graag. Mijn vader tapt het beste bier van de Jordaan. Zegt hij zelf.
 Ellen : Dan moet ik het proeven. Voor de kwaliteitscontrole.
@@ -185,14 +185,14 @@ Marieke : (glimlacht) Nee, Thijs. Het wordt eindelijk een normaal kantoor.
 엘런 : (조용히) 너한텐 정말 새로운 일이네.
 마리커 : 알아요. 그래서 무섭기도 해요.
 엘런 : 무서운 건 좋은 거야. 무섭다는 건 그게 너한테 중요하다는 뜻이니까.
-마리커 : 아빠도 그렇게 말했어요. 지난주에요. 크게 싸운 다음에요.
+마리커 : 아빠도 지난주에 무서웠다고 털어놨어요. 크게 싸운 다음에요.
 엘런 : 싸웠어? 아버지랑?
 마리커 : 부엌 식탁에서요. 돈 얘기로요. 카페 얘기로요. 엄마 얘기로요. 다 터져 나왔어요. 끔찍했어요. 그런데 그다음엔 몇 년 만에 제일 좋았어요.
 엘런 : (천천히 고개를 끄덕인다) 가끔은 먼저 소리를 질러야 해. 그래야 비로소 대화가 되지.
 마리커 : 우리 집안은 원래 그래요. 먼저 소리 지르고. 그다음에 완두콩 수프.
 엘런 : 솔직하게 말해도 될까? 상사로서. 그다음엔... 모르겠다. 같은 일을 겪은 사람으로서?
 마리커 : 그래 주세요.
-엘런 : 상사로서는 이렇게 말할게. 지금은 시기가 안 좋아. 뤼트가 1월에 육아 휴직에 들어가. 프리야는 막 팀장이 됐고. 1분기에 릴리스가 세 개야. 널 잃고 싶지 않아. 안식 휴가를 제안할게. 3개월 무급 휴가. 그러고 돌아와서 다시 생각해 보자.
+엘런 : 상사로서는 이렇게 말할게. 지금은 시기가 안 좋아. 뤼트가 1월에 육아 휴직에 들어가. 프리야는 이제 막 시니어가 됐고. 1분기에 릴리스가 세 개야. 널 잃고 싶지 않아. 안식 휴가를 제안할게. 3개월 무급 휴가. 그러고 돌아와서 다시 생각해 보자.
 마리커 : 정말 고마운 말씀이에요. 그런데...
 엘런 : 잠깐 끝까지 들어 봐. (잠시 뒤) 그리고 같은 일을 겪은 사람으로서는 이렇게 말할게. 가. 지금 가. 나도 그랬어야 했어. 10년 전에. 번아웃 이후에. 작은 재단에서 일하자는 제안이 있었어. 월급은 반이었고. 난 남았어. 두려워서.
 마리커 : (조용히) 그거 후회하세요?
@@ -240,7 +240,7 @@ Marieke : (glimlacht) Nee, Thijs. Het wordt eindelijk een normaal kantoor.
 프리야 : (작게) 이해해. 완전히 이해해.
 마리커 : 정말?
 프리야 : 네 번아웃 이후로 나도 생각해 봤어. 우리 딸에 대해서. 네 살이야. 아침에 10분 보고. 저녁에 20분 봐. 그다음엔 자고 있어.
-테이스 : 프리야, 설마 당신도 나가요?
+테이스 : 프리야 씨, 설마 같이 나가는 거예요?
 프리야 : 아니. 난 팀장 될 거야. 주택 담보 대출이 있거든. (마리커에게) 그래도 네가 부러워. 조금. 좋은 의미로.
 마리커 : 프리야, 넌 좋은 팀장이 될 거야. 나보다 나을 거야. 넌 5시에 퇴근하잖아. 계속 그렇게 해. 약속해 줘.
 프리야 : (미소 지으며) 약속할게. 매일 5시. 릴리스가 없으면.

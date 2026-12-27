@@ -4,7 +4,7 @@
 학습 포인트: 언어 전환(튀르키예어·네덜란드어) · 세대 간 시선 · 존중을 담은 반대 · 가족사 이야기
 
 ## 대화
-(Zondagmiddag, twaalf uur. Het appartement van Yasmin, twee hoog. Op tafel: börek, dolma, een schaal rijst, een salade, en een theepot op een dubbele ketel. Hatice heeft de helft van het eten zelf meegenomen uit Zaandam, in plastic bakjes. Mustafa zit in de beste stoel. Emre zet glazen theeglaasjes op tafel. De verwarming staat op tweeëntwintig graden.)
+(Zondagmiddag, twaalf uur. Het appartement van Yasmin, twee hoog. Op tafel: börek, dolma, een schaal rijst, een salade, en een theepot op een dubbele ketel. Hatice heeft de helft van het eten zelf meegenomen uit Zaandam, in plastic bakjes. Mustafa zit in de beste stoel. Emre zet theeglaasjes op tafel. De verwarming staat op tweeëntwintig graden.)
 Hatice : Yasmin, canım, waarom staat de verwarming maar op tweeëntwintig? Het is winter.
 Yasmin : Anne, tweeëntwintig is warm. In Nederland zetten mensen hem op negentien. Om energie te besparen.
 Emre : (zet de laatste glaasjes neer) Anneanne, de thee is klaar. Mag ik inschenken?
@@ -66,7 +66,7 @@ Mustafa : (draait zich langzaam om naar zijn kleinzoon) Zei ze dat?
 Emre : En mama zei het ook. Dat je niet alles zelf hoeft te kunnen.
 (Lange stilte. Mustafa kijkt naar Yasmin.)
 Mustafa : Heb jij dat gezegd, kızım?
-Yasmin : (knikt) Ik had het ook. Toen Emre twee was. Een paar maanden zonder werk. Ik heb het niemand verteld. Ook jullie niet. Ik at pasta. Ik dacht dat ik het zelf moest kunnen. Zoals jij, baba.
+Yasmin : (knikt) Ik heb het zelf ook meegemaakt. Toen Emre twee was. Een paar maanden zonder werk. Ik heb het niemand verteld. Ook jullie niet. Ik at alleen nog pasta. Ik dacht dat ik het zelf moest kunnen. Zoals jij, baba.
 Mustafa : (heel zacht) Je hebt het ons niet verteld.
 Yasmin : Nee. Ik wilde niet dat jullie je zorgen maakten. En ik schaamde me. Net als jij.
 Hatice : (pakt Yasmins hand en die van Mustafa) Kijk ons nou. Drie generaties die zich schamen. En niemand die het tegen de ander zegt.
@@ -79,7 +79,7 @@ Mustafa : (trekt Emre naar zich toe) Nee, aslanım. Ik ben trots. Je hebt het nu
 Hatice : (tegen Mustafa, zacht, in het Turks) Görüyor musun? Zie je?
 Mustafa : (knikt langzaam) Ik zie het. (pakt de flyer weer op) Yasmin. Die coöperatie. Leg het nog een keer uit. Langzaam. Als ik het niet begrijp, vraag ik het.
 Yasmin : (verbaasd) Je wilt het echt weten?
-Mustafa : Ik ben vijftig jaar in dit land. Ik heb chocolade gemaakt voor de hele wereld. Ik kan ook een coöperatie begrijpen. (pauze) Maar zeg geen moeilijke woorden.
+Mustafa : Ik woon al vijftig jaar in dit land. Ik heb chocolade gemaakt voor de hele wereld. Ik kan ook een coöperatie begrijpen. (pauze) Maar zeg geen moeilijke woorden.
 Yasmin : Oké. (denkt na) Weet je nog de moskee in Zaandam? Die gebouwd is in de jaren negentig?
 Mustafa : Natuurlijk. Ik heb meebetaald. Elke maand.
 Yasmin : Wie was de eigenaar van die moskee?
@@ -106,7 +106,7 @@ Emre : En Kees ook! Hij houdt van verjaardagen. Vooral van zijn eigen.
 Hatice : En ik? Ik heb ook wat gespaard. Van het huishoudgeld. Mustafa weet daar niks van.
 Mustafa : (draait zich om) Wat?!
 Hatice : (onschuldig) Elke vrouw heeft een potje, Mustafa. Ook in Zaandam.
-Mustafa : (begint weer te lachen) Vijftig jaar getrouwd. En nu pas hoor ik het.
+Mustafa : (begint weer te lachen) Veertig jaar getrouwd. En nu pas hoor ik het.
 Hatice : Vier generaties die dingen niet zeggen. Zei Emre.
 Emre : Ik zei vier. Maar jullie zijn wel de ergste.
 (Drie uur. Het is al bijna donker buiten. Hatice pakt de lege bakjes in. Mustafa staat bij het raam en kijkt naar de gracht.)
@@ -118,7 +118,7 @@ Mustafa : Emre. Twee keer. (pauze) Weet je wat mijn vader altijd zei? In het Tur
 Emre : Wat betekent dat?
 Mustafa : "Koop geen huis. Koop een buurman." (glimlacht) Het huis is niet belangrijk. De buren zijn belangrijk.
 Yasmin : (zacht) Baba. Wij willen allebei. Het huis én de buren.
-Mustafa : (draait zich om, kijkt haar lang aan) Dan ben je ambitieuzer dan je vader. (pauze) Dat is goed. Dat is waarom wij hiernaartoe gekomen zijn. Zodat onze kinderen meer konden willen dan wij.
+Mustafa : (draait zich om, kijkt haar lang aan) Dan ben je ambitieuzer dan je vader. (pauze) Dat is goed. Daarom zijn wij hiernaartoe gekomen. Zodat onze kinderen meer konden willen dan wij.
 Hatice : (klaar met inpakken, trekt haar jas aan) Kom, Mustafa. De trein. Anders zijn we pas om zeven uur thuis.
 Mustafa : (geeft Emre een knuffel) Aslanım. Haal een zeven voor begrijpend lezen. Voor dede.
 Emre : Een zes. Een zeven is te moeilijk.
@@ -259,7 +259,7 @@ Yasmin : Half Hollandse. En half van jou.
 하티제 : 그럼 나는? 나도 좀 모아 둔 게 있어. 생활비에서. 무스타파는 몰라.
 무스타파 : (돌아본다) 뭐라고?!
 하티제 : (시치미를 떼며) 여자들은 다 비상금이 있어요, 무스타파. 잔담에서도요.
-무스타파 : (다시 웃기 시작한다) 결혼한 지 50년. 이제야 듣네.
+무스타파 : (다시 웃기 시작한다) 결혼한 지 40년. 이제야 듣네.
 하티제 : 말 안 하는 4대래요. 에므레가 그랬잖아요.
 에므레 : 4대라고 했죠. 그래도 할머니 할아버지가 제일 심해요.
 (3시. 밖은 벌써 어둑어둑하다. 하티제가 빈 통을 챙긴다. 무스타파는 창가에 서서 운하를 내려다본다.)

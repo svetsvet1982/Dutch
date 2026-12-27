@@ -21,7 +21,7 @@ Mustafa : Laat hem, Hatice. Het is Bevrijdingsdag. Iedereen mag vandaag vrij zij
 (Er wordt aangebeld. Yasmin doet open. Opa Kees staat in de deuropening met een papieren zak en een krant.)
 Opa Kees : Goedemiddag. Ik ben toch niet te vroeg?
 Yasmin : Precies op tijd, Kees. Kom binnen. Dit zijn mijn ouders. Hatice en Mustafa.
-Opa Kees : (geeft hen een hand) Aangenaam. Kees. Ik ben de buurman van twee hoog.
+Opa Kees : (geeft hen een hand) Aangenaam. Kees. Ik ben de buurman van hiernaast.
 Mustafa : Aangenaam, meneer. Yasmin heeft veel over u verteld.
 Opa Kees : Alleen goede dingen, hoop ik. En zeg maar Kees. En je.
 Mustafa : (lacht) Goed, Kees. Dan ben ik Mustafa.
@@ -66,7 +66,7 @@ Opa Kees : Ik was trambestuurder. Veertig jaar bij het GVB. Lijn 13 en lijn 17.
 Mustafa : Trambestuurder! Dan kende je de hele stad.
 Opa Kees : Elke straat. Elke halte. En elke chagrijnige passagier. (lacht) En jij, Mustafa?
 Mustafa : Ik werkte in een fabriek in Zaandam. Een chocoladefabriek. Dertig jaar.
-Opa Kees : Chocolade! Dat is een mooier werk dan tram rijden.
+Opa Kees : Chocolade! Dat is mooier werk dan tram rijden.
 Mustafa : Mooier? Het rook de hele dag naar chocolade. Na een maand kon ik het niet meer ruiken. Ik eet nooit meer chocola.
 Hatice : Dat is niet waar. Hij eet elke avond twee stukjes. Stiekem.
 Mustafa : (lacht) Ze ziet alles. Ook na vijftig jaar.
@@ -116,7 +116,7 @@ Mustafa : Waarom? Het is hier duur. Het is druk. Er zijn te veel toeristen.
 Yasmin : Omdat Emre hier naar school gaat. Omdat mijn werk hier is. En omdat... (kijkt naar Kees) omdat mijn buren hier zijn.
 Opa Kees : Mag ik iets zeggen?
 Mustafa : Natuurlijk, Kees.
-Opa Kees : Ik woon hier vijftig jaar. Ik heb veel buren zien komen en gaan. Maar Yasmin en Emre... die wil ik niet zien gaan. Liever niet.
+Opa Kees : Ik woon hier al vijftig jaar. Ik heb veel buren zien komen en gaan. Maar Yasmin en Emre... die wil ik niet zien gaan. Liever niet.
 Hatice : (kijkt naar Kees, dan naar Yasmin) Hm.
 Opa Kees : We hebben het hier samen goed. En als de huur een probleem wordt, vinden we samen een oplossing. Dat beloof ik je, Hatice.
 Hatice : (na een pauze) Goed. Maar als het niet lukt, kom je naar Zaandam. Afgesproken?
@@ -134,7 +134,7 @@ Hatice : En eet! Je bent te dun!
 ## 낭독 포인트
 - g/ch: goedemiddag, gegroeid, gastvrijheid, gewend, gelijk, genoeg, graag, geld, gezellig / achttien, vlakbij, lacht → g[ɣ]·ch[x]. "gastvrijheid"는 g + ij + h가 이어지니 천천히.
 - ui: huis, thuis, uit, bruine, suiker, druivenbladeren, ruiken, luistert → ui[œy]. "bruine suiker"를 한 덩어리로 — ui가 두 번 나온다. huur, duur, buurman의 uu[y]와 대비.
-- ij/ei: vrij, vrijheid, gastvrijheid, Bevrijdingsdag, rijst, lijn, rijden, tijd, Turkije, vijftig(ij) / mei, weinig, kleinzoon, allebei, dorpsplein, gegroeid(ei) → 같은 소리 '에이'. 어미 -lijk는 [lək]: smakelijk, moeilijk, natuurlijk.
+- ij/ei: vrij, vrijheid, gastvrijheid, Bevrijdingsdag, rijst, lijn, rijden, tijd, Turkije, vijftig(ij) / mei, weinig, kleinzoon, allebei, dorpsplein(ei) → 같은 소리 '에이'. 어미 -lijk는 [lək]: smakelijk, moeilijk, natuurlijk.
 - eu: deur, Zeeuwse → deur의 eu[øː]. Zeeuwse는 eu가 아니라 ee+uw[eːu]: [ˈzeːusə].
 - oe/uu: soep, linzensoep, stoel, zoet, citroen, moeder, moeders, goedkoper, toetje(oe[u]) / huur, duur, duurder, trambestuurder, buurman, uur(uu[yː]). "Eet smakelijk"와 함께 "Er is altijd een stoel extra"를 연습.
 - sch: school → s+ch[sx]. 단 typisch의 -isch는 [is].
@@ -146,7 +146,7 @@ Hatice : En eet! Je bent te dun!
 - 가족 모임 화법: Eet smakelijk! / Ga zitten, ga zitten. / Kom binnen. / Aangenaam. / Laat me je zien! / Je bent gegroeid! / Je bent te dun! / Daar praten we niet over aan tafel. / O nee. Daar gaan we.
 - 선호 표현 ① houden van: Mustafa houdt van zoet. / Ik hou van allebei. / Ik hou van alles wat zoet is.
 - 선호 표현 ② liever(차라리·더 좋아하는): Ik eet liever soep dan brood. / Ik lees liever een kort stukje. / Ik woon hier liever. / Liever niet.
-- 선호 표현 ③ 비교·최상급: Ik vind Turkse muziek mooier. / Wat is het lekkerst? / Dat is een mooier werk dan tram rijden.
+- 선호 표현 ③ 비교·최상급: Ik vind Turkse muziek mooier. / Wat is het lekkerst? / Dat is mooier werk dan tram rijden.
 - 추천 묻기: Wat raad je aan? / Begin met de börek. Dan de dolma.
 - 동의·반대: Daar heeft ze gelijk in. / Dat vind ik ook. / Dat is niet waar. / Dat herken ik.
 - 과거의 생활 묘사(imperfectum 복습): Ik werkte in een fabriek. / Ik woonde met zes mannen in één huis. / We kookten samen. / Bellen was duur.
@@ -177,7 +177,7 @@ Hatice : En eet! Je bent te dun!
 (초인종이 울린다. 야스민이 문을 연다. 오파 케이스가 종이봉투와 신문을 들고 문간에 서 있다.)
 오파 케이스 : 안녕하세요. 너무 일찍 온 건 아니지?
 야스민 : 딱 맞춰 왔어, 케이스. 들어와. 우리 부모님이야. 하티제랑 무스타파.
-오파 케이스 : (두 사람과 악수하며) 반갑습니다. 케이스예요. 3층 이웃입니다.
+오파 케이스 : (두 사람과 악수하며) 반갑습니다. 케이스예요. 옆집 이웃입니다.
 무스타파 : 반갑습니다, 선생님. 야스민한테 말씀 많이 들었어요.
 오파 케이스 : 좋은 얘기만이었으면 좋겠네요. 그리고 그냥 케이스라고 불러요. 말도 편하게 하고.
 무스타파 : (웃는다) 좋아요, 케이스. 그럼 나는 무스타파예요.
@@ -234,7 +234,7 @@ Hatice : En eet! Je bent te dun!
 무스타파 : 네가 한 번도 안 물어봤잖니, 우리 딸.
 오파 케이스 : 그거 알아요. 자식들은 거의 너무 늦었을 때에야 물어보죠.
 무스타파 : 바로 그거예요. (찻잔을 든다) 자유를 위하여, 케이스. 당신 나라를 위해. 그리고 이젠 내 나라를 위해서도.
-오파 케이스 : (커피잔을 든다) 자유를 위하여. 우리 둘 다를 위해.
+오파 케이스 : (자기 잔을 든다) 자유를 위하여. 우리 둘 다를 위해.
 하티제 : 디저트 먹을 사람? 바클라바 만들었어요. 그리고 케이스가 가져온 볼뤼스도 있고요.
 오파 케이스 : 바클라바가 뭐예요?
 무스타파 : 반죽을 여러 겹 쌓고 견과류랑 꿀을 넣은 거예요. 엄청 달아요. 세상 무엇보다 달죠.

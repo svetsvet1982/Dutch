@@ -6,7 +6,7 @@
 ## 대화
 (Donderdag 8 april, half elf. Een notariskantoor aan de Keizersgracht. Een hoge kamer met een lange eikenhouten tafel, boeken tot aan het plafond en een raam op de gracht. Yasmin en Opa Kees zitten aan één kant. Opa Kees draagt zijn beste pak en de das die Marieke heeft rechtgetrokken. Tegenover hen zit Dhr. Hofstede. Aan het hoofd van de tafel zit Notaris Verbeek, een vrouw van rond de vijfenvijftig met een rode leesbril.)
 Notaris Verbeek : Goedemorgen allemaal. Fijn dat u er bent. Voordat we beginnen: mag ik van iedereen een geldig identiteitsbewijs zien?
-Opa Kees : (haalt een oud leren portefeuille tevoorschijn) Mijn paspoort. Hij is nog geldig. Tot 2031. Dan ben ik achtentachtig.
+Opa Kees : (haalt een oude leren portefeuille tevoorschijn) Mijn paspoort. Het is nog geldig. Tot 2031. Dan ben ik achtentachtig.
 Notaris Verbeek : (bekijkt het paspoort) Dank u, meneer De Vries. (kijkt op) Geboren op vijftien april 1943. Dan bent u volgende week jarig.
 Opa Kees : Vierentachtig. Maar ik vier het pas op één juni.
 Notaris Verbeek : Op één juni? Waarom dan?
@@ -39,8 +39,8 @@ Notaris Verbeek : Natuurlijk. Ik loop de belangrijkste artikelen met u door. Ik 
 Yasmin : Dat klopt.
 Dhr. Hofstede : Dat klopt.
 Notaris Verbeek : Artikel twee. De koopsom. Drie miljoen vijfhonderddertigduizend euro. Kosten koper. Dat betekent dat de koper de kosten van de notaris en de overdrachtsbelasting betaalt. Mevrouw Aksoy, begrijpt u dat?
-Yasmin : Ja. Het staat in onze begroting. Mijn penningmeester heeft het vier keer nagerekend.
-Opa Kees : Mijn vraag twee. Hoeveel is die overdrachtsbelasting?
+Yasmin : Ja. Het staat in onze begroting. Onze financiële werkgroep heeft het vier keer nagerekend.
+Opa Kees : Vraag twee. Hoeveel is die overdrachtsbelasting?
 Notaris Verbeek : Voor een pand met deze bestemming: een percentage van de koopsom. In dit geval een aanzienlijk bedrag. Het staat in de nota van afrekening, die u vóór de levering krijgt.
 Opa Kees : Aanzienlijk. (tegen Yasmin) Dat woord hoorde ik van Ria ook. Het betekent altijd: veel.
 Yasmin : Mag ik nog iets vragen over de grond? Veel panden in Amsterdam staan op erfpacht. Hoe zit dat bij ons?
@@ -52,9 +52,9 @@ Yasmin : (glimlacht) Dan hoort het grondwater er dus ook bij.
 Notaris Verbeek : (droog) Uw buurvrouw heeft gelijk. (bladert) Artikel drie. De levering. Op één juni 2027, op dit kantoor, om tien uur. Meneer Hofstede, kunt u op die datum de sleutels overdragen?
 Dhr. Hofstede : Dat kan. De sleutels liggen nu bij onze beheerder. Ik zorg dat ze er zijn.
 Opa Kees : De sleutels. (kijkt naar Yasmin) Wij hebben toch allemaal al een sleutel?
-Yasmin : Van onze eigen voordeur, Kees. Niet van de meterkast, de zolder en de kelder.
-Opa Kees : Er is een kelder? (pauze) Vijftig jaar woon ik daar.
-Dhr. Hofstede : (voor het eerst iets dat op een glimlach lijkt) Een kruipruimte, meneer De Vries. Van zestig centimeter. U heeft niets gemist.
+Yasmin : Van onze eigen voordeur, Kees. Niet van de meterkast, de zolder en de kruipruimte.
+Opa Kees : Er is een kruipruimte? (pauze) Vijftig jaar woon ik daar.
+Dhr. Hofstede : (voor het eerst iets dat op een glimlach lijkt) Onder de werkplaats, meneer De Vries. Van zestig centimeter. De enige echte kelder is de bierkelder van het café. U heeft niets gemist.
 Notaris Verbeek : Artikel vier. De bankgarantie. De koper stelt binnen twee weken na vandaag een bankgarantie van vijf procent. Dat is honderdzesenzeventigduizend vijfhonderd euro. Die vervalt als de financiering niet doorgaat. Zo staat het in artikel negen, de ontbindende voorwaarden.
 Yasmin : Mag ik daar een vraag over stellen?
 Notaris Verbeek : Gaat uw gang.
@@ -66,8 +66,8 @@ Dhr. Hofstede : Driehonderddrieënvijftigduizend. Dat is gebruikelijk, meneer De
 Opa Kees : Dan hoop ik dat u levert.
 Dhr. Hofstede : Dan hoop ik dat u betaalt.
 Notaris Verbeek : (kijkt van de een naar de ander) Ik zie dat we het eens zijn. (bladert) Artikel vijf. De staat van het pand. De koper koopt het pand in de staat waarin het zich bevindt. Met de zichtbare gebreken. Meneer Hofstede, zijn er gebreken bekend die niet zichtbaar zijn?
-Dhr. Hofstede : (pakt een vel uit zijn map) De fundering is in 2019 onderzocht. In orde. Het dak is aan vervanging toe. Dat weten de kopers. En er is één ding dat ik moet melden. (pauze) In de kelder, de kruipruimte, staat soms water. Bij hevige regen.
-Opa Kees : Water. In de kelder die ik niet kende.
+Dhr. Hofstede : (pakt een vel uit zijn map) De fundering is in 2019 onderzocht. In orde. Het dak is aan vervanging toe. Dat weten de kopers. En er is één ding dat ik moet melden. (pauze) In die kruipruimte staat soms water. Bij hevige regen.
+Opa Kees : Water. In een kruipruimte die ik niet kende.
 Yasmin : Dat is goed om te weten. Daan kijkt ernaar. Onze bouwwerkgroep.
 Notaris Verbeek : Dan neem ik dat op in de akte. (schrijft) "Verkoper heeft koper gewezen op periodieke wateroverlast in de kruipruimte." Zo bent u allebei beschermd.
 Dhr. Hofstede : Dat lijkt me redelijk.
@@ -76,7 +76,7 @@ Notaris Verbeek : Gaat uw gang, meneer De Vries.
 Opa Kees : Staat er iets in over het café? En de werkplaats van Daan? Dat hebben we beloofd. Aan elkaar.
 Notaris Verbeek : (bladert naar achteren) Artikel twaalf. De huurovereenkomsten. De koper neemt alle lopende huurovereenkomsten over. Ook die van het café en de werkplaats. En artikel dertien: de procedure over de bedrijfsruimte van het café wordt bij ondertekening van deze overeenkomst beëindigd. Beide partijen dragen hun eigen kosten.
 Dhr. Hofstede : Uw vader heeft zijn advocaat gisteren laten bellen. Het is geregeld.
-Yasmin : Bram is niet mijn vader, meneer Hofstede. Dat is Marieke.
+Yasmin : Bram is niet mijn vader, meneer Hofstede. Hij is de vader van Marieke.
 Dhr. Hofstede : (kort) Pardon. U bent allemaal... zo betrokken bij elkaar. Ik raak de draad kwijt.
 Opa Kees : Dat is een buurt, meneer Hofstede. Daar raakt iedereen de draad kwijt.
 Notaris Verbeek : Artikel veertien. Het kettingbeding. Op verzoek van de gemeente. (kijkt op) Dit is bijzonder. Daarom wil ik het voorlezen. "Koper verbindt zich om bij verkoop van het pand of een deel daarvan de verplichting op te leggen dat de woningen betaalbaar blijven, en om deze verplichting ook aan iedere volgende koper door te geven."
@@ -97,7 +97,7 @@ Yasmin : (zacht, terwijl ze parafeert) Meneer Hofstede, mag ik u iets vragen? Bu
 Dhr. Hofstede : Als het kort is.
 Yasmin : Waar bent u opgegroeid?
 Dhr. Hofstede : (kijkt haar verbaasd aan) Waarom wilt u dat weten?
-Yasmin : Omdat ik u drie keer heb ontmoet. En ik weet alleen dat u een bank heeft die aan uw deur trekt.
+Yasmin : Omdat ik u drie keer heb ontmoet. En ik weet alleen dat er een bank bij u aan de deur klopt.
 Dhr. Hofstede : (lange pauze) Den Haag. De Schilderswijk. Een portiekflat. Drie hoog. Mijn moeder was schoonmaakster. (pauze) Toen ik twaalf was, werd de flat gesloopt. Wij moesten weg. Niemand heeft ons iets gevraagd.
 Opa Kees : (kijkt op van pagina zeventien) Dat wist ik niet.
 Dhr. Hofstede : Dat hoeft u ook niet te weten, meneer De Vries. (pakt zijn pen weer) Het staat niet in de akte.
@@ -130,7 +130,7 @@ Opa Kees : (staat op, trekt zijn das recht, kijkt uit het raam naar de gracht) D
 ## 낭독 포인트
 - g/ch: geldig, geboren, gelijk, gebreken, gewezen, gesloopt, gecontroleerd, grond, grondwater, goedemorgen / Haag(Den Haag) — g·ch는 [χ]. 'Den Haag'는 [dɛn ɦaːχ], 끝 g도 [χ].
 - ui: uit, uitleg, uitgenodigd, uitnodigt, voluit, buiten, bruiloft, kruipruimte, bedrijfsruimte, zuinig, juiste / honderdzesenzeventigduizend — [œy]. 'kruipruimte'는 [œy]가 두 번: KRUIP-ruim-tə.
-- ij/ei: prijs, tijd, fijn, kwijt, lijkt, bijzonder, belangrijkste, Schilderswijk, identiteitsbewijs / eigen, eigenaar, eigendom, beide, allebei, mei, opgegroeid — [ɛi]. 'identiteitsbewijs'는 i-den-ti-TEITS-bə-weis, [ɛi]가 두 번.
+- ij/ei: prijs, tijd, fijn, kwijt, lijkt, bijzonder, belangrijkste, Schilderswijk, identiteitsbewijs / eigen, eigenaar, eigendom, beide, allebei, mei — [ɛi]. 'identiteitsbewijs'는 i-den-ti-TEITS-bə-weis, [ɛi]가 두 번.
 - eu: sleutel, sleutels, deur, voordeur, gebeurt, verbeurt, euro — [øː]. 'Hij verbeurt een boete'의 ver-BEURT.
 - oe/uu: oe [u] boete, verzoek, toe, moeder, moesten, ontmoet, opgegroeid, ijsdagboek, bouwwerkgroep / uu [y] buurt, buurvrouw, huurovereenkomsten, stuur, uur. 'opgegroeid'의 -groeid는 [ɣrujt].
 - sch: schakel, schriftelijk, schoonmaakster, Schilderswijk, beschermd, ingeschreven, opgeschreven, verschuldigd — sch는 [sχ]. 'verschuldigd'는 vər-SCHUL-dəχt.
@@ -188,8 +188,8 @@ Opa Kees : (staat op, trekt zijn das recht, kijkt uit het raam naar de gracht) D
 야스민 : 맞습니다.
 호프스테더 씨 : 맞습니다.
 페르베이크 공증인 : 제2조. 매매 대금. 353만 유로. 취득 비용 매수인 부담. 즉 매수인이 공증 비용과 취득세를 낸다는 뜻입니다. 악소이 씨, 이해하셨습니까?
-야스민 : 네. 저희 예산에 들어 있습니다. 재무 담당이 네 번이나 다시 계산했어요.
-오파 케이스 : 내 두 번째 질문. 그 취득세는 얼마요?
+야스민 : 네. 저희 예산에 들어 있습니다. 저희 재무 작업반이 네 번이나 다시 계산했어요.
+오파 케이스 : 질문 둘. 그 취득세는 얼마요?
 페르베이크 공증인 : 이런 용도의 건물이면: 매매 대금의 일정 비율입니다. 이 경우엔 상당한 금액이고요. 인도 전에 받으실 정산서에 나와 있을 겁니다.
 오파 케이스 : 상당한. (야스민에게) 그 말은 리아한테서도 들었어. 그건 늘 '많다'는 뜻이야.
 야스민 : 땅에 대해서도 하나 여쭤봐도 될까요? 암스테르담의 많은 건물이 임차지 위에 있잖아요. 저희는 어떤가요?
@@ -201,9 +201,9 @@ Opa Kees : (staat op, trekt zijn das recht, kijkt uit het raam naar de gracht) D
 페르베이크 공증인 : (건조하게) 이웃분 말씀이 맞네요. (페이지를 넘긴다) 제3조. 인도. 2027년 6월 1일, 본 사무소에서, 10시. 호프스테더 씨, 그날 열쇠를 넘겨주실 수 있습니까?
 호프스테더 씨 : 가능합니다. 열쇠는 지금 저희 관리업체에 있어요. 그날 준비해 두겠습니다.
 오파 케이스 : 열쇠라. (야스민을 본다) 우린 다들 이미 열쇠가 있잖아?
-야스민 : 우리 현관문 열쇠죠, 케이스. 계량기함, 다락, 지하실 열쇠는 아니고요.
-오파 케이스 : 지하실이 있었어? (잠시 뒤) 거기서 50년을 살았는데.
-호프스테더 씨 : (처음으로 미소 비슷한 표정을 짓는다) 기어 다녀야 하는 공간이에요, 더 프리스 씨. 높이 60센티미터짜리. 놓치신 건 없습니다.
+야스민 : 우리 현관문 열쇠죠, 케이스. 계량기함, 다락, 지하 공간 열쇠는 아니고요.
+오파 케이스 : 지하 공간이 있었어? (잠시 뒤) 거기서 50년을 살았는데.
+호프스테더 씨 : (처음으로 미소 비슷한 표정을 짓는다) 작업장 밑에 있어요, 더 프리스 씨. 높이 60센티미터짜리. 제대로 된 지하실은 카페 맥주 저장고뿐이고요. 놓치신 건 없습니다.
 페르베이크 공증인 : 제4조. 은행 보증. 매수인은 오늘부터 2주 이내에 5퍼센트의 은행 보증을 제공합니다. 17만 6,500유로입니다. 자금 조달이 성사되지 않으면 이 보증은 무효가 됩니다. 제9조, 해제 조건에 그렇게 되어 있습니다.
 야스민 : 그에 대해 질문해도 될까요?
 페르베이크 공증인 : 말씀하세요.
@@ -215,8 +215,8 @@ Opa Kees : (staat op, trekt zijn das recht, kijkt uit het raam naar de gracht) D
 오파 케이스 : 그럼 꼭 인도해 주길 바라오.
 호프스테더 씨 : 그럼 꼭 지불해 주시길 바랍니다.
 페르베이크 공증인 : (두 사람을 번갈아 본다) 서로 뜻이 맞으신 것 같네요. (페이지를 넘긴다) 제5조. 건물 상태. 매수인은 건물을 현재 상태 그대로 매입합니다. 눈에 보이는 하자 포함해서요. 호프스테더 씨, 알려진 숨은 하자가 있습니까?
-호프스테더 씨 : (서류철에서 종이 한 장을 꺼낸다) 기초는 2019년에 조사했습니다. 이상 없음. 지붕은 교체할 때가 됐고요. 매수인들도 알고 있습니다. 그리고 알려 드려야 할 게 하나 있습니다. (잠시 뒤) 지하, 그러니까 그 기는 공간에 가끔 물이 찹니다. 폭우가 오면요.
-오파 케이스 : 물이라. 내가 몰랐던 그 지하실에.
+호프스테더 씨 : (서류철에서 종이 한 장을 꺼낸다) 기초는 2019년에 조사했습니다. 이상 없음. 지붕은 교체할 때가 됐고요. 매수인들도 알고 있습니다. 그리고 알려 드려야 할 게 하나 있습니다. (잠시 뒤) 그 지하 공간에 가끔 물이 찹니다. 폭우가 오면요.
+오파 케이스 : 물이라. 내가 몰랐던 그 지하 공간에.
 야스민 : 좋은 정보네요. 단이 살펴볼 거예요. 저희 건축 작업반이요.
 페르베이크 공증인 : 그럼 그걸 증서에 넣겠습니다. (적는다) "매도인은 매수인에게 지하 공간의 주기적 침수에 대해 고지하였다." 이렇게 하면 두 분 모두 보호받습니다.
 호프스테더 씨 : 합리적이라고 봅니다.
@@ -225,7 +225,7 @@ Opa Kees : (staat op, trekt zijn das recht, kijkt uit het raam naar de gracht) D
 오파 케이스 : 카페에 대해 뭐가 적혀 있소? 그리고 단의 작업장은? 우리끼리 약속한 거라서.
 페르베이크 공증인 : (뒤쪽으로 넘긴다) 제12조. 임대차 계약. 매수인은 진행 중인 모든 임대차 계약을 승계합니다. 카페와 작업장 계약도 포함해서요. 그리고 제13조: 카페 상가에 관한 법적 절차는 본 계약 서명 시 종료됩니다. 양측은 각자의 비용을 부담합니다.
 호프스테더 씨 : 아버님께서 어제 변호사를 통해 연락을 주셨습니다. 정리됐습니다.
-야스민 : 브람은 제 아버지가 아니에요, 호프스테더 씨. 그건 마리커예요.
+야스민 : 브람은 제 아버지가 아니에요, 호프스테더 씨. 마리커 아버지예요.
 호프스테더 씨 : (짧게) 실례했습니다. 다들… 서로 너무 얽혀 있어서요. 헷갈렸습니다.
 오파 케이스 : 그게 동네라는 거요, 호프스테더 씨. 누구라도 헷갈리지.
 페르베이크 공증인 : 제14조. 연쇄 조항. 시의 요청에 따른 것입니다. (고개를 든다) 특별한 조항이라 읽어 드리겠습니다. "매수인은 건물 또는 그 일부를 매각할 때, 주택이 적정 가격으로 유지되어야 한다는 의무를 부과하고, 이 의무를 모든 후속 매수인에게도 넘겨줄 것을 약속한다."

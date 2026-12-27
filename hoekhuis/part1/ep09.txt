@@ -1,5 +1,5 @@
 # 1부 9화. De kat van mevrouw Smit (스미트 부인의 고양이)
-난이도: A2~B1 | 장소: 건물 앞 운하변 → 요르단 골목과 다리 → 산더르의 집(4층) | 시간: 4월 넷째 주 수요일 저녁 7시~9시 반
+난이도: A2~B1 | 장소: 건물 앞 운하변 → 요르단 골목과 다리 → 산더의 집(4층) | 시간: 4월 넷째 주 수요일 저녁 7시~9시 반
 등장인물: Mevrouw Smit, Daan, Emre, Jesse
 학습 포인트: 반려동물 어휘 · 외모 묘사 · 장소 전치사
 
@@ -35,7 +35,7 @@ Jesse : Poes? Nee! (tegen mevrouw Smit) Sinds wanneer?
 Mevrouw Smit : Sinds vanochtend, Jesse. Ik heb al overal gekeken. In huis, in de tuin, in de schuur.
 Jesse : Ik help mee zoeken. En ik heb nog kattensnoepjes. Met zalm.
 Mevrouw Smit : (glimlacht een beetje) Ze is gek op dat zakje. Als ze dat hoort, komt ze.
-Jesse : Dan ga ik met Emre mee. We rammelen overal.
+Jesse : Dan ga ik met Emre mee. Ik rammel overal met het zakje.
 (Bij de brug. Emre kijkt onder geparkeerde auto's. Jesse rammelt met het zakje.)
 Emre : Jesse! Hier! Ik ben bij de brug!
 Jesse : Poes! Poes! Kijk eens wat ik heb!
@@ -80,7 +80,7 @@ Emre : Wat schattig.
 Daan : Waarom heet ze eigenlijk Poes? Dat is een beetje... simpel.
 Mevrouw Smit : Simpel? Het is een klassieke naam. De helft van de Nederlandse katten heet Poes.
 Emre : Mijn oma in Turkije heeft een kat. Die heet Pamuk. Dat betekent "katoen".
-Mevrouw Smit : Pamuk. Wat mooi. Is die ook wit?
+Mevrouw Smit : Pamuk. Wat mooi. Is die dan wit?
 Emre : Helemaal wit. Met één zwart oor. En hij is heel stevig. (lacht)
 Mevrouw Smit : (glimlacht) Stevig is goed. Stevige katten leven lang.
 Daan : Dan wordt Poes honderd.
@@ -91,7 +91,7 @@ Daan : Ze komt terug. Katten vinden altijd de weg naar huis.
 Mevrouw Smit : Dat zegt iedereen. Maar wat als ze in de gracht is gevallen?
 Daan : Katten zijn slim. Ze vallen niet zomaar in het water.
 Emre : En ze kan zwemmen, toch? Alle katten kunnen zwemmen.
-Mevrouw Smit : (bijna lachend) Ik hoop het niet, Emre. Ik hoop dat ze het niet hoeft.
+Mevrouw Smit : (bijna lachend) Dat hoop ik, Emre. Maar ik hoop vooral dat het niet hoeft.
 (Jesse komt terug van de Bloemgracht. Hij schudt zijn hoofd.)
 Jesse : Niks. Op de Bloemgracht zat een grijze kat. Maar het was een kater. Met één oor.
 Mevrouw Smit : Eén oor. Nee, Poes heeft twee oren. Heel mooie oren.
@@ -138,7 +138,7 @@ Mevrouw Smit : (bij de deur, met Poes in haar armen) Kom, meisje. We gaan naar h
 - ui: huis, tuin, uit, eruit, ruikt → ui[œy]. "Hoe ziet ze eruit?"와 "Ze ruikt naar jouw kattensnoepjes"를 또렷하게. buurtapp, schuur의 uu[y]와 구별.
 - ij/ei: grijs, grijze, kijk, kijken, lijkt, leeftijd, spijt, fijn, schrijf(ij) / klein, meisje, voeteneind(ei) → 같은 소리 '에이'. "Grijs, vier witte pootjes"를 리듬 있게. 어미 -lijk는 [lək]: eigenlijk, natuurlijk.
 - eu: balkondeur, neus, gebeurd, amateur → eu[øː]. "De balkondeur stond open"의 deur와 "een witte vlek op zijn neus"의 neus.
-- oe/uu: zoeken, Poes, Poesje, groene, groene, snoepjes, stoep, schoen, roept, voeteneind, bloempot(oe[u]) / buurtapp, schuur, stuur, uur(uu[yː]). "Poes"[pus]는 이 화의 열쇠 단어 — 짧은 '푸스'.
+- oe/uu: zoeken, Poes, Poesje, groene, snoepjes, stoep, schoen, roept, voeteneind, bloempot(oe[u]) / buurtapp, schuur, stuur, uur(uu[yː]). "Poes"[pus]는 이 화의 열쇠 단어 — 짧은 '푸스'.
 - sch: schuur, schuld, schattig, schudt, schrijf → s+ch[sx]. "Het is jouw schuld"의 schuld.
 - 축소어: pootjes, halsbandje, belletje, zakje, parkje, bankjes, Poesje — 고양이 이야기라 축소어가 많다(귀엽고 다정한 느낌).
 - 억양: "Poes! Poes, poes, poes!"는 높고 길게 부르는 소리. 스미트 부인은 처음엔 빠르고 불안하게, 마지막 장면에서는 처음으로 웃으며 부드럽게. 예서가 창문에서 외치는 대사는 크고 들뜨게.
@@ -243,7 +243,7 @@ Mevrouw Smit : (bij de deur, met Poes in haar armen) Kom, meisje. We gaan naar h
 단 : 근데 이름이 왜 푸스예요? 좀... 단순하잖아요.
 스미트 부인 : 단순해요? 고전적인 이름이에요. 네덜란드 고양이 절반이 푸스예요.
 에므레 : 터키에 계신 우리 할머니도 고양이가 있어요. 이름이 파묵이에요. '목화솜'이라는 뜻이에요.
-스미트 부인 : 파묵. 예쁘다. 그 애도 하얗니?
+스미트 부인 : 파묵. 예쁘다. 그럼 그 애는 하얗니?
 에므레 : 완전 하얘요. 귀 한쪽만 까맣고요. 그리고 엄청 다부져요. (웃는다)
 스미트 부인 : (미소 지으며) 다부진 건 좋은 거야. 다부진 고양이는 오래 살거든.
 단 : 그럼 푸스는 백 살까지 살겠네요.
@@ -254,7 +254,7 @@ Mevrouw Smit : (bij de deur, met Poes in haar armen) Kom, meisje. We gaan naar h
 스미트 부인 : 다들 그렇게 말하죠. 그런데 운하에 빠졌으면 어떡해요?
 단 : 고양이는 똑똑해요. 아무렇게나 물에 빠지지 않아요.
 에므레 : 그리고 수영할 줄 알잖아요, 그렇죠? 고양이는 다 수영할 줄 알아요.
-스미트 부인 : (웃음이 날 듯 말 듯) 그러지 않았으면 좋겠다, 에므레. 수영할 일이 없었으면 좋겠어.
+스미트 부인 : (웃음이 날 듯 말 듯) 그랬으면 좋겠다, 에므레. 그래도 수영할 일은 없었으면 좋겠어.
 (예서가 블룸흐라흐트에서 돌아온다. 고개를 젓는다.)
 예서 : 없어요. 블룸흐라흐트에 회색 고양이가 있긴 했어요. 근데 수컷이었어요. 귀가 한쪽뿐이고요.
 스미트 부인 : 귀가 한쪽. 아니야, 푸스는 귀가 두 개야. 아주 예쁜 귀.
@@ -265,10 +265,10 @@ Mevrouw Smit : (bij de deur, met Poes in haar armen) Kom, meisje. We gaan naar h
 단 : 내일 하자, 친구. 엄마가 기다리셔. 내일 학교도 가야 하고.
 에므레 : (한숨) 알았어요. 안녕히 주무세요, 스미트 부인. 내일 꼭 찾을 거예요. 진짜로요.
 스미트 부인 : 잘 자, 에므레. 고마워.
-(에므레와 단이 안으로 들어간다. 예서가 산더르의 집으로 계단을 올라간다. 2분 뒤 위에서 외치는 소리가 들린다.)
+(에므레와 단이 안으로 들어간다. 예서가 산더의 집으로 계단을 올라간다. 2분 뒤 위에서 외치는 소리가 들린다.)
 예서 : (4층 창문에서 외친다) 스미트 부인! 스미트 부인! 빨리 와 보세요!
 스미트 부인 : 왜? 무슨 일이야?
-예서 : 여기 있어요! 푸스가 여기 있어요! 산더르네 집에! 제 소파 위에요!
+예서 : 여기 있어요! 푸스가 여기 있어요! 산더네 집에! 제 소파 위에요!
 스미트 부인 : 네 소파 위에? 어떻게 그럴 수가 있어?
 예서 : 발코니요! 발코니 문이 열려 있었어요. 지붕을 타고 걸어온 거예요. 부인 집에서 우리 집으로요.
 스미트 부인 : 지붕을 타고? 그 나이에?

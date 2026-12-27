@@ -34,12 +34,12 @@ Mevrouw Smit : En het geld?
 Opa Kees : (langzaam) Ik heb vijfduizend euro op mijn spaarrekening. Die kan erbij.
 Yasmin : Nee, Kees.
 Opa Kees : Waarom niet? Het is mijn geld.
-Yasmin : Daarom juist. Jij hebt een sociale huur en een AOW. Die vijfduizend is jouw buffer. Als je wasmachine kapotgaat. Als je bril breekt.
+Yasmin : Daarom juist. Jij hebt een sociale huurwoning en alleen AOW. Die vijfduizend is jouw buffer. Als je wasmachine kapotgaat. Als je bril breekt.
 Opa Kees : Mijn bril is al twintig jaar niet gebroken.
-Daan : Kees, ik ben het met Yasmin eens. U hebt al zoveel gegeven. Uw verhalen. Uw schaatsen.
+Daan : Kees, ik ben het met Yasmin eens. Je hebt al zoveel gegeven. Je verhalen. Je schaatsen.
 Opa Kees : De schaatsen komen terug. Dat heeft Wilma beloofd.
 Mevrouw Smit : Kees, luister naar de jongelui. Ze hebben gelijk.
-Opa Kees : Jongelui. Daan is vierendertig.
+Opa Kees : Jongelui. Daan is eenendertig.
 Mevrouw Smit : Voor mij is iedereen onder de zestig jongelui.
 Daan : (lacht) Dank u, mevrouw Smit. (wordt dan serieus) Ik heb een reserve. Voor de werkplaats. Drieduizend euro. Voor een nieuwe compressor.
 Yasmin : Daan, die compressor heb je nodig. De oude maakt een geluid als een stervende koe.
@@ -87,7 +87,7 @@ Yasmin : "Wooncoöperatie Het Hoekhuis U.A. biedt hierbij een koopsom van drie m
 Daan : Kosten koper. Dat betekent dat wij de notaris betalen. En de overdrachtsbelasting.
 Yasmin : Die zitten al in de begroting, Daan. Marieke heeft er drie keer naar gekeken.
 Opa Kees : Vier keer. Ze heeft het me verteld.
-Yasmin : (glimlacht) Vier keer. (dicteert verder) "...onder de volgende voorwaarden. Eén: ondertekening van de koopovereenkomst op één april. Twee: levering uiterlijk dertig juni. Drie: een bankgarantie van vijf procent, die vervalt bij afwijzing door de financier."
+Yasmin : (glimlacht) Vier keer. (dicteert verder) "...onder de volgende voorwaarden. Eén: ondertekening van de koopovereenkomst uiterlijk op acht april. Twee: levering uiterlijk dertig juni. Drie: een bankgarantie van vijf procent, die vervalt bij afwijzing door de financier."
 Mevrouw Smit : (typt, het belletje klinkt elke regel) Financier. Met één r aan het eind?
 Yasmin : Eén r. "Vier: het café op de begane grond en de fietsenwerkplaats worden niet onderworpen aan aanvullende voorwaarden."
 Daan : (zachtjes) Mijn werkplaats. In een officiële brief.
@@ -103,7 +103,7 @@ Mevrouw Smit : (tekent, met een strakke, ouderwetse handtekening) Secretaris. Vo
 Daan : (tekent als laatste, kijkt dan op) Penningmeester. (pauze) Mijn handtekening is de lelijkste.
 Yasmin : Hij is perfect, Daan. Hij staat er.
 Opa Kees : Weet je wat ik als eerste doe? Als het huis van ons is?
-Daan : Een feest geven. Op uw verjaardag.
+Daan : Een feest geven. Op je verjaardag.
 Opa Kees : Dat ook. Maar eerst ga ik op de stoep staan en naar het dak kijken. Een uur lang. Gewoon kijken. Naar ons dak.
 Mevrouw Smit : Ik ga een brief typen aan de gemeente. Over de lantaarnpaal voor de deur, die al twee jaar knippert. Namens de coöperatie. Op briefpapier met het logo van Mila.
 Yasmin : Dat briefpapier bestaat nog niet, Ria.
@@ -137,7 +137,7 @@ Mevrouw Smit : Dat weet ik. (het belletje klinkt) Maar notulen mogen een beetje 
 - ui: huis, hoekhuis, buiten, ruimte, geluid, luister, juist, jongelui, uitgegeven, vooruitlopen, uiterlijk / 숫자 -duizend: negenduizend, negentienduizend, vierduizend, vijfhonderdduizend — [œy]. 'jongelui'의 -lui는 [lœy].
 - ij/ei: bijna, blijft, blijven, altijd, afwijzing, vreselijk, lelijkste, ongelooflijk, voorwaardelijke, uiterlijk, hierbij / eigen, eigenlijk, eind — [ɛi]. -lijk 어미는 약하게 [lək]: VRE-sə-lək, on-ɣə-LOOF-lək.
 - eu: gebeurt, goedgekeurd, euro — [øː] / nieuwe의 ieuw는 [iu].
-- oe/uu: oe [u] spaarboekje, boekje, spandoek, moeder, pensioen, toezegging, voelde, koe, groen / uu [y] bestuur, bestuursvergadering, huur, huurovereenkomst, buurt, uur. 'bestuursvergadering'은 be-STUURS-ver-ɣa-də-ring.
+- oe/uu: oe [u] spaarboekje, boekje, spandoek, moeder, pensioen, toezegging, voelde, koe, groen / uu [y] bestuur, bestuursvergadering, huurwoning, huurovereenkomst, buurt, uur. 'bestuursvergadering'은 be-STUURS-ver-ɣa-də-ring.
 - sch: schaatsen, geschilderd, misschien / 어말 -isch: poëtisch, juridische [-is-] — sch는 [sχ].
 - 받아쓰기 장면: 야스민이 부르는 제안서 문장은 공문서 톤으로 또박또박, 쉼표마다 멈춘다. 리아의 "Langzamer, voorzitter. Ik heb maar tien vingers."는 건조한 유머로.
 - 회상: 리아가 어머니의 쪽지 "Voor het huis. Niet voor jou, Ria."를 읽는 부분과 케이스의 "Annie. Je had gelijk. Weer."는 목소리를 낮춰 천천히. 마지막 종소리 열두 번 뒤 "Eén april."은 아주 짧게.
@@ -146,7 +146,7 @@ Mevrouw Smit : Dat weet ik. (het belletje klinkt) Maar notulen mogen een beetje 
 - 회의 진행: Dan opent de voorzitter de vergadering. / Notuleer je? / Punt één: de stand van zaken. / Punt twee… / Mag ik iets zeggen? Buiten de notulen? / Genoteerd. / Vergadering gesloten om twaalf uur.
 - 공식 서한(받아쓰기): Aan de directie van… / Betreft: … / … biedt hierbij een koopsom van… / kosten koper / onder de volgende voorwaarden / wordt bij ondertekening beëindigd / Hoogachtend, namens het bestuur…
 - 거절하고 설득하기: Nee, Kees. — Waarom niet? Het is mijn geld. — Daarom juist. / Ik ben het met Yasmin eens. / Ik wil niet dat… Dat is geen coöperatie. Dat is wanhoop. / Akkoord. Maar…
-- 돈과 제도 어휘: de spaarrekening, het spaarboekje, de buffer, de AOW(국민 연금), de sociale huur, de reserve, de obligatie, omgerekend, de gulden, kosten koper(k.k.: 취득 비용 매수인 부담), de overdrachtsbelasting, de levering(인도), de financier.
+- 돈과 제도 어휘: de spaarrekening, het spaarboekje, de buffer, de AOW(국민 연금), de sociale huurwoning, de reserve, de obligatie, omgerekend, de gulden, kosten koper(k.k.: 취득 비용 매수인 부담), de overdrachtsbelasting, de levering(인도), de financier.
 - 계산 표현: Negenduizend tweehonderdvijftig min vierduizend driehonderdtwaalf… / Dat is tweeënzestig euro meer dan nodig. / Het gat is dicht.
 
 ## 속어 노트
@@ -165,7 +165,7 @@ Mevrouw Smit : Dat weet ik. (het belletje klinkt) Maar notulen mogen een beetje 
 야스민 : 그럼 코트 입고 있어. (계단을 본다) 케이스랑 리아는 왜 안 와?
 (계단에서 쿵쿵 소리. 오파 케이스가 보온병을 들고 천천히 올라온다. 그 뒤로 스미트 부인이 무거운 가방을 두 손에 들고 따라온다.)
 오파 케이스 : (숨을 헐떡이며) 마흔여섯 계단. 세어 봤어. 1976년에도 마흔여섯 개였는데 그땐 스무 개 같았지.
-스미트 부인 : 케이스, 당신은 뭐든 세잖아. 온 동네가 그래요.
+스미트 부인 : 케이스, 당신은 뭐든 세잖아요. 온 동네가 그렇게 말해요.
 오파 케이스 : 누군가는 해야지. (보온병을 내려놓는다) 커피. 블랙. 다들 마셔.
 단 : (스미트 부인의 가방을 받아 든다) 스미트 부인, 여기 뭐 들었어요? 돌이에요?
 스미트 부인 : 내 타자기. 매수 제안서는 타자로 치는 거야, 단. 프린트하는 게 아니라.
@@ -188,12 +188,12 @@ Mevrouw Smit : Dat weet ik. (het belletje klinkt) Maar notulen mogen een beetje 
 오파 케이스 : (천천히) 내 저축 계좌에 5천 유로가 있어. 그거 보태자.
 야스민 : 안 돼요, 케이스.
 오파 케이스 : 왜 안 돼? 내 돈인데.
-야스민 : 그러니까요. 케이스는 사회 임대 주택에 국민연금으로 사시잖아요. 그 5천은 케이스의 비상금이에요. 세탁기가 고장 나면요. 안경이 깨지면요.
+야스민 : 그러니까요. 케이스는 사회 임대 주택에 사시고 국민연금밖에 없잖아요. 그 5천은 케이스의 비상금이에요. 세탁기가 고장 나면요. 안경이 깨지면요.
 오파 케이스 : 내 안경은 20년 동안 안 깨졌어.
 단 : 케이스, 저도 야스민 말에 동의해요. 벌써 많이 주셨잖아요. 이야기도. 스케이트도.
 오파 케이스 : 스케이트는 돌아온다. 빌마가 약속했어.
 스미트 부인 : 케이스, 젊은 사람들 말 들어요. 맞는 말이에요.
-오파 케이스 : 젊은 사람들이라니. 단은 서른넷이야.
+오파 케이스 : 젊은 사람들이라니. 단은 서른하나야.
 스미트 부인 : 나한텐 예순 밑으론 다 젊은이예요.
 단 : (웃는다) 감사합니다, 스미트 부인. (그러다 진지해진다) 저한테 예비금이 있어요. 작업장용으로요. 3천 유로. 새 컴프레서 사려던 거요.
 야스민 : 단, 그 컴프레서는 필요하잖아. 지금 건 숨넘어가는 소 같은 소리를 내.
@@ -241,7 +241,7 @@ Mevrouw Smit : Dat weet ik. (het belletje klinkt) Maar notulen mogen een beetje 
 단 : 취득 비용 매수인 부담. 공증인 비용이랑 취득세를 우리가 낸다는 뜻이죠.
 야스민 : 그건 이미 예산에 들어 있어, 단. 마리커가 세 번이나 확인했어.
 오파 케이스 : 네 번. 나한테 말해 줬어.
-야스민 : (미소 짓는다) 네 번. (계속 불러 준다) "…다음 조건으로. 하나: 4월 1일 매매 계약서 서명. 둘: 늦어도 6월 30일 인도. 셋: 자금 제공자가 거절할 경우 무효가 되는 5퍼센트 은행 보증."
+야스민 : (미소 짓는다) 네 번. (계속 불러 준다) "…다음 조건으로. 하나: 늦어도 4월 8일 매매 계약서 서명. 둘: 늦어도 6월 30일 인도. 셋: 자금 제공자가 거절할 경우 무효가 되는 5퍼센트 은행 보증."
 스미트 부인 : (타자를 치고, 줄마다 종이 울린다) 피난시르. 끝에 r 하나?
 야스민 : r 하나요. "넷: 1층 카페와 자전거 작업장에는 추가 조건을 부과하지 않는다."
 단 : (작게) 내 작업장이. 공식 편지에.

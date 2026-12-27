@@ -9,16 +9,16 @@ Bram : Iets naar links, Daan! Nee, jouw links! Ja. Zo.
 Opa Kees : (kijkt omhoog, met zijn handen in zijn zakken) Zesenveertig jaar. En hij hangt weer.
 Yasmin : "Dit huis blijft." (leest het hardop) De letters zijn nog steeds recht.
 Opa Kees : Annie Smit schilderde nooit scheef. Ze gebruikte een liniaal. Een houten. Van haar vader.
-Marieke : (kijkt op haar telefoon) Het is tien over tien. Om half twaalf moeten we op de Zuidas zijn. We nemen de tram.
+Marieke : (kijkt op haar telefoon) Het is tien over tien. Om twaalf uur moet het bod op de Zuidas liggen. We nemen de tram.
 Bram : De tram? Met het bod? Neem een taxi. Ik betaal.
 Marieke : Pap, dat is vijfendertig euro. Dat is een dakpan min vijftien.
-Opa Kees : Neem lijn vijf. Die stopt bij de Zuidas. Ik heb er dertig jaar in gereden. Hij is betrouwbaarder dan een taxi.
+Opa Kees : Neem lijn vijf. Die stopt bij de Zuidas. Ik heb dertig jaar op de tram gereden. Hij is betrouwbaarder dan een taxi.
 Yasmin : (glimlacht) Dan nemen we lijn vijf. Voor Kees.
 Bram : (trekt Marieke even tegen zich aan) Laat die envelop niet in de tram liggen.
 Marieke : Pap. Ik ben vierendertig.
 Bram : Je moeder liet ooit de trouwringen in de tram liggen. Op weg naar het stadhuis. Dat zit in de familie.
 Marieke : (lacht, ondanks alles) Dat heb je me nooit verteld.
-Bram : Ze vond ze terug. Bij de remise. Een conducteur had ze bewaard. (pauze) Kees, weet jij nog wie dat was?
+Bram : Ze vond ze terug. Bij de remise. Een trambestuurder had ze bewaard. (pauze) Kees, weet jij nog wie dat was?
 Opa Kees : (na een stilte, met een kleine glimlach) Dat zou best kunnen, Bram. Dat zou best kunnen.
 (Kwart voor twaalf. De Zuidas. De lobby van de glazen toren. Yasmin en Marieke staan bij de receptie. De lift gaat open. Dhr. Van Rooijen komt zelf naar beneden.)
 Dhr. Van Rooijen : Mevrouw Aksoy. Mevrouw De Wit. Ik dacht: dit neem ik zelf in ontvangst.
@@ -59,7 +59,7 @@ Bram : Natuurlijk is het echt. Op één april hangt niemand een nep-spandoek op.
 Marieke : Op één april hangt juist iedereen een nep-spandoek op, pap. Daarom vroeg ze het.
 Opa Kees : Hm. Daar had ik niet aan gedacht. Een slechte dag voor een bod.
 Yasmin : Het was hun datum. Niet de onze.
-(Drie uur. Marieke's telefoon trilt. Iedereen springt op.)
+(Drie uur. Mariekes telefoon trilt. Iedereen springt op.)
 Marieke : (kijkt) Jesse. (leest) "Al nieuws???" Met drie vraagtekens.
 Opa Kees : Vier. Ik zie het van hier.
 Marieke : (kijkt nog een keer) Vier. (typt) "Nog niks. Ga werken."
@@ -69,7 +69,7 @@ Yasmin : Hij heeft volgende week een gesprek. Bij een woningcorporatie. Communic
 Opa Kees : Een woningcorporatie. Na alles. (schudt zijn hoofd) Het leven heeft humor.
 Marieke : (klapt haar laptop dicht) Yasmin, mag ik iets bekennen? Ik heb vannacht niet gerekend.
 Yasmin : Niet? Wat heb je dan gedaan?
-Marieke : Ik heb oude foto's van mama bekeken. Van het café. Uit 2007. Toen ze de bar zelf heeft geschilderd.
+Marieke : Ik heb oude foto's van mama bekeken. Van het café. Uit 2007. Toen ze de bar zelf schilderde.
 Bram : (stopt met poetsen) Groen. Ze wilde groen. Ik wilde bruin. Het werd groen.
 Opa Kees : Het werd groen, en sindsdien noemt iedereen het een bruin café. Dat is de Jordaan.
 Marieke : Ik dacht: als we dit verliezen, verlies ik haar bar ook. Dat was het enige waar ik niet mee kon rekenen.
@@ -136,12 +136,12 @@ Yasmin : (drukt op bellen, houdt de telefoon aan haar oor, kijkt naar het spando
 Opa Kees : (schrijft nog één regel, klapt het boekje dicht) Het ijs is nog niet gebroken.
 
 ## 낭독 포인트
-- g/ch: gereden, getekend, gebruikte, gedacht, gestolen, geschilderd, gelezen, groen, genoegen / acht, dacht, nacht, ochtends — g·ch는 [χ]. "Er is nog een nacht."의 nacht는 길게 끌지 말고 [nɑχt].
+- g/ch: gereden, getekend, gebruikte, gedacht, gestolen, gemist, gelezen, groen, genoegen / acht, dacht, nacht, ochtends — g·ch는 [χ]. "Er is nog een nacht."의 nacht는 길게 끌지 말고 [nɑχt].
 - ui: huis, stadhuis, Zuidas, bruin, suiker, uit, uitgeput, besluiten, gebruikte, juist, ontruiming / honderdvijftigduizend — [œy]. 'ontruiming'은 ont-RUI-ming.
 - ij/ei: lijn, rijdt, tijd, partij, bijlagen, bijna, blijf, blijft, voorbij, krijgen, vijfendertig, tweeënvijftig / eind — [ɛi]. "Lijn vijf"와 "Lijn dertien rijdt niet."에서 [ɛi]가 리듬을 만든다.
-- eu: conducteur, euro — [øː]. conducteur는 프랑스어 차용어라 kon-duk-TEUR, 끝 강세 / nieuws의 ieuw는 [iu].
+- eu: deur, euro — [øː]. "bij de deur"의 deur는 [døːr] / nieuws의 ieuw는 [iu].
 - oe/uu: oe [u] stoep, spandoek, poetst, moeder, genoegen, groen, onderzoek, vroeg, noemt / uu [y] bestuur, gestuurd, uur. "op de stoep"는 [stup], 끝 p를 또렷이.
-- sch: scheef, schilderde, geschilderd, schoon, schaatsen — sch는 [sχ]. 'schilderde'는 SCHIL-dər-də.
+- sch: scheef, schilderde, schoon, schaatsen — sch는 [sχ]. 'schilderde'는 SCHIL-dər-də.
 - 만우절 장면: 브람은 "Met genoegen deel ik u mee..."를 진지한 공문서 톤으로 읽다가 "Eén april!"에서 갑자기 풀어진다. 이어지는 "Bram. BRAM."은 두 번째를 더 크게.
 - 나쁜 소식: 판 로이옌의 "Wilde." / "Drie komma zes vijf."는 짧고 낮게. 마지막 장면은 점점 빨라진다: 케이스의 "Zet koffie. Veel koffie." → 야스민의 "Iedereen." → 전화. 마지막 "Het ijs is nog niet gebroken."은 다시 조용히.
 
@@ -168,16 +168,16 @@ Opa Kees : (schrijft nog één regel, klapt het boekje dicht) Het ijs is nog nie
 오파 케이스 : (두 손을 주머니에 넣은 채 올려다본다) 46년. 그리고 다시 걸렸구나.
 야스민 : "이 집은 남는다." (소리 내어 읽는다) 글자가 아직도 반듯하네.
 오파 케이스 : 애니 스미트는 절대 비뚤게 칠하지 않았어. 자를 썼거든. 나무 자. 아버지 거였지.
-마리커 : (휴대폰을 본다) 10시 10분이에요. 11시 반까진 자위다스에 가야 해요. 트램 타고 가요.
+마리커 : (휴대폰을 본다) 10시 10분이에요. 12시까지 제안서가 자위다스에 가 있어야 해요. 트램 타고 가요.
 브람 : 트램? 제안서 들고? 택시 타. 내가 낼게.
 마리커 : 아빠, 그거 35유로예요. 기와 한 장에서 15유로 빠지는 돈이에요.
-오파 케이스 : 5번 타. 자위다스에 서. 내가 30년을 몰았던 노선이야. 택시보다 믿을 만하지.
+오파 케이스 : 5번 타. 자위다스에 서. 난 30년 동안 트램을 몰았어. 택시보다 믿을 만하지.
 야스민 : (미소 짓는다) 그럼 5번 타요. 케이스를 위해서.
 브람 : (마리커를 잠깐 끌어안는다) 그 봉투 트램에 두고 내리지 마.
 마리커 : 아빠. 나 서른넷이야.
 브람 : 네 엄마는 결혼반지를 트램에 두고 내린 적이 있어. 시청 가는 길에. 집안 내력이라고.
 마리커 : (그 와중에도 웃는다) 그 얘기 한 번도 안 했잖아.
-브람 : 찾았지. 차고지에서. 차장이 보관해 뒀더라고. (잠시 뒤) 케이스, 그게 누구였는지 기억나세요?
+브람 : 찾았지. 차고지에서. 트램 기사가 보관해 뒀더라고. (잠시 뒤) 케이스, 그게 누구였는지 기억나세요?
 오파 케이스 : (잠시 침묵하다가 엷게 미소 지으며) 그럴 수도 있겠지, 브람. 그럴 수도 있겠어.
 (11시 45분. 자위다스. 유리 빌딩 로비. 야스민과 마리커가 안내 데스크 앞에 서 있다. 엘리베이터 문이 열린다. 판 로이옌 씨가 직접 내려온다.)
 판 로이옌 씨 : 악소이 씨. 더 윗 씨. 이건 제가 직접 받아야겠다고 생각했습니다.
@@ -197,7 +197,7 @@ Opa Kees : (schrijft nog één regel, klapt het boekje dicht) Het ijs is nog nie
 판 로이옌 씨 : 경영진이 오늘 오후에 회의합니다. 제가 전화드리겠습니다. 오늘 안으로요. (잠시 뒤) 약속합니다.
 마리커 : 4월 1일엔 사람들이 이것저것 약속하죠.
 판 로이옌 씨 : (그녀를 똑바로 본다) 저는 아닙니다, 더 윗 씨. 저는 만우절을 싫어하거든요.
-(오후 2시. 't 후커. 한산하다. 브람이 이미 깨끗한 잔을 닦는다. 오파 케이스는 단골 테이블에서 얼음 일기를 펼쳐 놓았다. 마리커는 노트북을 열어 두었다. 야스민은 창가와 바 사이를 왔다 갔다 한다. 창밖으로 건물 정면의 현수막과, 멈춰 서서 사진을 찍는 사람들이 보인다.)
+(오후 2시. 't 훅여. 한산하다. 브람이 이미 깨끗한 잔을 닦는다. 오파 케이스는 단골 테이블에서 얼음 일기를 펼쳐 놓았다. 마리커는 노트북을 열어 두었다. 야스민은 창가와 바 사이를 왔다 갔다 한다. 창밖으로 건물 정면의 현수막과, 멈춰 서서 사진을 찍는 사람들이 보인다.)
 야스민 : 또 사진 찍는 사람들이 서 있어. 벌써 스무 번째야.
 오파 케이스 : 스물세 번째야. 네가 화장실 갔을 때 세 명 놓쳤어.
 브람 : 케이스, 부탁 하나만 해요. 세지 좀 마세요. 오후 한나절만.

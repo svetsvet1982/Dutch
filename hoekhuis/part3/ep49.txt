@@ -8,7 +8,7 @@
 Emre : Mama, kijk! Mijn lampion is de mooiste van de hele gracht!
 Yasmin : Hij is heel mooi, schat. Je hebt er drie avonden aan gewerkt.
 Emre : Het is ons huis! Kijk, Opa Kees. Daar woon jij. Twee hoog. Met het rode raampje.
-Opa Kees : (buigt zich voorover) Mijn eigen raam. En daar is de gordijn van Ria. En beneden, met het grote raam, het café.
+Opa Kees : (buigt zich voorover) Mijn eigen raam. En daar, aan de zijkant, het gordijn van Ria. Van het huis ernaast. En beneden, met het grote raam, het café.
 Emre : En achter, het kleine raampje, is de werkplaats van Daan. Daar zit een fietsje op. Van papier.
 Opa Kees : Dat is het mooiste huis dat ik ooit in een lampion heb gezien. En ik heb er veel gezien. Al vijftig jaar Sint-Maarten in de Jordaan.
 Yasmin : Vierden jullie in Zeeland ook Sint-Maarten, Kees?
@@ -65,7 +65,7 @@ Emre : Iedereen had vroeger stinkende lampionnen.
 Mevrouw Smit : Iedereen. En we waren er trots op. (Poes komt naar voren en snuffelt aan de lampion.) Kijk. Poes vindt hem ook mooi. Of ze ruikt het lampje. Pas op, Poes. Niet aan het huis zitten.
 Emre : Poes zit in de lampion ook! Kijk, in uw raam. Een klein zwart vlekje.
 Mevrouw Smit : (buigt zich voorover, zachter) Je hebt Poes erin getekend. In mijn raam.
-Emre : Natuurlijk. Poes woont hier toch ook?
+Emre : Natuurlijk. Poes hoort er toch ook bij?
 Mevrouw Smit : (stil, dan) Wacht even. (verdwijnt naar binnen, komt terug met een reep chocola) Dit is voor de kunstenaar. Extra. Omdat je Poes niet vergeten bent.
 Emre : Een hele reep! Dank u wel!
 Mevrouw Smit : Niet alles in één keer opeten. Deel hem. Zoals Sint-Maarten.
@@ -159,7 +159,7 @@ Bram : (samen met Mevrouw Smit en Yasmin, een beetje vals) "...en hier beneden s
 에므레 : 엄마, 봐요! 제 초롱이 운하 전체에서 제일 예뻐요!
 야스민 : 정말 예쁘다, 아가. 사흘 저녁 동안 만들었잖아.
 에므레 : 우리 집이에요! 봐요, 오파 케이스. 여기 사시잖아요. 3층. 빨간 창문 있는 데요.
-오파 케이스 : (몸을 숙인다) 내 창문이구나. 그리고 저건 리아네 커튼이고. 그리고 아래, 큰 창문이 있는 데가 카페고.
+오파 케이스 : (몸을 숙인다) 내 창문이구나. 그리고 저기 옆면엔 리아네 커튼이고. 옆집 거지. 그리고 아래, 큰 창문이 있는 데가 카페고.
 에므레 : 그리고 뒤쪽 작은 창문은 단 형 작업장이에요. 거기 자전거도 붙어 있어요. 종이로 만든 거요.
 오파 케이스 : 내가 초롱으로 본 집 중에 제일 예쁜 집이다. 그리고 난 많이 봤어. 요르단에서 50년 동안 성 마르틴의 날을 보냈으니까.
 야스민 : 제일란트에서도 성 마르틴의 날을 지냈어요, 케이스?
@@ -216,7 +216,7 @@ Bram : (samen met Mevrouw Smit en Yasmin, een beetje vals) "...en hier beneden s
 스미트 부인 : 다들. 그리고 그게 자랑스러웠어. (푸스가 앞으로 나와 초롱 냄새를 맡는다.) 봐라. 푸스도 예쁘다고 하네. 아니면 전구 냄새를 맡는 거든지. 조심해, 푸스. 집 건드리지 마.
 에므레 : 푸스도 초롱 안에 있어요! 봐요, 부인 창문에요. 작은 까만 점이요.
 스미트 부인 : (몸을 숙이며, 더 부드럽게) 푸스를 그려 넣었구나. 내 창문에.
-에므레 : 당연하죠. 푸스도 여기 살잖아요?
+에므레 : 당연하죠. 푸스도 우리 식구잖아요?
 스미트 부인 : (조용해졌다가) 잠깐만. (안으로 사라졌다가 초콜릿 바를 들고 돌아온다) 이건 화가 선생님 거야. 특별히. 푸스를 잊지 않아 줘서.
 에므레 : 초콜릿 바 하나 통째로요! 감사합니다!
 스미트 부인 : 한 번에 다 먹지 마. 나눠 먹어. 성 마르틴처럼.
@@ -240,7 +240,7 @@ Bram : (samen met Mevrouw Smit en Yasmin, een beetje vals) "...en hier beneden s
 브람 : 나한테는 다른 노래를 불러야 해. 새로운 거. 내가 모르는 노래.
 에므레 : (생각한다) 하나 더 알아요. 학교에서 배운 거요. (노래한다) "나는 초롱 들고 걸어요, 내 초롱도 나와 함께. 저 위에는 별들이 빛나고, 여기 아래에선 우리가 빛나요."
 브람 : (조용히) "여기 아래에선 우리가 빛나요." 그거 좋다.
-야스민 : 그 노래 1학년 선생님한테 배운 거예요. 목욕할 때 늘 불렀어요.
+야스민 : 그 노래 3학년 때 선생님한테 배운 거예요. 목욕할 때 늘 불렀어요.
 에므레 : 엄마! 그런 말은 안 해도 되잖아요!
 브람 : (웃는다) 나도 목욕할 때 노래해. 하저스. 그게 더 심하지.
 오파 케이스 : 그건 우리 다 들었어, 브람. 벽 너머로.

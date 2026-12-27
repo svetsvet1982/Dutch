@@ -1,5 +1,5 @@
 # 1부 18화. Een briefje in de brievenbus (우편함 속 쪽지)
-난이도: A2~B1 | 장소: 건물 1층 복도 → 잔치 다음 날 아침의 카페 't Hoekje | 시간: 5월 31일 일요일 오전 10시~낮 12시 (20주년 잔치 다음 날)
+난이도: A2~B1 | 장소: 잔치 다음 날 아침의 카페 't Hoekje | 시간: 5월 31일 일요일 오전 10시~낮 12시 (20주년 잔치 다음 날)
 등장인물: Bram, Yasmin, Daan, Opa Kees
 학습 포인트: 걱정·추측 표현 · 간접 질문 입문
 
@@ -20,7 +20,7 @@ Bram : Echt? Ik weet niet eens meer wat ik heb gezegd.
 Daan : Je zei: "Dit café is niet van mij. Het is van jullie allemaal." En toen moest Karin huilen.
 Bram : Karin huilde? Karin huilt nooit.
 Daan : Gisteren wel. En Marieke ook. Ze deed alsof het door de rook kwam.
-Bram : Er wordt hier al twintig jaar niet meer gerookt.
+Bram : Er wordt hier al jaren niet meer gerookt.
 Daan : Precies. (lacht) Dat zei ik ook tegen haar.
 (Yasmin komt binnen, met een envelop in haar hand. Ze kijkt ernstig.)
 Yasmin : Bram. Daan. Hebben jullie je post al gezien?
@@ -111,7 +111,7 @@ Daan : 1953? Wat gebeurde er toen?
 Opa Kees : Dat vertel ik een andere keer, jongen. Dat is een lang verhaal.
 Yasmin : Kees heeft gelijk. We maken een lijst. Wat we weten. Wat we niet weten. Wat we moeten uitzoeken.
 Daan : Jij en je lijstjes. (glimlacht) Maar oké. Een lijst.
-Opa Kees : Iemand van het beheerkantoor misschien. Iemand die het niet eerlijk vond.
+Opa Kees : (denkt hardop) Dat briefje... Iemand van het beheerkantoor misschien. Iemand die het niet eerlijk vond.
 Daan : Of iemand van de familie Groen zelf?
 Opa Kees : (kijkt naar het briefje) Misschien. Ik weet het niet. Ik weet het echt niet.
 (Daan loopt naar het raam om de vuilniszak buiten te zetten. Hij blijft staan.)
@@ -132,7 +132,7 @@ Bram : (pakt het briefje van tafel en kijkt er lang naar) "Wees voorbereid."
 Opa Kees : (legt zijn hand op Brams schouder) Het begint, Bram. Het begint.
 
 ## 낭독 포인트
-- g/ch: gracht, gedanst, gelijk, gebroken, gerookt, geleerd, gezegd, gered, Groen, geld, gestopt / lacht, echt, vannacht → g[ɣ]·ch[x]. "Iemand die het goed met jullie meent"의 goed는 g가 아니라 oe에 주의.
+- g/ch: gracht, gedanst, gelijk, gebroken, gerookt, geleerd, gezegd, gered, Groen, geld, gestopt / lacht, echt, vannacht → g[ɣ]·ch[x]. "Iemand die het goed met jullie meent"의 goed는 g[ɣ]와 oe[u]를 함께 주의.
 - ui: huis, Hoekhuis, verpleeghuis, buitenland, uit, uitgegeven, uitzoeken, eruit → ui[œy]. "Dit huis wordt binnenkort verkocht"의 huis를 또렷하게. huur, uur의 uu[y]와 구별.
 - ij/ei: schrijft, leeftijd, tijdens, spijt, blijf, kijk, krijg, lijst, lijstjes(ij) / voorbereid, eigenaar, klein, allebei, zei(ei) → 같은 소리 '에이'. "Wees voorbereid"의 ei. 어미 -lijk는 [lək]: eigenlijk, eerlijk, gelijk, makkelijk.
 - eu: deur, euro, gebeuren, gebeurt, gebeurde → eu[øː]. "Wat gebeurde er toen?"과 "Ik vraag me af wanneer het gebeurt."
@@ -174,7 +174,7 @@ Opa Kees : (legt zijn hand op Brams schouder) Het begint, Bram. Het begint.
 단 : 그러셨어요: "이 카페는 내 것이 아닙니다. 여러분 모두의 것입니다." 그러자 카린이 울었어요.
 브람 : 카린이 울었어? 카린은 절대 안 우는데.
 단 : 어제는 울었어요. 마리커도요. 담배 연기 때문인 척했지만요.
-브람 : 여기선 20년째 아무도 담배 안 피우는데.
+브람 : 여기선 벌써 몇 년째 아무도 담배 안 피우는데.
 단 : 그러니까요. (웃는다) 저도 그렇게 말했어요.
 (야스민이 봉투 하나를 손에 들고 들어온다. 표정이 심각하다.)
 야스민 : 브람. 단. 우편물 봤어요?
@@ -227,7 +227,7 @@ Opa Kees : (legt zijn hand op Brams schouder) Het begint, Bram. Het begint.
 브람 : (일어나 왔다 갔다 한다) 케이스, 케이스. 우리한테 말했어야죠. 나 방금 잔에 800유로를 썼다고요!
 오파 케이스 : 알아, 브람. 미안해.
 야스민 : (조금 부드럽게) 브람. 케이스 잘못이 아니에요. 약속을 지킨 거잖아요.
-브람 : (멈춘다) 그래. 그래, 미안해요, 케이스. 당신한테 화난 게 아니에요. 나는... 무서운 거예요. 그거예요.
+브람 : (멈춘다) 그래. 그래, 미안해요, 케이스. 케이스한테 화난 게 아니에요. 나는... 무서운 거예요. 그거예요.
 단 : 정확히 무슨 의미예요? 투자자가 건물을 사면요?
 야스민 : 그럼 정확히 어떻게 되는지는 나도 몰라. 근데 월세가 오를 것 같아. 많이.
 오파 케이스 : 아니면 우리를 내보내려 하겠지. 그리고 비싼 아파트를 만들 거야. 아니면 호텔 방을. 1980년처럼.
@@ -248,15 +248,15 @@ Opa Kees : (legt zijn hand op Brams schouder) Het begint, Bram. Het begint.
 브람 : 정말 그렇게 생각해요?
 오파 케이스 : 우리가 그냥 일어나게 두진 않을 거라고 생각해. 1980년에도 지켜 냈어. 마흔 명이서.
 야스민 : 그땐 마흔 명이었죠. 지금 우리는... 몇 명이에요?
-단 : 건물 사람 전부요. 누나, 에므레, 케이스, 산더르, 저. 브람이랑 카페. 그리고 이웃들. 리아는 당연하고요.
+단 : 건물 사람 전부요. 누나, 에므레, 케이스, 산더, 저. 브람이랑 카페. 그리고 이웃들. 리아는 당연하고요.
 브람 : 그리고 예서. 여기 살지도 않으면서 늘 도와주잖아.
 오파 케이스 : 시작으로는 충분해.
 야스민 : 케이스, 그 아들한테 한 번 더 전화해 줄래요? 그냥 아버지 안부를 묻고. 그리고... 조심스럽게 벌써 사려는 사람이 있는지 물어봐 줄래요?
 오파 케이스 : (고개를 끄덕인다) 그건 할 수 있어. 말해 줄지는 모르겠지만. 해 볼 수는 있지.
 단 : 그럼 쪽지는요? 누가 썼을까요? "우리를 아끼는" 누군가가?
 브람 : 알고 있는 사람. 그리고 우리한테 경고하고 싶은 사람. 근데 자기가 누군지는 알리고 싶지 않은 사람.
-야스민 : 아니면 그녀.
-브람 : 아니면 그녀.
+야스민 : 아니면 여자일 수도 있죠.
+브람 : 여자일 수도 있지.
 단 : 이제 뭐 해요? 오늘은요?
 야스민 : 오늘? 청소. 카페 청소. 그리고 차분히 생각하기. 당황하지 말고.
 브람 : 당황하지 말라. 말은 쉽지.
@@ -265,7 +265,7 @@ Opa Kees : (legt zijn hand op Brams schouder) Het begint, Bram. Het begint.
 오파 케이스 : 그건 다음에 얘기해 주마, 이 사람아. 긴 이야기야.
 야스민 : 케이스 말이 맞아요. 목록을 만들어요. 우리가 아는 것. 모르는 것. 알아내야 할 것.
 단 : 누나랑 그 목록들. (미소 짓는다) 그래도 좋아요. 목록.
-오파 케이스 : 관리사무소 사람일지도 모르지. 이게 공정하지 않다고 생각한 누군가.
+오파 케이스 : (혼잣말처럼) 그 쪽지 말이야... 관리사무소 사람일지도 모르지. 이게 공정하지 않다고 생각한 누군가.
 단 : 아니면 흐룬 집안 사람이요?
 오파 케이스 : (쪽지를 바라보며) 어쩌면. 모르겠어. 정말 모르겠어.
 (단이 쓰레기봉투를 밖에 내놓으려고 창가로 간다. 그가 멈춰 선다.)

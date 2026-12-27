@@ -1,5 +1,5 @@
 # 1부 16화. De remmen doen het niet (브레이크가 안 들어)
-난이도: A2~B1 | 장소: 단의 자전거 작업장(2층) → 건물 앞 운하변 길 | 시간: 5월 둘째 주 토요일 오전 10시~12시
+난이도: A2~B1 | 장소: 단의 자전거 작업장(1층) → 건물 앞 운하변 길 | 시간: 5월 둘째 주 토요일 오전 10시~12시
 등장인물: Daan, Emre, Jesse, Yasmin
 학습 포인트: 부상·고장 어휘 · 원인 설명(omdat/want)
 
@@ -23,7 +23,7 @@ Emre : Begrepen.
 Daan : (neemt op en loopt naar het raam) Met Daan, fietsenmaker... Ja... Nee, uw fiets is pas dinsdag klaar...
 (Emre kijkt naar de fiets. Hij kijkt naar Daan. Hij draait de fiets voorzichtig om.)
 Emre : (fluistert tegen zichzelf) Eén klein rondje. Alleen de straat op en neer. De voorrem werkt toch.
-(Hij tilt de fiets de trap af en stapt op. Buiten, langs de gracht, komt Jesse aanfietsen met een zak croissants in zijn ene hand en zijn telefoon in de andere.)
+(Hij rijdt de fiets naar buiten en stapt op. Buiten, langs de gracht, komt Jesse aanfietsen met een zak croissants in zijn ene hand en zijn telefoon in de andere.)
 Jesse : (spreekt een spraakbericht in) Hoi Sander, ik ben er zo. Ik heb croissants...
 Emre : (fietst steeds harder) Joehoe! Hij rijdt super!
 Jesse : (kijkt nog steeds op zijn telefoon) ...en dan stuur ik die mail om twaalf uur...
@@ -138,14 +138,14 @@ Jesse : (houdt zijn erwten omhoog) Ik zou naar je moeder luisteren, Emre. Kijk w
 - g/ch: gevallen, gebroken, gebeurd, gekneusd, gedeukt, geleerd, gereedschap, genezen, gewond, gadver / achter, achterrem, achteruit, echt → g[ɣ]·ch[x]. "achterrem"과 "achteruit"의 ch를 분명하게.
 - ui: achteruit, verstuikt, bruin, huisarts, huisartsenpost, luisteren, uit → ui[œy]. "Hij is verstuikt"의 ui. stuur, uur의 uu[y]와 구별.
 - ij/ei: pijn, pijnlijk, knijp, rijdt, proefrijden, doorbijten, ijs, krijg, inschrijven, blij(ij) / klein, kleine, pleister, eigen, allebei(ei) → 같은 소리 '에이'. "Het doet pijn"을 또렷하게. 어미 -lijk는 [lək]: hopelijk, gedeeltelijk, pijnlijk.
-- eu: gebeurd, gedeukt, gekneusd, nieuwe, euro, inbussleutel → eu[øː]. "gekneusd"(타박상)와 "gedeukt"(찌그러진)를 둥근 입으로.
+- eu: gebeurd, gedeukt, gekneusd, euro, inbussleutel → eu[øː]. "gekneusd"(타박상)와 "gedeukt"(찌그러진)를 둥근 입으로.
 - oe/uu: bloedt, voeten, voelt, verroest, stoep, boete, moeder, goedkoper, Joehoe(oe[u]) / stuur, uur(uu[yː]). "Hij bloedt een beetje"의 bloedt.
 - sch: schaafwond, scheef, schuld, schrik, school, ingeschreven → s+ch[sx]. "schaafwond"를 s-ch-aaf로 천천히.
 - 외침 장면: "Kijk uit!", "Rem!", "Au, au, au!"는 짧고 크게. 사고 직후 대사는 숨이 찬 듯 끊어서. 단의 원인 설명(Omdat de achterrem nog niet klaar was!)은 화난 톤에서 차분한 톤으로 바뀐다.
 - 억양: 마지막 "Links voor, rechts achter."는 외우듯 또박또박. 예서의 "Au."는 웃다가 갑자기 작게.
 
 ## 학습 포인트 정리
-- 원인 설명 ① omdat + 종속절(동사가 끝으로): Ik was gevallen omdat de rem het niet deed. / Omdat de kabel langer is. / Omdat ik je alleen liet. / Omdat ik geen eigen adres heb. / Het prikt omdat het de wond schoonmaakt.
+- 원인 설명 ① omdat + 종속절(동사가 끝으로): Ik ben gevallen omdat de rem het niet deed. / Omdat de kabel langer is. / Omdat ik je alleen liet. / Omdat ik geen eigen adres heb. / Het prikt omdat het de wond schoonmaakt.
 - 원인 설명 ② want + 주절(어순 그대로): Ik ben gevallen, want de rem deed het niet. / Want hij kon niet wachten. / Want op mijn oude fiets kon dat.
 - 원인 설명 ③ daarom + 도치(동사가 바로 뒤): Daarom was hij ook gratis. / Daarom ging het mis. / Daarom moet je altijd eerst testen.
 - 원인 설명 ④ door + 명사: Door een zak erwten genezen. / Van de schrik.(놀라서)
@@ -181,8 +181,8 @@ Jesse : (houdt zijn erwten omhoog) Ik zou naar je moeder luisteren, Emre. Kijk w
 단 : (전화를 받으며 창가로 간다) 네, 자전거 수리점 단입니다... 네... 아니요, 손님 자전거는 화요일에야 다 돼요...
 (에므레가 자전거를 본다. 단을 본다. 자전거를 조심스럽게 바로 세운다.)
 에므레 : (혼잣말로 속삭이며) 딱 한 바퀴만. 길 따라 갔다 오기만. 앞 브레이크는 되잖아.
-(에므레가 자전거를 들고 계단을 내려가 올라탄다. 밖, 운하를 따라 예서가 한 손에는 크루아상 봉지, 다른 손에는 휴대폰을 들고 자전거를 타고 온다.)
-예서 : (음성 메시지를 녹음하며) 산더르, 나 곧 도착해. 크루아상 샀어...
+(에므레가 자전거를 끌고 밖으로 나가 올라탄다. 밖, 운하를 따라 예서가 한 손에는 크루아상 봉지, 다른 손에는 휴대폰을 들고 자전거를 타고 온다.)
+예서 : (음성 메시지를 녹음하며) 산더, 나 곧 도착해. 크루아상 샀어...
 에므레 : (점점 빨리 달린다) 야호! 엄청 잘 나간다!
 예서 : (여전히 휴대폰을 보며) ...그리고 그 메일은 12시에 보내고...
 에므레 : 예서 형! 조심해요! 못... 브레이크! 안 들어요!
@@ -230,7 +230,7 @@ Jesse : (houdt zijn erwten omhoog) Ik zou naar je moeder luisteren, Emre. Kijk w
 야스민 : 소독약이야. 상처를 깨끗하게 하니까 따가운 거야. 조금만 참아.
 에므레 : (입술을 깨물며) 알았어... 참을게.
 야스민 : 됐다. 이제 반창고. 큰 걸로. 팔꿈치엔 작은 거.
-예서 : 저도 반창고 주세요?
+예서 : 저는 반창고 안 줘요?
 야스민 : 손목에? 아니. 넌 완두콩이야. (살짝 웃는다)
 예서 : 완두콩. 멋지네요. 내 첫 스포츠 부상. 완두콩 한 봉지로 치료.
 단 : 손목은 지금 어때?
@@ -257,7 +257,7 @@ Jesse : (houdt zijn erwten omhoog) Ik zou naar je moeder luisteren, Emre. Kijk w
 야스민 : (웃는다) 방금 넘어진 애가 벌써 먹을 생각이야?
 에므레 : 배고프니까. 놀라서.
 단 : 자, 이거 먹어. 이게 제일 덜 납작해.
-예서 : 사실 그거 산더르 거였어요. 오늘 걔 생일이거든요.
+예서 : 사실 그거 산더 거였어요. 오늘 걔 생일이거든요.
 야스민 : 생일? 그럼 납작한 크루아상이랑 손 하나 못 쓰는 친구를 받는 거네.
 예서 : 바로 그거죠. 역대 최고의 선물. (웃는다) 새로 사 올게요. 빵집에서.
 단 : 자전거 타고?

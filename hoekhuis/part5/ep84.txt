@@ -58,7 +58,7 @@ Jesse : Met tabbladen. Per jaar. 2026 is al vol.
 Yasmin : En 2027?
 Jesse : Daar zitten tot nu toe drie dingen in. Het Kadaster. De brief van Ria. En een foto van de dakpan van Kees.
 Yasmin : Dat is een goed jaar.
-Jesse : (tegen de bezoekers) Die zin staat nu op de eerste pagina van onze nieuwsbrief. Naast de brief van mevrouw Smit.
+Jesse : (tegen de bezoekers) Die zin komt op de eerste pagina van onze volgende nieuwsbrief. Naast de brief van mevrouw Smit.
 Opa Kees : (komt binnen, hijgend, met een stoel die iemand voor hem draagt) Ik ben verhuisd. Van mijn overloop naar de keuken. De trap is te druk.
 Yasmin : Hoeveel heb je er al geteld, Kees?
 Opa Kees : Driehonderdtwaalf. En het is pas drie uur.
@@ -66,7 +66,7 @@ Jesse : (kijkt op zijn telefoon) Het staat op de stadszender. Live. Er staat een
 Yasmin : Tot aan de brug? (gaat naar het raam, kijkt naar buiten) Jesse. Dat zijn honderden mensen.
 Jesse : Ik zei toch: misschien vijfhonderd.
 Opa Kees : Zevenhonderd. Op zijn minst. Ik zie het aan de jassen.
-Yasmin : (draait zich om, een beetje in paniek) Jesse, het zolder kan geen zevenhonderd mensen hebben. Daar is de speech. Om vijf uur.
+Yasmin : (draait zich om, een beetje in paniek) Jesse, op de zolder passen geen zevenhonderd mensen. Daar is de speech. Om vijf uur.
 Jesse : Dan doen we de speech buiten. Op de stoep. Met een microfoon. Ik regel het.
 Yasmin : (pauze) Buiten. Op de stoep. (glimlacht langzaam) Net als in 1980. Kees, zeg het niet.
 Opa Kees : Ik zeg niks. (pauze) Maar het was met een megafoon.
@@ -106,7 +106,7 @@ Jesse : (in de microfoon) Test. Test. Een, twee. (het piept) Sorry. Dames en her
 Yasmin : Ik had een speech geschreven. Met drie punten. Zoals bij de gemeente. (pauze) Maar ik zie jullie staan, en ik weet niet meer wat erop stond.
 Jesse : (roept vanaf de fietskar) Je kunt het, voorzitter!
 (Gelach in de menigte.)
-Yasmin : Dus ik zeg het zonder papier. (pauze) Een jaar geleden lag er een briefje in onze brievenbus. "Wees voorbereid." We waren niet voorbereid. Wij waren een café, een fietsenmaker, een man van vierentachtig, een moeder met een spreadsheet en een jongen op een bank. Wij hadden geen geld. Wij hadden geen plan. Wij hadden alleen elkaar.
+Yasmin : Dus ik zeg het zonder papier. (pauze) Een jaar geleden lag er een briefje in onze brievenbus. "Wees voorbereid." We waren niet voorbereid. Wij waren een café, een fietsenmaker, een man van drieëntachtig, een moeder met een spreadsheet en een jongen op een bank. Wij hadden geen geld. Wij hadden geen plan. Wij hadden alleen elkaar.
 Opa Kees : (zacht, naast haar) En een megafoon.
 Yasmin : (lacht, in de microfoon) En Kees zegt: een megafoon. (pauze) Toen kwamen jullie. Vijfhonderdzestig op nieuwjaarsnacht. Duizenden daarna. Mensen uit Purmerend. Uit Middelburg. Uit Bussum. Mensen die hier nooit hebben gewoond en nooit zullen wonen. Jullie hebben elk een dakpan gekocht. Voor een huis dat niet van jullie is.
 Jesse : (roept) Het is wel van ons! Een beetje!
@@ -141,7 +141,7 @@ Opa Kees : (kijkt naar de menigte die langzaam het café in stroomt) Bij Wim was
 ## 낭독 포인트
 - g/ch: gekleurd, gekleurde, gekocht, gestorven, gedeeld, geschilderd, geschreven, groen, gracht / nachts, nieuwjaarsnacht — g·ch는 [χ]. 'gekleurde'는 ɣə-KLEUR-də.
 - ui: huis, hoekhuis, verhuisd, bruin, buiten, uit, uitstappen, eruit, vooruit, juist, gebruikt, duidelijk, duizenden — [œy]. "Iedereen uitstappen."의 ŒYT-stɑ-pən.
-- ij/ei: rij, tijd, blijft, duidelijk, natuurlijk, moeilijkste, vijfhonderdzestig / afscheid, onderscheiden, eindhalte, kleiner, paleis, meisje, voorbereid — [ɛi]. "Dit is een afscheid."과 "Eindhalte."의 [ɛi]를 같은 길이로.
+- ij/ei: rij, tijd, blijft, duidelijk, natuurlijk, moeilijkste, vijfhonderdzestig / afscheid, onderscheiden, eindhalte, kleiner, paleis, meisje, voorbereid — [ɛi]. "Bij Wim was het een afscheid."과 "Eindhalte."의 [ɛi]를 같은 길이로.
 - eu: kleur, kleuren, gekleurd, deur, keuken, treurig — [øː] / nieuw, nieuwe, nieuwsbrief, nieuwjaarsnacht의 ieuw는 [iu]. 'treurig'는 TREU-rəχ.
 - oe/uu: oe [u] stoep, stoel, stoelen, schoenendoos, vroeger, moeder, groen, noemen, opgegroeid / uu [y] muur, huurt, Truus, uur. "op de stoep"의 [stup], "aan de muur"의 [myːr].
 - sch: schoenendoos, schoot, afscheid, onderscheiden, geschilderd, geschreven — sch는 [sχ]. 'afscheid'는 AF-sχɛit.
@@ -217,7 +217,7 @@ Opa Kees : (kijkt naar de menigte die langzaam het café in stroomt) Bij Wim was
 야스민 : 2027년은?
 예서 : 지금까지 세 가지 들어 있어요. 카다스터. 리아의 편지. 그리고 케이스 할아버지 기와 사진.
 야스민 : 좋은 한 해네.
-예서 : (방문객들에게) 그 문장이 지금 저희 소식지 첫 페이지에 있어요. 스미트 부인 편지 옆에요.
+예서 : (방문객들에게) 그 문장은 다음 소식지 첫 페이지에 실을 거예요. 스미트 부인 편지 옆에요.
 오파 케이스 : (누군가 의자를 들어 주는 가운데 숨을 헐떡이며 들어온다) 자리 옮겼어. 층계참에서 부엌으로. 계단이 너무 붐벼.
 야스민 : 벌써 몇 명 세셨어요, 케이스?
 오파 케이스 : 312명. 그리고 아직 3시밖에 안 됐어.
@@ -244,7 +244,7 @@ Opa Kees : (kijkt naar de menigte die langzaam het café in stroomt) Bij Wim was
 (야스민이 종이 뭉치를 들고 들어온다.)
 야스민 : 밀라, 하나 물어봐도 돼? 간판에 대해서.
 밀라 : 간판이요?
-야스민 : 문 위에. 카페의 옛날 간판. "'t 후커". 20년 됐잖아. 페인트가 벗겨지고. 마리커가 새로 하고 싶대. 근데 달라지는 건 싫대.
+야스민 : 문 위에. 카페의 옛날 간판. "'t 훅여". 20년 됐잖아. 페인트가 벗겨지고. 마리커가 새로 하고 싶대. 근데 달라지는 건 싫대.
 밀라 : 달라지지 않는 새 간판이라.
 야스민 : 바로 그거야. 할 수 있겠어?
 밀라 : (생각한다) 디자이너가 받을 수 있는 가장 어려운 과제네요. (잠시 뒤) 아이디어가 하나 있어요. 근데 아직 말 안 할래요.
@@ -265,7 +265,7 @@ Opa Kees : (kijkt naar de menigte die langzaam het café in stroomt) Bij Wim was
 야스민 : 연설문을 써 왔어요. 시청에서처럼 세 가지 요점으로요. (잠시 뒤) 그런데 여러분이 서 계신 걸 보니까 뭐라고 썼는지 기억이 안 나요.
 예서 : (자전거 수레에서 외친다) 할 수 있어요, 위원장님!
 (군중 속에서 웃음이 터진다.)
-야스민 : 그래서 종이 없이 말할게요. (잠시 뒤) 1년 전에 우리 우편함에 쪽지가 하나 들어왔어요. "대비하세요." 우린 대비가 안 돼 있었어요. 우린 카페 하나, 자전거 수리공 하나, 여든네 살 할아버지 한 분, 스프레드시트 든 엄마 하나, 소파에서 자는 청년 하나였어요. 돈도 없었어요. 계획도 없었어요. 서로밖에 없었어요.
+야스민 : 그래서 종이 없이 말할게요. (잠시 뒤) 1년 전에 우리 우편함에 쪽지가 하나 들어왔어요. "대비하세요." 우린 대비가 안 돼 있었어요. 우린 카페 하나, 자전거 수리공 하나, 여든세 살 할아버지 한 분, 스프레드시트 든 엄마 하나, 소파에서 자는 청년 하나였어요. 돈도 없었어요. 계획도 없었어요. 서로밖에 없었어요.
 오파 케이스 : (옆에서 작게) 그리고 확성기도.
 야스민 : (웃으며 마이크에 대고) 케이스가 확성기도 있었대요. (잠시 뒤) 그러고 나서 여러분이 왔어요. 새해 첫날 밤에 560명. 그 뒤로 수천 명. 퓌르메런트에서. 미델뷔르흐에서. 뷔쉼에서. 여기 산 적도 없고 앞으로도 살지 않을 사람들. 여러분 한 분 한 분이 기와를 한 장씩 샀어요. 여러분 것도 아닌 집을 위해서.
 예서 : (외친다) 우리 것이기도 하잖아요! 조금은!

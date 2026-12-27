@@ -31,7 +31,7 @@ Opa Kees : (tikt) Gelukt! Nederlands. Wat nu?
 Emre : Nu moet je een pincode bedenken. Zes cijfers. Iets wat je makkelijk onthoudt.
 Opa Kees : Mijn geboortedatum? Vijftien, vier, drieënveertig?
 Emre : Nee! Dat is te makkelijk. Iedereen weet wanneer je jarig bent. De hele straat was op je feest.
-Opa Kees : Dat is waar. Dan... het jaar van de Elfstedentocht. Negentien vijfentachtig. En nog twee cijfers.
+Opa Kees : Dat is waar. Dan... het jaar van mijn laatste Elfstedentocht. Negentien vijfentachtig. En nog twee cijfers.
 Emre : Goed. Typ het in. En onthoud het. Schrijf het niet op een papiertje.
 Opa Kees : (typt langzaam) Klaar. Hij vraagt het nog een keer.
 Emre : Dat is om te controleren. Typ het nog een keer. Precies hetzelfde.
@@ -184,7 +184,7 @@ Opa Kees : (steekt zijn hand uit) Afgesproken. Als het vriest. Dat beloof ik je.
 에므레 : 이제 비밀번호를 정해야 해요. 숫자 여섯 개. 기억하기 쉬운 걸로요.
 오파 케이스 : 내 생일? 15, 4, 43?
 에므레 : 안 돼요! 너무 쉬워요. 할아버지 생일은 다 알잖아요. 동네 사람 전부가 생일잔치에 왔었는데.
-오파 케이스 : 그건 그렇군. 그럼... 엘프스테던토흐트 해. 1985. 그리고 숫자 두 개 더.
+오파 케이스 : 그건 그렇군. 그럼... 내 마지막 엘프스테던토흐트 해. 1985. 그리고 숫자 두 개 더.
 에므레 : 좋아요. 입력해요. 그리고 꼭 외워요. 종이에 적어 두지 말고요.
 오파 케이스 : (천천히 입력한다) 다 했다. 한 번 더 물어보는데.
 에므레 : 확인하려는 거예요. 한 번 더 입력해요. 똑같이요.
